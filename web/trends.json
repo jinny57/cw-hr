@@ -1,8 +1,508 @@
 {
  "meta": {
-  "updated": "2026-11-29T00:54+09:00"
+  "updated": "2026-11-30T01:03+09:00"
  },
  "reports": [
+  {
+   "date": "2026-11-30",
+   "article_count": 123,
+   "engine": "gemini-3-flash-preview",
+   "headline": "AI 전환 가속화에 따른 글로벌 빅테크의 대규모 조직 재편과 채용 패러다임 변화",
+   "summary": [
+    "SAP 등 글로벌 테크 기업들이 AI 중심 비즈니스 모델 전환을 위해 1만 명 이상의 대규모 감원 및 조직 개편을 단행하고 있어요.",
+    "AI가 주니어급 업무를 대체하면서 신입 채용 시장이 위축되는 반면, 사이버 보안 및 AI 엔지니어링 직무 수요는 급증하고 있어요.",
+    "국내외에서 AI 헤드헌팅 플랫폼과 휴머노이드 로봇 등 기술 기반의 채용 및 산업 구조 변화가 뚜렷하게 나타나고 있어요."
+   ],
+   "numbers": [
+    {
+     "value": "10,000명",
+     "label": "SAP의 AI 비즈니스 전환 관련 감원 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcHhaX3pjbGxjTl9Jc0hfY1F2MGVncnF6RGJaalJUd0RaRmM0dUpzdE94OThVMW5wSk8tbWs3MU5tRElBandrVUFfU0IxUVI0X0p0R0wwTEdyaWdua05HSmJQQWJMdWZObVlTLU02QlQ1b202OHJsZWJnZ3VBQlhvV1pKUHJiLV9Da2prbGFNNDNMSHlxWUkwb1p1dmZ4OGhnNkNxNExUQ1MtdFdsbGp0eFd1Y1QwOHkwWEJheDN1NzAybXNJNXlhdXlab2ZJTzNDbkthVHl4dHVhWFZubEZ3QXFkcEMzY1Z2bXFiT1UzWkdrN1VPTENtRWRhZHozS0x6WVFlam1kTUJoRTZKc3RMNkxnSkw0Q29WaEHSAZ8CQVVfeXFMUFhSN1hyemM5eHk1QjVpWW5WSmVkU0l6MUh5eEpaREkwUjJKLU43TVFhbGdwd1BHOHVoLUpVbEpNRi1BSW1YWkhqTGdBZlNXRFQ0UGVneEJfcXFnaGhiWXhLVldkRkVMUnBFbjQtMjN5YTl2RFBmUEtYZzViampudmFGb2psNTkxdjdLSmpjMG96OVVWZC1tTWNfVEZvMXRZbTBKYjY2RDdPaE9KYmE2MDFPWFVPcjZIX1Q3bUN1UWp5U25BSms2MUdRRXE3NDFNOVFnQ2FQbElMM0RQaWh5dlM3RUF2NTNBSUFfV0JhR0dQempDY1g2akJJZE80OEp6d1VoSGdBVEZLTG5jaEVqVl9lQlZFNl9OLWdVVHVzOWs?oc=5",
+       "title": "As Europe's most valuable software company SAP plans 10,000+ layoffs, the company has asked every team to",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "TechGig",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFU5aC01bXhjVFh2aHZpdXQ5QUNSOHcwRU8yTDNfdF9aYWhfRl9OaENNN3gwTWt4TjJKTnloM1BNdVBUYWZKSU5yRDI0ZWpXOEZ0RlZtTzhhdlVudFprV3NSWE5Kb1N1Yk5yYzlmTTc0cVVEMkppTnZCRG1oZWNtOU13QjY2cHVXck1zMmc3RFFld1VwUHpwR2hkUUdHR3E3aUFB?oc=5",
+       "title": "SAP plans 10,000 job cuts amid AI business model shift",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "shattered.io",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjlZZUxQdXZySnllbHB6Wjd6Tk5MVkdGNGVJR2NqeDh5VXdBaXh2ZlJOcWN3bTlva3hCYm9VOHBRUldZenZERW83cUNaYlUyRE1hcXZNalR4QW1pcTh6MHduV1hSd3N2Wk1qS180VGtUcUFnTlJKVk1heDAzQlpkYm1fRU0yMzNfM3c?oc=5",
+       "title": "SAP Weighs 10,000+ Job Cuts, Says No Decisions Made",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "EU Today",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5",
+       "title": "SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "value": "226,000개",
+     "label": "최근 테크 섹터 전체 감원 일자리 수",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "Digital Journal",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGlDSjIxeFRFX0JzUjl5TEdQeWxXdHdGbnU0NHVOVl9xbm5iTGdnTzZZWUkxQ1dyRFd5LXA4MHA1WWxBYUt5RGJ0cDUyUzFJblNRSUtVMUVhV0dMZFg4T2Y4bDZwVmNVYndQZG1TWTVJM2o1aDVzUndCWF9iRFZOMFRCZllfTjNFTktwN0ptZHFfMWtLQkRrNXFrck56Vk4weEd5TU5OV0pMMEMtbVFLWUtscXFaRjNNeHFBM1AwLTRKUQ?oc=5",
+       "title": "AI revolution comes at a human cost as technology sector sheds more than 226,000 jobs",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "value": "3.8만 개",
+     "label": "2026년 인도 내 AI 관련 채용 예상치",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "Storyboard18",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHRjZ3ZwZVk5TXBUZE1aNHVNTFNXZFItdUI4dzR2RHFkajBhTXJPRldqRzVqSFJYbjAxYWp5VG1SZm4wVDZ1UDlTUUtObHRlTzBuZThpeWFNSGZ4ZWtRMV9wcjFXYWVzSFhSajNoOG4zU3poV1Fpa3Rud19qOWtnNGVTVENmZmZCbFI1YmNMcWdqNElDV2lwWDg3TTBSc1QxT01GNnlTWXV4eHh4Sl9vU25zSHhMSFR5b3htQzNNaHNWb2diRjd6d2ZB0gHPAUFVX3lxTE9Va0JhVUd4VWM4LVVQZVNDSDFhbFhZaG5sVEFEVGN2THFNdklrR0w2SU1BdGUzMExQcGROUVdTUWZhTzlFQ0pId3RMRWYweEx4RS14LXRCVm85eDdDeldvRGdDVG1acERxT1NpQnlIM1ZyTmZBcDBoQXR1eWc0eG5MMThycm1NUU1kMVVFZ3l1dVUxZkVReXRQNVBSVEZLYnB6Wng2ZW1MNnpGZXZzVnAwZEg1SnBja3ROV3lUdVhmYlllYW1PdlRMWFhyREJWVQ?oc=5",
+       "title": "India’s AI hiring set to hit 3.8 lakh roles in 2026, BFSI outpaces IT in growth",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "value": "19%",
+     "label": "10월 금융 및 뱅킹 분야 채용 수요 증가율",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "EdexLive",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORmFtR1RWazVXdWgtS1dpZTVXYjlYMGh6bW1rckZXWkdBUUNEdWF4akhmZ1NVLU9ySTNLdkhmdGdjTm83bkh4WVU0aDJnMEhXNUJ0V2tRRXNiUDd0TWRfd0s1aThRSHh4UGNYeFgxNjJxaTVtczJIQ1p3aWpHQVZsMy1VcUtSYlNYTHZXLVItc1Fmb2pST1d1SmF1VnY2cUk1a1hB0gGwAUFVX3lxTE1ibldlb3djWkVLODg5RlhwZVl2TXJjbUd3NUJfbWJ2bUptM082dW1DNkhkMkl3U1lkcF94aGdSZ3FndDdBbzVVTVJUYnhuNWJjTE1DM2VUNmU1bnRiQ1FiSUhoOG44eXo1RkJQd1JuVUhqQlZ6dUNES3dDLXdKYlIxbjkwcXJtcmh5X054d2poM2Z0QURESW5JenpMS2lMdVlpNk5qRmk5MkRneEN2NmJi?oc=5",
+       "title": "Hiring demand rises 19% in October, led by banking, finance jobs: Report",
+       "date": "2026-11-29"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "SAP",
+     "kind": "조직개편",
+     "size": "10,000명",
+     "pct": "N/A",
+     "note": "AI 비즈니스 모델 전환에 따른 대규모 인력 감축 및 재배치 추진",
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcHhaX3pjbGxjTl9Jc0hfY1F2MGVncnF6RGJaalJUd0RaRmM0dUpzdE94OThVMW5wSk8tbWs3MU5tRElBandrVUFfU0IxUVI0X0p0R0wwTEdyaWdua05HSmJQQWJMdWZObVlTLU02QlQ1b202OHJsZWJnZ3VBQlhvV1pKUHJiLV9Da2prbGFNNDNMSHlxWUkwb1p1dmZ4OGhnNkNxNExUQ1MtdFdsbGp0eFd1Y1QwOHkwWEJheDN1NzAybXNJNXlhdXlab2ZJTzNDbkthVHl4dHVhWFZubEZ3QXFkcEMzY1Z2bXFiT1UzWkdrN1VPTENtRWRhZHozS0x6WVFlam1kTUJoRTZKc3RMNkxnSkw0Q29WaEHSAZ8CQVVfeXFMUFhSN1hyemM5eHk1QjVpWW5WSmVkU0l6MUh5eEpaREkwUjJKLU43TVFhbGdwd1BHOHVoLUpVbEpNRi1BSW1YWkhqTGdBZlNXRFQ0UGVneEJfcXFnaGhiWXhLVldkRkVMUnBFbjQtMjN5YTl2RFBmUEtYZzViampudmFGb2psNTkxdjdLSmpjMG96OVVWZC1tTWNfVEZvMXRZbTBKYjY2RDdPaE9KYmE2MDFPWFVPcjZIX1Q3bUN1UWp5U25BSms2MUdRRXE3NDFNOVFnQ2FQbElMM0RQaWh5dlM3RUF2NTNBSUFfV0JhR0dQempDY1g2akJJZE80OEp6d1VoSGdBVEZLTG5jaEVqVl9lQlZFNl9OLWdVVHVzOWs?oc=5",
+       "title": "As Europe's most valuable software company SAP plans 10,000+ layoffs, the company has asked every team to",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "TechGig",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFU5aC01bXhjVFh2aHZpdXQ5QUNSOHcwRU8yTDNfdF9aYWhfRl9OaENNN3gwTWt4TjJKTnloM1BNdVBUYWZKSU5yRDI0ZWpXOEZ0RlZtTzhhdlVudFprV3NSWE5Kb1N1Yk5yYzlmTTc0cVVEMkppTnZCRG1oZWNtOU13QjY2cHVXck1zMmc3RFFld1VwUHpwR2hkUUdHR3E3aUFB?oc=5",
+       "title": "SAP plans 10,000 job cuts amid AI business model shift",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "EU Today",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5",
+       "title": "SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "company": "Microsoft",
+     "kind": "조직개편",
+     "size": "60,000명",
+     "pct": "N/A",
+     "note": "AI 전략 추진 과정에서 직원 대상 바이아웃(매수) 제안 및 구조조정 논의",
+     "sources": [
+      {
+       "name": "Storyboard18",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMi1yUEM2aVVoYXg1bDByOUlvT0JNMHQwSjRXRTAwZUNOWnpUZkw3UkpzbXE2cVJka2I4dFNYbVJRdnJ1YzRYUzdldzlSMVVEdE4zNHF4RmJ0QXBwT2ZQOUJKWWlET0JzejhxVkdCS2g0elc2RHhLYXloNHRmQWE1U19JWmlQTlRNWVQxVnFHcnprYlpoSnNXY2RwUjhhaW91X0VIV29OOUhHcjRhaWtiTjZPSlFRZzhybDZtbkg3SFR2eTl4T3IwVC1UUURpOTM3bjBJRFlGZFI0WmlB0gHiAUFVX3lxTFBCS2hyOGNhRDQ2d05ITTlXUzJMeTdYZjZjQS1ERzhwVHBsdXVyakV6elEyTWNKS0N6S3pWVzJPbmJWeFRmNWpLZS1Ub2lSR1Z4cWhiQ1dUeFZ6T0diMzNIdWwwRVlUcTEzRWYyOEdqeGNIVlI1SW1WQ1Fza2g3T0JpWHRWdzQ1S1pDMElMN0lNd3kzQjJWQ2pIWGNiR0FVcGhfNzNrNm4zMVNkb19CRnlfNmo0aUhVWjVZby1SamQwMlllQ01aZXR5aGNNWnp6YnRJNUNEOHh1ZndadDY5eXJSeEE?oc=5",
+       "title": "Microsoft employees question Satya Nadella's AI strategy amid buyout offer to 60,000 staff",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "company": "Qualcomm",
+     "kind": "감원",
+     "size": "1,000명",
+     "pct": "N/A",
+     "note": "인도 지사 내 약 1,000개의 일자리 감축 위기 보고",
+     "sources": [
+      {
+       "name": "INDIA New England News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2RyRE04aHF0RzlfcmFSSFE1bDUxT01ScnJROFlwS3NFTVZGejBibzhvT0RJOWV6S0MzRGcwSzF6bjhaQ1VtQjZEclpEVE5NaTlvSVI5UldjUlpyX19fVkFncnhVWTVzcTBkdG82VjJBQVBhLUxGSmEzU2VPRnptX3FhTTJRdlRJUGU4OENEVFU4NjJ0QjFWZzZSVE4yeGZBTE9yUA?oc=5",
+       "title": "Qualcomm Reportedly Begins Layoffs in India, With Around 1,000 Jobs at Risk",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "company": "Instamart (Swiggy)",
+     "kind": "감원",
+     "size": "340명",
+     "pct": "N/A",
+     "note": "AI 기반 구조조정의 일환으로 인력 감축 단행",
+     "sources": [
+      {
+       "name": "Instagram",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6aFBoWTBHWmlUTUgtZGltMkNsNUZfclR6d1kzZ0tCVjhSU2p0bGVoY296RzRhVGt1RzVLX2E1NGRHcE5lOTIxd0pzdHJhajVYS3ZsTnBn?oc=5",
+       "title": "Blinkit is making money from quick commerce. Instamart, meanwhile, is reportedly cutting 340 jobs. So, what explains the growing gap between these two rivals? In the September 2026 quarter, Blinkit, owned by Eternal, reported an adjusted EBITDA profit of R",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "Dailyhunt",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWEJITVhNdUtGZ1ZmT3BnWlNCQU9jcmh0dlBRdkFnZEhDcjhNM1ExbUs0cWZXNHdqYTVhRWJWNVNWZTlaMHNTVkp2SUQ3ajY1RmVXQWQtRGN1YlJQWFl4ZDhtLVJaaURETVlweDVwWkU5RWR5TDhFWUF6ZnF2bWFLTE84MTliZEFXTmprQVYzV0djT3NUcm9LdklsekhMZTlFQUR6RS1RdFFuTEtBMjUyMlo0bTRic0dnaWNOemwxbUVjdHJlSWs1aE40THR1bmRxVTc4VXZGOXBvak9YY0luZHNJSTlLcXJJeGc?oc=5",
+       "title": "Swiggy's Instamart to lay off 340 employees amid AI-led restructuring",
+       "date": "2026-11-29"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "OpenAI",
+     "role": "AI 엔지니어링",
+     "note": "AI 코딩이 엔지니어 역할을 재편함에 따라 채용 포커스 확대",
+     "sources": [
+      {
+       "name": "Traders Union",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzNnam1sbXRXV2dDYzRzOG5qclpSU0lsa1ZKb0tsNDVDQUVuYW5mWHBPMDk4TVpsTW5KMndYSE4zV1NXcHM4MnZtb0V6VFo4TE9ZdnBUc3o4QWdYZmVCNHFYWEZSeHFFUlNnNzJTTWJ1SE0tUkJJR1hPNzBPUEp3dFdSdFEtbHd5eE1r?oc=5",
+       "title": "OpenAI expands hiring focus as AI coding reshapes engineering roles",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "Business Insider",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFBldmtnb21TTF9OWUgzUnZGZHRuTFdiR1FOQkV5VGlLZ3BzS0lVcTIxT1c2cGFlMV9Na0xxakZ0cXI0QzhXZHhha1JLZVA5Wm1iWnZYSzNOYkJnUkdYcjY0ZjhmVndxWnFRcnZveGNOUG5tS2RBTjRubFRmUjZkNDFUa0J3V0g2M2RCMDVn?oc=5",
+       "title": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "company": "KB손해보험",
+     "role": "신입사원",
+     "note": "2026년 하반기 신입사원 공개 채용 진행",
+     "sources": [
+      {
+       "name": "경인뷰",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3ZlWDNjdWRZNm03MGRKbDVlc3poSEdvZ1c5X25kbUd0LW03NFhDc3F1b0wtZ3Ntd0FpMm5mTGpMbmljWFBmeWV2MDRST3djLVV2UEowLVdpaGRva244T09rcFExTmFyc2tQank4ZzQzb3ZKRFdHZ2txRFM2NWUxRU1xX1E?oc=5",
+       "title": "KB손해보험 ‘2026년 하반기 신입사원’을 공개 모집",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "company": "TSMC",
+     "role": "반도체 엔지니어",
+     "note": "미국 애리조나 공장 확장으로 21,000개의 일자리 창출 전망",
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXVEZzUzN1pHdG82YnhFZnlQUDVXUGtUcHRiU3JjUTRkcngyT19qNnh6QURWZGhHNXVWcFU0NnlKNGt6dUlqSzBJbmozVVYxMnhaMUVZdU5OaEdfNzAweGpuOHl2eUJUc0xsR2FGVkl0clI0eUVuTjJibVpDanVpenJqalhhWURDU3lWM2hsajcwNXEzODNQYUx1M3pQVjhSQWVXbkxWbXE3endpWFBqRlhhQ09FSE5mZ1oxYURJbXJtejdfWXhKdkQxbG1VdG8?oc=5",
+       "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "Nepalnews.com",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGdpcnVVS3l4Tkw2Q2Z2eFBJUEtDM0VkWk5HUlFwVGRXcGh1bXlVV2M0WDdPS0psclFQclQweGozNVhISDVxMnkyRXFHUFAwZEdyRnd4bjYxYk9PZ0dLMFRKM2ZlaElNMWxDanZaX1RSeUJYcGRSZjFuOE5XeUlOMFlXR1FaMVc5akEzQ1ppVkRxS3dZQkRHOERjMUFaNkU1d0RNRGNOX3p4T1M5MmNKMVNTRjlMZkZYRk1UR3NWMUhQOFNrRXc?oc=5",
+       "title": "Trump to break ground on TSMC’s Arizona expansion, expected to generate 21,000 jobs",
+       "date": "2026-11-29"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "사이버 보안 엔지니어",
+      "why": "AI 랩들의 원격 채용 수요 급증 및 보안 중요성 증대"
+     },
+     {
+      "name": "리버스 엔지니어링",
+      "why": "AI 모델 분석 및 보안 강화를 위한 전문 인력 수요 상승"
+     },
+     {
+      "name": "AI 에이전트 개발자",
+      "why": "기업들의 AI 비즈니스 모델 전환 가속화"
+     },
+     {
+      "name": "금융/뱅킹 전문가",
+      "why": "IT보다 빠른 속도로 AI 채용 수요가 증가하는 추세"
+     }
+    ],
+    "down": [
+     {
+      "name": "주니어 개발자/사무직",
+      "why": "AI 에이전트가 기초 코딩 및 자료 정리 업무를 대체"
+     },
+     {
+      "name": "엔트리 레벨 졸업생",
+      "why": "AI가 신입급 일자리를 잠식하며 취업난 심화"
+     },
+     {
+      "name": "전통적 IT 관리직",
+      "why": "AI 중심의 조직 재편으로 인한 역할 축소"
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "삼성전자",
+     "note": "CES 2027에서 가사/업무용 휴머노이드 로봇 첫 공개 및 사업화 추진",
+     "sources": [
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYcGFHRndiRGRJeEdackVkR3ZsbmVCVFdralN0S2xqbWlGY2RfS1NOdEZXeGhMdDBvSnlGTVhQUDNMaUVKWXl4NnF3U2lvQQ?oc=5",
+       "title": "삼성, CES 2027서 휴머노이드 첫선…'일하는 로봇 손'사업화 시동",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "company": "KB손해보험",
+     "note": "2026년 하반기 신입사원 공개 채용으로 금융권 인재 확보 주력",
+     "sources": [
+      {
+       "name": "경인뷰",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3ZlWDNjdWRZNm03MGRKbDVlc3poSEdvZ1c5X25kbUd0LW03NFhDc3F1b0wtZ3Ntd0FpMm5mTGpMbmljWFBmeWV2MDRST3djLVV2UEowLVdpaGRva244T09rcFExTmFyc2tQank4ZzQzb3ZKRFdHZ2txRFM2NWUxRU1xX1E?oc=5",
+       "title": "KB손해보험 ‘2026년 하반기 신입사원’을 공개 모집",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "company": "머코어",
+     "note": "20대 창업가가 설립한 AI 채용 플랫폼으로 28조 원 가치 성장",
+     "sources": [
+      {
+       "name": "위런치",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWSFp4MkdaRGs2T1NDSTBSa21zY3FWV01CR0lEQzVvaEljNG1FY01GX2tFbHZlVzAtWVJVcFNYTURaVU0wak9YMXZYODVqV2ZkRHhFYzBLRXVsaFl4VF9kcnRyd0k?oc=5",
+       "title": "3년 만에 28조 원 신화를 쓴 20대 창업가들…AI 플랫폼 ‘머코어’",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "company": "과기정통부",
+     "note": "2026 소프트웨어 주간 개최를 통해 AI 전환 성과 및 SW 발전 방향 공유",
+     "sources": [
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xX1FIVWI0cjhMRzJWemMyblhQY01KdE56WmxGZ3E4S1U0TXN1dE80VHpOQVB3YWxwYWt2dEZVRkJ1cWxBRjh1eTczc0czZw?oc=5",
+       "title": "AI 토대 'SW 주간' 개막…산업인 날부터 소프트웨이브까지",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "누리일보",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qcVpBOUdtekZENGZ2OHo4dnA2YUszcWI2M05tUkVZazdzcU1zd1FaUkZ5NE5QQjJOaTQ2ZFJXQmY4RlZtY2Vram1ZVWduZEE5YWJzRmE2T1JHdVFW?oc=5",
+       "title": "과학기술정보통신부, 인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최",
+       "date": "2026-11-29"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20261130-00",
+     "region": "global",
+     "importance": "high",
+     "company": "SAP",
+     "title": "SAP, AI 전환 위해 1만 명 감원 및 전사적 재편",
+     "body": "유럽 최대 소프트웨어 기업 SAP가 AI 중심 비즈니스 모델로의 체질 개선을 위해 1만 명 이상의 감원을 계획하고 있습니다. 이는 단순 비용 절감이 아닌 AI 역량 강화를 위한 인력 재배치 성격이 강합니다.",
+     "insight": "커넥트웨이브도 단순 운영 인력보다는 AI를 활용해 이커머스 솔루션을 고도화할 수 있는 인재 중심으로 JD를 재편해야 합니다.",
+     "tags": [
+      "AI전환",
+      "조직개편",
+      "빅테크"
+     ],
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcHhaX3pjbGxjTl9Jc0hfY1F2MGVncnF6RGJaalJUd0RaRmM0dUpzdE94OThVMW5wSk8tbWs3MU5tRElBandrVUFfU0IxUVI0X0p0R0wwTEdyaWdua05HSmJQQWJMdWZObVlTLU02QlQ1b202OHJsZWJnZ3VBQlhvV1pKUHJiLV9Da2prbGFNNDNMSHlxWUkwb1p1dmZ4OGhnNkNxNExUQ1MtdFdsbGp0eFd1Y1QwOHkwWEJheDN1NzAybXNJNXlhdXlab2ZJTzNDbkthVHl4dHVhWFZubEZ3QXFkcEMzY1Z2bXFiT1UzWkdrN1VPTENtRWRhZHozS0x6WVFlam1kTUJoRTZKc3RMNkxnSkw0Q29WaEHSAZ8CQVVfeXFMUFhSN1hyemM5eHk1QjVpWW5WSmVkU0l6MUh5eEpaREkwUjJKLU43TVFhbGdwd1BHOHVoLUpVbEpNRi1BSW1YWkhqTGdBZlNXRFQ0UGVneEJfcXFnaGhiWXhLVldkRkVMUnBFbjQtMjN5YTl2RFBmUEtYZzViampudmFGb2psNTkxdjdLSmpjMG96OVVWZC1tTWNfVEZvMXRZbTBKYjY2RDdPaE9KYmE2MDFPWFVPcjZIX1Q3bUN1UWp5U25BSms2MUdRRXE3NDFNOVFnQ2FQbElMM0RQaWh5dlM3RUF2NTNBSUFfV0JhR0dQempDY1g2akJJZE80OEp6d1VoSGdBVEZLTG5jaEVqVl9lQlZFNl9OLWdVVHVzOWs?oc=5",
+       "title": "As Europe's most valuable software company SAP plans 10,000+ layoffs, the company has asked every team to",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "TechGig",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFU5aC01bXhjVFh2aHZpdXQ5QUNSOHcwRU8yTDNfdF9aYWhfRl9OaENNN3gwTWt4TjJKTnloM1BNdVBUYWZKSU5yRDI0ZWpXOEZ0RlZtTzhhdlVudFprV3NSWE5Kb1N1Yk5yYzlmTTc0cVVEMkppTnZCRG1oZWNtOU13QjY2cHVXck1zMmc3RFFld1VwUHpwR2hkUUdHR3E3aUFB?oc=5",
+       "title": "SAP plans 10,000 job cuts amid AI business model shift",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "EU Today",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5",
+       "title": "SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry",
+       "date": "2026-11-29"
+      }
+     ],
+     "date": "2026-11-29"
+    },
+    {
+     "id": "t20261130-01",
+     "region": "global",
+     "importance": "high",
+     "company": "OpenAI",
+     "title": "AI 코딩 시대, 엔지니어 채용 기준의 변화",
+     "body": "OpenAI는 AI가 코드를 작성하는 시대에 맞춰 엔지니어 채용 방식을 변경하고 있습니다. 단순 코딩 능력보다 AI 도구를 활용한 설계 및 문제 해결 능력을 중점적으로 평가합니다.",
+     "insight": "다나와·메이크샵 개발자 채용 시 AI 코딩 어시스턴트 활용 능력을 평가 항목에 포함하는 것을 검토할 필요가 있습니다.",
+     "tags": [
+      "AI코딩",
+      "채용기준",
+      "엔지니어"
+     ],
+     "sources": [
+      {
+       "name": "Traders Union",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzNnam1sbXRXV2dDYzRzOG5qclpSU0lsa1ZKb0tsNDVDQUVuYW5mWHBPMDk4TVpsTW5KMndYSE4zV1NXcHM4MnZtb0V6VFo4TE9ZdnBUc3o4QWdYZmVCNHFYWEZSeHFFUlNnNzJTTWJ1SE0tUkJJR1hPNzBPUEp3dFdSdFEtbHd5eE1r?oc=5",
+       "title": "OpenAI expands hiring focus as AI coding reshapes engineering roles",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "Business Insider",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFBldmtnb21TTF9OWUgzUnZGZHRuTFdiR1FOQkV5VGlLZ3BzS0lVcTIxT1c2cGFlMV9Na0xxakZ0cXI0QzhXZHhha1JLZVA5Wm1iWnZYSzNOYkJnUkdYcjY0ZjhmVndxWnFRcnZveGNOUG5tS2RBTjRubFRmUjZkNDFUa0J3V0g2M2RCMDVn?oc=5",
+       "title": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "FlipItMoney",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHNsN3B2Z3d1dGlXRF9abEhqNVViTlBHTXVPaHpaY0lYRi1Dbjhiajh1YmVaOXVSdWtKWmlNZEtLb0FFeFlDQUNsal8xa19xdVNaQ3NLYWRMTXNFbHBDVHBMeWtYUEVpTkJoUVdaeUtZTEduSnRyd01DVl9pQjY5UUhqRURkb2psWDJJdFN4TmRWRWtZTWVzQnhjYVY1T1loT2JjSjJuSGFEdw?oc=5",
+       "title": "OpenAI engineers and a product leader share tips for landing AI coding jobs now",
+       "date": "2026-11-29"
+      }
+     ],
+     "date": "2026-11-29"
+    },
+    {
+     "id": "t20261130-04",
+     "region": "global",
+     "importance": "high",
+     "company": "업계 전반",
+     "title": "사이버 보안 및 리버스 엔지니어링 인재 쟁탈전",
+     "body": "AI 모델의 보안 취약점을 노린 공격이 늘어나면서, AI 랩들을 중심으로 사이버 보안 및 리버스 엔지니어링 전문가에 대한 원격 채용 수요가 급증하고 있습니다. 시간당 높은 급여 조건이 제시되고 있습니다.",
+     "insight": "이커머스 그룹으로서 고객 데이터 보안이 핵심인 만큼, 해당 분야 전문가 확보를 위한 처우 경쟁력 점검이 시급합니다.",
+     "tags": [
+      "보안인재",
+      "원격채용",
+      "처우개선"
+     ],
+     "sources": [
+      {
+       "name": "Howl.Link",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9td0o0NkZFM256Y3ZMTDN0MXFWY3pjR1BqWEZUZUEwUWtIaFU5UDgzWTZRczI1bkU4bVpZ?oc=5",
+       "title": "AI Labs Surge Remote Hiring for Cybersecurity and Reverse Engineering Talent at Up to 40/Hour + Video",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "https://www.didimkorea.net/",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SUHlLNVpXMjZBWHdFUHoxUWdqdWhzb0ZvSmp3OVN3VnhMWHJJd0R0ajVNeVp1bm1EWGdxY1FBLU5NV09IVXVhRU5za3FuN0k?oc=5",
+       "title": "AI가 코드를 쓰고, AI가 뚫는다 — 자동화 시대의 보안 비용 청구서",
+       "date": "2026-11-29"
+      }
+     ],
+     "date": "2026-11-29"
+    },
+    {
+     "id": "t20261130-02",
+     "region": "global",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "AI 에이전트 도입으로 인한 주니어 채용 위축",
+     "body": "AI 에이전트가 주니어급의 업무(자료 정리, 기초 코딩 등)를 대체하면서 전 세계적으로 대졸 신입사원들의 취업 문턱이 높아지고 있습니다. 프랑스 등 일부 국가에서는 정규직 채용이 급감하는 현상이 나타납니다.",
+     "insight": "신입 채용 시 단순 업무 수행 능력보다는 AI가 대체하기 어려운 창의적 기획력이나 복합적 커뮤니케이션 역량을 검증해야 합니다.",
+     "tags": [
+      "신입채용",
+      "AI대체",
+      "고용시장"
+     ],
+     "sources": [
+      {
+       "name": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRUZMQUNDMTJiYTlPRFliLWxBZVozeGhKM0g2UW1pd2ZReXVSUTd3S2dCWC1vY0Y5Q0VxSWJGMkNCLVdYOTRCdW16VVQ1cXRiNFpCMzlJZ1Q2MHZ5b04zaE1yWnZjc0dLVEUwd3NPalZlX0NKcTZPRTZHNUw5b3Q2S2czYTh1VVk?oc=5",
+       "title": "AI agents are not laying people off, they are closing off junior employment",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "Irish Independent",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVUNicERYd3ViOXQtMnl3UER0RFlTT2NvSUpYcFRlNktaNlJjSGNYdmVZaW9zNUpSWS1od3VIaG1GZVBvUHUzQnNNRzN3dkt3RXRDSjVFQ244b2F0Sm85SERXel9rN2tsVVdHSVpudW53ODJHRlJ0U2FUNWdzQUg3Z2JiSm1vVDBvWkJ5X1ZaajY0QjB0dkdRMkxvcklyZnkyOUk5dHVneDV4YlBoOENqNF9PVDZURG9PZk5zTFNlNkQ5bkFTQXRwYUJSUXZ4ZXVuLVJta1JGRm15cURXWEV4Q2NiY0tEd3d4QlU5dW9QOENQZw?oc=5",
+       "title": "‘I apply for a minimum of 10 jobs a day’ — Graduates struggle to find work as AI edges them out of the market",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "KBS 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kYVI1S3k0Y0Q5SjZabFFiYUhhUWc0R2Y1dk9SeWhlTWs3MTBQT3JVdFRqZ3U4RkFfZjk2M0xkUWt3bWQ4TXdQd0M5ejRZc1BuOHdUUFBYYzhfSzQ?oc=5",
+       "title": "“AI가 자료정리 더 잘해요”…프랑스, 20대 정규직 채용 ‘뚝’ [잇슈#태그]",
+       "date": "2026-11-29"
+      }
+     ],
+     "date": "2026-11-29"
+    },
+    {
+     "id": "t20261130-03",
+     "region": "korea",
+     "importance": "mid",
+     "company": "삼성전자",
+     "title": "휴머노이드 로봇 시장 본격화와 인력 수요 변화",
+     "body": "삼성이 2027년 휴머노이드 로봇 출시를 예고하며 '일하는 로봇' 사업에 박차를 가하고 있습니다. 이는 물류 및 제조 현장의 인력 구조에 장기적인 변화를 예고합니다.",
+     "insight": "몰테일 등 물류 거점의 자동화 및 로봇 운영을 관리할 수 있는 기술 인력에 대한 선제적 확보 전략이 요구됩니다.",
+     "tags": [
+      "휴머노이드",
+      "물류자동화",
+      "미래인재"
+     ],
+     "sources": [
+      {
+       "name": "The Economic Times",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREdweTExcnp4OG5rdDFjM0MwMUY4YXFadjd3cUtiWjZRVmNkckREMmt2M2hqN3ZrT25NdzVTSXNPUzg4WWI0bkhoNkczUHE1b1phMVFTMVZsbW1CZXRvbkMxVjNqMTQxeHlob0ZOYkltanQ5VTJEeGNfb0gwa2dBOWN1M19vVVpfT1FXVGd2MU5IcWRjNnVqdVIxb2VIYzdFanNqLUFSRGJiektVeXBXdUtQNk9qZ3dhR1lkaV83RXJXX2QzdVMwVmZ1djlSel8tWmfSAdcBQVVfeXFMTUE1SEVqYlFmSE9FTkUwdm45WnBONFlFNG5EWmpIRWtjSThBNmNUR01TMU1qajZhb3pYdGd5ZS1YT2xOb1Y3ZEc2OE4zd24yT2RBcWdubGZxYXllOFlZNGN6S0hJSHJxZV9qbUFKTXpFM2xzc3RIZVlrNC15WDg0emVySXFleTdVb19scXl6YVREb2EyV05IUWozdkZXZml6UWRCMHFpQXViSTFlMWp6cGI4SUVpUnBuUlowT29yM0s5LW91OWVFd1VnN1NuVEdwcFNOTFljQmM?oc=5",
+       "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYcGFHRndiRGRJeEdackVkR3ZsbmVCVFdralN0S2xqbWlGY2RfS1NOdEZXeGhMdDBvSnlGTVhQUDNMaUVKWXl4NnF3U2lvQQ?oc=5",
+       "title": "삼성, CES 2027서 휴머노이드 첫선…'일하는 로봇 손'사업화 시동",
+       "date": "2026-11-29"
+      }
+     ],
+     "date": "2026-11-29"
+    },
+    {
+     "id": "t20261130-05",
+     "region": "global",
+     "importance": "low",
+     "company": "Microsoft",
+     "title": "AI 전략에 대한 내부 구성원 반발 및 소통 과제",
+     "body": "마이크로소프트 직원들이 경영진의 AI 전략에 대해 목소리를 높이며 의사결정 참여를 요구하고 있습니다. 급격한 AI 도입 과정에서 기존 인력의 불안감이 커지고 있는 상황입니다.",
+     "insight": "사내 AI 도구 도입 시 직원들에게 변화의 방향성을 명확히 공유하고 리스킬링(Re-skilling) 기회를 제공하여 심리적 저항을 줄여야 합니다.",
+     "tags": [
+      "조직문화",
+      "AI전략",
+      "직원경험"
+     ],
+     "sources": [
+      {
+       "name": "Storyboard18",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMi1yUEM2aVVoYXg1bDByOUlvT0JNMHQwSjRXRTAwZUNOWnpUZkw3UkpzbXE2cVJka2I4dFNYbVJRdnJ1YzRYUzdldzlSMVVEdE4zNHF4RmJ0QXBwT2ZQOUJKWWlET0JzejhxVkdCS2g0elc2RHhLYXloNHRmQWE1U19JWmlQTlRNWVQxVnFHcnprYlpoSnNXY2RwUjhhaW91X0VIV29OOUhHcjRhaWtiTjZPSlFRZzhybDZtbkg3SFR2eTl4T3IwVC1UUURpOTM3bjBJRFlGZFI0WmlB0gHiAUFVX3lxTFBCS2hyOGNhRDQ2d05ITTlXUzJMeTdYZjZjQS1ERzhwVHBsdXVyakV6elEyTWNKS0N6S3pWVzJPbmJWeFRmNWpLZS1Ub2lSR1Z4cWhiQ1dUeFZ6T0diMzNIdWwwRVlUcTEzRWYyOEdqeGNIVlI1SW1WQ1Fza2g3T0JpWHRWdzQ1S1pDMElMN0lNd3kzQjJWQ2pIWGNiR0FVcGhfNzNrNm4zMVNkb19CRnlfNmo0aUhVWjVZby1SamQwMlllQ01aZXR5aGNNWnp6YnRJNUNEOHh1ZndadDY5eXJSeEE?oc=5",
+       "title": "Microsoft employees question Satya Nadella's AI strategy amid buyout offer to 60,000 staff",
+       "date": "2026-11-29"
+      },
+      {
+       "name": "Wisevoter",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTURQdURLRHd1WW1UQjdNTFFpREZwa2d6c2tQQ05CR0ZGWnpSS2ViU1ZlRDFuSGhDb1Q0VllfRThTYmNRR0JSc3l2T0lrR1d6NEN5WHRtRlBEcVpVc2puemtCclNoYUlqcW1PeFphLWNodGZ1azc5ZFFFaURpdmctcm9iMnRlWFVY?oc=5",
+       "title": "Concerned Microsoft Workers Demand AI Strategy Voice",
+       "date": "2026-11-29"
+      }
+     ],
+     "date": "2026-11-29"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "article_count": 115,

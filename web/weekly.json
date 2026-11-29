@@ -1,6 +1,352 @@
 {
  "weeks": [
   {
+   "id": "2026-W48",
+   "label": "11월 4주차",
+   "start": "2026-11-23",
+   "end": "2026-11-29",
+   "days": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ],
+   "coverage": [
+    "2026-11-23",
+    "2026-11-29"
+   ],
+   "final": true,
+   "headline": "AI 에이전트가 바꾸는 채용 판도, 'FDE'가 뜬다",
+   "emph": "FDE",
+   "lede": "글로벌 빅테크가 AI 중심 조직 재편을 위해 수만 명 규모의 감원과 희망퇴직을 단행하고 있습니다. 단순 개발직 수요는 줄어드는 반면, 현장에 AI를 이식하는 실무형 인재 확보 경쟁은 치열해지는 양상입니다.",
+   "tags": [
+    "AI 에이전트",
+    "FDE",
+    "조직 재편",
+    "경력직 중심"
+   ],
+   "numbers": [
+    {
+     "value": "60,000명",
+     "label": "MS AI 전환 관련 자발적 퇴직 제안 규모",
+     "note": "Microsoft [0, 1, 19]",
+     "dir": "down"
+    },
+    {
+     "value": "66%",
+     "label": "AI 도입 후 채용 축소 응답 기업 비율",
+     "note": "Anthropic 고객사 조사 [46, 47]",
+     "dir": "down"
+    },
+    {
+     "value": "62%",
+     "label": "AI 숙련자와 비숙련자 간 임금 격차",
+     "note": "글로벌 임금 데이터 분석 [118]",
+     "dir": "up"
+    }
+   ],
+   "numbers_note": "단순 인력 감축을 넘어 AI 역량에 따른 보상 양극화 심화",
+   "layoffs": [
+    {
+     "company": "Microsoft",
+     "badge": "6만 명",
+     "note": "AI 전환 가속화를 위한 자발적 퇴직 프로그램"
+    },
+    {
+     "company": "SAP",
+     "badge": "1만 명",
+     "note": "AI 중심 비즈니스 재구조화를 위한 대규모 감원"
+    },
+    {
+     "company": "Intel",
+     "badge": "7,300명",
+     "note": "조직 효율화를 위한 인력 감축 지속 추진"
+    },
+    {
+     "company": "Canva",
+     "badge": "-22%",
+     "note": "공식 발표 전 단계적 인력 감축 진행"
+    },
+    {
+     "company": "Qualcomm",
+     "badge": "1,000명",
+     "note": "인도 지사 등 글로벌 전역 감원 확산"
+    },
+    {
+     "company": "Swiggy",
+     "badge": "340명",
+     "note": "AI 자동화 도입에 따른 퀵커머스 인력 감축"
+    }
+   ],
+   "layoffs_note": "비용 절감을 넘어 AI 체질 개선을 위한 전략적 인력 조정",
+   "roles": {
+    "up": [
+     "FDE (현장 밀착형 AI 도입 엔지니어)",
+     "AI 에이전트 개발자 (자율형 시스템 구축)",
+     "보안 엔지니어 (AI 보안 위협 대응)",
+     "데이터 센터 인프라 전문가"
+    ],
+    "down": [
+     "엔트리 레벨/신입 개발자 (AI 대체)",
+     "단순 고객 상담 및 사무직",
+     "콘텐츠 모더레이터 (AI 검수 대체)"
+    ]
+   },
+   "roles_note": "단순 코딩 인력 수요는 급감하고, 비즈니스 현장에 AI 모델을 최적화하여 배포하는 FDE와 보안 전문가 몸값이 급등하고 있습니다.",
+   "jobs": {
+    "from": "2026-11-22",
+    "to": "2026-11-29",
+    "compared": true,
+    "total": 21372,
+    "companies": 15,
+    "up": [
+     {
+      "id": "gtm",
+      "name": "영업·마케팅·고객",
+      "n": 3378,
+      "d": -67,
+      "pp": 0.5
+     },
+     {
+      "id": "data",
+      "name": "데이터",
+      "n": 883,
+      "d": -4,
+      "pp": 0.2
+     },
+     {
+      "id": "ops_corp",
+      "name": "재무·법무·전략",
+      "n": 1176,
+      "d": -23,
+      "pp": 0.1
+     },
+     {
+      "id": "swe",
+      "name": "백엔드·소프트웨어 일반",
+      "n": 2912,
+      "d": -2,
+      "pp": 0.1
+     }
+    ],
+    "down": [
+     {
+      "id": "people",
+      "name": "HR·채용",
+      "n": 473,
+      "d": -31,
+      "pp": -0.3
+     },
+     {
+      "id": "field",
+      "name": "제조·물류·현장",
+      "n": 3723,
+      "d": 20,
+      "pp": -0.2
+     },
+     {
+      "id": "ml_eng",
+      "name": "ML 엔지니어·ML 인프라",
+      "n": 650,
+      "d": -16,
+      "pp": -0.1
+     },
+     {
+      "id": "security",
+      "name": "보안",
+      "n": 637,
+      "d": 33,
+      "pp": -0.1
+     }
+    ],
+    "new_titles": [
+     {
+      "title": "Senior Technical Customer Program Manager - AI Datacenter",
+      "family": "PM·TPM",
+      "companies": [
+       "NVIDIA"
+      ]
+     },
+     {
+      "title": "T&S Specialist I, AWS Trust & Safety",
+      "family": "기타",
+      "companies": [
+       "Amazon"
+      ]
+     },
+     {
+      "title": "Workplace Health and Safety Coordinator",
+      "family": "기타",
+      "companies": [
+       "Amazon"
+      ]
+     },
+     {
+      "title": "Safety Design and Engineering Continuous Improvement Manager, WHS Design & Engineering",
+      "family": "백엔드·소프트웨어 일반",
+      "companies": [
+       "Amazon"
+      ]
+     },
+     {
+      "title": "Forward Deployed Software Engineering Manager",
+      "family": "FDE·AI 도입 엔지니어",
+      "companies": [
+       "Databricks"
+      ]
+     },
+     {
+      "title": "ASIC AI/ML Engineer, Annapurna Labs, MLA SOC, Methodology & Infrastructure",
+      "family": "ML 엔지니어·ML 인프라",
+      "companies": [
+       "Amazon"
+      ]
+     }
+    ],
+    "new_count": 60,
+    "ai_creep": [
+     {
+      "id": "mobile_fe",
+      "name": "프론트엔드·모바일",
+      "rate": 58,
+      "delta": -3
+     },
+     {
+      "id": "gtm",
+      "name": "영업·마케팅·고객",
+      "rate": 54,
+      "delta": 0
+     },
+     {
+      "id": "design",
+      "name": "디자인·UX",
+      "rate": 51,
+      "delta": -1
+     },
+     {
+      "id": "product",
+      "name": "PM·TPM",
+      "rate": 49,
+      "delta": 1
+     },
+     {
+      "id": "data",
+      "name": "데이터",
+      "rate": 49,
+      "delta": 1
+     }
+    ],
+    "ai_share": 13.8,
+    "ai_share_delta": -0.1
+   },
+   "new_titles_note": "AI 데이터센터, 자율 에이전트, AI 칩 설계 등 인프라와 실행 중심 직무가 신설되었습니다.",
+   "ai_note": "프론트엔드(58%)와 영업·마케팅(54%) 직군에서 AI 요구 역량이 빠르게 스며들고 있습니다.",
+   "korea": [
+    {
+     "company": "한글과컴퓨터",
+     "note": "미국 현지 전문가 영입을 통한 AI 플랫폼 글로벌 진출 가속"
+    },
+    {
+     "company": "삼성·LG전자",
+     "note": "미국 내 피지컬 AI 및 로봇 인재 확보를 위한 전방위 채용"
+    },
+    {
+     "company": "잡코리아",
+     "note": "7년 차 이상 고연차 이직 시도 12.2% 증가, 경력직 중심 시장 고착"
+    },
+    {
+     "company": "업스테이지",
+     "note": "기업 AI 전환을 이끌 AX 컨설턴트 양성 과정 운영"
+    },
+    {
+     "company": "그렙",
+     "note": "AI 답안 오류를 가려내는 검증 능력 평가 자격증 출시"
+    }
+   ],
+   "korea_note": "국내는 경력직 쏠림과 AI 활용 능력 검증이 채용의 핵심 화두",
+   "actions": [
+    {
+     "title": "FDE 역량 정의 및 확보 전략 수립",
+     "detail": "메이크샵·플레이오토 등 솔루션 사업부 현장에 AI를 즉시 이식할 수 있는 실무형 엔지니어 채용 기준을 마련합니다."
+    },
+    {
+     "title": "경력직 중심 AI 리터러시 평가 도입",
+     "detail": "7년 차 이상 고연차 영입 시 단순 경력 외에 AI 도구를 활용한 업무 임팩트 창출 능력을 검증 프로세스에 추가합니다."
+    },
+    {
+     "title": "물류·배송 부문 피지컬 AI 인재 탐색",
+     "detail": "스윗트래커·몰테일의 물류 자동화를 위해 글로벌 빅테크가 주목하는 로봇 및 피지컬 AI 인재 풀을 선제적으로 구축합니다."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55bm5OOEMxNTNvbGlLeWsxZ2o5d0IyUHI4N210ZElSRnRkV211d2VUaXNOdmpyWURPZW0xNHZUcXNMc3dpWXFCdlRWTHVjWWw2WWlmY2llLXRvV0xLaFRtNnB1bWZaMWZMeTZ4czRR?oc=5",
+     "title": "Microsoft CEO explains reason behind the 60,000 buyouts (it's AI, of course)",
+     "date": "2026-11-23"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55bm5OOEMxNTNvbGlLeWsxZ2o5d0IyUHI4N210ZElSRnRkV211d2VUaXNOdmpyWURPZW0xNHZUcXNMc3dpWXFCdlRWTHVjWWw2WWlmY2llLXRvV0xLaFRtNnB1bWZaMWZMeTZ4czRR?oc=5",
+     "title": "Microsoft CEO explains reason behind the 60,000 buyouts (it's AI, of course)",
+     "date": "2026-11-24"
+    },
+    {
+     "name": "Digg",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBOUTVBOGlqaENTbkswY1JvRlk5cjh1UHNvM21YTnFxdkM1RXdOelVCZTVIcFFELVppQkJ2dlM5d2VVYnVU?oc=5",
+     "title": "Anthropic: Two-thirds of customer firms interviewed report hiring less because of AI",
+     "date": "2026-11-24"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55bm5OOEMxNTNvbGlLeWsxZ2o5d0IyUHI4N210ZElSRnRkV211d2VUaXNOdmpyWURPZW0xNHZUcXNMc3dpWXFCdlRWTHVjWWw2WWlmY2llLXRvV0xLaFRtNnB1bWZaMWZMeTZ4czRR?oc=5",
+     "title": "Microsoft CEO explains reason behind the 60,000 buyouts (it's AI, of course)",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFYVhXVUM3NGVkdVVJaEhWNnQwWDBmZ0ZzQnpzeldZT1Uyci1OdEtaNENqWkh4NWEteEJBVWRwaTJiR2N5RC14Tzk5MExIanJCN1FWdTdqRVM4MVdFMWRsY3ZqQkJIb0YzRTRSMEJGOFhKa1p6YkFZbGF1NA?oc=5",
+     "title": "SAP reportedly weighs cutting at least 10,000 jobs in fresh restructuring",
+     "date": "2026-11-27"
+    },
+    {
+     "name": "Forbes India",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmRfMnR2ekhBNnNzdmFkcU1WMzRNU0ExVndXNTdDZUppZktycFNnOU0zWFUtYjRNS1VQYUpUUjUtUTlYRTgwdlZhSHFRZGtjOVY4QUxFMUV2Rzg3TzVUOTItc1pzc3B3OTNjYUZCMGVDaE92YmoxMGZVY2pqY0Z5TjZ6TnI4QnQ1bDBYYlgxV1d1S3pPYS1OQjQtc01lY2x5ZDJqNnlIVTF4N05H0gGyAUFVX3lxTFBzUWZjQzZxV0FCbUpYQkVwT1NIMDgtblItMVpiWS12OEt2MXliZC00OVBkZ2NkNXdneVNCb0ZiSkFIaXJJOXNFNlBBcU9zcXVqV01ycTN4Rl81SFVmejRscE5LaWdiaUJ4d21DRjZBZkczOXVvYnE1d3NzNGJvWXdlZVE2al81d1MtLUE4SkRxVVRacFFRa2lUSk9KOE44VHNTbTlIX0g1clR0V1lrdWVVYkE?oc=5",
+     "title": "AI’s hottest title: Forward deployed engineer",
+     "date": "2026-11-26"
+    },
+    {
+     "name": "와이드경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3bGFSVkZPTmlsWDZDV0lDOGplS29pX3N2T1d4R2p2RzRPM1ItOWZDNWNiNzJ5dGIxM2JqbF9zYnJDaUhoZzc1cWZRRG12eVFKZDBmZjhqb1RWbVhXNzlNZm91X1lGak90SktRVQ?oc=5",
+     "title": "삼성·LG, 미국 현지서 로봇·피지컬 AI 인재 확보 총력…연구개발부터 영업까지 전방위 채용",
+     "date": "2026-11-27"
+    },
+    {
+     "name": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zSE95d3dUM3JuR2NtWFdKQ3k1X3VRbkpSNjBzb3NMNVNqeWdfa1pPUklQVlJEb1V3dmlPU2lJeldrcm9OeFVELTg1U1RXTm5ERXZMYW5RUERLVzDSAWBBVV95cUxOVU9ENV84ZkQ4VUVVcGFpQnFUeHJOcGltOGp5ZFJTblAxLWtBUklJQ3JJNmF6RzRDdHdyM1VXc1prRVFmbmd2czFiYzF3eGxIUVJRQkhoQlE4bEtEUU1sc0M?oc=5",
+     "title": "[테크톡노트] 빅테크 구조조정에도 몸값 뛰는 FDE…AI시대 새 표준될까?",
+     "date": "2026-11-28"
+    },
+    {
+     "name": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcHhaX3pjbGxjTl9Jc0hfY1F2MGVncnF6RGJaalJUd0RaRmM0dUpzdE94OThVMW5wSk8tbWs3MU5tRElBandrVUFfU0IxUVI0X0p0R0wwTEdyaWdua05HSmJQQWJMdWZObVlTLU02QlQ1b202OHJsZWJnZ3VBQlhvV1pKUHJiLV9Da2prbGFNNDNMSHlxWUkwb1p1dmZ4OGhnNkNxNExUQ1MtdFdsbGp0eFd1Y1QwOHkwWEJheDN1NzAybXNJNXlhdXlab2ZJTzNDbkthVHl4dHVhWFZubEZ3QXFkcEMzY1Z2bXFiT1UzWkdrN1VPTENtRWRhZHozS0x6WVFlam1kTUJoRTZKc3RMNkxnSkw0Q29WaEHSAZ8CQVVfeXFMUFhSN1hyemM5eHk1QjVpWW5WSmVkU0l6MUh5eEpaREkwUjJKLU43TVFhbGdwd1BHOHVoLUpVbEpNRi1BSW1YWkhqTGdBZlNXRFQ0UGVneEJfcXFnaGhiWXhLVldkRkVMUnBFbjQtMjN5YTl2RFBmUEtYZzViampudmFGb2psNTkxdjdLSmpjMG96OVVWZC1tTWNfVEZvMXRZbTBKYjY2RDdPaE9KYmE2MDFPWFVPcjZIX1Q3bUN1UWp5U25BSms2MUdRRXE3NDFNOVFnQ2FQbElMM0RQaWh5dlM3RUF2NTNBSUFfV0JhR0dQempDY1g2akJJZE80OEp6d1VoSGdBVEZLTG5jaEVqVl9lQlZFNl9OLWdVVHVzOWs?oc=5",
+     "title": "As Europe's most valuable software company SAP plans 10,000+ layoffs, the company has asked every team to",
+     "date": "2026-11-29"
+    },
+    {
+     "name": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzNnam1sbXRXV2dDYzRzOG5qclpSU0lsa1ZKb0tsNDVDQUVuYW5mWHBPMDk4TVpsTW5KMndYSE4zV1NXcHM4MnZtb0V6VFo4TE9ZdnBUc3o4QWdYZmVCNHFYWEZSeHFFUlNnNzJTTWJ1SE0tUkJJR1hPNzBPUEp3dFdSdFEtbHd5eE1r?oc=5",
+     "title": "OpenAI expands hiring focus as AI coding reshapes engineering roles",
+     "date": "2026-11-29"
+    }
+   ],
+   "engine": "gemini-3-flash-preview",
+   "created": "2026-11-30T01:15+09:00"
+  },
+  {
    "id": "2026-W47",
    "label": "11월 3주차",
    "start": "2026-11-16",
