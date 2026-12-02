@@ -1,8 +1,335 @@
 {
  "meta": {
-  "updated": "2026-12-02T02:37+09:00"
+  "updated": "2026-12-03T02:51+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-03",
+   "article_count": 139,
+   "engine": "gemini-flash-lite-latest",
+   "headline": "글로벌 테크 감원과 AI 전환 속 채용 시장 동향",
+   "summary": [
+    "미국 빅테크 중심으로 구조조정과 화이트칼라 감원 지속",
+    "AI 도입 확대로 소프트웨어 및 일반 사무직 채용 수요 변화",
+    "국내 게임 및 IT 업계도 채용 한파 속 인재 양성 및 선발 방식 변화"
+   ],
+   "numbers": [
+    {
+     "value": "1,271명",
+     "label": "Canva 감원 인원",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlZ6YXBENS1ZTXAxbGZFNmZ0cFQ4aXM1YU82MFNOS2diVkJXSmxOeDl4S0thS2lPcnZXQTM2R01TYk5JeE5RZmFqX29YakUxMUF5b05tYktiV2pKbUJrdGRZWF9ZVnFuMGVPLVBQOWM2UFEzOFd6OW40MTVZZXk0T2V5dGNQZTcxYzVSTGcwX29uVE5HZjBrN1ROMlVJbkk4dExRQ1lHaERVd01GQmg2M1ltNnN5VHBoR3NOSFRaTmZNVHM5YURYU3hDR0lrUFU0T25r?oc=5",
+       "title": "Bay Area tech giants announce job cuts as Silicon Valley layoffs deepen",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "value": "9,500명",
+     "label": "ServiceNow AI로 회피한 신규 채용 수",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "BW People",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2dNejNYQlY4R1hXREkxTTRLNEJobnBHN19tN0JlOG1BWmZjS2RqQ0VIblZ1RVVGOHUwRUFkdE9odmhVWFJqaHM0eG9SUVR4SFdxWTZVUkhqU0hGMnVGc01NazZZMXJ4Ulp6ZnVHelpJTXMtUm1hRHNXbS1OQXY5eldaQlVmM0lkdUVYYk83UHlYNUQzZmVGbXlEVDNMUU5WY0h6Vg?oc=5",
+       "title": "ServiceNow’s Bill McDermott Says AI Avoided 9,500 Hires In 2026",
+       "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "value": "76,000명",
+     "label": "11월 미국 기업 신규 일자리 추가 수(ADP 데이터)",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "The Business Times",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYllmYXpEaEVveERvc0ZnRk9jYU4yZVpZTUxTZnEyUl9Iak9SbkVBemdrYnpXTHdBQW9vdkQ5Ul9CT2hNWXh3cDg5VkE3LXRMdzRtYUU4ZmwxcGNTb2tURzlRSjE4OG84bzE1UzRzUEZHbFpLNXpLT3k5OW1zTmN0SnNNX09MdzJJTnNMLTFTa2x1RHJCeUFXZmcxQ2E1R2s?oc=5",
+       "title": "US companies added 76,000 jobs in November: ADP data",
+       "date": "2026-12-02"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Canva",
+     "kind": "감원",
+     "size": "1,271명",
+     "pct": "22%",
+     "note": "실리콘밸리 감원 기조 속 대규모 감원 단행",
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlZ6YXBENS1ZTXAxbGZFNmZ0cFQ4aXM1YU82MFNOS2diVkJXSmxOeDl4S0thS2lPcnZXQTM2R01TYk5JeE5RZmFqX29YakUxMUF5b05tYktiV2pKbUJrdGRZWF9ZVnFuMGVPLVBQOWM2UFEzOFd6OW40MTVZZXk0T2V5dGNQZTcxYzVSTGcwX29uVE5HZjBrN1ROMlVJbkk4dExRQ1lHaERVd01GQmg2M1ltNnN5VHBoR3NOSFRaTmZNVHM5YURYU3hDR0lrUFU0T25r?oc=5",
+       "title": "Bay Area tech giants announce job cuts as Silicon Valley layoffs deepen",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "company": "Amazon",
+     "kind": "감원",
+     "size": "수백 명",
+     "pct": "미공개",
+     "note": "기업, 소매, 인사(HR) 부문 등 화이트칼라 중심 추가 감원",
+     "sources": [
+      {
+       "name": "KOMO",
+       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNOG5pbU5nd2VnOWRna1pHUlQ3MHpLU3FLTFp2Qk03NjFCcl9YQzR4dmhMeHNtSXpfczlFNUI3V2E1cDM4b1BDVE9kYml2WHYzeGZ6eFpwY1RjUmRrUjlGNjJXQlluLVdDc2pKTzBQc2RVX1VXZ2JvVVp6QzVzUnMwWF9LQkd4cHoyR2ZKZ1FuYTRaN2h0YUdlTEVJZGlpX3EzMGJjdGFxS0ZsUUdXVE1WaUl0NGF1U1Brd3BhQUhMMGUyUUNwMng3RTBoeTA1RE1fdWdhdEtnT3l2VmdfZkYyLXNHX3VPNHlYX19lcVJOTWxaRFk0UUY2aHZCRFNhSl9DcHQ4cmtfY3hCVHo5N29BelhuMHNLSkJaNW1rbGVKY3pINFhZSTFoZ2tGYll3ekFXZC1sWEZMckJvVHk2Nk5ORnREWG85dmJhRHc?oc=5",
+       "title": "Amazon confirms another 'few hundred' corporate layoffs amid restructuring, AI push",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "The Seattle Times",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZTNscjBvQ2RsYzY2QnFZX3Q3TlJmUktaSUZpZ1hqMHh4YzljM2F0TS1BcmhvdjF0Nk92aHA1eGFfd1BJVHdBZHZ0SzB1TEtCZGJJd1d3YUdGaU1TYzJaM1MyMXgtSUgwMUUxU3YtS1RWWWNKRG13Y3dCbVBqTmlNdlBJTTRFX1R4Tzctc0IzWDJhbnI5T1Boc3lWTkhpWDdtUWhDZ2RWTGVEcElKbDNUMjVHWEI?oc=5",
+       "title": "Amazon lays off hundreds of workers in corporate, retail and HR roles",
+       "date": "2026-12-02"
+      },
+      {
+       "name": "Howl.Link",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1SRkZ4RDZPUkpGLVBIV2xoelktdFBQTFROQzN2OXlGeTdTbGZOcEtZVmxUa0xpcC1waTE4?oc=5",
+       "title": "Amazon Announces Fresh Layoffs After 16,000 Job Cuts: Books, Kindle, Amazon Business and HR Teams Affected",
+       "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "company": "Business Insider",
+     "kind": "감원",
+     "size": "25% 수준",
+     "pct": "25%",
+     "note": "웹 트래픽 변화와 AI 영향으로 대규모 감원",
+     "sources": [
+      {
+       "name": "AOL.com",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42R3NVazViMlpzeU1FekRmWl9JYkVWbWNNOTZJN0ZvVUk4UlEtd25iS0lYdkNoa3FKbkpDTFgyUUswMzBiUXlNbjlnQTEtUTJTQjljdHZacGlXUnNKMXE5alFYMDRKazFDc3hYSmx6VHJ0TzFZM2x4QlRmZ01tZw?oc=5",
+       "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "NVIDIA",
+     "role": "제조 및 AI 인프라 직무",
+     "note": "파트너사와 함께 미국 내 제조 확장 및 인력 투자 추진",
+     "sources": [
+      {
+       "name": "Taipei Times",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93cUJUbXVOeUNGSlFUU0JHLXRWVDQ0NDhQa29CRDRBZlZLaEJiSHo5SEdmSWlPcGNKaEtRUzBmbVRPT3luLThLaW52TzdUOE1QTHZVZTFQdnNvSDV4cTN0b2YtM0NPT1F3U2xheFUwZ1paU09LZnc?oc=5",
+       "title": "Nvidia to expand US manufacturing with partners",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "NVIDIA",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVGlRUEs2c1dQblRud1dFb19ZSVZNb1pwNl9abzN4djhQeG01bVBnQm45QkdEYmZoRThkckpoaGZLOHlSb2FLTjJxS1NsTVBIMGdZSGFuYkF0UGR2NGo1WVVCUU1kWk5nbzBnX0xjeXdzYXhvSmZpbnBXU1BHc01wQlRDMmtTTDFFNVg1eEsyaEVuQmtGU3c2Mm1qZDV6d1NvZGxuTzV3WTctNFFoRk1QemRRNDNwbWtseEpuUzJ3Znp6V0dJenVMaXlaYVhURHBqVVJwS21hOGVaSjktREE1WFQwSDRWaWVqdjJaUnh0aGc?oc=5",
+       "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+       "date": "2026-12-02"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "AI 및 머신러닝 전문가",
+      "why": "AI 도입 및 데이터 센터 인프라 확장 가속화"
+     },
+     {
+      "name": "인프라 및 제조 기술직",
+      "why": "미국 내 제조 및 데이터센터 대규모 투자"
+     }
+    ],
+    "down": [
+     {
+      "name": "일반 사무 및 화이트칼라 관리직",
+      "why": "AI 도입으로 인한 업무 대체 및 조직 개편"
+     },
+     {
+      "name": "게임 개발자",
+      "why": "국내 게임업계 실적 상승에도 채용 축소 추세"
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "국내 게임사",
+     "note": "실적은 오르지만 신규 채용은 줄어드는 현상 발생",
+     "sources": [
+      {
+       "name": "헝그리앱",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wYzFGZEpSVGlSbkUxZ1JCeTVXOHQ1YW9vUlFvSlo5ZU53UHFYUnNqT3JlRnJORERYd2RNajZlYWh1a3I1VmI0LTV6ZHZ6R0pkQlFtN2lkclpCaXJHWFUtUWx4TDBSTmJBYlY3eDdBOXo2UEh0?oc=5",
+       "title": "실적은 오르는데 사람은 안 뽑는다hellip;나가면 어디든 가겠지 하던 게임 개발자들, 지금은 : 게임업계동향",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "company": "NIPA-현대차그룹",
+     "note": "AI 시대 오픈소스 경쟁력 강화를 위한 협력 추진",
+     "sources": [
+      {
+       "name": "지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wRGdObTRPRUdQeUlEMG5WWmd0S21ZX0JWMUVrWmRPdWVfQXg5M21tZzRLOC1QTXRodnlzbmZuWnhCRUlVY3F2VVlRVmJ2MUV6ekZuV013?oc=5",
+       "title": "AI 시대 오픈소스 경쟁력 키운다…NIPA-현대차그룹 협력",
+       "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "company": "캐치카페",
+     "note": "핵심 인재 대면 채용설명회 참여 기업 증가",
+     "sources": [
+      {
+       "name": "아웃소싱타임스",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94bFRJTVVyV0x1b2VQUkZiU3Vvd2FPeDVmM25BTGlHdGdsV3VDTVZLbTV3ZnlDVmszajJ0UGVGTjkxZ3hqOGhiMzRLdnh6X0dWMElXdUZ1SWRlX1ZGVFZLUE12ODhDZ2M3MkNNaUNRMklYZw?oc=5",
+       "title": "[취업뉴스] \"핵심 인재, 만나보고 뽑는다\"… 캐치카페 채용설명회, 참여 기업 35% 늘어난 이유",
+       "date": "2026-12-02"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20261203-00",
+     "region": "global",
+     "importance": "high",
+     "company": "Amazon",
+     "title": "아마존, 연말 앞두고 화이트칼라 및 HR 부문 추가 감원",
+     "body": "아마존이 구조조정의 일환으로 기업, 소매, 인사(HR) 부문에서 수백 명의 화이트칼라 직원을 추가로 감원함.",
+     "insight": "이커머스·플랫폼 기업들의 효율성 중심 조직 개편이 가속화되고 있으므로, 백오피스 및 지원 부서의 생산성 향상 방안을 점검해야 함.",
+     "tags": [
+      "아마존",
+      "감원",
+      "화이트칼라"
+     ],
+     "sources": [
+      {
+       "name": "KOMO",
+       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNOG5pbU5nd2VnOWRna1pHUlQ3MHpLU3FLTFp2Qk03NjFCcl9YQzR4dmhMeHNtSXpfczlFNUI3V2E1cDM4b1BDVE9kYml2WHYzeGZ6eFpwY1RjUmRrUjlGNjJXQlluLVdDc2pKTzBQc2RVX1VXZ2JvVVp6QzVzUnMwWF9LQkd4cHoyR2ZKZ1FuYTRaN2h0YUdlTEVJZGlpX3EzMGJjdGFxS0ZsUUdXVE1WaUl0NGF1U1Brd3BhQUhMMGUyUUNwMng3RTBoeTA1RE1fdWdhdEtnT3l2VmdfZkYyLXNHX3VPNHlYX19lcVJOTWxaRFk0UUY2aHZCRFNhSl9DcHQ4cmtfY3hCVHo5N29BelhuMHNLSkJaNW1rbGVKY3pINFhZSTFoZ2tGYll3ekFXZC1sWEZMckJvVHk2Nk5ORnREWG85dmJhRHc?oc=5",
+       "title": "Amazon confirms another 'few hundred' corporate layoffs amid restructuring, AI push",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "The Seattle Times",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZTNscjBvQ2RsYzY2QnFZX3Q3TlJmUktaSUZpZ1hqMHh4YzljM2F0TS1BcmhvdjF0Nk92aHA1eGFfd1BJVHdBZHZ0SzB1TEtCZGJJd1d3YUdGaU1TYzJaM1MyMXgtSUgwMUUxU3YtS1RWWWNKRG13Y3dCbVBqTmlNdlBJTTRFX1R4Tzctc0IzWDJhbnI5T1Boc3lWTkhpWDdtUWhDZ2RWTGVEcElKbDNUMjVHWEI?oc=5",
+       "title": "Amazon lays off hundreds of workers in corporate, retail and HR roles",
+       "date": "2026-12-02"
+      },
+      {
+       "name": "Howl.Link",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1SRkZ4RDZPUkpGLVBIV2xoelktdFBQTFROQzN2OXlGeTdTbGZOcEtZVmxUa0xpcC1waTE4?oc=5",
+       "title": "Amazon Announces Fresh Layoffs After 16,000 Job Cuts: Books, Kindle, Amazon Business and HR Teams Affected",
+       "date": "2026-12-02"
+      }
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "t20261203-01",
+     "region": "global",
+     "importance": "high",
+     "company": "ServiceNow",
+     "title": "AI 도입으로 신규 채용 9,500명 대체 효과 발생",
+     "body": "ServiceNow CEO는 AI 기술 도입으로 인해 2026년 한 해 동안 9,500명의 신규 채용을 회피할 수 있었다고 밝힘.",
+     "insight": "AI 자동화가 실제 채용 규모에 직접적인 영향을 미치고 있으므로, 당사도 반복 업무의 자동화와 직무 재배치를 고려해야 함.",
+     "tags": [
+      "AI자동화",
+      "채용영향",
+      "ServiceNow"
+     ],
+     "sources": [
+      {
+       "name": "BW People",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2dNejNYQlY4R1hXREkxTTRLNEJobnBHN19tN0JlOG1BWmZjS2RqQ0VIblZ1RVVGOHUwRUFkdE9odmhVWFJqaHM0eG9SUVR4SFdxWTZVUkhqU0hGMnVGc01NazZZMXJ4Ulp6ZnVHelpJTXMtUm1hRHNXbS1OQXY5eldaQlVmM0lkdUVYYk83UHlYNUQzZmVGbXlEVDNMUU5WY0h6Vg?oc=5",
+       "title": "ServiceNow’s Bill McDermott Says AI Avoided 9,500 Hires In 2026",
+       "date": "2026-12-02"
+      }
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "t20261203-03",
+     "region": "korea",
+     "importance": "high",
+     "company": "국내 게임업계",
+     "title": "실적 호조에도 채용은 축소되는 국내 게임 개발자 시장",
+     "body": "국내 게임사들은 실적이 오르고 있음에도 신규 채용을 늘리지 않아 개발자들의 구직난이 가중되고 있음.",
+     "insight": "이커머스 및 플랫폼 IT 업계 역시 무조건적인 채용 확대보다는 내실 위주의 선별적 인재 채용 기조를 유지할 가능성이 높음.",
+     "tags": [
+      "국내채용",
+      "게임업계",
+      "개발자구직난"
+     ],
+     "sources": [
+      {
+       "name": "헝그리앱",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wYzFGZEpSVGlSbkUxZ1JCeTVXOHQ1YW9vUlFvSlo5ZU53UHFYUnNqT3JlRnJORERYd2RNajZlYWh1a3I1VmI0LTV6ZHZ6R0pkQlFtN2lkclpCaXJHWFUtUWx4TDBSTmJBYlY3eDdBOXo2UEh0?oc=5",
+       "title": "실적은 오르는데 사람은 안 뽑는다hellip;나가면 어디든 가겠지 하던 게임 개발자들, 지금은 : 게임업계동향",
+       "date": "2026-12-03"
+      }
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "t20261203-02",
+     "region": "global",
+     "importance": "mid",
+     "company": "Canva 및 언론사",
+     "title": "실리콘밸리 및 미디어 업계 구조조정 심화",
+     "body": "디자인 플랫폼 Canva가 1,271명(22%)을 감원하고, 비즈니스 인사이더가 인력의 25%를 감원하는 등 구조조정이 이어짐.",
+     "insight": "글로벌 테크 업계의 비용 절감 기조 속에서 각 직무별 투입 대비 효과를 엄격하게 평가하는 채용 기조를 참고할 필요가 있음.",
+     "tags": [
+      "구조조정",
+      "Canva",
+      "테크채용"
+     ],
+     "sources": [
+      {
+       "name": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNlZ6YXBENS1ZTXAxbGZFNmZ0cFQ4aXM1YU82MFNOS2diVkJXSmxOeDl4S0thS2lPcnZXQTM2R01TYk5JeE5RZmFqX29YakUxMUF5b05tYktiV2pKbUJrdGRZWF9ZVnFuMGVPLVBQOWM2UFEzOFd6OW40MTVZZXk0T2V5dGNQZTcxYzVSTGcwX29uVE5HZjBrN1ROMlVJbkk4dExRQ1lHaERVd01GQmg2M1ltNnN5VHBoR3NOSFRaTmZNVHM5YURYU3hDR0lrUFU0T25r?oc=5",
+       "title": "Bay Area tech giants announce job cuts as Silicon Valley layoffs deepen",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "AOL.com",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42R3NVazViMlpzeU1FekRmWl9JYkVWbWNNOTZJN0ZvVUk4UlEtd25iS0lYdkNoa3FKbkpDTFgyUUswMzBiUXlNbjlnQTEtUTJTQjljdHZacGlXUnNKMXE5alFYMDRKazFDc3hYSmx6VHJ0TzFZM2x4QlRmZ01tZw?oc=5",
+       "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
+       "date": "2026-12-03"
+      }
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "t20261203-04",
+     "region": "korea",
+     "importance": "mid",
+     "company": "캐치카페 등 채용 플랫폼",
+     "title": "핵심 인재 중심의 대면 채용설명회 및 소싱 활발",
+     "body": "기업들이 불확실성 속에서도 핵심 인재를 직접 만나 선발하려는 움직임이 커지며 채용설명회 참여 기업이 증가함.",
+     "insight": "우수 인재 확보를 위해 수동적인 지원자 대기 방식에서 벗어나 적극적인 오프라인 소싱과 타겟팅 채용 전략이 필요함.",
+     "tags": [
+      "채용설명회",
+      "핵심인재",
+      "소싱전략"
+     ],
+     "sources": [
+      {
+       "name": "아웃소싱타임스",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94bFRJTVVyV0x1b2VQUkZiU3Vvd2FPeDVmM25BTGlHdGdsV3VDTVZLbTV3ZnlDVmszajJ0UGVGTjkxZ3hqOGhiMzRLdnh6X0dWMElXdUZ1SWRlX1ZGVFZLUE12ODhDZ2M3MkNNaUNRMklYZw?oc=5",
+       "title": "[취업뉴스] \"핵심 인재, 만나보고 뽑는다\"… 캐치카페 채용설명회, 참여 기업 35% 늘어난 이유",
+       "date": "2026-12-02"
+      }
+     ],
+     "date": "2026-12-02"
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "article_count": 147,
