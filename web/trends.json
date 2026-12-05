@@ -1,8 +1,557 @@
 {
  "meta": {
-  "updated": "2026-12-04T06:44+09:00"
+  "updated": "2026-12-05T12:41+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-05",
+   "article_count": 145,
+   "engine": "gemini-3.8-flash",
+   "headline": "빅테크 대규모 감원·희망퇴직 속 AI 중심 인력 재편",
+   "summary": [
+    "마이크로소프트 6만 명 대상 희망퇴직과 아마존 1천 명 감원 등 AI발 구조조정이 가속화돼요.",
+    "미국 11월 고용이 6,000개 일자리 감소를 기록하며 전체 고용 시장이 급랭하고 있어요.",
+    "일반 테크 채용은 줄어드는 반면 AI 도구 활용 역량 및 사이버보안 수요는 급증하고 있어요."
+   ],
+   "numbers": [
+    {
+     "value": "60,000명",
+     "label": "마이크로소프트 희망퇴직 대상 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "Jagran Josh",
+       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeVF0Q184ejZHSnBNOTFKUThueGZqMHA3UWk3cm9WcHVsR3hZMzFiZUQ3VmExY0NqeXNBZTctZ19HUHNYSXNJeXdSWmR2OTNmX2RPQTMtLTRLbnFTemNnclVfRjNJYmxDWVFLcllFNVdLVGVqdVkyR2ZveFRTR0UyOG1tWXFNcUxGdlEtbmt4VUZkMTZSS2Q0MlNtUkcycXlzV1g0QnhFZWwxaEJ5TGhfTkdPaUVJdm9QbzdHN182a0lFUlMxR21pR1VBcXQ3QWc4ZXJuNEd0QURkaW5CUk4yZmpvNDFVY3Z6YzAxX2M0TVlVbk5jRnBZdzFKVWxEbDNrQ2l0NFQtMjFGRXRfcW95YdIBlwJBVV95cUxObDQ1ME83WTFZeElkZGs1eXN1a3FLT2M3aXBBSUp1cXBDYzJCc0s5OUJPaWRzWl9vekdWUkxMclRQQVczZjBhZkRCOUJyZlhmdENHRTJKVzdXVWVDdjg0Q1ROUHUtQ1k2RTFCMGhta0JtOTdEN2I2RVJVd3JMeDl0aUp3bGxaNlFhaGZpSGo0VkR4eWlSTkVlY2szbUtma2ROVVVsZTEyUXNRaGt0Z25JQXJ2YXZDb2E1UHV4SGViOWwyQXVwR1NlcTc4ZVktWk4tNUdOSGRldlZoSzJlQzJBNW5XbkhHRTFWQV9ZVkxyRlkxcHRLeVRXR1VjWjhBMkRuS0FaR19HbjVucGRaVDJKVDlNOEVvcWs?oc=5",
+       "title": "Microsoft Voluntary Buyout Offer 2026: Deadline Arrives As 60,000 Employees Become Eligible For Paid Exit Amid AI Restructuring",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Education Times",
+       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQU29GRE5ERzkxcy1RX2xKWWxjUXhkSjBzTk1HTDZEMVFKT21HbElRN21uQzkzd0M2Mk56Q3RONUczUDcxTjV1R3RwVTdwWjdJX2pRSXVkNFFWZEgzZFRaTkdaTzI1dXA1bEktQmgwVVBYUlhVMUd1MmJoc01xRFN1TmJjVnIxZm10R0txcmRyOHNwa184SmEtbm5TQnR3NzRPdTVEWXlKcXJaUDVBSEJGcWdzcUxCdUxEQm1VTHJNVnN1RUM2a2xBTjhVN2FWX3BTWDM3bHRkWjAxQ0wtTmVLbFRBZnNxNmtHZ1hxcC0tVDlRMmxZNHgxRVVOUmN1enRwdi1UM0dNNi0?oc=5",
+       "title": "Microsoft voluntary buyout: Tech giant offers 60,000 employees an exit package amid AI-driven changes; who is eligible?",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "WION",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ0kwNEx6ZXNtT25TSnJEQWg4TVpIb1JIbGk5YjhYY0xrM1VNOHZSTFNHa1VzeUUwbGFhdm1YMjVDTFhnZnFSdm0xQzAtMEN2M3NPMXZlRnFTaGp6RzYxWlhfbFAteVVNZkpLMkVyLUZ5TU16ZC1CMUZRSzVfYno2VEg3VzlVTXQydzJ0b3kxcVdtaExnMFVJQkR5NjVLX3NXRzh3VnF5eW1TdjNsQjJOVEhpZ3U4NDZad3ZKTXJ3cHVIMnJTYzZJeTNuVnJmRm5UVUtXd1RTSkw4SFlDemdB0gHkAUFVX3lxTFBxZXV2bWlXbGU5UXZ1YmJ3ZFFhZllja0QybE9BcHEyem14Z1FKNTFITEhjUFgwdWFITVBIOWk3bFVrcHI3MjAwbkt0bWxnRFZNYWhUeURhdUhudk4zc1FNdTFDOWI5R3N3aTNNbnBBeE1iZGNxWVpCdnNzS25BcWp0MWdUSWdTWFB3ZERkYnBScTFhSU1ZY3g5UnFGMnJGNHV1clNzVkN5blpCVWlHeThzYnNhbjR5RVd3LVliSWt2NU5zdVlLaE9VcVdIUGR0WGVYdWUweGl6dTFXMFBBYXp0NnFkQg?oc=5",
+       "title": "Microsoft buyout for 60,000 staff: Satya Nadella says not every team has 'got the memo' on AI change",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "The Economic Times",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQVZ1NmR5eWF5cEg2M0s4UUtNci0zV3FSTGNRUHBsOE0zd2VGVWhZVnN6OWlGcHhrOHl2RzBvXzV6YzdmOW5wZjFodFc0MXJVWElsbV8xdDVIODNDTkFZQTgwWHFGT290cGIybDhsanJtVlZ5X2FWWTFnMXJ5ZTJwc2Y2b2ZfVmxtLTRUOUhzRmY4NWNtYnRwUGtiMl9kTy1WYkRrWnZfOFBtQzE4WlNuYnhsTHlxUnVrMGw5a25lTnNSNlJmLTZsQm9rS2RSVkdCS0JNQ05CUmMtclR1dXJkTUh6d3RBbFpuVlZGdVk2WmFDUHVYeVV0bzFUdEZYRmtSN3RJNXZ30gGLAkFVX3lxTFBkTW5MX0VEQkx1ODlvdk55SFcwRGt5RlRRTjZWakdneU9jenZDdzl0LXdCeWxiRnphQW1CVlZYRG04VkNvNHA4aEM2S1lROV9LT3lmZjVQbFlLUkR4WkVsY2JQNGlYcHdWQkxGTnhXdkFEZVcwNG12VTBtMmEwT2h6STlHaHRsZXM3TkNyRk5GakVnVHFZd1ktQlRKVVE4Z21oR01DWjNZQWlhY3JxSTh6VUJWOGlDZ1FVNDJPek85NXo4ck1DcWY5MkhWTnFZMFY0NjQ3eFk2RUFUd181OU8yYlh1R0Q4a3JWR2tYVkw5RUc0UGRTTFVFMTFkNlFWaFo4bGp0YThvZ3FZYw?oc=5",
+       "title": "Microsoft’s 60,000-employee voluntary buyout: Could AI eventually lead to layoffs? CEO Satya Nadella repli",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcklvV0h3MUpDTVZaNnItTUN2Nk5lSUFaUUY5OGNwTXlhbmF4N29GaG1UMENkVmplYnMwX3RVMWUtWjVwejd0ZlJYTWNxZ0o2T0RFeVRBODBuSDd2X20zY0Z3TkI0SjRaQTVucjNtZ094bFRaQ0t0WGhwTlZPLS1hOVk1cDFzcWdDcGhUaWV2Qm5aOFRCeXZLQUZVTUxST0NCLWZzaUJHSlF4LUt0aXA2cHU5ZGg4QjhzS2gtUW44bjltcE44dV9XbDlJUVB6SHdLV3lIaWlPUFpMQzN1U0JxRjNCOTVLeGpvTGVMa19yWTl0WVdZT29MUWQzOVRzOER0dWctTTRnemVFWEtNaVpPdFhxTXgxS0tobkFrNXJBdnBULUwtSDB5VkdaajBNRUJxVzFCQTYyZFI1RWlySThjNjJ3eEZtQklTcURiNERMQjZuUdIB1wJBVV95cUxNOWoycV9ma0szRW1rOV81YnJsQm5obk9IZk1hOTdjdWh2YWxDWkcxY1VDSVdXTXIxV2djcUpJVXBQWmNMSG1LNzZRR3c5ZGNuVFp6WHVlcE0zVVZTNFE1aTRyYjJmUnBjOXdkcDNTLXlOUGZiRXY5UUxuRUpIV1pRcWJvaUlDSXpNaE9aNkpPaWl0Y0VMT1dsZEpwRVlrUlRHRlYwNXJaTDlVbmZ5Uk05djExWjJnd2YzUFdaUUVFYWZsb3IxaEdOYkYtTEp3X1hpTU9RSk1jYzN3Z082SUVlSE9VNzRrMEdoNWtDR2RVbWctdjVDSDA4NDgyQzYzWXg3R2ZqMzJzQlJCaXk5TTdMZUhXazhIcnJsUzFSNXlYZzBVZmtoM0VKY1ZlQm9Bckt1R0JoV1ZTTldWejNjcTQ0TTNXekp2M3pyc2dxc0drYmw5STNpYlBj?oc=5",
+       "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "NDTV",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYkxsdlg1LTJ1ZHVhaEh1MXZEVDBlTnd3X3BHNkplTXdmTGNLZ3VhUngtbVFhZGVfOWx6NXJwY0xEYjVZUGtVRnlfVWZNQmhtU29NQkFONXVpYllKSkp0Y2plZXZkT29kOTVpbmtvT3NNSFZSSEgxWUZMQ3dwbjZ3YmxfS2hBQ29CLXhvbEozT3VGbmNIU2dqSEpmNUxJb3YtbWhzb1NmbG0xenQ5Qm43aE5RT2hUZjUwM1A40gHDAUFVX3lxTE9FYlFBSW0xTlRmWEJkVkdUVXh1bVRxUndNdHIxT2l0Zllla3VYd3Jub3B0SEdwcXVSV0JGekduVEtRWGsxOG9UT0NmMlQ2eUlJZnM5THJWRV8yTm1UQUtKNmVfUVRDczhyNURmX2RDV2dJNEp2TmNJZFBJdlpoSWVoallrM295SnJkd3FuRmlzeTd5SExJTFV4R0IwaFhCZDJqX3k4NDNrejVDcUpTSjZfXzVhNEJNVnQwNnhnYmljdkpZdw?oc=5",
+       "title": "Microsoft Offers Exit Package To 60,000 Staff Amid AI Push, But There's A Catch",
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "value": "71%",
+     "label": "미국 기업 11월 계획 감원 증가율",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "Newswav",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEt1RTZSb2t6eF9xVnJJejNCZFF2dy1jbktXTVBjM3FnX2N2a0FWLWIxd0VQMFVxanJyZXd3MmFUdUpUUUk3NENYNXhDR05sWlRsZWNfbXMxaE5TdGVWT0VhbHVlNk5vcXNOcnZwN2hVSDFOZVFyOThsamRPWWFjWnh3QTZ6RmFwZkR3UHBkbDA5TnJz?oc=5",
+       "title": "US companies’ planned layoffs surge 71% in November",
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "value": "-6,000명",
+     "label": "미국 11월 비농업 일자리 증감",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlg5S3ZUSTdvc05iTzlEWDdYM0dwUEhlbjZJOEdEU0FQamctZ2tXX0kxaHlCNW5JNFVfQjlQVzJwbzY2Z3VmMUhwMzFyV3p5b19RS0NUYXoxdVpmU3E3NXZEejZseW5KWVR6UDVCNENQVkQ4b1ZJOVhINHBMNnRhS1FmZl9MV2gtNFdEU1RCMHd3cUVETk4xUWl3Y1VvYWJjNmlmaVBIN2dXZFN1YUF3?oc=5",
+       "title": "US Employers Unexpectedly Cut 6,000 Jobs, Unemployment Falls",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "The Iola Register",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2U3M2dnc0FuVjJUb3ExT3Z3TDM1QVR4UThsejNYQmthRUpIRWwyMVRoQmNxa1h3UWxKU2MySVBmQVpUMTFHNU4xOC0zMmxvM2cyVDlLS1Y2Z1lKRlpNWmUtcnJWd2lraGtnOUVtQlVZNDc3Z2NNdHZ4b191dlBucVJuQlNNQzRaeW5vVG1ScUQ4cENZbGFhbUdTSkdtVDNsSmZxTWExcVJPOU83WGx3ZGFR?oc=5",
+       "title": "U.S. loses 6,000 jobs as unemployment falls in reshaped job market",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "wandtv.com",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNREY2SHBHV3FzVTNGN1RKRHBuSUVwQXBpTzJkenRJWHJwaDlEdUdSTVBaRmU4bUg5LVRLNTRhV05Iekd2cUY3MlJXY0hTRW8tTVhhZWVhQ3dvZ2k5ek1oTjBCcmI0SGlDNzdGVmNMRmFJUC1kSDlsOVBjMlo4MnBaY0VUOUg4WVV3dTlpTGZMa0tPY2J5ZG1TdHNXRF8?oc=5",
+       "title": "Economists expected 86,000 new jobs. The U.S. lost 6,000 instead.",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYUVQOFd3ajkwUlBNTmJPcFZXajdjckk3SHRUSWxXVkRrM2dJNWtDRkM1RkIySzZ5NVZHZkJGQ0VONUR0YmV2ZkR5aGtQbUpSLWh0NnRzSUdrRkk2WTlFM2JzM3VndTlGM21DbWFNTlNJbWY5RUlJblRmNmRnNURRR0xORTJQTlh3dHp0RUhPUmNBVDBETW1F0gGcAUFVX3lxTE5DWGEtSXR6SkVnNF9HWjdTdHE3R2VDa3NabUJ0UjlHTF9tWGVzLXhKYmtsY2JTVmJDamtQR1pNWEtqcFRYdmw2OVltY0ctcmgzR1hURzYzNmRYTEJkc29RYUtvUGRoYjVDeVlIaXJNd0RRYXJwQmNsZm5ZN0tMN1RHZFJWQ0tDTFhfcXFydnB2SmtEdS1qdGVKVTZiTg?oc=5",
+       "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "KKTV",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWxZNHFVcURSMXB3elRVcVRZZ0hkdk85UXA4X0F2bVJlX2xvNlpueElsRWVJOVExcV8zQTZ3LUdMUnRXYWhnd3FkMjVaNmh3eGZiU2xGT05TWjlWajdTYjhuMXladGxYT0k3NlR5ckZYMzEzMUNVOWdibXNvQmYyUmhNNnFGbnc3YVpkdGUyckI2cjA1dHRtZjFYdWY3WWF3dXBKeHJZU0czRHM?oc=5",
+       "title": "US hiring unexpectedly stalls as employers cut 6,000 jobs in November",
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "value": "4.5배",
+     "label": "미국 전체 대비 사이버보안 채용 속도",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "Revelio Labs",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91R2F2ZXVsSWdsdk9yZV9nalc4WU43N01wTDVxTXp4SU5DdnBUamx2d1E3TmxPZXMyZ2NVZ0I0dzhkMzl4N19VYUtiVEZnWHFfX19iN3ExS0JSZVIwbVlyOENrQzdiRVlNR0YzcUZYQm0?oc=5",
+       "title": "Cybersecurity hiring is near 4.5x the US rate",
+       "date": "2026-12-05"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Microsoft",
+     "kind": "자발적 퇴직",
+     "size": "60,000명",
+     "pct": "",
+     "note": "AI 전환 추진 과정에서 6만 명 대상 유급 희망퇴직 프로그램을 가동했어요.",
+     "sources": [
+      {
+       "name": "Jagran Josh",
+       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeVF0Q184ejZHSnBNOTFKUThueGZqMHA3UWk3cm9WcHVsR3hZMzFiZUQ3VmExY0NqeXNBZTctZ19HUHNYSXNJeXdSWmR2OTNmX2RPQTMtLTRLbnFTemNnclVfRjNJYmxDWVFLcllFNVdLVGVqdVkyR2ZveFRTR0UyOG1tWXFNcUxGdlEtbmt4VUZkMTZSS2Q0MlNtUkcycXlzV1g0QnhFZWwxaEJ5TGhfTkdPaUVJdm9QbzdHN182a0lFUlMxR21pR1VBcXQ3QWc4ZXJuNEd0QURkaW5CUk4yZmpvNDFVY3Z6YzAxX2M0TVlVbk5jRnBZdzFKVWxEbDNrQ2l0NFQtMjFGRXRfcW95YdIBlwJBVV95cUxObDQ1ME83WTFZeElkZGs1eXN1a3FLT2M3aXBBSUp1cXBDYzJCc0s5OUJPaWRzWl9vekdWUkxMclRQQVczZjBhZkRCOUJyZlhmdENHRTJKVzdXVWVDdjg0Q1ROUHUtQ1k2RTFCMGhta0JtOTdEN2I2RVJVd3JMeDl0aUp3bGxaNlFhaGZpSGo0VkR4eWlSTkVlY2szbUtma2ROVVVsZTEyUXNRaGt0Z25JQXJ2YXZDb2E1UHV4SGViOWwyQXVwR1NlcTc4ZVktWk4tNUdOSGRldlZoSzJlQzJBNW5XbkhHRTFWQV9ZVkxyRlkxcHRLeVRXR1VjWjhBMkRuS0FaR19HbjVucGRaVDJKVDlNOEVvcWs?oc=5",
+       "title": "Microsoft Voluntary Buyout Offer 2026: Deadline Arrives As 60,000 Employees Become Eligible For Paid Exit Amid AI Restructuring",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Education Times",
+       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQU29GRE5ERzkxcy1RX2xKWWxjUXhkSjBzTk1HTDZEMVFKT21HbElRN21uQzkzd0M2Mk56Q3RONUczUDcxTjV1R3RwVTdwWjdJX2pRSXVkNFFWZEgzZFRaTkdaTzI1dXA1bEktQmgwVVBYUlhVMUd1MmJoc01xRFN1TmJjVnIxZm10R0txcmRyOHNwa184SmEtbm5TQnR3NzRPdTVEWXlKcXJaUDVBSEJGcWdzcUxCdUxEQm1VTHJNVnN1RUM2a2xBTjhVN2FWX3BTWDM3bHRkWjAxQ0wtTmVLbFRBZnNxNmtHZ1hxcC0tVDlRMmxZNHgxRVVOUmN1enRwdi1UM0dNNi0?oc=5",
+       "title": "Microsoft voluntary buyout: Tech giant offers 60,000 employees an exit package amid AI-driven changes; who is eligible?",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "WION",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ0kwNEx6ZXNtT25TSnJEQWg4TVpIb1JIbGk5YjhYY0xrM1VNOHZSTFNHa1VzeUUwbGFhdm1YMjVDTFhnZnFSdm0xQzAtMEN2M3NPMXZlRnFTaGp6RzYxWlhfbFAteVVNZkpLMkVyLUZ5TU16ZC1CMUZRSzVfYno2VEg3VzlVTXQydzJ0b3kxcVdtaExnMFVJQkR5NjVLX3NXRzh3VnF5eW1TdjNsQjJOVEhpZ3U4NDZad3ZKTXJ3cHVIMnJTYzZJeTNuVnJmRm5UVUtXd1RTSkw4SFlDemdB0gHkAUFVX3lxTFBxZXV2bWlXbGU5UXZ1YmJ3ZFFhZllja0QybE9BcHEyem14Z1FKNTFITEhjUFgwdWFITVBIOWk3bFVrcHI3MjAwbkt0bWxnRFZNYWhUeURhdUhudk4zc1FNdTFDOWI5R3N3aTNNbnBBeE1iZGNxWVpCdnNzS25BcWp0MWdUSWdTWFB3ZERkYnBScTFhSU1ZY3g5UnFGMnJGNHV1clNzVkN5blpCVWlHeThzYnNhbjR5RVd3LVliSWt2NU5zdVlLaE9VcVdIUGR0WGVYdWUweGl6dTFXMFBBYXp0NnFkQg?oc=5",
+       "title": "Microsoft buyout for 60,000 staff: Satya Nadella says not every team has 'got the memo' on AI change",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "The Economic Times",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQVZ1NmR5eWF5cEg2M0s4UUtNci0zV3FSTGNRUHBsOE0zd2VGVWhZVnN6OWlGcHhrOHl2RzBvXzV6YzdmOW5wZjFodFc0MXJVWElsbV8xdDVIODNDTkFZQTgwWHFGT290cGIybDhsanJtVlZ5X2FWWTFnMXJ5ZTJwc2Y2b2ZfVmxtLTRUOUhzRmY4NWNtYnRwUGtiMl9kTy1WYkRrWnZfOFBtQzE4WlNuYnhsTHlxUnVrMGw5a25lTnNSNlJmLTZsQm9rS2RSVkdCS0JNQ05CUmMtclR1dXJkTUh6d3RBbFpuVlZGdVk2WmFDUHVYeVV0bzFUdEZYRmtSN3RJNXZ30gGLAkFVX3lxTFBkTW5MX0VEQkx1ODlvdk55SFcwRGt5RlRRTjZWakdneU9jenZDdzl0LXdCeWxiRnphQW1CVlZYRG04VkNvNHA4aEM2S1lROV9LT3lmZjVQbFlLUkR4WkVsY2JQNGlYcHdWQkxGTnhXdkFEZVcwNG12VTBtMmEwT2h6STlHaHRsZXM3TkNyRk5GakVnVHFZd1ktQlRKVVE4Z21oR01DWjNZQWlhY3JxSTh6VUJWOGlDZ1FVNDJPek85NXo4ck1DcWY5MkhWTnFZMFY0NjQ3eFk2RUFUd181OU8yYlh1R0Q4a3JWR2tYVkw5RUc0UGRTTFVFMTFkNlFWaFo4bGp0YThvZ3FZYw?oc=5",
+       "title": "Microsoft’s 60,000-employee voluntary buyout: Could AI eventually lead to layoffs? CEO Satya Nadella repli",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcklvV0h3MUpDTVZaNnItTUN2Nk5lSUFaUUY5OGNwTXlhbmF4N29GaG1UMENkVmplYnMwX3RVMWUtWjVwejd0ZlJYTWNxZ0o2T0RFeVRBODBuSDd2X20zY0Z3TkI0SjRaQTVucjNtZ094bFRaQ0t0WGhwTlZPLS1hOVk1cDFzcWdDcGhUaWV2Qm5aOFRCeXZLQUZVTUxST0NCLWZzaUJHSlF4LUt0aXA2cHU5ZGg4QjhzS2gtUW44bjltcE44dV9XbDlJUVB6SHdLV3lIaWlPUFpMQzN1U0JxRjNCOTVLeGpvTGVMa19yWTl0WVdZT29MUWQzOVRzOER0dWctTTRnemVFWEtNaVpPdFhxTXgxS0tobkFrNXJBdnBULUwtSDB5VkdaajBNRUJxVzFCQTYyZFI1RWlySThjNjJ3eEZtQklTcURiNERMQjZuUdIB1wJBVV95cUxNOWoycV9ma0szRW1rOV81YnJsQm5obk9IZk1hOTdjdWh2YWxDWkcxY1VDSVdXTXIxV2djcUpJVXBQWmNMSG1LNzZRR3c5ZGNuVFp6WHVlcE0zVVZTNFE1aTRyYjJmUnBjOXdkcDNTLXlOUGZiRXY5UUxuRUpIV1pRcWJvaUlDSXpNaE9aNkpPaWl0Y0VMT1dsZEpwRVlrUlRHRlYwNXJaTDlVbmZ5Uk05djExWjJnd2YzUFdaUUVFYWZsb3IxaEdOYkYtTEp3X1hpTU9RSk1jYzN3Z082SUVlSE9VNzRrMEdoNWtDR2RVbWctdjVDSDA4NDgyQzYzWXg3R2ZqMzJzQlJCaXk5TTdMZUhXazhIcnJsUzFSNXlYZzBVZmtoM0VKY1ZlQm9Bckt1R0JoV1ZTTldWejNjcTQ0TTNXekp2M3pyc2dxc0drYmw5STNpYlBj?oc=5",
+       "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "NDTV",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYkxsdlg1LTJ1ZHVhaEh1MXZEVDBlTnd3X3BHNkplTXdmTGNLZ3VhUngtbVFhZGVfOWx6NXJwY0xEYjVZUGtVRnlfVWZNQmhtU29NQkFONXVpYllKSkp0Y2plZXZkT29kOTVpbmtvT3NNSFZSSEgxWUZMQ3dwbjZ3YmxfS2hBQ29CLXhvbEozT3VGbmNIU2dqSEpmNUxJb3YtbWhzb1NmbG0xenQ5Qm43aE5RT2hUZjUwM1A40gHDAUFVX3lxTE9FYlFBSW0xTlRmWEJkVkdUVXh1bVRxUndNdHIxT2l0Zllla3VYd3Jub3B0SEdwcXVSV0JGekduVEtRWGsxOG9UT0NmMlQ2eUlJZnM5THJWRV8yTm1UQUtKNmVfUVRDczhyNURmX2RDV2dJNEp2TmNJZFBJdlpoSWVoallrM295SnJkd3FuRmlzeTd5SExJTFV4R0IwaFhCZDJqX3k4NDNrejVDcUpTSjZfXzVhNEJNVnQwNnhnYmljdkpZdw?oc=5",
+       "title": "Microsoft Offers Exit Package To 60,000 Staff Amid AI Push, But There's A Catch",
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "company": "Amazon",
+     "kind": "감원",
+     "size": "1,000명",
+     "pct": "",
+     "note": "킨들, 도서, 아마존 비즈니스 등 화이트칼라 부문 인력을 감축했어요.",
+     "sources": [
+      {
+       "name": "PYMNTS.com",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVh4WWtkODBWd2tzQ19JS0M0bGZ1TVRYZnpTRDAzVDFFMUpFeTZ4Mk5BMDZVRGJvVkxlWHY5MmNjbVVFdzBwWTJrV1ZxSFloeTd6b3ZXeWcweFFPUUNjRmtBN2c2SFlCZ3g3d0QtWkd6VGpYMThLVWhMYTlGTDl0cllpX2F2UGNMb0Q5ZldmWk1VaXlrX1lkekptM204MlhIc3k5aEtCMVplQmJRa05UU2FlOE8tR00?oc=5",
+       "title": "Amazon Cuts Nearly 1,000 White-Collar Jobs in Books, Kindle and Amazon Business",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmFBZ0ZBMFVLWlFPaGliQzBsWXFFYVZ0SjVoLWNkVlN6UmZENXBETzVuNThtTW9iaXQtSzFWZDFGaUo3dXVhek5qMUpTQXEyTF9rZXE4U2VOWWk3Rk1kYkhJSUZYMTd0VGkzdVd6dDh3LWcxUTZ0VXB1ZV9HaEozUmtRZjBKbmdFaXRuYm9sR3ZXUFNVMlE?oc=5",
+       "title": "Amazon cuts hundreds more jobs, hits popular reading platform",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Crowdfund Insider",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1Rla1ZNelkzd2pheXAtdjJHZWpjRDRxaXlEckEtM0pxZjdNMjd1U2NETDdraFU5cjZWejFsYWYzNFhUNEQzVzAwOVo0VlVCR1ZoVXhhRjhrZ2ZqdnJ4blpra3k0eFA5SzlBUW16cDNDU2djb0tKUkY2R0NSTlNLYU5vaDlQMkY3MXlzMWlMM3VpdXkwNUQ0RkJ3QjE2U2tUbU9YaGZJZmtfS0lkLXRFYXluNExFQzNXX1NhclVsUQ?oc=5",
+       "title": "Amazon Announces Layoffs As AI Adoption Fuels Tech Industry Restructuring",
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "company": "Archer Aviation",
+     "kind": "감원",
+     "size": "",
+     "pct": "20%",
+     "note": "보잉과의 계약 체결 후 통합 인력의 20%를 감축했어요.",
+     "sources": [
+      {
+       "name": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlA5UE0wVjVER243MXFrcERGSjgySlpKd0lfWWN3dGxXLTlpbTMxNURVR2d1WXREbVNwekoydkhoQXNHTGlWR3BtNFhRaEVwRDBkOUluOEJ0Uy1qdWViUjNqZmtFdHpSQjVmLTd1RFpmTDBBNlZYc0ZsSkowdGtJZjBCZFlwX0h6LXZEcjBoUHBkMXJyaUIxUGtyaHNFUQ?oc=5",
+       "title": "Archer Aviation Cuts 20% of Combined Workforce Days After Closing Boeing Deal",
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "company": "Scale AI",
+     "kind": "감원",
+     "size": "수십 명",
+     "pct": "",
+     "note": "커스텀 AI 전략 전환에 따라 프론티어 데이터 팀 인력을 줄였어요.",
+     "sources": [
+      {
+       "name": "Business Insider",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM3Y1STRpaFpHSERDVEIxNW40QjVhWXkwSDlneHI3dDVhTDJ4azNoOVkzbURwTUJOSWgwZU1tVFZpRk5YOWxmajJwbWk4TXJZemt1T0oxWTdCNzdXa1RaNm1HRWNxc2tSOXBlRHBqWDRiSlZXeEhLUDViWm9KNWJEakxjS2ZjTXhTVl9ZNnNCZVI5T2JFNkZseHJ1Qk1KVnRQcWh5LQ?oc=5",
+       "title": "Scale AI says it made a 'difficult decision' as it makes cuts to a key team",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IMDVWbU16Q1Y1bmcyTHA0Y0thSUlodGV5Y2x1MDIxZVowRDJUVkw2MUdHbWJWUExLemxkSEJRaVdFcVdiX2U2UWw1a2tJZ0ZtNG1vX1hpVzAybENZT3BVZ0x1Q3RhdmlRZmpKVFpkSWV6T0l3MnVF?oc=5",
+       "title": "Scale AI lays off dozens from frontier data team amid shift to custom AI",
+       "date": "2026-12-05"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "Rivian",
+     "role": "자율주행 트레이닝 엔지니어",
+     "note": "단일 클라우드를 넘어 자율주행 학습 인프라를 확장하며 채용 공고를 냈어요.",
+     "sources": [
+      {
+       "name": "Electric Vehicles",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmdYdDB2SVN0YzVKMjFKVUJBT3IxU0N0cVlzdE9oR1ExRnM2d3pENkRkLURVYU1kODlRU1F5T1Zpcm5xZW1YdnNRdlhUcVdDUWlSVWFBTV9wVVUxOC05aFJ4RHZLclZPNThLWnVHcVhVNVpyTE1rUko1TWdLUkFTTVBOMk5BdHZubnprZGNOQ2R5NURTenNnaU9BNXhvTElUaG1WZWNMQThQUQ?oc=5",
+       "title": "Rivian Job Listings Show Autonomy Training Expanding Beyond One Cloud",
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "company": "Microsoft",
+     "role": "Chief Communications Officer",
+     "note": "커뮤니케이션 총괄 임원을 새롭게 영입했어요.",
+     "sources": [
+      {
+       "name": "Ragan Communications",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aZ1Q3ZDlDM01QdGZmRmpKU1R0a09aVmJjdHdwMG9JbDJWR19tQkVnVlA0NmVYeDRIbnRodkRrd05BSS00T0hWeHM1d3hkQmhFbzJDeXEwREtqS2N3TW9vbmtmVG5tSE9HM0JNOTFQZXRoU281cndJNTdvU04?oc=5",
+       "title": "Microsoft shares hire of new chief comms officer; Flock reduces headcount after ‘challenges’",
+       "date": "2026-12-04"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "사이버보안 엔지니어",
+      "why": "미국 평균 대비 4.5배 빠른 속도로 채용 수요가 급증했어요."
+     },
+     {
+      "name": "AI 활용 QA 엔지니어",
+      "why": "QA 채용 공고 7개 중 1개에서 AI 도구 역량을 요구하고 있어요."
+     },
+     {
+      "name": "포워드 디플로이드 엔지니어",
+      "why": "엔터프라이즈 테크 서비스 현장 적용 확대로 중요성이 커졌어요."
+     }
+    ],
+    "down": [
+     {
+      "name": "주니어 및 초년차 개발자",
+      "why": "골드만삭스 분석 결과 AI 도입으로 초기 경력자 채용 위축이 가장 컸어요."
+     },
+     {
+      "name": "기존 데이터 라벨링 인력",
+      "why": "커스텀 AI 전환으로 프론티어 데이터 팀 감원이 발생했어요."
+     }
+    ]
+   },
+   "korea": [],
+   "items": [
+    {
+     "id": "t20261205-00",
+     "region": "global",
+     "importance": "high",
+     "company": "Microsoft",
+     "title": "마이크로소프트, AI 전환 속 6만 명 대상 유급 희망퇴직 단행",
+     "body": "마이크로소프트가 AI 중심 조직 개편을 진행하며 60,000명의 직원을 대상으로 유급 희망퇴직 프로그램을 가동했어요. 사티아 나델라 CEO는 전사 조직이 AI 변화 흐름에 맞춰 재편되어야 함을 강조했어요.",
+     "insight": "글로벌 빅테크 경력 인력이 시장에 대거 유입될 수 있어 다나와·에누리 등 데이터 플랫폼 고도화에 필요한 해외파 시니어 인재 소싱 기회로 검토할 수 있어요.",
+     "tags": [
+      "Microsoft",
+      "희망퇴직",
+      "AI조직개편"
+     ],
+     "sources": [
+      {
+       "name": "Jagran Josh",
+       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeVF0Q184ejZHSnBNOTFKUThueGZqMHA3UWk3cm9WcHVsR3hZMzFiZUQ3VmExY0NqeXNBZTctZ19HUHNYSXNJeXdSWmR2OTNmX2RPQTMtLTRLbnFTemNnclVfRjNJYmxDWVFLcllFNVdLVGVqdVkyR2ZveFRTR0UyOG1tWXFNcUxGdlEtbmt4VUZkMTZSS2Q0MlNtUkcycXlzV1g0QnhFZWwxaEJ5TGhfTkdPaUVJdm9QbzdHN182a0lFUlMxR21pR1VBcXQ3QWc4ZXJuNEd0QURkaW5CUk4yZmpvNDFVY3Z6YzAxX2M0TVlVbk5jRnBZdzFKVWxEbDNrQ2l0NFQtMjFGRXRfcW95YdIBlwJBVV95cUxObDQ1ME83WTFZeElkZGs1eXN1a3FLT2M3aXBBSUp1cXBDYzJCc0s5OUJPaWRzWl9vekdWUkxMclRQQVczZjBhZkRCOUJyZlhmdENHRTJKVzdXVWVDdjg0Q1ROUHUtQ1k2RTFCMGhta0JtOTdEN2I2RVJVd3JMeDl0aUp3bGxaNlFhaGZpSGo0VkR4eWlSTkVlY2szbUtma2ROVVVsZTEyUXNRaGt0Z25JQXJ2YXZDb2E1UHV4SGViOWwyQXVwR1NlcTc4ZVktWk4tNUdOSGRldlZoSzJlQzJBNW5XbkhHRTFWQV9ZVkxyRlkxcHRLeVRXR1VjWjhBMkRuS0FaR19HbjVucGRaVDJKVDlNOEVvcWs?oc=5",
+       "title": "Microsoft Voluntary Buyout Offer 2026: Deadline Arrives As 60,000 Employees Become Eligible For Paid Exit Amid AI Restructuring",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Education Times",
+       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQU29GRE5ERzkxcy1RX2xKWWxjUXhkSjBzTk1HTDZEMVFKT21HbElRN21uQzkzd0M2Mk56Q3RONUczUDcxTjV1R3RwVTdwWjdJX2pRSXVkNFFWZEgzZFRaTkdaTzI1dXA1bEktQmgwVVBYUlhVMUd1MmJoc01xRFN1TmJjVnIxZm10R0txcmRyOHNwa184SmEtbm5TQnR3NzRPdTVEWXlKcXJaUDVBSEJGcWdzcUxCdUxEQm1VTHJNVnN1RUM2a2xBTjhVN2FWX3BTWDM3bHRkWjAxQ0wtTmVLbFRBZnNxNmtHZ1hxcC0tVDlRMmxZNHgxRVVOUmN1enRwdi1UM0dNNi0?oc=5",
+       "title": "Microsoft voluntary buyout: Tech giant offers 60,000 employees an exit package amid AI-driven changes; who is eligible?",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "WION",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ0kwNEx6ZXNtT25TSnJEQWg4TVpIb1JIbGk5YjhYY0xrM1VNOHZSTFNHa1VzeUUwbGFhdm1YMjVDTFhnZnFSdm0xQzAtMEN2M3NPMXZlRnFTaGp6RzYxWlhfbFAteVVNZkpLMkVyLUZ5TU16ZC1CMUZRSzVfYno2VEg3VzlVTXQydzJ0b3kxcVdtaExnMFVJQkR5NjVLX3NXRzh3VnF5eW1TdjNsQjJOVEhpZ3U4NDZad3ZKTXJ3cHVIMnJTYzZJeTNuVnJmRm5UVUtXd1RTSkw4SFlDemdB0gHkAUFVX3lxTFBxZXV2bWlXbGU5UXZ1YmJ3ZFFhZllja0QybE9BcHEyem14Z1FKNTFITEhjUFgwdWFITVBIOWk3bFVrcHI3MjAwbkt0bWxnRFZNYWhUeURhdUhudk4zc1FNdTFDOWI5R3N3aTNNbnBBeE1iZGNxWVpCdnNzS25BcWp0MWdUSWdTWFB3ZERkYnBScTFhSU1ZY3g5UnFGMnJGNHV1clNzVkN5blpCVWlHeThzYnNhbjR5RVd3LVliSWt2NU5zdVlLaE9VcVdIUGR0WGVYdWUweGl6dTFXMFBBYXp0NnFkQg?oc=5",
+       "title": "Microsoft buyout for 60,000 staff: Satya Nadella says not every team has 'got the memo' on AI change",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "The Economic Times",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQVZ1NmR5eWF5cEg2M0s4UUtNci0zV3FSTGNRUHBsOE0zd2VGVWhZVnN6OWlGcHhrOHl2RzBvXzV6YzdmOW5wZjFodFc0MXJVWElsbV8xdDVIODNDTkFZQTgwWHFGT290cGIybDhsanJtVlZ5X2FWWTFnMXJ5ZTJwc2Y2b2ZfVmxtLTRUOUhzRmY4NWNtYnRwUGtiMl9kTy1WYkRrWnZfOFBtQzE4WlNuYnhsTHlxUnVrMGw5a25lTnNSNlJmLTZsQm9rS2RSVkdCS0JNQ05CUmMtclR1dXJkTUh6d3RBbFpuVlZGdVk2WmFDUHVYeVV0bzFUdEZYRmtSN3RJNXZ30gGLAkFVX3lxTFBkTW5MX0VEQkx1ODlvdk55SFcwRGt5RlRRTjZWakdneU9jenZDdzl0LXdCeWxiRnphQW1CVlZYRG04VkNvNHA4aEM2S1lROV9LT3lmZjVQbFlLUkR4WkVsY2JQNGlYcHdWQkxGTnhXdkFEZVcwNG12VTBtMmEwT2h6STlHaHRsZXM3TkNyRk5GakVnVHFZd1ktQlRKVVE4Z21oR01DWjNZQWlhY3JxSTh6VUJWOGlDZ1FVNDJPek85NXo4ck1DcWY5MkhWTnFZMFY0NjQ3eFk2RUFUd181OU8yYlh1R0Q4a3JWR2tYVkw5RUc0UGRTTFVFMTFkNlFWaFo4bGp0YThvZ3FZYw?oc=5",
+       "title": "Microsoft’s 60,000-employee voluntary buyout: Could AI eventually lead to layoffs? CEO Satya Nadella repli",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcklvV0h3MUpDTVZaNnItTUN2Nk5lSUFaUUY5OGNwTXlhbmF4N29GaG1UMENkVmplYnMwX3RVMWUtWjVwejd0ZlJYTWNxZ0o2T0RFeVRBODBuSDd2X20zY0Z3TkI0SjRaQTVucjNtZ094bFRaQ0t0WGhwTlZPLS1hOVk1cDFzcWdDcGhUaWV2Qm5aOFRCeXZLQUZVTUxST0NCLWZzaUJHSlF4LUt0aXA2cHU5ZGg4QjhzS2gtUW44bjltcE44dV9XbDlJUVB6SHdLV3lIaWlPUFpMQzN1U0JxRjNCOTVLeGpvTGVMa19yWTl0WVdZT29MUWQzOVRzOER0dWctTTRnemVFWEtNaVpPdFhxTXgxS0tobkFrNXJBdnBULUwtSDB5VkdaajBNRUJxVzFCQTYyZFI1RWlySThjNjJ3eEZtQklTcURiNERMQjZuUdIB1wJBVV95cUxNOWoycV9ma0szRW1rOV81YnJsQm5obk9IZk1hOTdjdWh2YWxDWkcxY1VDSVdXTXIxV2djcUpJVXBQWmNMSG1LNzZRR3c5ZGNuVFp6WHVlcE0zVVZTNFE1aTRyYjJmUnBjOXdkcDNTLXlOUGZiRXY5UUxuRUpIV1pRcWJvaUlDSXpNaE9aNkpPaWl0Y0VMT1dsZEpwRVlrUlRHRlYwNXJaTDlVbmZ5Uk05djExWjJnd2YzUFdaUUVFYWZsb3IxaEdOYkYtTEp3X1hpTU9RSk1jYzN3Z082SUVlSE9VNzRrMEdoNWtDR2RVbWctdjVDSDA4NDgyQzYzWXg3R2ZqMzJzQlJCaXk5TTdMZUhXazhIcnJsUzFSNXlYZzBVZmtoM0VKY1ZlQm9Bckt1R0JoV1ZTTldWejNjcTQ0TTNXekp2M3pyc2dxc0drYmw5STNpYlBj?oc=5",
+       "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "NDTV",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYkxsdlg1LTJ1ZHVhaEh1MXZEVDBlTnd3X3BHNkplTXdmTGNLZ3VhUngtbVFhZGVfOWx6NXJwY0xEYjVZUGtVRnlfVWZNQmhtU29NQkFONXVpYllKSkp0Y2plZXZkT29kOTVpbmtvT3NNSFZSSEgxWUZMQ3dwbjZ3YmxfS2hBQ29CLXhvbEozT3VGbmNIU2dqSEpmNUxJb3YtbWhzb1NmbG0xenQ5Qm43aE5RT2hUZjUwM1A40gHDAUFVX3lxTE9FYlFBSW0xTlRmWEJkVkdUVXh1bVRxUndNdHIxT2l0Zllla3VYd3Jub3B0SEdwcXVSV0JGekduVEtRWGsxOG9UT0NmMlQ2eUlJZnM5THJWRV8yTm1UQUtKNmVfUVRDczhyNURmX2RDV2dJNEp2TmNJZFBJdlpoSWVoallrM295SnJkd3FuRmlzeTd5SExJTFV4R0IwaFhCZDJqX3k4NDNrejVDcUpTSjZfXzVhNEJNVnQwNnhnYmljdkpZdw?oc=5",
+       "title": "Microsoft Offers Exit Package To 60,000 Staff Amid AI Push, But There's A Catch",
+       "date": "2026-12-04"
+      }
+     ],
+     "date": "2026-12-04"
+    },
+    {
+     "id": "t20261205-02",
+     "region": "global",
+     "importance": "high",
+     "company": "미국 노동시장 전반",
+     "title": "미국 11월 일자리 6,000개 감소 및 계획 감원 71% 급증",
+     "body": "미국 11월 고용 보고서에서 비농업 일자리가 6,000개 깜짝 감소하고 기업 계획 감원이 전월 대비 71% 급증하며 고용 시장이 급랭했어요. 반면 11월 테크 직군 채용은 AI 역량 수요를 중심으로 기술 외 산업군에서 확대됐어요.",
+     "insight": "전통적 IT 채용은 둔화되고 있어 커넥트웨이브도 단순 코딩 중심 채용 대신 AI 기반 실질 생산성을 검증하는 실무 평가 도입이 필요해요.",
+     "tags": [
+      "고용지표",
+      "감원증가",
+      "AI수요"
+     ],
+     "sources": [
+      {
+       "name": "CIO Dive",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sT2ZfT1FvN3FlVVZXVlQ5cUk2T0ZFeHlVY3kwRUI3OC12Q0RXUlpjYURSZXc3LTRDcnhWQXktb1JaNVJjYVRyN2pVZkJQS01WMWpBWXMzdDYtOEtGZnFBRUEwVmFDX1VqbzdaS3dSSlhTQm1wSnpTaG1LNVpfUFU?oc=5",
+       "title": "Tech hiring jumped in November alongside AI skills demand",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Morningstar",
+       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPR2FiX2Y1NGVLWmpZOXVEQ0Y5U1Y4Ul95LUtxRjV5RGVBZE5oaDJxUjZZeXRSNDN0VEFDVTZrVTUtVHRZYzBhSzlvOVFCdjUxRTg3YjlEc2J4LU92R1BvZmVZNm9uR1B0YXpuazVPd05VSjhuSmZENG9TQUJkMWhlMi1Qa1RBaF84WERXenUyVEtQbzhTZGpLdmRqMlVlQkZBV2tkS29PNTc0TVQzZEs1dm1kNXNRM3VLd2ZmZUFSU2V1OFVFbF9ILXFVQkJWNjhqZExaTjRlcmZfUF9mZ1BKNzQzMGRCS3VFdXN2T3lpcmVNMVo3VTRBN3lCcE5XRFkzUXh0cVR3ZC1vVWVtUUNj?oc=5",
+       "title": "Technology workforce grows outside the tech sector as hiring activity runs well ahead of last year, CompTIA analysis finds",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlg5S3ZUSTdvc05iTzlEWDdYM0dwUEhlbjZJOEdEU0FQamctZ2tXX0kxaHlCNW5JNFVfQjlQVzJwbzY2Z3VmMUhwMzFyV3p5b19RS0NUYXoxdVpmU3E3NXZEejZseW5KWVR6UDVCNENQVkQ4b1ZJOVhINHBMNnRhS1FmZl9MV2gtNFdEU1RCMHd3cUVETk4xUWl3Y1VvYWJjNmlmaVBIN2dXZFN1YUF3?oc=5",
+       "title": "US Employers Unexpectedly Cut 6,000 Jobs, Unemployment Falls",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "The Iola Register",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2U3M2dnc0FuVjJUb3ExT3Z3TDM1QVR4UThsejNYQmthRUpIRWwyMVRoQmNxa1h3UWxKU2MySVBmQVpUMTFHNU4xOC0zMmxvM2cyVDlLS1Y2Z1lKRlpNWmUtcnJWd2lraGtnOUVtQlVZNDc3Z2NNdHZ4b191dlBucVJuQlNNQzRaeW5vVG1ScUQ4cENZbGFhbUdTSkdtVDNsSmZxTWExcVJPOU83WGx3ZGFR?oc=5",
+       "title": "U.S. loses 6,000 jobs as unemployment falls in reshaped job market",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "wandtv.com",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNREY2SHBHV3FzVTNGN1RKRHBuSUVwQXBpTzJkenRJWHJwaDlEdUdSTVBaRmU4bUg5LVRLNTRhV05Iekd2cUY3MlJXY0hTRW8tTVhhZWVhQ3dvZ2k5ek1oTjBCcmI0SGlDNzdGVmNMRmFJUC1kSDlsOVBjMlo4MnBaY0VUOUg4WVV3dTlpTGZMa0tPY2J5ZG1TdHNXRF8?oc=5",
+       "title": "Economists expected 86,000 new jobs. The U.S. lost 6,000 instead.",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Newswav",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEt1RTZSb2t6eF9xVnJJejNCZFF2dy1jbktXTVBjM3FnX2N2a0FWLWIxd0VQMFVxanJyZXd3MmFUdUpUUUk3NENYNXhDR05sWlRsZWNfbXMxaE5TdGVWT0VhbHVlNk5vcXNOcnZwN2hVSDFOZVFyOThsamRPWWFjWnh3QTZ6RmFwZkR3UHBkbDA5TnJz?oc=5",
+       "title": "US companies’ planned layoffs surge 71% in November",
+       "date": "2026-12-05"
+      }
+     ],
+     "date": "2026-12-05"
+    },
+    {
+     "id": "t20261205-01",
+     "region": "global",
+     "importance": "high",
+     "company": "Amazon",
+     "title": "아마존, 킨들·도서·B2B 부문 1,000명 규모 화이트칼라 감원",
+     "body": "아마존이 AI 도입과 기술 산업 재편에 발맞춰 킨들, 도서, 아마존 비즈니스 부문에서 약 1,000명의 화이트칼라 인력을 감원했어요. 굿리즈(Goodreads) 엔지니어링 일부 팀도 대상에 포함됐어요.",
+     "insight": "이커머스 및 플랫폼 기획·운영 경력자가 시장에 풀리는 흐름이에요. 메이크샵과 플레이오토의 솔루션 기획 직무 풀 확충에 긍정적일 수 있어요.",
+     "tags": [
+      "Amazon",
+      "감원",
+      "이커머스"
+     ],
+     "sources": [
+      {
+       "name": "PYMNTS.com",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVh4WWtkODBWd2tzQ19JS0M0bGZ1TVRYZnpTRDAzVDFFMUpFeTZ4Mk5BMDZVRGJvVkxlWHY5MmNjbVVFdzBwWTJrV1ZxSFloeTd6b3ZXeWcweFFPUUNjRmtBN2c2SFlCZ3g3d0QtWkd6VGpYMThLVWhMYTlGTDl0cllpX2F2UGNMb0Q5ZldmWk1VaXlrX1lkekptM204MlhIc3k5aEtCMVplQmJRa05UU2FlOE8tR00?oc=5",
+       "title": "Amazon Cuts Nearly 1,000 White-Collar Jobs in Books, Kindle and Amazon Business",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmFBZ0ZBMFVLWlFPaGliQzBsWXFFYVZ0SjVoLWNkVlN6UmZENXBETzVuNThtTW9iaXQtSzFWZDFGaUo3dXVhek5qMUpTQXEyTF9rZXE4U2VOWWk3Rk1kYkhJSUZYMTd0VGkzdVd6dDh3LWcxUTZ0VXB1ZV9HaEozUmtRZjBKbmdFaXRuYm9sR3ZXUFNVMlE?oc=5",
+       "title": "Amazon cuts hundreds more jobs, hits popular reading platform",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Crowdfund Insider",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1Rla1ZNelkzd2pheXAtdjJHZWpjRDRxaXlEckEtM0pxZjdNMjd1U2NETDdraFU5cjZWejFsYWYzNFhUNEQzVzAwOVo0VlVCR1ZoVXhhRjhrZ2ZqdnJ4blpra3k0eFA5SzlBUW16cDNDU2djb0tKUkY2R0NSTlNLYU5vaDlQMkY3MXlzMWlMM3VpdXkwNUQ0RkJ3QjE2U2tUbU9YaGZJZmtfS0lkLXRFYXluNExFQzNXX1NhclVsUQ?oc=5",
+       "title": "Amazon Announces Layoffs As AI Adoption Fuels Tech Industry Restructuring",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVl9ZTnVyN0FKeGE1MXJ5dGNOM0xySVhzMDUwVVpuZHhtQnRkb0VYT3RKMTZYNzNrVHVQNzhRY1VDZXJBYkg5WnI4WWwwblRKOFpNU3hGU0Nza2dlRklJSlQ2cVB3Uy1TY0JEbzZRR2N6QWw2dE1xNXRKNldaaVF2Mm1uTEttT1JHN0JvQTdLU2xWNUt1VTh1ZmczakpONlpLMFd3T2JQNkY3cFRRVEEw?oc=5",
+       "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+       "date": "2026-12-04"
+      }
+     ],
+     "date": "2026-12-05"
+    },
+    {
+     "id": "t20261205-03",
+     "region": "global",
+     "importance": "mid",
+     "company": "Goldman Sachs 등 업계 전반",
+     "title": "AI 도입 여파로 초년차 인력 채용 축소 직격탄",
+     "body": "골드만삭스 분석에 따르면 2023년 이후 AI와 연계된 일자리 감축이 20만 8천 건에 달하며 초기 경력 인력의 채용 위축이 가장 두드러졌어요. 노출도가 높은 직무일수록 신규 채용 속도가 둔화되고 있어요.",
+     "insight": "신입·주니어 채용 시 AI 툴을 능동적으로 활용해 1인분 이상의 생산성을 낼 수 있는지 검증하는 기준을 직무 기술서에 반영해야 해요.",
+     "tags": [
+      "AI영향",
+      "주니어채용",
+      "채용위축"
+     ],
+     "sources": [
+      {
+       "name": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ybjk1Tk1BNWtoVW1FbjA3OWlmajc0aVh4MjFGd09UcnBWLXRiMV95SmlGTGF0NFg4b2t2Snl4YngzVURWaDU0QzgyajVmbEhaMHRRcTNDdldiYzN4UEZ3TjB1aEM1eFVsb0hDLUdmcGhyLWEzbUE?oc=5",
+       "title": "Goldman Sachs Flags AI-Led Hiring Pullback, With Early-Career Workers Bearing the Brunt",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Wisevoter",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aQTRXaE1CSll3WkpnOHN1NzFqQ29TRHk4NzdGZEhCYkd2WTVrc1FiMGJXdFlrSUh4Y2M0T05xM1F5ZV84ekdUdUtCSlZlS0hndEhCLW5ReUlYOGpxTHdraXNlV2t6WjNuQzR3VzBZQk1QbUQ0ZmVhVkE5LTFuU3M?oc=5",
+       "title": "AI Adoption Slows Hiring in Exposed Occupations",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "People Matters - HR News",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaVhjb194WWJ2X0Qxc2Jac0VMSVM3N1JyUTVEbHFWcWJpVG9ZTWZpbDBNWGhoWWJVTGNzdDBDbVFLMzhZTEtxU0xsYzJDZ0FMN3pYRzUwYW1OalJLXzJQTVA5RWZWZUtRY1YwV3I1TXYtR2xPM3NXOTV1d1lsWDJVcnlhR0VJNkZXTVdoZzV3VGt6QWlIZ3RsUW9Fakgyb3lZM0ZndlRJU3ZWMnVMWGpOcm1wdjBNUnlQMXVRaHZjN3JPeDZqMGN2cDB3TGNUNkl3MVVBbnl3?oc=5",
+       "title": "Goldman Sachs links 208,000 job cuts to AI since 2023, including 1,200 in October",
+       "date": "2026-12-04"
+      }
+     ],
+     "date": "2026-12-05"
+    },
+    {
+     "id": "t20261205-04",
+     "region": "global",
+     "importance": "mid",
+     "company": "Revelio Labs 등 업계 전반",
+     "title": "사이버보안 직무 수요, 미국 전체 채용 속도의 4.5배",
+     "body": "Revelio Labs 조사에 따르면 사이버보안 인력 채용 속도가 미국 전체 평균의 4.5배에 육박하고 있어요. 데이터 침해 및 보안 규제 리스크가 커지면서 차세대 보안 인재 확보 경쟁이 치열해지고 있어요.",
+     "insight": "몰테일·스윗트래커 등 대규모 물류 및 고객 결제 데이터를 다루는 당사 특성상 보안 인력 이탈 방지와 적극적인 보상 경쟁력 점검이 요구돼요.",
+     "tags": [
+      "사이버보안",
+      "직무수요",
+      "보안엔지니어"
+     ],
+     "sources": [
+      {
+       "name": "GovTech",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeko2cGlZTWZ1YUctaWJrd0J5MjM4YzR4T3NlTFpZTlBkLVo4Nm1VY0JKbXYwWmV0NUN5UzVUcDhfNFFjUHhsdlhsSWxDdFlKOWFycUFUMXVMT2ZELUxhUnZDTkh4NGh6VmpycEZhNHNwZkh5UFZlbXhaN29wZEJmYlRfRzdPUzk4N25DSEdOMFQ0YmN0QVhpUUZ3MEpEdw?oc=5",
+       "title": "What Cybersecurity Employers Want From the Next Generation",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Revelio Labs",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91R2F2ZXVsSWdsdk9yZV9nalc4WU43N01wTDVxTXp4SU5DdnBUamx2d1E3TmxPZXMyZ2NVZ0I0dzhkMzl4N19VYUtiVEZnWHFfX19iN3ExS0JSZVIwbVlyOENrQzdiRVlNR0YzcUZYQm0?oc=5",
+       "title": "Cybersecurity hiring is near 4.5x the US rate",
+       "date": "2026-12-05"
+      }
+     ],
+     "date": "2026-12-05"
+    },
+    {
+     "id": "t20261205-05",
+     "region": "global",
+     "importance": "mid",
+     "company": "IT QA 업계 전반",
+     "title": "QA 채용 7건 중 1건에서 AI 테스트 도구 역량 요구",
+     "body": "연구 조사 결과 품질보증(QA) 채용 공고 중 7분의 1에서 AI 기반 테스팅 도구 활용 경험을 명시하고 있는 것으로 나타났어요. 단순 매뉴얼 테스트에서 자동화 및 AI 도구 기반 테스트로 전환되고 있어요.",
+     "insight": "다나와·에누리 서비스 품질 관리를 위한 QA 채용 시 AI 자동화 도구 역량을 필수 우대 요건으로 JD를 수정할 필요가 있어요.",
+     "tags": [
+      "QA",
+      "AI도구",
+      "채용기준"
+     ],
+     "sources": [
+      {
+       "name": "IT Brief UK",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUDlPcElhbEYyVUNKQ0ZjY3hXd1FsUXNaUnpJZnY4QmdtR3lJZmFRZzdGQndtMzlDcHR0Tng0Y25uYl9ZUUQ2TWtLY0JBNGJfOTBHRUF5cjNQWk9YQVc5cHpTYkNCcEhLWmJNNFo0Sms5RDVhcWhpQTlpTDhqdDBLcFhJbWNHdF9q?oc=5",
+       "title": "One in seven QA jobs now ask for AI tools, study finds",
+       "date": "2026-12-04"
+      }
+     ],
+     "date": "2026-12-04"
+    },
+    {
+     "id": "t20261205-06",
+     "region": "global",
+     "importance": "low",
+     "company": "Scale AI",
+     "title": "Scale AI, 커스텀 AI 전략 전환 속 프론티어 데이터 팀 감원",
+     "body": "Scale AI가 맞춤형 커스텀 AI로 사업 방향을 전환하면서 핵심 조직 중 하나였던 프론티어 데이터 팀 소속 수십 명을 감원하는 결정을 내렸어요.",
+     "insight": "원천 데이터 라벨링에서 모델 커스터마이징 및 에이전트 구축 역량으로 데이터 직무의 요구 기술이 빠르게 이동하고 있음을 시사해요.",
+     "tags": [
+      "ScaleAI",
+      "데이터조직",
+      "사업전환"
+     ],
+     "sources": [
+      {
+       "name": "Business Insider",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM3Y1STRpaFpHSERDVEIxNW40QjVhWXkwSDlneHI3dDVhTDJ4azNoOVkzbURwTUJOSWgwZU1tVFZpRk5YOWxmajJwbWk4TXJZemt1T0oxWTdCNzdXa1RaNm1HRWNxc2tSOXBlRHBqWDRiSlZXeEhLUDViWm9KNWJEakxjS2ZjTXhTVl9ZNnNCZVI5T2JFNkZseHJ1Qk1KVnRQcWh5LQ?oc=5",
+       "title": "Scale AI says it made a 'difficult decision' as it makes cuts to a key team",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IMDVWbU16Q1Y1bmcyTHA0Y0thSUlodGV5Y2x1MDIxZVowRDJUVkw2MUdHbWJWUExLemxkSEJRaVdFcVdiX2U2UWw1a2tJZ0ZtNG1vX1hpVzAybENZT3BVZ0x1Q3RhdmlRZmpKVFpkSWV6T0l3MnVF?oc=5",
+       "title": "Scale AI lays off dozens from frontier data team amid shift to custom AI",
+       "date": "2026-12-05"
+      }
+     ],
+     "date": "2026-12-05"
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "article_count": 150,
