@@ -1,6 +1,6 @@
 {
 "meta": {
-"updated": "2026-12-06T00:53+09:00",
+"updated": "2026-12-07T01:00+09:00",
 "baseline": "2026-11-11",
 "families": [
 {
@@ -91,7 +91,7 @@
 "ok": true,
 "source": "amazon",
 "total": 10000,
-"secs": 83.9,
+"secs": 90.8,
 "with_desc": 10000
 },
 {
@@ -108,7 +108,7 @@
 "ok": true,
 "source": "google",
 "total": 2710,
-"secs": 112.6,
+"secs": 111.1,
 "with_desc": 0
 },
 {
@@ -132,7 +132,7 @@
 "ok": true,
 "source": "eightfold",
 "total": 50,
-"secs": 2.7,
+"secs": 2.3,
 "with_desc": 0
 },
 {
@@ -148,9 +148,9 @@
 "group": "bigtech",
 "ok": true,
 "source": "greenhouse",
-"total": 3361,
-"secs": 2.3,
-"with_desc": 3361
+"total": 3363,
+"secs": 2.4,
+"with_desc": 3363
 },
 {
 "id": "nvidia",
@@ -164,7 +164,7 @@
 "name": "AMD",
 "group": "chip",
 "ok": false,
-"error": "workday: HTTPError 429 Client Error: Too Many Requests for url: https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs / workday: HTTPError 422 Client Error: Unprocessable Entity for url: https://amd.wd1.myworkdayjobs.com/wday/cxs/amd"
+"error": "workday: HTTPError 429 Client Error: Too Many Requests for url: https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs / workday: HTTPError 429 Client Error: Too Many Requests for url: https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/AM"
 },
 {
 "id": "openai",
@@ -173,7 +173,7 @@
 "ok": true,
 "source": "ashby",
 "total": 884,
-"secs": 0.5,
+"secs": 0.4,
 "with_desc": 884
 },
 {
@@ -182,9 +182,9 @@
 "group": "ailab",
 "ok": true,
 "source": "greenhouse",
-"total": 668,
-"secs": 0.6,
-"with_desc": 668
+"total": 667,
+"secs": 0.8,
+"with_desc": 667
 },
 {
 "id": "xai",
@@ -200,7 +200,7 @@
 "ok": true,
 "source": "greenhouse",
 "total": 160,
-"secs": 0.1,
+"secs": 0.2,
 "with_desc": 160
 },
 {
@@ -209,9 +209,9 @@
 "group": "ailab",
 "ok": true,
 "source": "greenhouse",
-"total": 847,
+"total": 846,
 "secs": 0.6,
-"with_desc": 847
+"with_desc": 846
 },
 {
 "id": "salesforce",
@@ -219,8 +219,8 @@
 "group": "saas",
 "ok": true,
 "source": "workday",
-"total": 1521,
-"secs": 58.8,
+"total": 1523,
+"secs": 61.1,
 "with_desc": 0
 },
 {
@@ -237,7 +237,7 @@
 "ok": true,
 "source": "lever",
 "total": 302,
-"secs": 0.2,
+"secs": 0.4,
 "with_desc": 302
 },
 {
@@ -278,7 +278,7 @@
 "ok": true,
 "source": "greenhouse",
 "total": 191,
-"secs": 0.2,
+"secs": 0.7,
 "with_desc": 191
 },
 {
@@ -288,7 +288,7 @@
 "ok": true,
 "source": "greenhouse",
 "total": 750,
-"secs": 0.4,
+"secs": 0.5,
 "with_desc": 750
 },
 {
@@ -298,12 +298,591 @@
 "ok": true,
 "source": "smartrecruiters",
 "total": 431,
-"secs": 1.1,
+"secs": 1.4,
 "with_desc": 0
 }
 ]
 },
 "days": [
+{
+"date": "2026-12-07",
+"total": 21981,
+"counts": {
+"amazon": {
+"field": 2591,
+"swe": 1255,
+"other": 1536,
+"product": 803,
+"infra": 262,
+"ai_research": 190,
+"gtm": 1149,
+"people": 248,
+"ops_corp": 612,
+"security": 248,
+"data": 484,
+"mobile_fe": 24,
+"design": 90,
+"hardware": 247,
+"ml_eng": 124,
+"fde": 96,
+"applied_ai": 40,
+"ai_safety": 1
+},
+"google": {
+"gtm": 503,
+"hardware": 169,
+"ops_corp": 112,
+"product": 367,
+"design": 66,
+"data": 137,
+"applied_ai": 56,
+"field": 179,
+"ml_eng": 226,
+"other": 158,
+"infra": 252,
+"fde": 71,
+"swe": 200,
+"security": 80,
+"ai_research": 68,
+"mobile_fe": 16,
+"people": 27,
+"ai_safety": 23
+},
+"netflix": {
+"applied_ai": 1,
+"ml_eng": 4,
+"other": 15,
+"product": 4,
+"security": 2,
+"swe": 5,
+"infra": 1,
+"data": 2,
+"ops_corp": 3,
+"design": 2,
+"people": 2,
+"gtm": 8,
+"mobile_fe": 1
+},
+"spacex": {
+"ops_corp": 97,
+"gtm": 232,
+"other": 403,
+"hardware": 405,
+"field": 852,
+"swe": 679,
+"fde": 15,
+"ml_eng": 89,
+"applied_ai": 16,
+"data": 82,
+"mobile_fe": 24,
+"security": 122,
+"design": 33,
+"infra": 241,
+"people": 67,
+"product": 5,
+"ai_safety": 1
+},
+"openai": {
+"product": 62,
+"ai_research": 32,
+"swe": 132,
+"data": 37,
+"security": 31,
+"infra": 30,
+"people": 34,
+"gtm": 110,
+"fde": 45,
+"ai_safety": 12,
+"applied_ai": 81,
+"hardware": 32,
+"ops_corp": 43,
+"other": 137,
+"field": 30,
+"mobile_fe": 9,
+"ml_eng": 20,
+"design": 7
+},
+"anthropic": {
+"ops_corp": 57,
+"gtm": 173,
+"data": 23,
+"other": 44,
+"ml_eng": 19,
+"ai_safety": 26,
+"people": 19,
+"applied_ai": 47,
+"ai_research": 42,
+"security": 30,
+"swe": 89,
+"field": 15,
+"product": 38,
+"infra": 20,
+"hardware": 8,
+"fde": 10,
+"design": 5,
+"mobile_fe": 2
+},
+"scaleai": {
+"gtm": 21,
+"ai_safety": 3,
+"applied_ai": 16,
+"other": 21,
+"data": 6,
+"field": 2,
+"security": 4,
+"ops_corp": 12,
+"ml_eng": 14,
+"swe": 19,
+"fde": 10,
+"product": 9,
+"people": 4,
+"infra": 4,
+"ai_research": 7,
+"design": 8
+},
+"databricks": {
+"other": 41,
+"gtm": 397,
+"ops_corp": 24,
+"ml_eng": 20,
+"fde": 94,
+"data": 19,
+"applied_ai": 13,
+"field": 4,
+"swe": 136,
+"people": 14,
+"ai_research": 2,
+"security": 14,
+"product": 48,
+"infra": 15,
+"mobile_fe": 3,
+"design": 2
+},
+"salesforce": {
+"swe": 54,
+"gtm": 806,
+"other": 259,
+"ops_corp": 60,
+"design": 8,
+"data": 42,
+"product": 27,
+"field": 21,
+"applied_ai": 14,
+"ai_research": 22,
+"fde": 80,
+"ml_eng": 29,
+"security": 21,
+"infra": 41,
+"mobile_fe": 3,
+"people": 34,
+"ai_safety": 2
+},
+"palantir": {
+"other": 19,
+"swe": 68,
+"data": 5,
+"infra": 26,
+"ops_corp": 36,
+"people": 11,
+"security": 20,
+"fde": 87,
+"design": 13,
+"gtm": 3,
+"mobile_fe": 3,
+"applied_ai": 2,
+"ml_eng": 3,
+"field": 2,
+"product": 4
+},
+"instacart": {
+"gtm": 34,
+"other": 18,
+"ai_research": 2,
+"data": 7,
+"ops_corp": 8,
+"swe": 10,
+"field": 6,
+"ml_eng": 5,
+"product": 7,
+"security": 2,
+"mobile_fe": 1,
+"design": 4
+},
+"airbnb": {
+"gtm": 34,
+"other": 60,
+"ops_corp": 24,
+"design": 3,
+"ml_eng": 18,
+"swe": 17,
+"infra": 4,
+"product": 10,
+"applied_ai": 1,
+"people": 4,
+"data": 6,
+"mobile_fe": 4,
+"field": 4,
+"security": 1,
+"ai_safety": 1
+},
+"stripe": {
+"gtm": 314,
+"ops_corp": 48,
+"data": 29,
+"other": 66,
+"applied_ai": 1,
+"product": 73,
+"mobile_fe": 7,
+"security": 19,
+"swe": 97,
+"people": 26,
+"field": 18,
+"design": 18,
+"ml_eng": 13,
+"infra": 18,
+"fde": 3
+},
+"grab": {
+"data": 40,
+"gtm": 52,
+"other": 113,
+"field": 7,
+"design": 3,
+"mobile_fe": 17,
+"ops_corp": 59,
+"swe": 71,
+"product": 19,
+"people": 11,
+"ml_eng": 9,
+"infra": 13,
+"ai_safety": 6,
+"security": 8,
+"applied_ai": 1,
+"fde": 1,
+"ai_research": 1
+}
+},
+"ai_title": {
+"amazon": 326,
+"google": 482,
+"netflix": 5,
+"spacex": 111,
+"openai": 146,
+"anthropic": 104,
+"scaleai": 41,
+"databricks": 79,
+"salesforce": 78,
+"palantir": 7,
+"instacart": 11,
+"airbnb": 22,
+"stripe": 37,
+"grab": 12
+},
+"early": {
+"amazon": 355,
+"google": 62,
+"netflix": 0,
+"spacex": 60,
+"openai": 0,
+"anthropic": 0,
+"scaleai": 7,
+"databricks": 18,
+"salesforce": 32,
+"palantir": 77,
+"instacart": 0,
+"airbnb": 9,
+"stripe": 31,
+"grab": 23
+},
+"new": {
+"amazon": {
+"field": 8,
+"swe": 6,
+"gtm": 5,
+"ops_corp": 7,
+"design": 2,
+"ai_research": 1,
+"product": 1,
+"security": 1,
+"infra": 2,
+"data": 1,
+"other": 4
+},
+"google": {
+"data": 4,
+"infra": 9,
+"field": 8,
+"gtm": 12,
+"product": 11,
+"ml_eng": 5,
+"hardware": 7,
+"security": 2,
+"other": 4,
+"ai_safety": 3,
+"ops_corp": 2,
+"fde": 3,
+"mobile_fe": 2,
+"design": 1,
+"people": 1,
+"swe": 5,
+"ai_research": 1
+},
+"netflix": {
+"other": 1,
+"ops_corp": 1,
+"people": 1
+},
+"spacex": {
+"swe": 1,
+"field": 1
+},
+"openai": {},
+"anthropic": {},
+"scaleai": {},
+"databricks": {},
+"salesforce": {
+"swe": 1,
+"gtm": 1,
+"other": 1,
+"ops_corp": 1
+},
+"palantir": {},
+"instacart": {},
+"airbnb": {},
+"stripe": {},
+"grab": {
+"data": 1
+}
+},
+"recent7": {
+"amazon": {
+"field": 356,
+"swe": 227,
+"other": 336,
+"product": 160,
+"infra": 52,
+"ai_research": 40,
+"gtm": 228,
+"people": 40,
+"ops_corp": 96,
+"security": 40,
+"data": 92,
+"mobile_fe": 6,
+"design": 14,
+"hardware": 54,
+"ml_eng": 18,
+"fde": 11,
+"applied_ai": 1
+},
+"netflix": {
+"ml_eng": 1,
+"other": 2,
+"product": 1,
+"security": 2,
+"swe": 2,
+"infra": 1
+},
+"spacex": {
+"ops_corp": 25,
+"gtm": 87,
+"hardware": 29,
+"swe": 79,
+"fde": 7,
+"ml_eng": 30,
+"data": 32,
+"security": 35,
+"infra": 50,
+"field": 118,
+"other": 50,
+"mobile_fe": 13,
+"people": 18,
+"product": 5,
+"design": 1
+},
+"openai": {
+"data": 5,
+"applied_ai": 8,
+"other": 21,
+"swe": 7,
+"fde": 3,
+"gtm": 8,
+"people": 13,
+"product": 8,
+"mobile_fe": 1,
+"ai_research": 2,
+"ops_corp": 4,
+"field": 1,
+"ai_safety": 2,
+"ml_eng": 3
+},
+"anthropic": {
+"gtm": 36,
+"other": 5,
+"ml_eng": 1,
+"applied_ai": 1,
+"ops_corp": 9,
+"data": 1,
+"field": 1,
+"swe": 3,
+"fde": 2,
+"hardware": 2,
+"product": 2,
+"people": 1,
+"ai_safety": 6,
+"security": 1,
+"infra": 2
+},
+"scaleai": {
+"gtm": 1,
+"people": 2,
+"other": 1,
+"applied_ai": 1,
+"ops_corp": 1
+},
+"databricks": {
+"fde": 6,
+"gtm": 24,
+"ops_corp": 1,
+"security": 2,
+"people": 1,
+"product": 2
+},
+"salesforce": {
+"swe": 14,
+"gtm": 115,
+"other": 60,
+"ops_corp": 13,
+"design": 3,
+"data": 12,
+"product": 7,
+"field": 5,
+"applied_ai": 6,
+"ai_research": 2,
+"fde": 10,
+"ml_eng": 4,
+"security": 3,
+"infra": 11,
+"mobile_fe": 1,
+"people": 4
+},
+"palantir": {
+"ops_corp": 3
+},
+"instacart": {
+"gtm": 6,
+"other": 3,
+"swe": 4,
+"data": 2
+},
+"airbnb": {
+"other": 5,
+"ops_corp": 5,
+"ml_eng": 2,
+"gtm": 2,
+"swe": 2,
+"field": 1,
+"mobile_fe": 1
+},
+"stripe": {
+"gtm": 11,
+"other": 6,
+"product": 6,
+"data": 1,
+"field": 1,
+"mobile_fe": 1,
+"infra": 3,
+"ops_corp": 1,
+"people": 2
+},
+"grab": {
+"data": 4,
+"gtm": 9,
+"other": 11,
+"field": 1,
+"design": 1,
+"mobile_fe": 2,
+"ops_corp": 4,
+"swe": 4,
+"product": 1,
+"people": 1,
+"ml_eng": 1
+}
+},
+"ai_desc": {
+"fde": [
+290,
+360
+],
+"people": [
+192,
+427
+],
+"product": [
+539,
+1059
+],
+"design": [
+93,
+183
+],
+"gtm": [
+1340,
+2467
+],
+"ai_safety": [
+44,
+44
+],
+"ops_corp": [
+380,
+961
+],
+"field": [
+405,
+3524
+],
+"ai_research": [
+242,
+275
+],
+"applied_ai": [
+217,
+217
+],
+"ml_eng": [
+317,
+325
+],
+"hardware": [
+133,
+692
+],
+"security": [
+244,
+491
+],
+"data": [
+321,
+698
+],
+"infra": [
+211,
+620
+],
+"mobile_fe": [
+44,
+77
+],
+"swe": [
+1142,
+2502
+],
+"other": [
+704,
+2345
+]
+}
+},
 {
 "date": "2026-12-06",
 "total": 21979,
@@ -17187,6 +17766,39 @@
 ],
 "new_titles": [
 {
+"norm": "tooling and ground support equipment designer",
+"example": "Senior Tooling and Ground Support Equipment Designer, Amazon Leo Tooling and GSE",
+"family": "design",
+"companies": [
+"Amazon"
+],
+"n": 1,
+"first": "2026-12-07",
+"url": "https://www.amazon.jobs/en/jobs/10621653/senior-tooling-and-ground-support-equipment-designer-amazon-leo-tooling-and-gse"
+},
+{
+"norm": "materials program manager",
+"example": "Sr Materials Program Manager - Electronic Supply Chain, Amazon Leo",
+"family": "product",
+"companies": [
+"Amazon"
+],
+"n": 1,
+"first": "2026-12-07",
+"url": "https://www.amazon.jobs/en/jobs/10621652/sr-materials-program-manager-electronic-supply-chain-amazon-leo"
+},
+{
+"norm": "data center hardware technician",
+"example": "Data Center Hardware Technician",
+"family": "field",
+"companies": [
+"SpaceX"
+],
+"n": 1,
+"first": "2026-12-07",
+"url": "https://boards.greenhouse.io/spacex/jobs/8973672002?gh_jid=8973672002"
+},
+{
 "norm": "manager technology risk and controls",
 "example": "Sr. Manager Technology Risk and Controls - Quote to Cash",
 "family": "other",
@@ -23752,42 +24364,107 @@
 "n": 1,
 "first": "2026-12-01",
 "url": "https://jobs.smartrecruiters.com/Grab/744000164275050"
-},
-{
-"norm": "business development specialist",
-"example": "Business Development Specialist",
-"family": "gtm",
-"companies": [
-"Grab"
-],
-"n": 1,
-"first": "2026-12-01",
-"url": "https://jobs.smartrecruiters.com/Grab/744000164222199"
-},
-{
-"norm": "id install technician",
-"example": "ID-Install Technician",
-"family": "field",
-"companies": [
-"Amazon"
-],
-"n": 34,
-"first": "2026-11-30",
-"url": "https://www.amazon.jobs/en/jobs/10615737/id-install-technician"
-},
-{
-"norm": "front line manager",
-"example": "Front Line Manager, 1st shift, Amazon Leo",
-"family": "field",
-"companies": [
-"Amazon"
-],
-"n": 1,
-"first": "2026-11-30",
-"url": "https://www.amazon.jobs/en/jobs/10616114/front-line-manager-1st-shift-amazon-leo"
 }
 ],
 "gone_titles": [
+{
+"norm": "architecte ia/ml",
+"example": "Senior Architecte IA/ML  | Senior AI/ML Architect, Services professionnels pour le secteur public | Public Sector Professional Services",
+"family": "ml_eng",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "engagement leader",
+"example": "Engagement leader, AWS NA, Amazon eXperiences and Upskilling",
+"family": "other",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "fraud investigator",
+"example": "Senior Fraud Investigator, Fraud Investigation, Recovery and Enforcement",
+"family": "other",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "fsi analyst relations",
+"example": "FSI Analyst Relations Lead, Industry Analyst Relations",
+"family": "data",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "insights and measurement consultant",
+"example": "Insights and Measurement Consultant, Amazon Ads",
+"family": "other",
+"last": "2026-11-29",
+"days": 5
+},
+{
+"norm": "packaging design engineer",
+"example": "Packaging Design Engineer, Platforms Infrastructure Engineering",
+"family": "infra",
+"last": "2026-11-29",
+"days": 17
+},
+{
+"norm": "program manager aces",
+"example": "Program Manager- ACES, IN AMZL",
+"family": "product",
+"last": "2026-11-29",
+"days": 10
+},
+{
+"norm": "revenue platform coe manager",
+"example": "Revenue Platform CoE Manager, Systems and AI Integration",
+"family": "ml_eng",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "s&p budgeting and monitoring",
+"example": "S&P Budgeting and Monitoring, Associate",
+"family": "other",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "strategy & planning northern sumatera",
+"example": "Strategy & Planning Northern Sumatera, Assistant Manager",
+"family": "ops_corp",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "systems integration",
+"example": "Lead Systems Integration, Direct-to-Device",
+"family": "other",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "tech recruiting manager",
+"example": "Tech Recruiting Manager, Global Strategic Sourcing",
+"family": "people",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "vendor flex process assistant",
+"example": "Vendor Flex Process Assistant",
+"family": "field",
+"last": "2026-11-29",
+"days": 19
+},
+{
+"norm": "vendor specialist",
+"example": "Vendor Specialist (BWS), Retail - Consumables (Beer, Wine and Spirits)",
+"family": "gtm",
+"last": "2026-11-29",
+"days": 19
+},
 {
 "norm": "antenna systems engineer",
 "example": "Antenna Systems Engineer, Amazon Leo Antenna Development",
@@ -24247,104 +24924,6 @@
 "norm": "foc technical specialist",
 "example": "FOC Technical Specialist, Facility Operations Center (FOC)",
 "family": "other",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "global commodities manager",
-"example": "Sr. Global Commodities Manager, AWS battery team",
-"family": "other",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "gsoc operational support team",
-"example": "GSOC Operational Support Team Associate",
-"family": "other",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "hardware silicon emulation engineer",
-"example": "Hardware Silicon Emulation Engineer",
-"family": "hardware",
-"last": "2026-11-26",
-"days": 8
-},
-{
-"norm": "head of application development practice",
-"example": "Head of Application Development Practice, Professional Services",
-"family": "other",
-"last": "2026-11-26",
-"days": 15
-},
-{
-"norm": "head of cybersecurity",
-"example": "Head of Cybersecurity",
-"family": "security",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "head of risk programs",
-"example": "Head of Risk Programs, APAC",
-"family": "other",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "health & safety officer",
-"example": "Health & Safety Officer | UAE National only, UAE AMZL WHS",
-"family": "other",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "ib /ob area manager",
-"example": "IB /OB Area Manager, Worldwide Operations",
-"family": "field",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "infrastructure support engineer",
-"example": "Infrastructure Support Engineer, IREO",
-"family": "gtm",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "innovation lab",
-"example": "Innovation lab Lead, Fulfillment Centre Operations",
-"family": "field",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "lcs industry manager",
-"example": "LCS Industry Manager, Financial Services and Government",
-"family": "ops_corp",
-"last": "2026-11-26",
-"days": 15
-},
-{
-"norm": "media account specialist",
-"example": "Media Account Specialist II",
-"family": "other",
-"last": "2026-11-26",
-"days": 13
-},
-{
-"norm": "operations & logistics lin8 casirate d adda",
-"example": "Operations & Logistics Internship LIN8-Casirate D'Adda",
-"family": "field",
-"last": "2026-11-26",
-"days": 16
-},
-{
-"norm": "operations designer",
-"example": "Operations Designer, Operations Design Team",
-"family": "design",
 "last": "2026-11-26",
 "days": 16
 }
@@ -25076,6 +25655,12 @@
 ],
 "product": [
 {
+"t": "Sr Materials Program Manager - Electronic Supply Chain, Amazon Leo",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621652/sr-materials-program-manager-electronic-supply-chain-amazon-leo",
+"d": "2026-12-06"
+},
+{
 "t": "Principal Product Manager - Technical, AWS Insights and Optimizations, AWS Insights and Optimizations",
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10621598/principal-product-manager-technical-aws-insights-and-optimizations-aws-insights-and-optimizations",
@@ -25097,12 +25682,6 @@
 "t": "Senior Technical Program Manager, Global Systems Integration",
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10621409/senior-technical-program-manager-global-systems-integration",
-"d": "2026-12-04"
-},
-{
-"t": "Sr. Reliability Product Manager-Tech, Infrastructure Reliability & Quality",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10621286/sr-reliability-product-manager-tech-infrastructure-reliability-quality",
 "d": "2026-12-04"
 },
 {
@@ -25437,6 +26016,18 @@
 }
 ],
 "design": [
+{
+"t": "Senior Tooling and Ground Support Equipment Designer, Amazon Leo Tooling and GSE",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621653/senior-tooling-and-ground-support-equipment-designer-amazon-leo-tooling-and-gse",
+"d": "2026-12-06"
+},
+{
+"t": "Sr. Visual Designer, WHS Safety Engagement Team",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621659/sr-visual-designer-whs-safety-engagement-team",
+"d": "2026-12-06"
+},
 {
 "t": "Product Designer II, North America Stores Design",
 "c": "Amazon",
@@ -25784,21 +26375,15 @@
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10595137/senior-product-designer-gref-global-product",
 "d": "2026-11-03"
-},
-{
-"t": "Senior Product Designer, FBA UX Team",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10595015/senior-product-designer-fba-ux-team",
-"d": "2026-11-03"
-},
-{
-"t": "Electrical BIM Designer, DC Design Engineering",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10594661/electrical-bim-designer-dc-design-engineering",
-"d": "2026-11-02"
 }
 ],
 "gtm": [
+{
+"t": "Sr. Mgr, Solution Architecture, Cross-Industry Greenfield, AGS Tech",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621647/sr-mgr-solution-architecture-cross-industry-greenfield-ags-tech",
+"d": "2026-12-06"
+},
 {
 "t": "Sr. ProServe Account Executive, TMEGS",
 "c": "Amazon",
@@ -26152,12 +26737,6 @@
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10616151/technical-account-manager-colombia-enterprise-support",
 "d": "2026-12-03"
-},
-{
-"t": "German AI Benchmarking Specialist, SP Support , International Seller Growth",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10620601/german-ai-benchmarking-specialist-sp-support-international-seller-growth",
-"d": "2026-12-03"
 }
 ],
 "ai_safety": [
@@ -26170,55 +26749,61 @@
 {
 "t": "Software Engineering Manager, Eval Infra, Quality Platform, Gemini Cloud Operator, Agentic AI",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/127431931250778822",
+"u": "https://www.google.com/about/careers/applications/jobs/results/133455063463928518",
 "d": ""
 },
 {
 "t": "Research Scientist, Mechanistic Interpretability, DeepMind",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/140174866216035014",
+"u": "https://www.google.com/about/careers/applications/jobs/results/76226536578917062",
 "d": ""
 },
 {
 "t": "Research Scientist, AI Safety and Security",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/96222963711255238",
+"u": "https://www.google.com/about/careers/applications/jobs/results/79766941471777478",
+"d": ""
+},
+{
+"t": "Senior Security Engineer, Agentic Red Team, DeepMind",
+"c": "Google",
+"u": "https://www.google.com/about/careers/applications/jobs/results/101291342948115142",
 "d": ""
 },
 {
 "t": "Associate Principal Launch Governance Analyst, Frontier Safety",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/136411986312209094",
+"u": "https://www.google.com/about/careers/applications/jobs/results/95949141292524230",
 "d": ""
 },
 {
 "t": "Research Engineer, Chemical, Biological and Nuclear AI Safety, DeepMind",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/133737205234311878",
+"u": "https://www.google.com/about/careers/applications/jobs/results/81682565605270214",
 "d": ""
 },
 {
 "t": "Frontier AI Safety and Alignment Research Scientist, DeepMind",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/101019495140598470",
+"u": "https://www.google.com/about/careers/applications/jobs/results/137024753591296710",
 "d": ""
 },
 {
 "t": "Security Engineer, Red Team",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/130888803324699334",
+"u": "https://www.google.com/about/careers/applications/jobs/results/137886886671590086",
 "d": ""
 },
 {
 "t": "US AI Policy Manager, DeepMind",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/92758896493372102",
+"u": "https://www.google.com/about/careers/applications/jobs/results/93321386079986374",
 "d": ""
 },
 {
 "t": "Staff Research Scientist, AI Alignment",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/112468891182998214",
+"u": "https://www.google.com/about/careers/applications/jobs/results/100779954077082310",
 "d": ""
 },
 {
@@ -26230,7 +26815,7 @@
 {
 "t": "Manager, Novel Testing, Trust and Safety Responsible AI Testing",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/133644107523203782",
+"u": "https://www.google.com/about/careers/applications/jobs/results/95378910295794374",
 "d": ""
 },
 {
@@ -26254,25 +26839,25 @@
 {
 "t": "Research Scientist, Multimodal Alignment, Safety and Fairness, DeepMind",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/96629292313518790",
+"u": "https://www.google.com/about/careers/applications/jobs/results/124557196896674502",
 "d": ""
 },
 {
 "t": "Senior AI Safety Researcher",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/118641623549518534",
+"u": "https://www.google.com/about/careers/applications/jobs/results/82948822090556102",
 "d": ""
 },
 {
 "t": "Manager, AI Policy, Trust Strategy and Operations",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/139072640168927942",
+"u": "https://www.google.com/about/careers/applications/jobs/results/126596694597870278",
 "d": ""
 },
 {
 "t": "Staff Security Engineer Manager, Red Team",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/106359445159584454",
+"u": "https://www.google.com/about/careers/applications/jobs/results/117638844517360326",
 "d": ""
 },
 {
@@ -26284,7 +26869,7 @@
 {
 "t": "Staff Software Engineer, Eval Infra TL, Quality Platform, Gemini Cloud Operator, Agentic AI",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/112482703797822150",
+"u": "https://www.google.com/about/careers/applications/jobs/results/139997326226662086",
 "d": ""
 },
 {
@@ -26514,19 +27099,25 @@
 "c": "Anthropic",
 "u": "https://job-boards.greenhouse.io/anthropic/jobs/4951844008",
 "d": "2025-10-14"
-},
-{
-"t": "ML/Research Engineer, Safeguards",
-"c": "Anthropic",
-"u": "https://job-boards.greenhouse.io/anthropic/jobs/4949336008",
-"d": "2025-10-09"
 }
 ],
 "ops_corp": [
 {
+"t": "Executive Assistant, IES CFX and Prime",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621656/executive-assistant-ies-cfx-and-prime",
+"d": "2026-12-06"
+},
+{
 "t": "Executive Assistant , Security Services &Observability",
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10618490/executive-assistant-security-services-observability",
+"d": "2026-12-05"
+},
+{
+"t": "Senior Manager Internal Audit, Worldwide Amazon Stores Internal Audit, Internal Audit , WWAS Internal Audit",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621636/senior-manager-internal-audit-worldwide-amazon-stores-internal-audit-internal-audit-wwas-internal-audit",
 "d": "2026-12-05"
 },
 {
@@ -26870,25 +27461,43 @@
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10619096/procurement-executive",
 "d": "2026-12-02"
-},
-{
-"t": "Finance Manager, INFC",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10618764/finance-manager-infc",
-"d": "2026-12-02"
-},
-{
-"t": "Finance Manager, Amazon Fulfillment Technologies",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10618928/finance-manager-amazon-fulfillment-technologies",
-"d": "2026-12-02"
 }
 ],
 "field": [
 {
+"t": "Infra Delivery Install Technician",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621664/infra-delivery-install-technician",
+"d": "2026-12-06"
+},
+{
+"t": "Infra Delivery Install Technician",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621666/infra-delivery-install-technician",
+"d": "2026-12-06"
+},
+{
+"t": "Infra Delivery Install Technician",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621665/infra-delivery-install-technician",
+"d": "2026-12-06"
+},
+{
+"t": "Operations Supervisor, AMET Operations",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10619869/operations-supervisor-amet-operations",
+"d": "2026-12-06"
+},
+{
 "t": "Commodity Manager, Devices Supply Chain & Logistics",
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10621625/commodity-manager-devices-supply-chain-logistics",
+"d": "2026-12-05"
+},
+{
+"t": "Manufacturing Engineer, Assembly",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621541/manufacturing-engineer-assembly",
 "d": "2026-12-05"
 },
 {
@@ -27214,39 +27823,15 @@
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10621182/operations-manager",
 "d": "2026-12-04"
-},
-{
-"t": "Transportation Specialist I, Global Logistics, Cross-Border Carrier Center (XBCC)",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10620673/transportation-specialist-i-global-logistics-cross-border-carrier-center-xbcc",
-"d": "2026-12-04"
-},
-{
-"t": "Sr. Delivery Consultant - Mainframe Migration, ProServe MXP",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10616526/sr-delivery-consultant-mainframe-migration-proserve-mxp",
-"d": "2026-12-04"
-},
-{
-"t": "Data Center Technician, DCC Communities",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10600957/data-center-technician-dcc-communities",
-"d": "2026-12-04"
-},
-{
-"t": "Process Assistant, AMXL EF Ops, AMXL EF Ops",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10620652/process-assistant-amxl-ef-ops-amxl-ef-ops",
-"d": "2026-12-04"
-},
-{
-"t": "Logistics Coordinator, Shipper Support",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10620778/logistics-coordinator-shipper-support",
-"d": "2026-12-04"
 }
 ],
 "ai_research": [
+{
+"t": "Applied Scientist - GenAI, Trust and Store Integrity Science",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621651/applied-scientist-genai-trust-and-store-integrity-science",
+"d": "2026-12-06"
+},
 {
 "t": "Applied Scientist, Automated Vehicle Testing",
 "c": "Amazon",
@@ -27600,12 +28185,6 @@
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10612094/senior-applied-scientist-aws-elemental",
 "d": "2026-11-23"
-},
-{
-"t": "Sr. Applied Scientist, Agentic Automated Reasoning Group",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10608296/sr-applied-scientist-agentic-automated-reasoning-group",
-"d": "2026-11-23"
 }
 ],
 "applied_ai": [
@@ -27852,25 +28431,25 @@
 {
 "t": "Senior Software Engineer, AI/ML GenAI, Google Workspace",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/129552395259519686",
+"u": "https://www.google.com/about/careers/applications/jobs/results/132619846943679174",
 "d": ""
 },
 {
 "t": "Software Engineer III, AI Agent Architecture",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/104703432471782086",
+"u": "https://www.google.com/about/careers/applications/jobs/results/80779223387513542",
 "d": ""
 },
 {
 "t": "Senior Staff Software Engineer, Ads Platform Agentic Experiences",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/81598080377332422",
+"u": "https://www.google.com/about/careers/applications/jobs/results/88233696401728198",
 "d": ""
 },
 {
 "t": "Staff Software Engineer, AI Agent Platform, Google Cloud Business Platform",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/87309832830231238",
+"u": "https://www.google.com/about/careers/applications/jobs/results/110441925391065798",
 "d": ""
 },
 {
@@ -27882,17 +28461,17 @@
 {
 "t": "Applied AI Insights Lead, Creator and Consumer Experience Operations, YouTube",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/134542485832508102",
+"u": "https://www.google.com/about/careers/applications/jobs/results/78079194344366790",
 "d": ""
 },
 {
 "t": "Customer Engineer, Applied AI, Google Cloud",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/119406589437190854",
+"u": "https://www.google.com/about/careers/applications/jobs/results/98185512509940422",
 "d": ""
 },
 {
-"t": "Software Engineer III, AI/ML GenAI, Google Cloud AI",
+"t": "Senior Software Engineer, AI/ML, Agentic Ecosystem",
 "c": "Google",
 "u": "https://www.google.com/about/careers/applications/jobs/results/125522766748099270",
 "d": ""
@@ -27912,43 +28491,49 @@
 {
 "t": "Senior Software Engineer, AI/ML GenAI, Google Workspace",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/127282127086461638",
-"d": ""
-},
-{
-"t": "Senior Software Engineer, AI/ML GenAI, Google Cloud AI",
-"c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/80006404152140486",
+"u": "https://www.google.com/about/careers/applications/jobs/results/75866544231326406",
 "d": ""
 },
 {
 "t": "AI Software Engineer, Multimodal Agentic AI for Glasses",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/87875338289193670",
+"u": "https://www.google.com/about/careers/applications/jobs/results/80006404152140486",
+"d": ""
+},
+{
+"t": "Senior Software Engineer, AI/ML GenAI, Google Cloud AI",
+"c": "Google",
+"u": "https://www.google.com/about/careers/applications/jobs/results/101947515166696134",
 "d": ""
 },
 {
 "t": "Global Product Solutions Lead, Agentic Commerce",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/91961567221818054",
+"u": "https://www.google.com/about/careers/applications/jobs/results/73965804575433414",
+"d": ""
+},
+{
+"t": "Staff Software Engineer, Agentic SDLC Foundations",
+"c": "Google",
+"u": "https://www.google.com/about/careers/applications/jobs/results/93162532151141062",
 "d": ""
 },
 {
 "t": "Senior Staff AI Engineer, Multimodal Agentic AI for Glasses",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/141913912432829126",
+"u": "https://www.google.com/about/careers/applications/jobs/results/140994789699920582",
 "d": ""
 },
 {
 "t": "Manager, Applied AI Engineering, DeepMind",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/98979362052678342",
+"u": "https://www.google.com/about/careers/applications/jobs/results/114127195235852998",
 "d": ""
 },
 {
 "t": "Agentic Data Cloud Customer Engineer, Startups, Google Cloud",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/120425692834734790",
+"u": "https://www.google.com/about/careers/applications/jobs/results/99945252952908486",
 "d": ""
 },
 {
@@ -27960,13 +28545,7 @@
 {
 "t": "Engineering Manager, Agentic Commerce Bets",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/113098495807627974",
-"d": ""
-},
-{
-"t": "Senior Software ML Engineer, AI/ML GenAI, Gemini Enterprise",
-"c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/93068632354890438",
+"u": "https://www.google.com/about/careers/applications/jobs/results/82384381515047622",
 "d": ""
 }
 ],
@@ -28696,6 +29275,12 @@
 ],
 "security": [
 {
+"t": "Security Specialist, Data Center Physical Security",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621649/security-specialist-data-center-physical-security",
+"d": "2026-12-06"
+},
+{
 "t": "Corporate Investigations Manager - EMEA, Corporate Security",
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10620913/corporate-investigations-manager-emea-corporate-security",
@@ -29048,15 +29633,15 @@
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10613010/security-engineer-ii-amz10563762",
 "d": "2026-11-24"
-},
-{
-"t": "Security Engineer III - AMZ10590864",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10612935/security-engineer-iii-amz10590864",
-"d": "2026-11-24"
 }
 ],
 "data": [
+{
+"t": "Senior Business Analyst, Capacity, Long term planning and Forecasting",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10619491/senior-business-analyst-capacity-long-term-planning-and-forecasting",
+"d": "2026-12-05"
+},
 {
 "t": "Data Engineer I, ISS Central Science and Analytics",
 "c": "Amazon",
@@ -29410,12 +29995,6 @@
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10617619/grid-analyst-emea-infrastructure-energy-team-iet-amazon-web-services",
 "d": "2026-12-01"
-},
-{
-"t": "Data Center Engineering Operations, Data Center Engineering Operations",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10617528/data-center-engineering-operations-data-center-engineering-operations",
-"d": "2026-12-01"
 }
 ],
 "infra": [
@@ -29429,6 +30008,12 @@
 "t": "Software Development Engineer II, Intelligent Cloud Hosting (ICON)",
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10621607/software-development-engineer-ii-intelligent-cloud-hosting-icon",
+"d": "2026-12-05"
+},
+{
+"t": "Sr. Software Development Engineer, Leo Production Engineering Platforms",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10617881/sr-software-development-engineer-leo-production-engineering-platforms",
 "d": "2026-12-05"
 },
 {
@@ -29772,12 +30357,6 @@
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10613683/senior-manager-systems-engineering-battery-energy-storage-systems",
 "d": "2026-11-25"
-},
-{
-"t": "Software Dev Engineer II, AWS Elastic Compute Cloud (EC2)",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10614356/software-dev-engineer-ii-aws-elastic-compute-cloud-ec2",
-"d": "2026-11-25"
 }
 ],
 "mobile_fe": [
@@ -29928,13 +30507,13 @@
 {
 "t": "Software Engineer, Android Laptops and Tablets Camera",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/102040401350664902",
+"u": "https://www.google.com/about/careers/applications/jobs/results/138313736627593926",
 "d": ""
 },
 {
 "t": "Industry Manager, Mobile Gaming",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/86733690079453894",
+"u": "https://www.google.com/about/careers/applications/jobs/results/130956682866893510",
 "d": ""
 },
 {
@@ -29946,7 +30525,7 @@
 {
 "t": "Senior Software Engineer, iOS, CarPlay, Google Maps",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/133910811033641670",
+"u": "https://www.google.com/about/careers/applications/jobs/results/88912190639088326",
 "d": ""
 },
 {
@@ -29958,7 +30537,7 @@
 {
 "t": "Staff Software Engineer, YouTube, Mobile Frameworks",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/116477023383102150",
+"u": "https://www.google.com/about/careers/applications/jobs/results/86689033962300102",
 "d": ""
 },
 {
@@ -29976,7 +30555,7 @@
 {
 "t": "Senior Software Engineer, Google Photos, Mobile (Android)",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/97940772388512454",
+"u": "https://www.google.com/about/careers/applications/jobs/results/140071755057111750",
 "d": ""
 },
 {
@@ -29994,19 +30573,19 @@
 {
 "t": "Mobile Technical Lead, RCS For Business",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/101457110432129734",
+"u": "https://www.google.com/about/careers/applications/jobs/results/96234584819016390",
 "d": ""
 },
 {
 "t": "Senior Software Engineer, Mobile, Android",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/119133148196807366",
+"u": "https://www.google.com/about/careers/applications/jobs/results/80296459399766726",
 "d": ""
 },
 {
 "t": "Senior Software Engineer, iOS Graphics, YouTube",
 "c": "Google",
-"u": "https://www.google.com/about/careers/applications/jobs/results/97146888486036166",
+"u": "https://www.google.com/about/careers/applications/jobs/results/135533896354669254",
 "d": ""
 },
 {
@@ -30066,19 +30645,13 @@
 {
 "t": "Mobile iOS Engineer",
 "c": "SpaceX",
-"u": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002",
+"u": "https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002",
 "d": "2026-11-30"
 },
 {
 "t": "Mobile iOS Engineer",
 "c": "SpaceX",
-"u": "https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002",
-"d": "2026-11-30"
-},
-{
-"t": "Sr. Mobile Android Engineer",
-"c": "SpaceX",
-"u": "https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002",
+"u": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002",
 "d": "2026-11-30"
 },
 {
@@ -30088,15 +30661,21 @@
 "d": "2026-11-30"
 },
 {
-"t": "Sr. Mobile iOS Engineer",
+"t": "Sr. Mobile Android Engineer",
 "c": "SpaceX",
-"u": "https://boards.greenhouse.io/spacex/jobs/8946354002?gh_jid=8946354002",
+"u": "https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002",
 "d": "2026-11-30"
 },
 {
 "t": "Sr. Mobile iOS Engineer",
 "c": "SpaceX",
 "u": "https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002",
+"d": "2026-11-30"
+},
+{
+"t": "Sr. Mobile iOS Engineer",
+"c": "SpaceX",
+"u": "https://boards.greenhouse.io/spacex/jobs/8946354002?gh_jid=8946354002",
 "d": "2026-11-30"
 },
 {
@@ -30126,13 +30705,13 @@
 {
 "t": "Sr. RAN Software Engineer (Starlink Mobile)",
 "c": "SpaceX",
-"u": "https://boards.greenhouse.io/spacex/jobs/8672784002?gh_jid=8672784002",
+"u": "https://boards.greenhouse.io/spacex/jobs/8673035002?gh_jid=8673035002",
 "d": "2026-08-05"
 },
 {
 "t": "Sr. RAN Software Engineer (Starlink Mobile)",
 "c": "SpaceX",
-"u": "https://boards.greenhouse.io/spacex/jobs/8673035002?gh_jid=8673035002",
+"u": "https://boards.greenhouse.io/spacex/jobs/8672784002?gh_jid=8672784002",
 "d": "2026-08-05"
 },
 {
@@ -30143,6 +30722,12 @@
 }
 ],
 "swe": [
+{
+"t": "Software Development Manager - E",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10621670/software-development-manager-e",
+"d": "2026-12-06"
+},
 {
 "t": "Sr. Software Development Engineer, Amazon Leo Government, ALG Software",
 "c": "Amazon",
@@ -30496,12 +31081,6 @@
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10620162/technical-business-developer-aws-marketplace",
 "d": "2026-12-03"
-},
-{
-"t": "Software Dev Manager L6, SPS Core Services",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10619685/software-dev-manager-l6-sps-core-services",
-"d": "2026-12-03"
 }
 ],
 "other": [
@@ -30515,12 +31094,6 @@
 "t": "Capital Planning Manager, International Capital Operations",
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10621589/capital-planning-manager-international-capital-operations",
-"d": "2026-12-05"
-},
-{
-"t": "Agency development manager, Amazon Ads Nordics",
-"c": "Amazon",
-"u": "https://www.amazon.jobs/en/jobs/10621397/agency-development-manager-amazon-ads-nordics",
 "d": "2026-12-05"
 },
 {
@@ -30863,6 +31436,12 @@
 "t": "Investigation SME, Flex Investigations and Offboarding",
 "c": "Amazon",
 "u": "https://www.amazon.jobs/en/jobs/10612396/investigation-sme-flex-investigations-and-offboarding",
+"d": "2026-12-04"
+},
+{
+"t": "ECAD/MCAD Librarian, HW Development Team",
+"c": "Amazon",
+"u": "https://www.amazon.jobs/en/jobs/10620660/ecad-mcad-librarian-hw-development-team",
 "d": "2026-12-04"
 }
 ]
