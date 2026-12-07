@@ -19,69 +19,69 @@
     "2026-12-06"
    ],
    "final": true,
-   "headline": "빅테크 코딩 지고 기획·보안 뜬다",
-   "emph": "코딩 지고 기획·보안 뜬다",
-   "lede": "AI 코딩 도입으로 단순 개발 공고가 줄고 시스템을 기획하는 PM과 인프라 직무 비중이 늘었어요. 글로벌 감원 속에서도 AI 거버넌스와 보안 인재 확보전은 치열해지고 있어요.",
+   "headline": "빅테크는 지금 직무 대수술 중",
+   "emph": "직무 대수술",
+   "lede": "빅테크가 단순 코더 채용을 줄이고 AI 에이전트와 보안 중심으로 인력을 재편하고 있어요. 국내외 채용 현장도 자소서 폐지와 AI 실기 도입 등 실질 역량 검증 체제로 빠르게 전환 중이에요.",
    "tags": [
-    "직무 변화",
-    "AI 에이전트",
-    "PM·인프라",
-    "채용 평가"
+    "AI 직무재편",
+    "빅테크 공고",
+    "채용 검증",
+    "국내 동향"
    ],
    "numbers": [
     {
-     "value": "60,000명",
-     "label": "MS 자발적 퇴직 제안 대상 규모",
-     "note": "2026-12-05 마이크로소프트 바이아웃 발표",
-     "dir": "down"
-    },
-    {
      "value": "4.5배",
-     "label": "미국 전체 대비 사이버보안 채용 속도",
-     "note": "2026-12-05 Revelio Labs 분석",
+     "label": "사이버보안 채용 속도(미국 전체 대비)",
+     "note": "Revelio Labs 조사",
      "dir": "up"
     },
     {
-     "value": "44%",
-     "label": "국내 AI 활용 기업 중 신입 채용 축소 전망 비율",
-     "note": "2026-12-06 국내 채용 시장 조사",
+     "value": "60,000명",
+     "label": "MS 희망퇴직 대상 규모",
+     "note": "Microsoft 바이아웃 프로그램",
+     "dir": "down"
+    },
+    {
+     "value": "43%",
+     "label": "AI 차단 코딩 테스트 0점 비율",
+     "note": "국내 채용 테스트 결과",
      "dir": "down"
     }
    ],
-   "numbers_note": "AI 도입이 늘며 신규 채용 대신 내부 재배치가 선호돼요.",
+   "numbers_note": "AI 보안 수요 급증과 기초 검증 미달이 공존해요.",
    "layoffs": [
     {
      "company": "Microsoft",
      "badge": "자발적 퇴직",
-     "note": "AI 조직 개편 앞두고 6만 명 대상 바이아웃 실시"
-    },
-    {
-     "company": "SAP",
-     "badge": "감원",
-     "note": "AI 비즈니스 모델 전환 위해 1만 명 감원 및 재배치"
+     "note": "AI 조직 개편 앞두고 6만 명 대상 희망퇴직 진행"
     },
     {
      "company": "Canva",
      "badge": "-22%",
-     "note": "실리콘밸리 감원 기조 속 1,271명 구조조정 단행"
+     "note": "실리콘밸리 감원 기조 속 1,271명 구조조정"
+    },
+    {
+     "company": "SAP",
+     "badge": "10,000명",
+     "note": "AI 비즈니스 전환 위한 전사적 인력 재배치"
     },
     {
      "company": "Amazon",
-     "badge": "감원",
-     "note": "킨들·도서·B2B 등 화이트칼라 1,000명 이상 감축"
+     "badge": "1,000명+",
+     "note": "킨들·도서·HR 등 화이트칼라 부문 인력 감축"
     },
     {
      "company": "Flock Safety",
      "badge": "-28%",
-     "note": "투자 시장 혹한기와 계약 이슈로 인력 28% 감원"
+     "note": "투자 혹한기 대응 위해 전사 인력 28% 감원"
     },
     {
      "company": "Playtika",
      "badge": "-15%",
-     "note": "AI 기술 도입 및 조직 효율화 위해 두 번째 감원"
+     "note": "AI 기반 업무 재편 및 효율화로 375명 감축"
     }
    ],
-   "layoffs_note": "AI 생산성 향상이 화이트칼라와 신입 채용 축소로 이어져요.",
+   "layoffs_note": "AI 전환 명분의 화이트칼라 인력 감축이 지속돼요.",
    "roles": {
     "up": [
      "PM·TPM (+0.3%p)",
@@ -91,11 +91,11 @@
     ],
     "down": [
      "재무·법무·전략 (-0.4%p)",
-     "백엔드·소프트웨어 일반 (-0.4%p)",
+     "백엔드·SW 일반 (-0.4%p)",
      "데이터 (-0.3%p)"
     ]
    },
-   "roles_note": "단순 코딩과 데이터 작업은 줄고 전체 제품을 조율하는 PM과 클라우드 인프라 수요가 커졌어요.",
+   "roles_note": "단순 백엔드 개발은 줄고, AI 에이전트를 시스템에 엮어 제품화하는 PM과 인프라 직무 비중이 커지고 있어요.",
    "jobs": {
     "from": "2026-11-29",
     "to": "2026-12-06",
@@ -242,57 +242,51 @@
     "ai_share": 13.8,
     "ai_share_delta": -0.3
    },
-   "new_titles_note": "Agentic 개발자처럼 AI 에이전트 구축과 거버넌스 직무가 신설돼요.",
-   "ai_note": "프론트엔드와 GTM 등 기존 직무의 절반 이상에 AI 역량이 필수가 됐어요.",
+   "new_titles_note": "에이전트 위험 관리와 전사 AI 도입 전담 직무가 신설됐어요.",
+   "ai_note": "프론트엔드와 GTM 과반 이상 공고에서 AI 활용력을 필수로 요구해요.",
    "korea": [
     {
      "company": "SK하이닉스",
-     "note": "자기소개서를 폐지하고 35분 AI 실전 보고서 평가 전형을 도입했어요."
+     "note": "자소서 전격 폐지, 35분 내 AI 툴로 보고서 쓰는 실기 도입"
     },
     {
      "company": "LG",
-     "note": "개발자 평가 기준을 단순 코드 작성에서 시스템 설계 중심으로 전환했어요."
+     "note": "코드 작성 대신 시스템 설계와 문제 해결력 중심으로 평가 수정"
+    },
+    {
+     "company": "국내 채용 시장",
+     "note": "코딩 테스트서 AI 차단하자 응시자 43%가 0점 기록"
+    },
+    {
+     "company": "국내 AI 도입사",
+     "note": "기업 44%가 AI 확산으로 신입 채용 축소 전망"
     },
     {
      "company": "무신사",
-     "note": "채용 한파 속에서도 신규 채용의 절반 이상을 청년으로 선발했어요."
-    },
-    {
-     "company": "서치라이트AI",
-     "note": "월 4만 9천 원에 후보자를 찾는 AI 헤드헌터 '휴리'를 출시했어요."
-    },
-    {
-     "company": "국내 채용 시장 전반",
-     "note": "공채 테스트에서 AI 도구를 차단하자 응시자의 43%가 0점을 기록했어요."
+     "note": "업계 한파 속 신규 채용 절반 이상 청년층으로 확대"
     }
    ],
-   "korea_note": "단순 스펙보다 AI를 다루는 실무 판단력 검증이 확대돼요.",
+   "korea_note": "자소서 대신 실무 AI 도구 활용 역량 검증이 대세예요.",
    "actions": [
     {
-     "title": "개발·기획 과제 전형 AI 활용 가이드 수립",
-     "detail": "다나와·에누리 개발 직군 채용 시 AI 도구 활용을 허용하고 문제 해결력과 시스템 설계 역량을 평가하는 전형 기준을 마련해요."
+     "title": "다나와·에누리 검색 PM AI 역량 강화",
+     "detail": "공고 점유율이 오른 PM·TPM 트렌드에 맞춰 가격비교 검색·카탈로그 기획자 채용 시 AI 프롬프트 설계 검증을 추가해요."
     },
     {
-     "title": "이커머스 인프라 및 보안 인재 타깃 소싱",
-     "detail": "몰테일·스윗트래커 물류 및 클라우드 안정성 강화를 위해 최근 수요가 급증한 SRE 및 보안 경력직 풀을 선제 확보해요."
+     "title": "개발직 코딩 과제 전형 전면 재정비",
+     "detail": "AI 생성 코드 의존을 걸러내기 위해 단순 코딩 과제를 축소하고 시스템 아키텍처 설계와 라이브 코드 리뷰 면접을 강화해요."
     },
     {
-     "title": "사내 AX 전환 대비 직무 재교육 모델 검토",
-     "detail": "메이크샵·플레이오토 셀러 솔루션 조직의 주니어 인력이 AI 에이전트 도구를 업무에 적용하도록 직무 재교육 프로그램을 기획해요."
+     "title": "몰테일·스윗트래커 물류 보안 검증",
+     "detail": "사이버보안 수요 급증 추세에 맞춰 크로스보더 커머스 및 배송 추적 데이터의 침해 방지를 담당할 보안 엔지니어 소싱을 서둘러요."
     }
    ],
    "sources": [
     {
-     "name": "Jagran Josh",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeVF0Q184ejZHSnBNOTFKUThueGZqMHA3UWk3cm9WcHVsR3hZMzFiZUQ3VmExY0NqeXNBZTctZ19HUHNYSXNJeXdSWmR2OTNmX2RPQTMtLTRLbnFTemNnclVfRjNJYmxDWVFLcllFNVdLVGVqdVkyR2ZveFRTR0UyOG1tWXFNcUxGdlEtbmt4VUZkMTZSS2Q0MlNtUkcycXlzV1g0QnhFZWwxaEJ5TGhfTkdPaUVJdm9QbzdHN182a0lFUlMxR21pR1VBcXQ3QWc4ZXJuNEd0QURkaW5CUk4yZmpvNDFVY3Z6YzAxX2M0TVlVbk5jRnBZdzFKVWxEbDNrQ2l0NFQtMjFGRXRfcW95YdIBlwJBVV95cUxObDQ1ME83WTFZeElkZGs1eXN1a3FLT2M3aXBBSUp1cXBDYzJCc0s5OUJPaWRzWl9vekdWUkxMclRQQVczZjBhZkRCOUJyZlhmdENHRTJKVzdXVWVDdjg0Q1ROUHUtQ1k2RTFCMGhta0JtOTdEN2I2RVJVd3JMeDl0aUp3bGxaNlFhaGZpSGo0VkR4eWlSTkVlY2szbUtma2ROVVVsZTEyUXNRaGt0Z25JQXJ2YXZDb2E1UHV4SGViOWwyQXVwR1NlcTc4ZVktWk4tNUdOSGRldlZoSzJlQzJBNW5XbkhHRTFWQV9ZVkxyRlkxcHRLeVRXR1VjWjhBMkRuS0FaR19HbjVucGRaVDJKVDlNOEVvcWs?oc=5",
-     "title": "Microsoft Voluntary Buyout Offer 2026: Deadline Arrives As 60,000 Employees Become Eligible For Paid Exit Amid AI Restructuring",
-     "date": "2026-12-04"
-    },
-    {
-     "name": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcHhaX3pjbGxjTl9Jc0hfY1F2MGVncnF6RGJaalJUd0RaRmM0dUpzdE94OThVMW5wSk8tbWs3MU5tRElBandrVUFfU0IxUVI0X0p0R0wwTEdyaWdua05HSmJQQWJMdWZObVlTLU02QlQ1b202OHJsZWJnZ3VBQlhvV1pKUHJiLV9Da2prbGFNNDNMSHlxWUkwb1p1dmZ4OGhnNkNxNExUQ1MtdFdsbGp0eFd1Y1QwOHkwWEJheDN1NzAybXNJNXlhdXlab2ZJTzNDbkthVHl4dHVhWFZubEZ3QXFkcEMzY1Z2bXFiT1UzWkdrN1VPTENtRWRhZHozS0x6WVFlam1kTUJoRTZKc3RMNkxnSkw0Q29WaEHSAZ8CQVVfeXFMUFhSN1hyemM5eHk1QjVpWW5WSmVkU0l6MUh5eEpaREkwUjJKLU43TVFhbGdwd1BHOHVoLUpVbEpNRi1BSW1YWkhqTGdBZlNXRFQ0UGVneEJfcXFnaGhiWXhLVldkRkVMUnBFbjQtMjN5YTl2RFBmUEtYZzViampudmFGb2psNTkxdjdLSmpjMG96OVVWZC1tTWNfVEZvMXRZbTBKYjY2RDdPaE9KYmE2MDFPWFVPcjZIX1Q3bUN1UWp5U25BSms2MUdRRXE3NDFNOVFnQ2FQbElMM0RQaWh5dlM3RUF2NTNBSUFfV0JhR0dQempDY1g2akJJZE80OEp6d1VoSGdBVEZLTG5jaEVqVl9lQlZFNl9OLWdVVHVzOWs?oc=5",
-     "title": "As Europe's most valuable software company SAP plans 10,000+ layoffs, the company has asked every team to",
-     "date": "2026-11-29"
+     "name": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KeGJzOUR0UjhfX0RkdmVMS3NFYXJqbzhCV2c3aUlQVkJhRVVTYTZyMGNadFZXWFB0bnpPNU1TanlSZVM2QU9ETkN3RGI5MjMwS1RzMk1B?oc=5",
+     "title": "자소서 없앤 하이닉스의 반전…“35분내 AI로 보고서 써내라”",
+     "date": "2026-12-01"
     },
     {
      "name": "Revelio Labs",
@@ -301,10 +295,16 @@
      "date": "2026-12-05"
     },
     {
-     "name": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rVHo3T2s4dmJxQVBSaElsY3U5WEVkeGVNQ0JCS2NwYmdoQmtHMzl6Wk9LS0VSZ3VuNFFKYjRrWXZDczFjS3ZUWXhKbHdWQQ?oc=5",
-     "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
-     "date": "2026-12-06"
+     "name": "서울신문",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1NucTNxSS1KMWJvb1BubThJSUh1SGZ4eDhCX1U4UmZEN3EyUUdsenktM3lxVVRZZGM4YnFycUxsWTc4UGNLaWhtYWF5aGtXZTU5bWxWbFJ2bTM1TUtkNkp3ajhNNTlpWUtUX3poS1BMdHJ3WU5nWVAyalBlSDRPb09sazlENnNh?oc=5",
+     "title": "[단독] AI 막으니 응시자 43% ‘0점’, 상위 25%는 평균 55점 그쳐… 당신은 인재입니까[AI시대 채용 전쟁]",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Jagran Josh",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeVF0Q184ejZHSnBNOTFKUThueGZqMHA3UWk3cm9WcHVsR3hZMzFiZUQ3VmExY0NqeXNBZTctZ19HUHNYSXNJeXdSWmR2OTNmX2RPQTMtLTRLbnFTemNnclVfRjNJYmxDWVFLcllFNVdLVGVqdVkyR2ZveFRTR0UyOG1tWXFNcUxGdlEtbmt4VUZkMTZSS2Q0MlNtUkcycXlzV1g0QnhFZWwxaEJ5TGhfTkdPaUVJdm9QbzdHN182a0lFUlMxR21pR1VBcXQ3QWc4ZXJuNEd0QURkaW5CUk4yZmpvNDFVY3Z6YzAxX2M0TVlVbk5jRnBZdzFKVWxEbDNrQ2l0NFQtMjFGRXRfcW95YdIBlwJBVV95cUxObDQ1ME83WTFZeElkZGs1eXN1a3FLT2M3aXBBSUp1cXBDYzJCc0s5OUJPaWRzWl9vekdWUkxMclRQQVczZjBhZkRCOUJyZlhmdENHRTJKVzdXVWVDdjg0Q1ROUHUtQ1k2RTFCMGhta0JtOTdEN2I2RVJVd3JMeDl0aUp3bGxaNlFhaGZpSGo0VkR4eWlSTkVlY2szbUtma2ROVVVsZTEyUXNRaGt0Z25JQXJ2YXZDb2E1UHV4SGViOWwyQXVwR1NlcTc4ZVktWk4tNUdOSGRldlZoSzJlQzJBNW5XbkhHRTFWQV9ZVkxyRlkxcHRLeVRXR1VjWjhBMkRuS0FaR19HbjVucGRaVDJKVDlNOEVvcWs?oc=5",
+     "title": "Microsoft Voluntary Buyout Offer 2026: Deadline Arrives As 60,000 Employees Become Eligible For Paid Exit Amid AI Restructuring",
+     "date": "2026-12-04"
     },
     {
      "name": "New York Post",
@@ -313,10 +313,10 @@
      "date": "2026-12-03"
     },
     {
-     "name": "중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KeGJzOUR0UjhfX0RkdmVMS3NFYXJqbzhCV2c3aUlQVkJhRVVTYTZyMGNadFZXWFB0bnpPNU1TanlSZVM2QU9ETkN3RGI5MjMwS1RzMk1B?oc=5",
-     "title": "자소서 없앤 하이닉스의 반전…“35분내 AI로 보고서 써내라”",
-     "date": "2026-12-01"
+     "name": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcHhaX3pjbGxjTl9Jc0hfY1F2MGVncnF6RGJaalJUd0RaRmM0dUpzdE94OThVMW5wSk8tbWs3MU5tRElBandrVUFfU0IxUVI0X0p0R0wwTEdyaWdua05HSmJQQWJMdWZObVlTLU02QlQ1b202OHJsZWJnZ3VBQlhvV1pKUHJiLV9Da2prbGFNNDNMSHlxWUkwb1p1dmZ4OGhnNkNxNExUQ1MtdFdsbGp0eFd1Y1QwOHkwWEJheDN1NzAybXNJNXlhdXlab2ZJTzNDbkthVHl4dHVhWFZubEZ3QXFkcEMzY1Z2bXFiT1UzWkdrN1VPTENtRWRhZHozS0x6WVFlam1kTUJoRTZKc3RMNkxnSkw0Q29WaEHSAZ8CQVVfeXFMUFhSN1hyemM5eHk1QjVpWW5WSmVkU0l6MUh5eEpaREkwUjJKLU43TVFhbGdwd1BHOHVoLUpVbEpNRi1BSW1YWkhqTGdBZlNXRFQ0UGVneEJfcXFnaGhiWXhLVldkRkVMUnBFbjQtMjN5YTl2RFBmUEtYZzViampudmFGb2psNTkxdjdLSmpjMG96OVVWZC1tTWNfVEZvMXRZbTBKYjY2RDdPaE9KYmE2MDFPWFVPcjZIX1Q3bUN1UWp5U25BSms2MUdRRXE3NDFNOVFnQ2FQbElMM0RQaWh5dlM3RUF2NTNBSUFfV0JhR0dQempDY1g2akJJZE80OEp6d1VoSGdBVEZLTG5jaEVqVl9lQlZFNl9OLWdVVHVzOWs?oc=5",
+     "title": "As Europe's most valuable software company SAP plans 10,000+ layoffs, the company has asked every team to",
+     "date": "2026-11-29"
     },
     {
      "name": "머니투데이",
@@ -325,15 +325,9 @@
      "date": "2026-12-01"
     },
     {
-     "name": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzNnam1sbXRXV2dDYzRzOG5qclpSU0lsa1ZKb0tsNDVDQUVuYW5mWHBPMDk4TVpsTW5KMndYSE4zV1NXcHM4MnZtb0V6VFo4TE9ZdnBUc3o4QWdYZmVCNHFYWEZSeHFFUlNnNzJTTWJ1SE0tUkJJR1hPNzBPUEp3dFdSdFEtbHd5eE1r?oc=5",
-     "title": "OpenAI expands hiring focus as AI coding reshapes engineering roles",
-     "date": "2026-11-29"
-    },
-    {
-     "name": "Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM3Y1STRpaFpHSERDVEIxNW40QjVhWXkwSDlneHI3dDVhTDJ4azNoOVkzbURwTUJOSWgwZU1tVFZpRk5YOWxmajJwbWk4TXJZemt1T0oxWTdCNzdXa1RaNm1HRWNxc2tSOXBlRHBqWDRiSlZXeEhLUDViWm9KNWJEakxjS2ZjTXhTVl9ZNnNCZVI5T2JFNkZseHJ1Qk1KVnRQcWh5LQ?oc=5",
-     "title": "Scale AI says it made a 'difficult decision' as it makes cuts to a key team",
+     "name": "PYMNTS.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVh4WWtkODBWd2tzQ19JS0M0bGZ1TVRYZnpTRDAzVDFFMUpFeTZ4Mk5BMDZVRGJvVkxlWHY5MmNjbVVFdzBwWTJrV1ZxSFloeTd6b3ZXeWcweFFPUUNjRmtBN2c2SFlCZ3g3d0QtWkd6VGpYMThLVWhMYTlGTDl0cllpX2F2UGNMb0Q5ZldmWk1VaXlrX1lkekptM204MlhIc3k5aEtCMVplQmJRa05UU2FlOE8tR00?oc=5",
+     "title": "Amazon Cuts Nearly 1,000 White-Collar Jobs in Books, Kindle and Amazon Business",
      "date": "2026-12-05"
     },
     {
@@ -341,10 +335,16 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PbFdjU3ppa0tILTczTDRiOHZWc2VGdUdQNjdPSjFISENGSXZwX0xCU0pTa1BESUctdDI3aXEzbHpJMzRBcEU1RWYwSGtFdzNmX3pvTlJqdFpxVHd0NUJYS1IxTlhsUlU?oc=5",
      "title": "ServiceNow CEO says AI helped avoid 9,500 hires as company continues layoffs",
      "date": "2026-12-01"
+    },
+    {
+     "name": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rVHo3T2s4dmJxQVBSaElsY3U5WEVkeGVNQ0JCS2NwYmdoQmtHMzl6Wk9LS0VSZ3VuNFFKYjRrWXZDczFjS3ZUWXhKbHdWQQ?oc=5",
+     "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
+     "date": "2026-12-06"
     }
    ],
-   "engine": "gemini-3.8-flash",
-   "created": "2026-12-07T01:09+09:00"
+   "engine": "gemini-3.7-flash",
+   "created": "2026-12-07T11:48+09:00"
   },
   {
    "id": "2026-W48",

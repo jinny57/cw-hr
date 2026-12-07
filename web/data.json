@@ -31,7 +31,7 @@
    {
     "id": "trend",
     "name": "HR 트렌드",
-    "desc": "보상·평가·조직문화·HR테크·AI 활용·일하는 방식",
+    "desc": "보상·평가·조직문화·일하는 방식",
     "teams": [
      "인사기획",
      "조직문화·HRD"
@@ -54,76 +54,164 @@
      "인사기획",
      "채용"
     ]
+   },
+   {
+    "id": "work",
+    "name": "AI 이야기",
+    "desc": "기업 AI 도입·업무 활용, AI 채용·HR테크, AI 인재·규제, 생성형 AI 도구 변화, Microsoft 365·Copilot 장애·변경",
+    "teams": [
+     "인사기획",
+     "조직문화·HRD"
+    ]
    }
   ],
-  "updated": "2026-12-07T00:53+09:00"
+  "updated": "2026-12-07T11:26+09:00"
  },
  "reports": [
   {
    "date": "2026-12-07",
    "window_days": 1,
-   "article_count": 212,
-   "engine": "gemini-3-flash-preview",
-   "headline": "AI 확산에 따른 채용 시장 변화와 노란봉투법 시행 대비 근태 관리 강화",
+   "article_count": 323,
+   "engine": "gemini-3.8-flash",
+   "headline": "AI 확산에 신입 채용 축소 및 지자체 노동감독 시작",
    "points": [
-    "AI 활용 기업의 44%가 신입 채용 축소를 전망하며 채용 기준 변화 예고",
-    "2026년 3월 노란봉투법 시행 및 포괄임금제 기획 감독 대비 필요",
-    "다나와 해킹 및 11번가 개인정보 유출에 따른 HR 데이터 보안 관리 주의"
+    "경총 조사 결과 기업 44% 및 대기업 절반이 AI 확산으로 신입 채용 축소를 전망했어요.",
+    "지자체 노동감독이 8일부터 본격 개시되며 4시간 근무 휴게시간 제도 등 법 개정 점검이 필요해요.",
+    "11번가 개인정보 유출 사고 발생 및 롯데쇼핑 희망퇴직 영향 등 유통가 이슈가 이어져요."
    ],
    "items": [
     {
-     "cat": "market",
+     "cat": "work",
      "importance": "high",
-     "company": "업계 전반",
-     "title": "AI 확산으로 대기업 절반 '신입 채용 축소' 전망",
-     "body": "경총 조사 결과, AI 활용 기업의 44%가 신입 채용 축소를 예상해요. AI가 업무 시간을 줄이는 대신 단순 직무의 신입 수요를 대체하고 역량 기준을 바꾸고 있어요.",
-     "insight": "단순 스펙보다 AI 활용 역량이 채용의 핵심 지표가 될 거예요. 우리 그룹도 직무별 AI 활용도를 고려한 인력 산정이 필요해요.",
-     "action": "채용 전형 내 AI 역량 평가 항목 도입을 검토하고, 신입보다는 즉시 전력감인 경력직 위주의 채용 전략을 강화해 보세요.",
+     "company": "한국경영자총협회",
+     "title": "기업 44%·대기업 절반, AI 도입으로 청년·신입 채용 축소 전망",
+     "body": "경총 조사 결과 국내 기업 99% 이상이 AI를 활용 중이며, 기업의 43.7%(대기업 49.5%)가 AI 확산으로 신입 채용을 줄일 것이라 답했어요. 미국 채용 시장에서도 신입 공고가 줄고 고연차·베테랑 구인 공고가 18% 증가하는 등 양극화가 심화되고 있어요.",
+     "insight": "단순 반복 업무가 AI로 대체되면서 주니어 정기 공채보다는 AI 도구를 능숙하게 다루는 고연차 경력직 수시 채용 선호도가 뚜렷해지고 있어요.",
+     "action": "신입 및 주니어 채용 시 AI 툴 활용 역량 검증 방식을 도입하고, 직무별 인력 정원(TO) 산정 기준을 재검토해 보세요.",
      "teams": [
       "채용",
       "인사기획"
      ],
      "tags": [
       "AI채용",
-      "채용규모",
-      "인력구조"
+      "신입채용축소",
+      "경력직선호",
+      "경총조사"
      ],
      "our_group": false,
      "sources": [
       {
+       "name": "글로벌이코노믹",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1hna19KUDY2LWozUEVEZkUySUlpSE5vcUpFVW1QbHZoR0hkVlBRRnljbE5FUXVCZVZ0UFMtTmFISUx6QVlvQ2I2SnY2OW5PSUhXR0QwQmg5aHBTU1FBcFNpbHhyY2E3MEt4RWFsQzNDQVdVWk5IanBNMTRycHFtb253?oc=5",
+       "title": "美 기업, AI 도입에 신입 대신 베테랑 채용…경력직 공고 18% 증가",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "아시아경제",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PUTVwQ2NSZGNLRTg2cnN6TTNWSjdUNGNXMGd4aVdoUi02amVvck82a3k5elg3TnFIckRINWM3LTd6UkNEMzhlclFQOUNEZGIzSS1GRDRQcW1UWjJMa3FSTQ?oc=5",
+       "title": "신입은 AI로 대체, 경력직은 132억에…美 채용 시장 '극과 극'",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "www.ppss.kr",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UUFBVVM5cC1BN0ZSVGxlMy1oOGd1LTNoU0R5eWlRVy10N0Z0R2UtZk9tZWgwaW9CSzlpVHEtYkNoNEZWRjMzbVF0Z1laU2FGXy1KUGpSbWVMNm1laEUzaU5aTTQ?oc=5",
+       "title": "美 고연차 채용 공고 18% 증가...AI 확산에 신입·경력직 양극화 심화",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "제민일보",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zRjlwR1VHeWFfVFZiaHlScUdoUVhNb1cwdGZQdFduMFBPN0tBNU4xbXozSzdJM2d1TGJPSm1hZkFMVGJWQnFZLVRKXzlTQjRQclhpTU1FeS1UQzJfeEFXT2tFVGpsZ1E?oc=5",
+       "title": "AI 확산에 美 채용시장 재편…신입보다 경력직 찾는 기업들",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjbEhZb1dxb04ydXRfeDBydUphR2xqUTdWbkNEa0ZwZGVyWmRNYUNxLXBvcmtjclFkdU1QOVM5NXR1Rk5JYWRvTWVJSDZEXzFXRU5sU0V3WU4?oc=5",
+       "title": "\"신입은 AI로 충분하고요\"…美채용시장 고위직 구인만 18% 증가",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUEJJVFR6NTBocmpNRWxyUW1rZ0pEWnp6MFdtT3JVTTJqU2lPX0ZVLUlOa1RKbkVNSDFLczBfdkdhN2s2OEZHR28wRXpFb05LUnN6c2dVOUtCUHRRbTBlNFBoV2pJalFOZmFCYV9JbFNVZ3FtSEFJQm9xcEVpM3d0Ug?oc=5",
+       "title": "신입 안 뽑고 고연차 선호…AI에 美노동 시장 양극화",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "news.sbs.co.kr",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDBwX0h1S2JBeWVwOFgwMXJXQlhOb05tY1dDWEt0eTFXejlpdk9nYkNvN0hleGppV0ttYkdFLV9PdHNTUTl5SXhFaEdHR1hIdHh4d3l3aGRNcUwzT0VNLTVROTdrbDZtZ2hYOWxKUlF3bTc0dXl2bmNjTFFKVHN2alA0ai12d2g4U25ucVVrZms0amRadzA4?oc=5",
+       "title": "AI 활용 기업 10곳 중 4곳 \"청년·신입 채용 축소\"",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "BBS 불교방송",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uQkI2ZnRXeW5RV1VYcXN4Tmd6WGtqaG1DSFN6bGRITXV4Q0kwOHhtdldFWDBhS0JhYlh1Q2RmTl9VdXQwSnUyRDlGQjVBZGJhS1FLWFlJaURSTGRvYW1EOC01VU43TTN1cU1J?oc=5",
+       "title": "AI 확산에 좁아지는 신입 문턱...기업 44% “신입 채용 줄일 것”",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "SBS Biz",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IcFB3REUwTmpCRXhGZ09uR242dnFPalRFQ0UtNEVUWE5sU1R1a0lZelc3N1dfVFd3blB0OUtzYkgtVzdBQmxhdmZvNnYzaGM3bFRV0gFYQVVfeXFMT05rV2xZQ3pKZFNMUWM0R3UzdXczY0pYdDJBZkJUMUZXWExVNGlDVDdZMWdmbkZqV0RodF9DcW83cFExR1pDMWRnR1R0TEZ0eFZWM2MzaTZrTA?oc=5",
+       "title": "AI가 신입 업무 대신하자…美 고연차 구인 18% 늘고 신입은 감소",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "SBS Biz",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15Xy1pb0FTcG5OUW5lVEM5eklYQlc4N0JKT2FCb29ycG8ySlFLTkNwekJJaWRtQlhranA3QlRlcVZqWWhIRjd5dU80NV9yTnM3b1Vr0gFYQVVfeXFMT0F2cjMwQWVtV3Y0ODBZckpZQXBhbEdiRklrX3FyZ0FadmphSWZWVkh0WGU4OVV5Tkh3LWpaQkphVnAwX3hBLUdySFFjRWxNaVE4N19MTkw1NA?oc=5",
+       "title": "美 AI경제…신입 줄고, 고연차 구인공고 18% 급증",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Investing.com 한국어",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yS1RlcjFvdTV0RE5IUXptcVRaNkM2MWFHTnJfWERSS1NWNEluRWhVSC1ocmVTS2daczRWUTNDeU5fYXAzeFMzY1VQRWFtckV1TzVoYzhMX050UTBFdVQyZlBkSEE2M211QVpQVDcxOEE?oc=5",
+       "title": "AI에 갈린 채용 전망…대기업 49.5% 축소, 중소 45.7% 확대 By 알파경제 alphabiz",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "월요신문",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzeXVEVlFKYmpSNFo4eW1hVjJCajcwYkdGbndHQWRBWWxMVUhLcW5pZTNBZExyWm1LYm5JVlhqMmg3Q1pYOWRtOWpSSmtQa2lTYkJCWXFaUzlDa19WLUxSeGk4SnhaRkptcHc?oc=5",
+       "title": "경총 \"AI 활용기업 44%, AI 확산에 청년·신입 채용 축소 전망\"",
+       "date": "2026-12-06"
+      },
+      {
        "name": "시사저널e",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OWmRsMU5JQ21OYkRaWEpBSG1ZWk1WNEJDN0JUNFE5TlViWUQycTBoVWt5eXAwU1E3RktNdGVQR1Y0TDZLZWFReWc2WjJhVV9GTjJkN0Job0NDcTl4cHctUUpoVmNXMG53Vjc0WlBZajN4SjlMWmfSAXZBVV95cUxNTlpkbDFOSUNtTmJEWlhKQUhtWVpNVjRCQzdCVDRROU5VYllEMnEwaFVreXlwMFNRN0ZLTXRlUEdWNEw2S2VhUXlnNloyYVVfRk4yZDdCaG9DQ3E5eHB3LVFKaFZjVzBud1Y3NFpQWWozeEo5TFpn?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMRWtCQ0FZa3NqZ1NfMHpaMW5acDYtaC1VX1FmYkpwdnNKTlktMnZ4ekY1aFFFZkszcjFnNUlsNGhMWDItVkdlNTVUdGZJT0JCeXhUd1F2Ymtxb2FXUVdEdDlRN3dsWUcxNFlnQjFoSlVLQdIBdkFVX3lxTE1OWmRsMU5JQ21OYkRaWEpBSG1ZWk1WNEJDN0JUNFE5TlViWUQycTBoVWt5eXAwU1E3RktNdGVQR1Y0TDZLZWFReWc2WjJhVV9GTjJkN0Job0NDcTl4cHctUUpoVmNXMG53Vjc0WlBZajN4SjlMWmc?oc=5",
        "title": "AI 확산에 좁아지는 청년 취업문···기업 44% “신입 채용 축소 전망”",
        "date": "2026-12-06"
       },
       {
        "name": "경향신문",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Gb1FGQS1GZ05LN2JoWmxaMlBCVE1KTENMY0JqblZuWTVrY24xU01wak1ITFBmQUpjaG5yMjQyLTRINkpkV3ZPb09KTl9tbG13TjRxTTlMbk1HVlpYX2xB0gFfQVVfeXFMTkZvUUZBLUZnTks3YmhabFoyUEJUTUpMQ0xjQmpuVm5ZNWtjbjFTTXBqTUhMUGZBSmNobnIyNDItNEg2SmRXdk9vT0pOX21sbXdONHFNOUxuTUdWWlhfbEE?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMGhnMlRFZmhaM3dPdTg2UmxRVHA4UllIZkhrN0tkbzFwcHlpSV9sU0k2UmMyX213S3p5RlFpZXl0SlhlWnZKMVhiMVl3bmdWdGtrWU1QRXBzd9IBX0FVX3lxTE5Gb1FGQS1GZ05LN2JoWmxaMlBCVE1KTENMY0JqblZuWTVrY24xU01wak1ITFBmQUpjaG5yMjQyLTRINkpkV3ZPb09KTl9tbG13TjRxTTlMbk1HVlpYX2xB?oc=5",
        "title": "기업 99% “업무에 AI 활용”…10곳 중 4곳 “신입 채용 축소”",
        "date": "2026-12-06"
       },
       {
+       "name": "한겨레",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vSmdFSXZuMHNnczI3ZzFWWU1RYlhMbDg0aVpPTEkyLXA2cWVhcENZbG1ZbVVyUXJWaDRYbVpGYVdNWmxPNVJyR0R5SlRuTWZmaUxHUE1iLUU1blJ0UG9hUThCVTZqcDEzZkE?oc=5",
+       "title": "AI 확산에…대기업 절반 “청년·신입 채용 줄어들 것”",
+       "date": "2026-12-06"
+      },
+      {
        "name": "세계일보",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tNS0wZUk0TzBlWExxZ3FVVkh6c1hHb25qM0FYRF9rQXJpTlR2VXpienNFcXptMnFRT3FIWDBReTJiRjZQSUZ6bTZDWlpQMGlK0gFUQVVfeXFMTzlyUl9CdnZGVDFkSnZpQlZNOTF3dU84Skp5ejlsQU8yZ0lnOTdETmJrQlJMbndlZTAwZ2lUaFFHcEFUZjViZml5WDh5MUxLVzdUNi1Q?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56WmpYV2JLOXAzbHllcFVISy1adTFkS0RXY3djY1BEQXc1U2JMbFpmcUxzV0w3bUQ4QUIyTm85U0ZScm56QTYxUG9vUTRYUWh3SUE3T2NDc0bSAVRBVV95cUxPOXJSX0J2dkZUMWRKdmlCVk05MXd1TzhKSnl6OWxBTzJnSWc5N0ROYmtCUkxud2VlMDBnaVRoUUdwQVRmNWJmaXlYOHkxTEtXN1Q2LVA?oc=5",
        "title": "AI 활용 기업 44% “청년·신입 채용 줄일 것”…대기업은 절반",
-       "date": "2026-12-06"
-      },
-      {
-       "name": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56NXlzVFNYUktfSWMxNzNDOUZNMjFVSlhwUnFFSHBTczFIWlc0bGxrWFo5VjRBNzZ5V1B1ZS1faFVIdVRSSzdpLWZ2YXlhSkROWTB6b29LZk5oVTjSAWBBVV95cUxOYjhnUVZSbW8wQVdEN0VJVENha1d5QnRtU191NlhHYUcyc3A0NVFkZXpOSTdncWhMdkZuTGJ5ZjNBcF9Cd1BDYm9IVE5QU1B3U042V21tWFBidkp4WDJWNjA?oc=5",
-       "title": "\"AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망\"",
-       "date": "2026-12-06"
-      },
-      {
-       "name": "동아일보",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vaDRhT21tWmJvdUJTMzRJUWlCX2RPcEVRVXJBUnctZC1iY2loSUppZGNlLW5PTVR1NDFhR2RQLVlpc3FETWZORFk5Yy1kbzQ4X1BQcjZRcDVOeWNXYkFROGZ1ejZpN2d5SmtnSS0wV1lFZlNuMlHSAWZBVV95cUxPb19taVpyLTJQNHZKNnZZYmpNSFM2eHptWkhhMzNjcmNVWXhSUmtqMkpBVkhCOTFydHdKaTdsaUUxY3ZXRGxBZEg4MXdnbWRCdFJiZTBVSHo3VkhGenVPOW14eF82cGc?oc=5",
-       "title": "대기업 49.5% “AI로 청년·신입 신규 채용 축소될 것”",
        "date": "2026-12-06"
       },
       {
        "name": "www.ebn.co.kr",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uUDI3a25vbjhPX0tyNlNNUFU1cmEzX2JVUDUzVnNmNGVUTW91QzJOVlNGbExOdDdkZG5oRUJfb3RwVFgwdnloeldXdmxlX2lnVVlIS3FLeXJEWHIxekFhLVYyZEQ4c25Z?oc=5",
        "title": "대기업 절반 \"AI로 신입 채용 축소\"…채용 전형에 AI 역량 반영",
+       "date": "2026-12-06"
+      },
+      {
+       "name": "https://www.entv.kr/",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aVEI0TlVSb2FpX3VQVFVyZmVvcl9GMDJUNFRHS1lnZ2VERzJfdnBpb203dTl3MS01YnBuclN6clZud2pNX3pzdWUtVUZXZXh3elFCcTJhUmVkd3NCUWpiWkpza0s?oc=5",
+       "title": "AI 활용 기업 43.7% 청년·신입 채용 축소 전망, 채용 기준도 변화",
+       "date": "2026-12-06"
+      },
+      {
+       "name": "Dosya Haber",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAybEUtUWUzUjF4NGFOVmUySmZwNFZMdnBxQWd3UkRNM2o5X1d3UXRsTGcyVnVDM2pOXzF3dkh6SzAzRUo2dVkyUzBIRE5RM2stZ3pFa2FnMXJ2U2JZLUZveGU0YlM0ckZjM0pFa2daQQ?oc=5",
+       "title": "국내 기업 99.5% AI 활용…44% '신입 채용 줄어들 것'",
        "date": "2026-12-06"
       },
       {
@@ -134,164 +222,192 @@
       },
       {
        "name": "JTBC",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MV3dFZVBGZWk5cEQ5dmRvbms3T3kxLTJ2MlZzWGZlMDd5VUZkb0daVll5eW5UUklsOXNjZE1BVThCczZuSFBkVFRDWFAtX1VWWGJTNg?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR3RrSk9iUDd0Y1RtN3ZXeG5wZmdXQnhUUVRRVjQ0WWFTai1vTF9sMmxFRm03UkpXcWZRYUJWMGl2MnVjRUlMRGRpMXkyTjJibGc?oc=5",
        "title": "‘AI 활용 능력’ 강조하더니…정작 신입 채용은 ‘반토막’",
        "date": "2026-12-06"
-      },
-      {
-       "name": "SBS Biz",
-       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zbUQ1NVlOTTZXa2hJUFJtdG1abnBBUHZGc0oxTXFVS0J1MGtPQ1dtcDNqODF5YW9QWERDZW1tb1d6QW03Y1otUWVrekd6SzZLSmdB0gFYQVVfeXFMUGd4YWFIRmZiMWJMTUktRENwbVluRmFQRWxXTjhDdjBmZVR5eHJ5STdGYzJoT0xlNVFvaVRRbHNReVcyelU3SE9DbXVYUTNnemlkZXQzUHJFQg?oc=5",
-       "title": "경총 AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망",
-       "date": "2026-12-06"
-      }
-     ],
-     "date": "2026-12-06",
-     "id": "20261207-01"
-    },
-    {
-     "cat": "labor",
-     "importance": "high",
-     "company": "고용노동부",
-     "title": "노란봉투법 2026년 3월 시행 및 근태 관리 주의",
-     "body": "개정 노동조합법(노란봉투법)이 2026년 3월 10일부터 시행돼요. 원·하청 관계에서의 사용자 정의가 확대됨에 따라 현장 근태 관리와 소통 체계 정비가 필수적이에요.",
-     "insight": "우리 그룹의 물류(스윗트래커·몰테일) 및 협력사 관리 체계에서 노무 리스크가 없는지 선제적으로 점검해야 해요.",
-     "action": "개정법 시행 전 원·하청 간 업무 지시 범위와 근태 데이터 관리 가이드를 노무팀 중심으로 검토해 보세요.",
-     "teams": [
-      "노무·ER",
-      "인사기획"
-     ],
-     "tags": [
-      "노란봉투법",
-      "노무리스크",
-      "근태관리"
-     ],
-     "our_group": false,
-     "sources": [
-      {
-       "name": "시프티 블로그",
-       "url": "https://shiftee.io/ko/blog/article/yellow-envelope-act-compliance",
-       "title": "노란봉투법 근태관리 대응 가이드, 원·하청 소통과 현장 관리 3단계 2026년 3월 10일부터 개정 「노동조합 및 노동관계조정법」 제2조·제3조, 일명 노란봉투법이 시행되었습니다. 이번 개정으로... 2026-11-",
-       "date": "2026-12-07"
       }
      ],
      "date": "2026-12-07",
      "id": "20261207-00"
     },
     {
-     "cat": "ecom",
+     "cat": "labor",
      "importance": "high",
-     "company": "다나와",
-     "title": "다나와 해킹 사고에 따른 서비스 정상화 대응",
-     "body": "최근 발생한 해킹 사고로 인해 다나와의 서비스 완전 정상화 시점에 대한 업계의 관심이 높아요. 보안 강화와 고객 신뢰 회복이 최우선 과제로 떠올랐어요.",
-     "insight": "그룹사 내부 임직원의 개인정보 및 HR 데이터 보안 관리 체계를 재점검해야 하는 엄중한 시기예요.",
-     "action": "HR실이 보유한 임직원 민감 정보의 접근 권한을 전수 조사하고 보안 교육을 실시해 보세요.",
+     "company": "고용노동부",
+     "title": "73년 만의 지방정부 노동감독 본격 착수 및 근로감독 강화",
+     "body": "지자체에 13개 법률 감독 권한이 부여되면서 12월 8일부터 서울시, 경기도, 제주도 등 5개 지방정부가 99명을 투입해 300곳 이상 사업장에 대한 노동감독에 돌입해요. 취약 직종 휴게·임금 실태와 30인 미만 사각지대, 프리랜서 위장 계약 등을 집중 점검해요.",
+     "insight": "중앙정부뿐 아니라 사업장 소재 지자체 차원의 감독망이 대폭 촘촘해지며 사업장 전반의 근로기준 준수와 프리랜서 계약 적법성이 엄격히 요구돼요.",
+     "action": "물류 거점 및 사업장별 근로계약서, 휴게시간 부여 현황, 외주·프리랜서 위탁 계약의 실질 관계를 사전 점검해 보세요.",
      "teams": [
-      "인사기획",
-      "조직문화·HRD"
+      "노무·ER",
+      "인사기획"
      ],
      "tags": [
-      "보안사고",
-      "위기관리",
-      "데이터보안"
+      "지방노동감독",
+      "근로감독",
+      "프리랜서",
+      "노무점검"
      ],
-     "our_group": true,
+     "our_group": false,
      "sources": [
       {
-       "name": "월요신문",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkVG5OaTBKd2ZSRUV5emt0TmtCRmFyNHNhcGVSM0hBTmtwQnRFVEVuSmlPT3NhajA4XzJGcXh1NjkzaVVLRExUQnVRRmdNRXhMVWUyZTN5YmJMY2c2N2VKQjNiRHpmSkdmVFE?oc=5",
-       "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제",
-       "date": "2026-12-06"
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUERWbWpCb1JwSmJlVzlONi0yX2tOTkh3TXZVVk1uZnhmZ01CNnBjendEbVROY0VQX0poVXo2LW42Yjd5Vm9OOHVwa3dCaExZX3Jxbld6V3luZEHSAWBBVV95cUxPbXJHZFAzUWg0d2lhNGpsTGY0bUNBY1JDakhIejBhdTRUbEdnZEJHVnp1X1ktb0hzWjh2X1A0ZzRGUzM4OGxkdEdsOUR0MWxKVU5JWWJSSEhRc2hYdEdKQTM?oc=5",
+       "title": "서울시, 지방노동감독 착수…경비노동자 휴게·임금 실태 점검",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVFFBUDgxM0ZoREwwakwtSFFvOXRkeHVja1J2VjBrT3dtMTBuMFFEaVAyaERBX1YzRk9fQjE2QndpX2JxYmNMekVCU2FpMVBpTExIaXF4N0QtR09BcW1aQjhtRDNsYWJsYWw4Ry1lLWxwQnFWTE9peTUxeFducnNOMw?oc=5",
+       "title": "서울시, 경비노동자 근로조건 첫 감독…내년 4월까지 30곳 점검",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "이로운넷",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5udDNtdXJhMy1BTFZkcEt2YlZBU2R4X0U0b1BabEVKcWRyV2g2c25fTi1qNVY0NWJVby0yS0JueXp3NUFFYmJzZUlYa1VQSjEyYlJwQXNRcVJyek9oZmpwdzlabkN4UQ?oc=5",
+       "title": "작은 일터에 감독관이 온다…73년 만의 '지방 노동감독', 30인 미만 사각지대 메울까",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "제주MBC",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pVFlYY2JGYm84emtKUEcxbTltdnl1b2NlNm1CY21vM3Z3UXp3b0RmTnRsbFBjVDNuWVlFS2lIMlNJcmNaektsYml3amVEQ2c?oc=5",
+       "title": "제주도, 8일부터 30인 미만 사업장 노동감독",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "매일경제",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1hRWR5ZGM3OU5qaWk0THBjZFlVRjIwb3RaQVpYeWh3TS0tYko5b0NiSWJnVHF6elA5ODB0SkpzZkZKa3VqWVE?oc=5",
+       "title": "‘가짜 3.3’ 감독 강화…프리랜서 계약 실질 점검을 [바른 컴플라이언스리포트]",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "https://www.sisaworld.kr/",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pWExRZVdXOTNTOXUyYTgwQUtaSk1meXd0RnA2WUlTeWprQ3h1LVFBR3pybExXMGtXVnpoZHU5d2hhdVFCeVd6U1kzTUNMSFVMV20xVHFXU3dPMlFZbHh6cU10b1EwU3RoUmc?oc=5",
+       "title": "지방 노동감독 8일 시작…시·도에 법률 13개 감독권 넘기고 중대재해 나면 회수, 첫 투입은 경기도 9명",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "매일노동뉴스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10dGl1Z0JKTmlTYVBOTmg2MGhoTVhISnphVDk5SndqeTZjaXp0bHpTaWJXY0xGLVJOQV9qeE9MS1JjVEtDNmxfN2dJMHlvM2Z4Nlo4akRZNzFGUk9VU2U1MndKQkJkZG5ody1pSWpxUG0?oc=5",
+       "title": "[지방노동감독시대] 5개 지방정부 첫날부터 99명 투입 332곳 감독 착수",
+       "date": "2026-12-07"
       }
      ],
-     "date": "2026-12-06",
-     "id": "20261207-02"
+     "date": "2026-12-07",
+     "id": "20261207-01"
     },
     {
      "cat": "ecom",
-     "importance": "mid",
+     "importance": "high",
      "company": "11번가",
-     "title": "11번가 대규모 개인정보 유출 사고 발생",
-     "body": "11번가에서 외부 침입으로 인해 판매자와 고객 7,485명의 개인정보가 유출되었어요. 이커머스 업계 전반의 보안 경쟁력이 시험대에 올랐어요.",
-     "insight": "경쟁사의 위기 상황은 인력 이탈의 신호가 될 수 있으며, 동시에 우리 그룹의 보안 신뢰도를 강조할 기회예요.",
-     "action": "이커머스 보안 및 개인정보 보호 인력에 대한 채용 수요가 있는지 현업과 논의해 보세요.",
+     "title": "11번가, 시스템 침입으로 판매자·고객 7,485명 개인정보 유출",
+     "body": "11번가에서 외부의 비정상적인 시스템 침입으로 인해 입점 판매자 다수와 고객을 포함한 총 7,485명의 이름, 연락처 등 개인정보가 유출되는 사고가 발생했어요.",
+     "insight": "오픈마켓 및 셀러 플랫폼 환경에서 셀러 데이터 유출은 플랫폼 신뢰도 추락과 함께 막대한 법적 과징금 및 보안 컴플라이언스 이슈로 이어져요.",
+     "action": "메이크샵·플레이오토·다나와 등 입점 셀러 및 회원 데이터를 취급하는 유관 부서 전반의 개인정보 접근 권한 및 보안 교육을 강화해 보세요.",
+     "teams": [
+      "인사기획",
+      "노무·ER"
+     ],
+     "tags": [
+      "11번가",
+      "개인정보유출",
+      "보안사고",
+      "셀러관리"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "디일렉",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRXpQZXBYRjdUUnF0QnFyZUszSWRLMG5vSW9XSjI5WGJkaVRHZlN2dll2bHpKYzdmMmFaeW1JMXlna3lLaEN4dmpYS1QxcTdUbHlsMWlQV3NMSjJzcE1VTGMyeFkxUQ?oc=5",
+       "title": "11번가 개인정보 7485명 유출...판매자 정보 다수",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "MTN 머니투데이방송",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQTVVVcUdiSmFUeFZLMXJMallYV3VzVFZ3bC1ZWmZtVzltS0FCLUE2X0FXX3FLWWtSLU5qZE0xdVVqaDhUdjJQdlRGX0xBNTBWMG1lMTN3WUNVcjA4cmRJ?oc=5",
+       "title": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "쿠키뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ocHFxcFZVRjBvM0JIcTVob3NUMjlHS0hKMWhhNzZiemxNYmE3TEhxMHoxOVQySlIycnNXVFMtSi1VRk02dlBMWkZaMVBtS1Rvc3BvSGVoaGRSckNpZDlIZU8zNA?oc=5",
+       "title": "11번가 7485명 개인정보 유출…외부 비정상적 시스템 침입",
+       "date": "2026-12-07"
+      }
+     ],
+     "date": "2026-12-07",
+     "id": "20261207-06"
+    },
+    {
+     "cat": "labor",
+     "importance": "high",
+     "company": "정부",
+     "title": "반차 시 휴게시간 선택권 도입 및 반차 제도 관리 기준",
+     "body": "12월 10일부터 4시간 근무 시 근로자가 30분 휴게시간을 갖지 않고 바로 퇴근할 수 있도록 선택권이 부여되는 제도 개선이 적용돼요. 또한 2027년 반차 제도 법제화 흐름에 맞춰 연차휴가 반일 단위 사용과 근태 승인 기준 재정비가 요구돼요.",
+     "insight": "반차 사용 시 불필요한 대기시간 없이 퇴근을 원하는 임직원들의 니즈를 반영하되, 노사 합의 및 시스템적 출퇴근 타각 연동이 필수적이에요.",
+     "action": "그룹웨어 및 근태관리 시스템상 4시간 근무 시 휴게시간 미부여 퇴근 옵션 적용 여부와 취업규칙 개정 필요성을 확인해 보세요.",
+     "teams": [
+      "노무·ER",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "반차제도",
+      "휴게시간",
+      "근태관리",
+      "근로기준법"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/2027-half-day-leave-and-time-tracking",
+       "title": "2027년 반차 의무화: 근태관리 프로그램 활용과 연차휴가 관리 기준 반차는 근로자가 연차휴가를 반일 단위로 나누어 사용할 수 있도록 사업장별로 운영해 온 제도입니다. 그러나 2027년 6월 10... 2026-11",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "유스연합",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfSzFzOFQwVmp2a01PbXlHUUFuTWgxNzdqR2RWcnFuV1V0OFRBa1F3bXV0eHYwZzY2QV9hWm53RGM2c3RITENBSTFnVVFDeXlnV0M0?oc=5",
+       "title": "반차 쓰면 30분 덜 기다린다…10일부터 4시간 근무 휴게시간 선택",
+       "date": "2026-12-07"
+      }
+     ],
+     "date": "2026-12-07",
+     "id": "20261207-02"
+    },
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "롯데쇼핑",
+     "title": "롯데쇼핑, 희망퇴직 비용 및 소비 둔화로 실적 부담 가중",
+     "body": "롯데쇼핑 백화점 부문이 주식시장 급락과 이자 부담, 대규모 희망퇴직 비용 집행 등의 영향으로 4분기 실적 타격과 어닝 쇼크가 예고됐어요.",
+     "insight": "오프라인 유통 대기업의 인력 구조조정 및 점포 효율화가 가속화되면서 MD, 이커머스 전략, 마케팅 전문 인력들의 시장 유입이 활발해지고 있어요.",
+     "action": "오프라인 유통 및 커머스 기획 역량을 갖춘 롯데 퇴직 인력 대상 헤드헌팅 풀을 점검하고 영입 기회를 모니터링해 보세요.",
      "teams": [
       "채용",
       "인사기획"
      ],
      "tags": [
-      "11번가",
-      "개인정보유출",
-      "이커머스보안"
+      "롯데쇼핑",
+      "희망퇴직",
+      "유통구조조정",
+      "실적부담"
      ],
      "our_group": false,
      "talent": {
-      "level": "mid",
-      "signal": "보안 사고 발생 — 보안 및 운영 인력 이탈 가능성 모니터링"
+      "level": "high",
+      "signal": "희망퇴직 단행 — 커머스·MD·기획 인력 시장 유입"
      },
      "sources": [
       {
-       "name": "매일일보",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hT1ltd1JUN1FOd1ZTQ21zbC1NYWp2anRyNy00U0RsSXVfdUJicXo2emtpaVcyTFBfZ2V3YnoxMFJ1UjBOX3NfaVZ0d0RPcnRYQVdDWHBXNFhMVXdCVWNKeDhWUk0?oc=5",
-       "title": "11번가도 개인정보 유출…이커머스 ‘보안 경쟁력’ 시험대",
-       "date": "2026-12-06"
-      },
-      {
-       "name": "한국금융신문",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qZkxJSndsSFl5SlUySEtkQWdHVFFXdkZWTXVLWERXd2ptTVZyTTVvek9FSFlIWHF2OHVKOVphVEZQSEs5emdqdEphSmlUY2NvT1lkdTI3bDI1Vk5RX0Q2a0g5VGNUS2ZyRjA0ZHNLU1NwYkRRVFRWMDJ3M1Y?oc=5",
-       "title": "11번가, 판매자·고객 개인정보 7485건 유출…비정상적 외부 접근 원인",
-       "date": "2026-12-06"
-      },
-      {
-       "name": "동아일보",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Rc2JPSkxlWjJucElueDhFRU1vTUJPMTVXZlByNmlBeFdLM1AyZi11OHdzLWc2N2NSMThXXzgwUjNkMUlBMWVRbGt0LXhxSEgxNzMxMGVYRWs0UVlDX2xpcm83cmtmaTMxYzB0VjdUdE5QZWpXUFHSAWZBVV95cUxPOGkxZlk2N0gwVHZXbW5uWU5MamRZTnFoS1RQRjZVSVIyWkJLRjlSamRLUmptUnNJWDlPbU9TWGY3WTZnaGRpSGhEbE1pdk0zWUpBU0VpNWZMUm5WbmtOX21iajVudWc?oc=5",
-       "title": "11번가 개인정보 7485건 유출…“실질 피해 발생시 보상”",
-       "date": "2026-12-06"
-      },
-      {
-       "name": "이데일리",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWJVR3NsVkwxYlhxT2hFc0ZEUGY4TmI0VG14WHpMZm5WMnZHV09MWjhWNlB5ZTRnM0dQMENFVHF6SzRYT3p3NFMyZV9Sbkh0aDNFRTR4WFJUeHVrQTVPallWRTNhUV96V0tVOHcteUNXM21wZEJPU2x5YkJQTzEwbA?oc=5",
-       "title": "11번가, 판매자·고객 개인정보 7485건 유출…“실질 피해 발생 시 보상”",
-       "date": "2026-12-06"
-      },
-      {
-       "name": "인벤",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BQTlzY0QxekNrbE41NHVNal82dV9lRWFTbTZoUl9xajl1cWUtQXlmcTh2N04tVDZhUXE0TUtPWG4wS0dUbnB3TndpVXdPZTVleXJSanBTQ2xqVkJQ?oc=5",
-       "title": "[이슈] 11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
-       "date": "2026-12-06"
-      }
-     ],
-     "date": "2026-12-06",
-     "id": "20261207-07"
-    },
-    {
-     "cat": "labor",
-     "importance": "mid",
-     "company": "고용노동부",
-     "title": "포괄임금제 및 고정OT 오남용 기획 감독 실시",
-     "body": "고용노동부가 포괄임금제 오남용을 막기 위해 기획 감독을 진행 중이에요. 실제 근로시간과 수당 대조, 임금명세서 발송 자동화 등이 주요 점검 항목이에요.",
-     "insight": "포괄임금제를 운영 중인 그룹사들의 경우, 실제 연장근로 기록과 수당 지급의 일치 여부를 확인해야 해요.",
-     "action": "근태 관리 시스템의 데이터와 급여 정산 내역이 일치하는지 샘플링 점검을 수행해 보세요.",
-     "teams": [
-      "보상·복리후생",
-      "노무·ER"
-     ],
-     "tags": [
-      "포괄임금제",
-      "고정OT",
-      "근로감독"
-     ],
-     "our_group": false,
-     "sources": [
-      {
-       "name": "시프티 블로그",
-       "url": "https://shiftee.io/ko/blog/article/payroll-automation-and-attendance-data-management",
-       "title": "급여정산 오류를 줄이는 근태 데이터 관리와 임금명세서 발송 자동화 전략 매월 급여정산 시즌이 다가오면 인사·급여 담당자는 반복되는 확인 작업과 데이터 검증에 많은 시간을 할애하게 됩니다. 근로시간 ... 2026-0",
+       "name": "뉴스퀘스트",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oRjlpa1V4NjhXTGEySnV2YjRPd2xOZUpZbnVFcUIxNXdRb2g3UGU2UUoxZ0JvZ2RZdU5ZMkpWRUVzWDM4UG50NzJkazdkeGpYM3FZVkdINzZ2VURPaGRJdHo0VTFOZ29JcHZFT0VDYw?oc=5",
+       "title": "“희망퇴직·이자 부담에 백화점 급브레이크…롯데쇼핑, 4분기 ‘어닝 쇼크’ 예고”",
        "date": "2026-12-07"
       },
       {
-       "name": "시프티 블로그",
-       "url": "https://shiftee.io/ko/blog/article/2026-inclusive-wage-fixed-ot-audit",
-       "title": "2026 포괄임금제 근태관리: 고정OT 수당 계산·대조와 기획감독 점검 항목 고용노동부는 ‘공짜 노동’ 근절을 위해 2026년 9월 15일부터 약 두 달간 「포괄임금·고정OT 오남용 기획 감독」을 실시하... 202",
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDRXbjNzcjIzTk9wYk1DSWxrelJYbV9tSWJleS00U3lTX2E1SW5nc0prM1FicW1tTmVHRDViM29IcnEzOC1jYlRfcDFUNFBncHU0VnNMX2VuTzQ2X19Jak5pZkNveVhaRGZicGg3V2tRcVRZQkpvRlUwN09RMVFtRw?oc=5",
+       "title": "롯데쇼핑, 주식시장 급락에 백화점 실적 부담…목표가 11만원으로 하향-키움",
        "date": "2026-12-07"
       }
      ],
@@ -299,88 +415,204 @@
      "id": "20261207-03"
     },
     {
-     "cat": "trend",
-     "importance": "mid",
-     "company": "업계 전반",
-     "title": "4시간 근무 시 휴게시간 선택제 12월 시행",
-     "body": "12월 10일부터 4시간 근무 시 휴게시간을 퇴근 직전이나 직후에 선택하여 사용할 수 있게 돼요. 또한 연차 쪼개기 등 유연한 제도 변화가 예고되어 있어요.",
-     "insight": "단시간 근로자나 유연근무제를 사용하는 임직원들의 만족도를 높일 수 있는 제도적 기반이 마련되었어요.",
-     "action": "취업규칙 내 휴게시간 규정을 검토하고, 시스템상에서 선택적 휴게 적용이 가능한지 확인해 보세요.",
+     "cat": "work",
+     "importance": "high",
+     "company": "마이크로소프트",
+     "title": "MS 365 서비스 장애 발생 및 글로벌 보험 손실 우려 확산",
+     "body": "전 세계적으로 발생한 Microsoft 365 서비스 장애로 인해 주요 기업의 업무가 마비되며 최대 5억 달러의 보험 손실이 전망되는 등 파장이 커지고 있어요. 한편 윈도우 11 Copilot에는 노코드 앱 제작 기능이 추가됐어요.",
+     "insight": "그룹웨어 및 협업 툴(Teams, Outlook, SharePoint)로 MS 365를 전면 활용하는 커넥트웨이브 업무 환경상 단일 툴 장애 발생 시 업무 연속성 리스크가 매우 큽니다.",
+     "action": "사내 IT인프라팀과 협력해 MS 365 대규모 장애 시 비상 연락 및 필수 업무 대응 BCP(업무연속성계획) 매뉴얼을 점검해 보세요.",
      "teams": [
       "인사기획",
-      "보상·복리후생"
+      "조직문화·HRD"
      ],
      "tags": [
-      "휴게시간",
-      "근로기준법",
-      "유연근무"
+      "MS365",
+      "서비스장애",
+      "업무연속성",
+      "Copilot"
      ],
      "our_group": false,
      "sources": [
       {
-       "name": "시프티 블로그",
-       "url": "https://shiftee.io/ko/blog/article/part-time-worker-holiday-pay",
-       "title": "단시간근로자의 공휴일 유급휴일 기준과 추가수당 계산 방법 상시근로자 5명 이상 사업장에서는 「근로기준법」에 따라 공휴일이 유급휴일로 보장되며, 일정 요건을 갖춘 단시간근로자 역시 동일... 2026-11-18",
+       "name": "한국보험신문",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZZktkUFlrWUdmV0Z6emd3SndvUDh3RktGSjIwbkg0UUxKSUlvenBKS05SWHBOTzNnMkZ2aktyUzFPOHVwQ0dyNGEydEw1VXg3QWI1ZUhDa0llMEFjRkNBOE9zaWtVTnpqWnlR0gFvQVVfeXFMTXhkVW5GbENCalN5dWpuMWxLTU00ci1XaTFQcVkxUkZmSlBUSUNJV01MOFR5NW4xdEVVN19ITGtZb3hyaGhFcVFmNURKVGdiNi1RdTBnempPMk9nNzR0WlliOERaaTlXZFpkRDk5cGFv?oc=5",
+       "title": "‘MS 365’ 서비스 장애로 보험손실 최대 5억 달러 전망",
        "date": "2026-12-07"
       },
       {
-       "name": "사례뉴스",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCRnlLTk1qTDk4YzlCa0luMjlQWUJqQXh1aUFPVDJBVndvbzVmMU9EeEN3d3dDdjB1bTk4Tkxha2pVR3pMaFB1OEtWTzJydk0yd0YtMTlXSGRHaXRBbk5sOXd2QktVWDE2WThoNkljd9IBb0FVX3lxTFBCRnlLTk1qTDk4YzlCa0luMjlQWUJqQXh1aUFPVDJBVndvbzVmMU9EeEN3d3dDdjB1bTk4Tkxha2pVR3pMaFB1OEtWTzJydk0yd0YtMTlXSGRHaXRBbk5sOXd2QktVWDE2WThoNkljdw?oc=5",
-       "title": "4시간 근무 휴게는 12월 10일부터 선택…연차 쪼개기는 2027년 6월",
-       "date": "2026-12-06"
+       "name": "디지털포커스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tMW1CNFZYeWd1bXdWamR1NnlSNnhIVmU4NkJqQWFTMXlVbFcyUWNHb3B0WTZaaGZuM01uWWdmeHVpbjVaNkh0Zmt1MjdsSXp4ZzNRcjVPb1JuaFBwVElaekoxWEpxaDhOWlIzNVRYTDg?oc=5",
+       "title": "윈도우 11 Copilot 앱에 코드 기능 추가, 코딩 없이 앱 제작",
+       "date": "2026-12-07"
       }
      ],
      "date": "2026-12-07",
-     "id": "20261207-05"
+     "id": "20261207-07"
     },
     {
      "cat": "market",
-     "importance": "mid",
-     "company": "코카콜라음료",
-     "title": "코카콜라음료 3년 연속 희망퇴직 실시",
-     "body": "코카콜라음료가 만 45세 이상 전 직군을 대상으로 희망퇴직을 진행해요. 유통 및 영업 관리 인력의 시장 유입이 예상돼요.",
-     "insight": "이커머스 영업 및 물류 운영 경험이 있는 시니어급 인재를 확보할 기회일 수 있어요.",
-     "action": "해당 기업 출신의 영업·MD 인재 풀을 서칭하여 핵심 인재 리스트를 업데이트해 보세요.",
+     "importance": "high",
+     "company": "페덱스",
+     "title": "페덱스, 美 캘리포니아서 물류망 통합 위해 693명 감원",
+     "body": "글로벌 물류기업 페덱스(FedEx)가 물류 네트워크 통합 가속화와 운영 효율화를 위해 미국 남부 캘리포니아 거점에서 직원 693명을 감원한다고 발표했어요.",
+     "insight": "글로벌 특송·물류 시장의 네트워크 통합 및 인력 효율화 기조가 뚜렷해지고 있으며, 크로스보더 풀필먼트 분야 운영 노하우를 가진 전문 인력 이동이 발생할 수 있어요.",
+     "action": "몰테일 등 글로벌 물류·배송 부문의 해외 거점 운영 효율화 및 글로벌 공급망 전문 인력 서칭에 참고해 보세요.",
      "teams": [
       "채용"
      ],
      "tags": [
-      "희망퇴직",
-      "인재유입",
-      "유통업계"
+      "페덱스",
+      "인력감원",
+      "물류망통합",
+      "글로벌물류"
      ],
      "our_group": false,
      "talent": {
-      "level": "mid",
-      "signal": "희망퇴직 진행 — 유통·영업 관리 인력 시장 유입 예상"
+      "level": "high",
+      "signal": "물류망 통합 감원 — 글로벌 물류·운영 인력 시장 유입"
      },
      "sources": [
       {
-       "name": "더퍼블릭",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yTXdGY1Y0U0ZjbzlKUEEwSl9YdS0zZDJyaXNNVExZME50QWxDUUhrQzhGUmNyODhPT0hCLVdxX2FYUzF4emg4ZW5aVGkwY2UzX21oZ0hhV2ZEYjVKVUlRTFotaVZxVDFRdlNN0gFvQVVfeXFMUERjNk5QRm1qR01iemNmN250QVgtZVlDelUxTTAxdEZqN1RwZGVuQ1NhVko3M1c4MlVaZlJHTVJKdzJOWGpTdDUyYmVBVkFMSnBEaWhEVHRaTERaTE1XVG1zSnBmR2Rmdmd3WXlWMzR3?oc=5",
-       "title": "코카콜라음료, 3년 연속 희망퇴직…만 45세 이상 전 직군 대상",
-       "date": "2026-12-06"
+       "name": "메디컬투데이",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0QTR5MUJjVW1oMi1XOEExeTR0S2NobjgxZTloczRLd2tzampmcXA3bjhvLUp5Qzdab3hYb19wYlNqY194RUFyd1BoaVctUDRjdjB4bFgyVnY5SVM1LW5RSFBDWGZZMDFyanN0WA?oc=5",
+       "title": "페덱스(FDX.N), 美 남부 캘리포니아서 693명 감원…물류망 통합 가속",
+       "date": "2026-12-07"
       }
      ],
-     "date": "2026-12-06",
+     "date": "2026-12-07",
      "id": "20261207-04"
     },
     {
-     "cat": "trend",
-     "importance": "low",
-     "company": "오프피스트",
-     "title": "경력직 처우 협의 및 영입 전략 인사이트",
-     "body": "단순 채용을 넘어 '영입'의 관점에서 후보자의 희망 연봉이 예산을 초과할 때의 5단계 협의 전략과 성과 평가 수용성을 높이는 방법론이 공유되었어요.",
-     "insight": "핵심 인재 영입 시 연봉 외에 우리 그룹만의 EVP(인재 가치 제안)를 강화해야 협상력을 높일 수 있어요.",
-     "action": "처우 협의 시 연봉 외 복리후생이나 성장 기회를 강조할 수 있는 '채용 피치덱'을 보완해 보세요.",
+     "cat": "market",
+     "importance": "mid",
+     "company": "대한상공회의소",
+     "title": "대한상의, 실무 청년 700명 대상 '청년 커리어 페어' 개최",
+     "body": "대한상공회의소가 한미그룹 등 30여 개 기업이 참여한 가운데 기업 맞춤형 실무 역량을 갖춘 취업준비생 700여 명의 채용을 연계하는 대규모 커리어 페어를 개최했어요.",
+     "insight": "이론 교육 중심에서 벗어나 실무 프로젝트를 완수한 청년 인재를 직접 검증해 채용할 수 있는 산학·기관 연계 채용 채널의 중요성이 커지고 있어요.",
+     "action": "정부·공공기관 주관 직무 실무 프로젝트 수료생 풀을 활용하여 신입·주니어 개발 및 기획 인력 소싱 채널을 다각화해 보세요.",
      "teams": [
-      "채용",
-      "보상·복리후생"
+      "채용"
+     ],
+     "tags": [
+      "대한상의",
+      "청년채용",
+      "커리어페어",
+      "채용연계"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qaEhqY0JqUWtCenF5VVdnQnlxQnNIRFJHT1lldWhiMFphS3lZUW1MSnJoaVdwVDFSMEd3RnQ2eWJra2E2MmdGTnh5amtHTzNmRVYzOUtiSHgzY1lMdE1rUUFyQ1lrYnk3cEhLetIBckFVX3lxTFBSWmlmWklreTVKRjVjdzYyQWc5ZkVvUjc1U0pncjlTOHlyYkNtR1FfX0l2YmlUUG1FM3R4ZU50VFRXRzUyTlBsUkJXR19pQVN6UVpLaXEyakNLd0t4MlpyckFJVmtXNG9xbENZTTB1XzhRZw?oc=5",
+       "title": "대한상의, '청년 커리어 페어' 개최…실무 인재 채용 연계",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "글로벌이코노믹",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXRwdTdfRjFhTF92Tm40RWlJNXZZZDJnTFZlLWF4RzFWaVZkeDZnQWFLS3lYZmc3NDdsdTlCOEpNeVR6UW5aN2ozV2N4U1FXdlVWazdaTU5lMmRvb3FVQVJvUWllTDBBZ3gycEZFM25tOUVnLWhFUF9OMzdEUGphN3hVWHo?oc=5",
+       "title": "상의, 청년 700명 채용 '커리어 페어' 개최…30여 개사 현장 면접",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "마켓인",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ha2s0VjVzMXdCZmdXb2ZJeEcyYWduYU1jZGxwLTRaOEhsZTdDNEpCNXh2ZDdxQzV0MVJydWNTMFcweDBhWi1mN0c1UUxnLTkzSkluVVNRMHVWdDBydnZKOGdzMW5qb1AzTXc3SlRQLVA5M3M?oc=5",
+       "title": "상의, 청년 채용박람회 개최…기업 맞춤형 인재 700명 취업 지원",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "브릿지경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55QUwtVTlWQ0xRdm1DZFFodjE5NzBlLV9BaVU3Z0Rvb0VZRW05VjhaV1p4a3BTQkpFNVhlQTJhYTdvMnl3aVk4NDNRNXk5OWtTSEpxSExfYUxMZw?oc=5",
+       "title": "대한상의, 실무 쌓은 청년 700명 채용 연계⋯30여개 기업 현장면접",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "아시아투데이",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xS2g3NlBsTDRXUG1iX0U5eVpRS1h1SmRoWnVmQ1Jqc1d4Z1NEM1NfUTRVZ0lpZ3h1MDgwVDdBbWt1UU05NWtOUlZmZWlrNjA3dXk5UVpOX1NMZkpJbkY1Nms0bVVaWTQ3WUVfUGd3?oc=5",
+       "title": "대한상의, 청년 700명 채용 지원…‘커리어페어’ 개최",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "헤럴드경제",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYlU2c1NSUnVYaHdoaFgzWUZ0ZzVmcDVmOWpySExkZzZFZ3ZqMTc1M0RNMTJuQVBpblpwT1A4cTM4TE9mRks3TUJLWkIzNlEyWTFHcTR3?oc=5",
+       "title": "대한상의, ‘청년 커리어 페어’ 개최…“취준생 700여 명 채용 기회 제공”",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "이투데이",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fN3VpWVZZLU15Wm5CYkFnZTdocW9GUkRCeTI1Zmt2cmZqTmVBWkcwZDMzOGI4NEc1cTFUYXlGZ0YtaVMySk1tN0t2bVhUaERqZWVITQ?oc=5",
+       "title": "대한상의, ‘2026 청년 CAREER FAIR’ 개최...한미그룹 등 30여 개사 참여",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "이코노뉴스",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zbFFVNndjVEEzVl8tOWhNQzNMMDFRYWwzM2I1WG5TSHRRSkJoSUJ6RS0tdWt2VkJjc3hnby1rZXZlU2tKLURTcHZFaThoMGxqa1pneWIzVWJ4bzNZZmd3TXRmQVFyYmxfTWo4OUluSQ?oc=5",
+       "title": "대한상의, ‘2026 청년 CAREER FAIR’ 개최…실무 역량 갖춘 청년과 구인기업 연결",
+       "date": "2026-12-07"
+      }
+     ],
+     "date": "2026-12-07",
+     "id": "20261207-11"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "애경산업",
+     "title": "애경산업, 전사 실무 AI 교육 완료 및 업무 개선 프로그램 12건 개발",
+     "body": "애경산업이 사내 AI 역량 강화 교육을 통해 임직원들이 손익 예측, 매출 마감, 수출 서류 작성 등을 자동화하는 실무 업무 개선 프로그램 12건을 직접 개발했다고 밝혔어요.",
+     "insight": "외부 솔루션 도입에만 의존하지 않고 임직원 재교육을 통해 현업 실무자가 직접 업무 자동화 툴을 개발하도록 유도하는 사내 HRD 성공 모델이에요.",
+     "action": "이커머스 정산, 물류 배송 트래킹 등 실무 부서 대상의 맞춤형 실전 AI 업스킬링 교육 과정을 벤치마킹해 보세요.",
+     "teams": [
+      "조직문화·HRD",
+      "인사기획"
+     ],
+     "tags": [
+      "애경산업",
+      "AI사내교육",
+      "업무자동화",
+      "HRD"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "헤럴드경제",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LV0FheF9UWG0xajJUYzZjczg2TktIMXRsUmsycl80aUF0aWJPVU1rVmxqSGc2YzRvUnB5bGxTZHRVcUF2XzJVeno4MHhGOXVXZFJ0MnREaw?oc=5",
+       "title": "AI가 손익예측, 매출마감까지…애경산업, AI 사내교육 성료",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "우먼타임스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WE1PZC1OcDJoTDY5SU5kMGRZMVNjakJHWkFkemFQSHp2SFF4anpKZEhveDRFSkFJRDUxN1F6Vnh5bU5SQWU4OFFOdlNVbmF2a2NBX2YyOF83RTZPWmtjT2V3d0FxMkp3blFmQUJNcDjSAXRBVV95cUxQYTNPb3c1WkREZTlfZ09GUGpwZ2JKQTFpbDV0RW5vekJEUngwaElMYkNqTERKb2lLcHM0SFJnaDI4MTYycElvcTlyTFB3d0hIQmhyNHV3WHh6cHdYRFdpdTZMUWs0V294eXdLSGt0d2dKZTJtNA?oc=5",
+       "title": "애경산업, AI로 손익 예측부터 수출 서류 작성까지 자동화",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "인더뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NNWJ4bkpWUWFpdnFBa1JWVk16NHhCRG5hdzl0MzJTd2ZoMkV3NGhuS2NJLUl1b3U0S1JfN011bGRDZzhMbTIwZ2x1TVFZMjRXOVhhQlZFNThfRklzSXU4ZzN6TVI?oc=5",
+       "title": "애경산업, 사내 AI 교육 마무리…업무 개선 프로그램 12건 개발",
+       "date": "2026-12-07"
+      }
+     ],
+     "date": "2026-12-07",
+     "id": "20261207-09"
+    },
+    {
+     "cat": "trend",
+     "importance": "mid",
+     "company": "전문가 기고",
+     "title": "예산 초과 경력직 처우협의 5단계 및 성과평가 수용성 제고",
+     "body": "HR 전문 칼럼에 따르면 경력직 영입 시 희망 연봉이 예산을 초과할 경우 처우협의 5단계를 활용하고, 직원의 평가 불수용을 방지하기 위해 매출 외 정성 성과 측정 기준을 정교화해야 한다고 조언했어요.",
+     "insight": "AI·데이터 등 핵심 인재 처우 협의 시 단순 기본급 외 인센티브·EVP 설계를 유연화하고, 다면 평가 수용도를 높이는 피드백 문화가 필요해요.",
+     "action": "연말 평가 시즌을 맞아 비매출 부서 성과 지표 가이드라인과 2027년 경력 채용 처우 협의 매뉴얼을 점검해 보세요.",
+     "teams": [
+      "인사기획",
+      "채용"
      ],
      "tags": [
       "처우협의",
-      "인재영입",
-      "EVP"
+      "성과평가",
+      "평가수용성",
+      "HR트렌드"
      ],
      "our_group": false,
      "sources": [
@@ -392,8 +624,8 @@
       },
       {
        "name": "오프피스트",
-       "url": "https://www.offpiste.ai/articles/채용보다-영입의-시대-2819",
-       "title": "채용보다 영입의 시대",
+       "url": "https://www.offpiste.ai/articles/매출이-없는-일의-성과는-어떻게-재야-할까-2817",
+       "title": "매출이 없는 일의 성과는 어떻게 재야 할까",
        "date": "2026-12-03"
       },
       {
@@ -404,46 +636,78 @@
       }
      ],
      "date": "2026-12-03",
-     "id": "20261207-06"
+     "id": "20261207-10"
     },
     {
-     "cat": "trend",
-     "importance": "low",
-     "company": "업계 전반",
-     "title": "직장 조직문화 지수 57점, 실무자 불만 높아",
-     "body": "직장인 대상 조사 결과 조직문화 점수가 낙제점 수준인 57.5점에 그쳤어요. 특히 오너 갑질과 신고자 보복 등 폐쇄적 문화에 대한 실무자들의 불만이 컸어요.",
-     "insight": "그룹사 통합 이후 조직 간 이질감을 해소하고 수평적인 소통 문화를 정착시키는 것이 리텐션의 핵심이에요.",
-     "action": "우리 그룹 내 '직장 내 괴롭힘' 방지 교육과 익명 신고 채널의 신뢰도를 점검하는 캠페인을 기획해 보세요.",
+     "cat": "market",
+     "importance": "mid",
+     "company": "iM뱅크",
+     "title": "iM뱅크, 4년 만에 연말 명예퇴직 전격 중단",
+     "body": "시중은행으로 전환한 iM뱅크(구 DGB대구은행)가 매년 연말 정례적으로 실시해 오던 명예퇴직을 4년 만에 실시하지 않기로 결정했어요.",
+     "insight": "금융권의 무분별한 명예퇴직 축소와 시중은행 전환에 따른 핵심 인력 유지 기조가 반영된 것으로, 조직 안정성과 퇴직 보상 예산 조율에 시사점을 줘요.",
+     "action": "금융권 및 대기업의 연말 정례 희망퇴직 유보 배경을 파악하고 전사 인력 유지·퇴직 제도 계획에 참고해 보세요.",
      "teams": [
-      "조직문화·HRD"
+      "인사기획",
+      "노무·ER"
      ],
      "tags": [
-      "조직문화",
-      "직장내괴롭힘",
-      "소통"
+      "iM뱅크",
+      "명예퇴직중단",
+      "인력유지",
+      "금융권동향"
      ],
      "our_group": false,
      "sources": [
       {
-       "name": "한국NGO신문",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqVlZtUzd0VFQ3eG1uUmJ0TTUzcnhkY1E1SFBkNXduZFhtd1A3WHVQZ3pIRmJRUnVKNjB5RWs3MWJiZlVvbTlNYjAyZkNRUXFKcUdZNWlqck9QQVNodkhBemRIRG4tU0xq?oc=5",
-       "title": "'오너 갑질부터 신고자 보복까지'…직장인 천명이 매긴 조직문화 F학점",
-       "date": "2026-12-06"
+       "name": "Tbc.co.kr",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcGZSTXA5UDQ2Q0c2M0RCdFFGTWhzV3lCQ2RqcGlQZ0s4bGtHSjBTbUpDOGtqeEt4WkpJa0FvY0VaNXJJeGU1SXYzaVNhNl9sczlvWFdzQ3JsWndiZ2p6SDlyVndyQXFaVmlxTHB1M2ZuYTV5Y0dveXVOaGN0THZ5d1phU3ZsUQ?oc=5",
+       "title": "iM뱅크, 4년 만에 연말 명예퇴직 중단",
+       "date": "2026-12-07"
       },
       {
-       "name": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VMkpCVDFXcVhqdkRvczF1emNySXB3MU9DdzR3Rjk1RzhsZmxzTUZ2NF9mY29kbmM4Z3RQZWhHYUxtYW1tRGZTRmRoc3otMFJxemhxNTRmX2UtNDTSAWBBVV95cUxPT1JjMUpHeTJKRGpQX1hfQmpmY1V2VHcyOWpkTnI2RGxUSzdQVUMwdmhTSi1CUHRYZk5QQjRyMFJwZFZ3aTFhY2xVb2hsekdZR19ad0FuUE9ybTVHOVRxYTU?oc=5",
-       "title": "\"직장 조직문화 100점 만점에 57점…25개 지표 중 18개 F등급\"",
-       "date": "2026-12-06"
-      },
-      {
-       "name": "경기일보",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GeGRtVEZ0cHdIa1hGc0dlOEt0eXE5TWk2eUQ1SENQUEZfM2VQM2s0YzktNnV5cDY2a0tpT1MwYXZJMEFPbXUyTVFGcDBZZnlpNG41RzhXWjNoZEk?oc=5",
-       "title": "“상사는 만족, 실무자는 불만”…직장 조직문화 평균 57.5점",
+       "name": "매일신문",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92bE9sbE5ndzk4R3J0VEdtejBkbFVxQll1Snhmb0hmU2pNSVk0aHcwOE54RTZzeXpBNkhLX1U5VDE1aVJRYUxnSmNXelpPQlk2dUpTREhMT3dvcVdMTFpYS19R?oc=5",
+       "title": "\"차례 기다렸는데…\" iM뱅크, 4년 만에 명예퇴직 미실시",
        "date": "2026-12-06"
       }
      ],
-     "date": "2026-12-06",
+     "date": "2026-12-07",
+     "id": "20261207-05"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "신한금융그룹",
+     "title": "신한금융, AI 에이전트 1,700여 개 개발 통한 전사 업무 혁신 추진",
+     "body": "신한금융그룹이 ‘2026 그룹 AX 컨퍼런스’를 열고 그룹 전반에 걸쳐 1,700여 개의 AI 에이전트를 자체 개발해 실무 업무 혁신을 가속화하고 있다고 밝혔어요.",
+     "insight": "단순 생성형 AI 활용을 넘어 전사 실무 프로세스를 자동화하는 AI 에이전트 도입이 주요 대기업의 핵심 HR/AX 혁신 과제로 부상했어요.",
+     "action": "다나와·에누리 가격비교 모니터링, 셀러 지원 등 반복 업무에 적용할 수 있는 사내 AX 과제를 발굴하고 교육 과정을 기획해 보세요.",
+     "teams": [
+      "조직문화·HRD",
+      "인사기획"
+     ],
+     "tags": [
+      "AI에이전트",
+      "AX컨퍼런스",
+      "업무자동화",
+      "사내교육"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "여성소비자신문",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ZDJ2cUI1cVcxQnNIamNpdjh4VzJzNDNlU21vOGY5NlQ4MktaY19iSlpxX3h2MlllNTI0TnFrdklXUThYcUtZYzVxcVNiMU5yQUNNVU1mR2M0R0NZWk5SV2ZDQmRlNFU?oc=5",
+       "title": "신한금융 ‘퓨처스랩 데모데이’ 개최·그룹 AX 컨퍼런스 진행",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "백세시대",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YUWRYRm9qRFFUaVV5MTd0Z2Jzei1EdVBRTWptMjgteGFsU29MbXJMcjJlMWZvOF9uUzBuZExQQnl2Sm1uX3UyM1NFSUVucXlDS0I2aGNWT3R6Q3B1Qk1BbEVfN09NXy1fdGsw?oc=5",
+       "title": "신한금융, AI 에이전트 1700여개 개발 업무혁신 가속화…'2026 그룹 AX 컨퍼런스' 개최",
+       "date": "2026-12-07"
+      }
+     ],
+     "date": "2026-12-07",
      "id": "20261207-08"
     }
    ]

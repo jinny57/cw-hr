@@ -1,17 +1,30 @@
 {
   "date": "2026-12-07",
-  "article_count": 124,
-  "engine": "gemini-3.7-flash",
-  "headline": "빅테크 대규모 감원·희망퇴직 속 경력직 중심 재편",
+  "article_count": 123,
+  "engine": "gemini-3.8-flash",
+  "headline": "AI發 감원 급증 속 시니어 중심 채용 양극화 심화",
   "summary": [
-    "11월 미국서 AI 원인 감원만 2만 건 넘어서며 기술직 구조조정 가속",
-    "MS 6만 명 대상 희망퇴직 등 글로벌 테크 기업의 고비용 인력 재편 본격화",
-    "국내외 모두 신입 채용 축소 전망 속 실무 검증 중심 평가 체계 중요성 증대"
+    "11월 미국 감원 중 AI 관련 감원이 2만 명을 넘어서며 급증했어요.",
+    "신입 수요는 급감하고 18% 늘어난 시니어 경력직에 수천만 달러 패키지가 집중돼요.",
+    "AI 도구 차단 테스트 시 43%가 0점을 기록하며 실무 역량 검증 방식이 변하고 있어요."
   ],
   "numbers": [
     {
+      "value": "75,321명",
+      "label": "11월 미국 기업 전체 감원 규모",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGJPVjR5WU5wNTgzZ2VTelRuRFl1YmMyZnlUbV8yTWtMUWRHcHF3TWpkVUV6RkpyZTJ4VHY2cnZmX0ljbHVRdTA4dEl6bTB6Xzh3YktzcHh4LXNneldrZS1WNGlmcUx2U1dleF93V1dmOHBGeFpURnAxZTZZV2ZtZE9CNHJkNmNGT3V4M2owdWZPcXYzOGYxd1RUTTUyZw?oc=5",
+          "title": "US firms cut 75,321 jobs in November; 28% AI-linked layoffs surge 17-fold",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
       "value": "20,992명",
-      "label": "11월 미국 내 AI 원인 감원 규모",
+      "label": "11월 미국 내 AI 관련 감원 규모",
       "dir": "down",
       "sources": [
         {
@@ -19,74 +32,49 @@
           "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTlM4R3VjVGhnQUhTREFuSTlmQ0ZUU3MwYnRmejV6cnNTekhRZmJYUnRyYjhCU2tQR2tFT1M2TXJCR09lV3haUEtRYVFHWkRWa1NXV0pzQjBiM2J3c3NpWmVmVnVDU2gyOUJRdzd2bzE2cWxYWDVOdjI1OTljNDBYLVN4VHFKS1RhQmdTUHhqTldlT054MVFScTRlcGRuRXBnWEhrd0dudW1RdHpZTU9HS1d4X0ZudG4ydWJmUVpaY0Y3c3B5dE9uMGdjVmI5N01CZ2lsaTFiTHlvNGlOX25tbXgyV3AwWFlTR3dtYk5hdnA4REk0Wmx1bXRTM0phZEgxYVBMZ0t2NmMtaXoxRExkMWdUOWNDcnNoNkxPZ9IBogJBVV95cUxOZnJ2X1dWdFVhOUo2UHZLTWRLNnROOTBTeDFySThVOVNqeDdQUm42c0FVYXM4TUhRc3JMWjR1b3FqT2RFYVRPb1cyRTVvdk5mY1VxSXM2ckp2TFZzeE51RTdWLWFwd2R4dXRVd3JhX0c4V1NNa3VBUFc0S2tPMFdJbFVQdnl4NG85Z2Q4MzBpcFNObGllNzZKa0I5b2ttd0luelFoVW0yYjRtbHhyUlBBUEo3OUpMZm5JZ0xmQzRVaXVwcldpUnhmTS0xWEYxQlhiNEs2R2NOLU96NFR0aWtaMnN4Sk1DT2w1Y3I4bUdrUW8xZVJXZUgwSW1UX0ROMEJSY1ItSlBISWs0U3dYU1NvWnk4TFQtdWNpZTVBYjVsdUlJUQ?oc=5",
           "title": "AI blamed for 20,992 US job cuts in November alone: What the latest layoffs mean for Indian students purs",
           "date": "2026-12-07"
-        },
-        {
-          "name": "NewsNation",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGxqMGdNX29DTzUtNWp2b0ZYSG5tcDJaa2RDcEs3eVhZSFh6ZWJSLVZuTXFRVlc4TXpabmRqeVQxSkNSUlk5V0hUMUdPbmRER3R6Ung4aTc1X3dGc0p1VjFXWFhzR2hBMEc4YmtyRU8zaUZfaVVMa2E0REN5d0tQQTBJLWl0MDc1bEHSAY8BQVVfeXFMT1hhOUJ0RVNtR1gzY2hXYUJlRm82SDZGWXoxc21YN25iOHlRQUJWbjFMQ2VObjdFN1A1Q0h3cEpNcGcwdDZKelROcFlxRDk1QVB0ODFmdHdKdUlaOWJRa1hHb2VKdjNQb3ZaU3IzUzd0ck9QQ05OcnlsRm13WS01eGRrWHdOVjBPaDNuOWk4ZTQ?oc=5",
-          "title": "AI blamed for nearly 21,000 job cuts in November",
-          "date": "2026-12-06"
         }
       ]
     },
     {
-      "value": "60,000명",
-      "label": "Microsoft 자발적 퇴직 제안 대상 규모",
-      "dir": "down",
-      "sources": [
-        {
-          "name": "News Karnataka",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVhlUzRNSU8xUnM4RmdqeGtzQmhOb2x1dWQwQnlNYmRrOUdiM1dleHdpTHJFUjB5REp3VmQ5eGQ1SVlTaC1jVXItaHp2dHhlbEFYQXAzQ0E1X1pjRHhoTnNGa3NNOE43M1hDOGNUMnFkbnNxYkFmZ2JIU0FFS3BEV2pfQU16LUV4Zmt4VTl6Zi0wNnAwNTNUbQ?oc=5",
-          "title": "Microsoft 60,000 employee buyout nears deadline",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcklvV0h3MUpDTVZaNnItTUN2Nk5lSUFaUUY5OGNwTXlhbmF4N29GaG1UMENkVmplYnMwX3RVMWUtWjVwejd0ZlJYTWNxZ0o2T0RFeVRBODBuSDd2X20zY0Z3TkI0SjRaQTVucjNtZ094bFRaQ0t0WGhwTlZPLS1hOVk1cDFzcWdDcGhUaWV2Qm5aOFRCeXZLQUZVTUxST0NCLWZzaUJHSlF4LUt0aXA2cHU5ZGg4QjhzS2gtUW44bjltcE44dV9XbDlJUVB6SHdLV3lIaWlPUFpMQzN1U0JxRjNCOTVLeGpvTGVMa19yWTl0WVdZT29MUWQzOVRzOER0dWctTTRnemVFWEtNaVpPdFhxTXgxS0tobkFrNXJBdnBULUwtSDB5VkdaajBNRUJxVzFCQTYyZFI1RWlySThjNjJ3eEZtQklTcURiNERMQjZuUdIB1wJBVV95cUxNOWoycV9ma0szRW1rOV81YnJsQm5obk9IZk1hOTdjdWh2YWxDWkcxY1VDSVdXTXIxV2djcUpJVXBQWmNMSG1LNzZRR3c5ZGNuVFp6WHVlcE0zVVZTNFE1aTRyYjJmUnBjOXdkcDNTLXlOUGZiRXY5UUxuRUpIV1pRcWJvaUlDSXpNaE9aNkpPaWl0Y0VMT1dsZEpwRVlrUlRHRlYwNXJaTDlVbmZ5Uk05djExWjJnd2YzUFdaUUVFYWZsb3IxaEdOYkYtTEp3X1hpTU9RSk1jYzN3Z082SUVlSE9VNzRrMEdoNWtDR2RVbWctdjVDSDA4NDgyQzYzWXg3R2ZqMzJzQlJCaXk5TTdMZUhXazhIcnJsUzFSNXlYZzBVZmtoM0VKY1ZlQm9Bckt1R0JoV1ZTTldWejNjcTQ0TTNXekp2M3pyc2dxc0drYmw5STNpYlBj?oc=5",
-          "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "Inshorts",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXFuSC1HbUpOWTVhcUxBZnVfb3ZLYUFPbU1nUldUdGJ0dGU4T2w5eXNaNUhuZEIxdk5iWE04ZGVYbnM2a3p5dXE3enk2bUJ2NVd3YUMtMjRPWnRfQTExNjZ6NkRIdWY4bHZWSzVuR0xYaDdpX2NvOUNsU2xaenlFd0tGQlhPcjc3dHRrZnc1NFpFTlI2SVVN?oc=5",
-          "title": "Microsoft's 60,000 employee buyout nears deadline",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUC00THZZNXNjMzJLaDhxbTE5ZXBqcnc5SGU3WjFFNUVoNUNqZ3c1RGtDbG1WdGc1eEdIN1hTazBYYTZuclpnSlFiS282d0dDWEZybmNOaGh5XzdQVVRkM091bmVsUlpsT1Q0NkRfQ2pad1Fnam83LW9tZkZya2t6TkRZWURFRnBja3JDZzZhd1VPQnFad1BiVURSZ1FNUDQ?oc=5",
-          "title": "Microsoft Buyout: 60,000 Staff Offered Voluntary Exit as Nadella Says Vote With Your Feet",
-          "date": "2026-12-06"
-        }
-      ]
-    },
-    {
-      "value": "667개",
-      "label": "Anthropic AI 분야 채용 기회 수",
+      "value": "18%",
+      "label": "미국 내 시니어급 채용 공고 증가율",
       "dir": "up",
       "sources": [
         {
-          "name": "Global South Opportunities",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GdUtZZGxmN1FOWERuNnY4MnJKUG1GNFVYQzV6V21tLUNCazU0RTJFN2pWLW9TcWp3Rnd2THJPMVlMMk5Dek9yZWNVWmZKejEzdkdsRERuUFpvMkRlTloyOXNJU3N5aGhzOWJKc2VUZkZCOWc?oc=5",
-          "title": "Anthropic Careers 2026: Explore 667 Job Opportunities in AI Research, Engineering, Machine Learning and AI Safety",
+          "name": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lT3RFaEtNamhkbUsyaWNRTERST2NyRlhESnNDckFEQ2hYQ2lnd0w4M3N6V2FtcERvVVJkczM2NjJteGo1Zjl4UThvV1UwSm9OVU4xc1FR?oc=5",
+          "title": "'Skip the rookie, pay up for the veteran': Senior-level job postings in US surge 18% in a year",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "www.ppss.kr",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UUFBVVM5cC1BN0ZSVGxlMy1oOGd1LTNoU0R5eWlRVy10N0Z0R2UtZk9tZWgwaW9CSzlpVHEtYkNoNEZWRjMzbVF0Z1laU2FGXy1KUGpSbWVMNm1laEUzaU5aTTQ?oc=5",
+          "title": "美 고연차 채용 공고 18% 증가...AI 확산에 신입·경력직 양극화 심화",
           "date": "2026-12-07"
         }
       ]
     },
     {
-      "value": "44%",
-      "label": "AI 활용 기업 중 청년·신입 채용 감소 예상 비율",
+      "value": "43%",
+      "label": "국내 채용 테스트서 AI 차단 시 0점 기록 응시자 비율",
       "dir": "down",
       "sources": [
         {
-          "name": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ILVJqZXo2Ri04VUVRYV9RVG9EUURkOHBUQVc4Q2o2WmpNdEV0b3FRNW9EcVRCQnBmekZTMU5uLTd4bnRJTXVqbVFSYw?oc=5",
-          "title": "AI-Using Companies: 44% Expect Hiring of Young, Entry-Level Workers to Fall",
+          "name": "서울신문",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1NucTNxSS1KMWJvb1BubThJSUh1SGZ4eDhCX1U4UmZEN3EyUUdsenktM3lxVVRZZGM4YnFycUxsWTc4UGNLaWhtYWF5aGtXZTU5bWxWbFJ2bTM1TUtkNkp3ajhNNTlpWUtUX3poS1BMdHJ3WU5nWVAyalBlSDRPb09sazlENnNh?oc=5",
+          "title": "[단독] AI 막으니 응시자 43% ‘0점’, 상위 25%는 평균 55점 그쳐… 당신은 인재입니까[AI시대 채용 전쟁]",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "서울신문",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XQjVhRmhHNU1EbUFhN29fc05nMS1PN1JiRUltbFRGZVAxNVBDeE1EbFhVYl9WQlNYbmJET1V0V0J1VWtaQ25OR3dBS2tYeEZXNHdDRFVHTQ?oc=5",
+          "title": "AI 막으니 공채 응시자 43% 0점… 당신은 인재입니까[AI시대 채용 전쟁]",
           "date": "2026-12-06"
         },
         {
-          "name": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rVHo3T2s4dmJxQVBSaElsY3U5WEVkeGVNQ0JCS2NwYmdoQmtHMzl6Wk9LS0VSZ3VuNFFKYjRrWXZDczFjS3ZUWXhKbHdWQQ?oc=5",
-          "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
+          "name": "서울신문",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vVlNVaFR6cDIzNnV6d2VJeTVsQ2RMMU40WXVuRldoX3dSd3ZGWExUQVEweXg5VFBKdE91bHJvMF9aUTVlNnRyNjlPTkw0S3ByUHE3d085T0g5QXl0Y2M4N1FYR3V6TmM1YUg3NnhETjFQOHVqczBrRE56SQ?oc=5",
+          "title": "[단독]AI 막았더니 43%가 ‘0점’… 기업들 ‘AI 인재 뽑기’ 실험 중",
           "date": "2026-12-06"
         }
       ]
@@ -94,17 +82,32 @@
   ],
   "layoffs": [
     {
-      "company": "Microsoft",
-      "kind": "자발적 퇴직",
-      "size": "60,000명 대상",
-      "pct": "",
-      "note": "미국 직원 대상 자발적 매수(buyout) 마감 임박",
+      "company": "미국 기업 전반",
+      "kind": "감원",
+      "size": "75,321명",
+      "pct": "28%",
+      "note": "11월 감원 중 AI 연관 감원이 28%를 차지하며 17배 급증했어요.",
       "sources": [
         {
-          "name": "News Karnataka",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVhlUzRNSU8xUnM4RmdqeGtzQmhOb2x1dWQwQnlNYmRrOUdiM1dleHdpTHJFUjB5REp3VmQ5eGQ1SVlTaC1jVXItaHp2dHhlbEFYQXAzQ0E1X1pjRHhoTnNGa3NNOE43M1hDOGNUMnFkbnNxYkFmZ2JIU0FFS3BEV2pfQU16LUV4Zmt4VTl6Zi0wNnAwNTNUbQ?oc=5",
-          "title": "Microsoft 60,000 employee buyout nears deadline",
-          "date": "2026-12-06"
+          "name": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGJPVjR5WU5wNTgzZ2VTelRuRFl1YmMyZnlUbV8yTWtMUWRHcHF3TWpkVUV6RkpyZTJ4VHY2cnZmX0ljbHVRdTA4dEl6bTB6Xzh3YktzcHh4LXNneldrZS1WNGlmcUx2U1dleF93V1dmOHBGeFpURnAxZTZZV2ZtZE9CNHJkNmNGT3V4M2owdWZPcXYzOGYxd1RUTTUyZw?oc=5",
+          "title": "US firms cut 75,321 jobs in November; 28% AI-linked layoffs surge 17-fold",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "company": "Microsoft",
+      "kind": "자발적 퇴직",
+      "size": "60,000명",
+      "pct": "",
+      "note": "글로벌 직원 대상 희망퇴직 신청 마감일이 임박했어요.",
+      "sources": [
+        {
+          "name": "TechGig",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWEV5TFNXbnVzYXdZaGZKcGY4NllnZFNldGx2T0pSOXQzNUR4NkRPeUxTcUpJRzE1X1NPaUpPTERoSURlZVBTTldXMU4xNnpiS0YwX3hlMEt6czlkeGJHVXFyMC1wc3ljb1NVVGFKYW1RUENCZ0liekhseWVpQWp0dVhPYjgyY3NQbE80YmZlWkJwRjVXckVSeHAyWmtuTjQtTmxZeFZVYWVxN3RiR3I0VnlsN09CcFBfUWZDaUxiMTBjcXU0S1RNWDlXRzQxaDFuSm1iUnRBaGRGMlJ5eW1OanpUbE42bm5Ob0lBbVU3dDZwLWtHMHRES29iRFd6d9IBxwFBVV95cUxPRC1QSldnMWFXYURKdDFvbVV4SjRlSm9YYTFGV3N3bGNwdFBzbndNekczSGJ5d3d4aVg4eUQ3ZHVKMk1sdXYtTEdCZ3A3UVZnZW9SRWQ3aklEdkVmUHlZM0pNeUFQVlNySmY4cFNUX3RSbmxXR0lXc0pEWXNLLTlhaklLQlVaYTR6eFp4M1VXUGxCZVA0ZUpidGxkXzl6SkJwS3MtQm5zTXZ3bGphX3liR0NjNFEyRTV2eUgyemxMbVhsSFVFeEtz?oc=5",
+          "title": "Microsoft voluntary exit offer deadline nears for US and international staff",
+          "date": "2026-12-07"
         },
         {
           "name": "The Times of India",
@@ -125,9 +128,9 @@
           "date": "2026-12-06"
         },
         {
-          "name": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSWtrZlFyS1IwMGZfcWJKS1F2YUx2WmdWcWQyQW9feHBGSDhCd1ZSVXVUR2pwb09MLXdWVXk2bm1UWXlkZjl1SERlYktDQ2cwb2t4UFR5V3h1X1JBWFNwWU8tdkxqS0JRRkpoT0VYUG9BVXI2ejYtZjVEQWJhdHpaeTdkazdackNfNGU5MGFvSm96dm5kUnY1SmtiRS16cHAwVzhsMzd3UnhKU0JicllnNjVjRzhqc3ptM1BzcDhRc0JSUlhqYWFKNmpoSm1LcktJdy1Sck56eDBrMEY1X2pXOThKaWlXNGlSRUdHdXNxcVZOcWQzN0FCcTJQTlZmQ0NlM2Nj0gGIAkFVX3lxTFBJR3lBSzFDSUFWanphRG5oLU16QmVIc2RGRzNTNU9TdkxqTDFyME1fWllPdzN0OHBvTkJUaElKV1hsUkJmM0NTZHB1eGtNLUdmZXpfN0RSaVBoYjFnZWFuRzRNQmFvM04xWEdGclFUNzVXbE00X0tjWjhlYll6RUFqWklNQWJua2Z4cU91N3FOQjVDMFhFNk4yMDE1dDlVRlY5WmxZd2x2UWpFazZ3bHRfWnFYWC1PMmh4ZmUzV25WNkw5aUVHMDdlLUMxQVBHYnlyMVROZ3RJZXF5R1QzV2VjbkEyWHlhT2xfeGc2VEtLWVJuX3dzdmROWWJIX3hGMmlPT1JFR29idw?oc=5",
-          "title": "Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible?",
+          "name": "News Karnataka",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVhlUzRNSU8xUnM4RmdqeGtzQmhOb2x1dWQwQnlNYmRrOUdiM1dleHdpTHJFUjB5REp3VmQ5eGQ1SVlTaC1jVXItaHp2dHhlbEFYQXAzQ0E1X1pjRHhoTnNGa3NNOE43M1hDOGNUMnFkbnNxYkFmZ2JIU0FFS3BEV2pfQU16LUV4Zmt4VTl6Zi0wNnAwNTNUbQ?oc=5",
+          "title": "Microsoft 60,000 employee buyout nears deadline",
           "date": "2026-12-06"
         },
         {
@@ -141,9 +144,9 @@
     {
       "company": "Amazon",
       "kind": "감원",
-      "size": "약 1,000명",
+      "size": "nearly 1,000명",
       "pct": "",
-      "note": "출근 전 이메일 확인 공지하며 인력 감축 단행",
+      "note": "출근 전 이메일 및 스팸함 확인을 공지하며 약 1,000명을 감원했어요.",
       "sources": [
         {
           "name": "The Cool Down",
@@ -154,46 +157,22 @@
       ]
     },
     {
-      "company": "Archer Aviation",
-      "kind": "감원",
-      "size": "",
-      "pct": "20%",
-      "note": "보잉 Wisk 인수 며칠 만에 인력 20% 감원",
+      "company": "Scale AI",
+      "kind": "조직개편",
+      "size": "dozens of jobs",
+      "pct": "",
+      "note": "조직 개편을 통해 프론티어 데이터 부서 수십 명을 감원했어요.",
       "sources": [
         {
-          "name": "MiGFlug",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVFjS0lnU2pXWm0xTEgwcDR4YlBYWFhLdV9Pdm1zQWswb0d5a0MzWWE4Q0xTczZ4dEViUkN3SUJkNUhTUjF3bUdISndQSU5TMTc2SjJfS2FWRDlJc0ZkVlZ2WElseVYtaGc0bUMwVGdJT0ZtZ0h5SjBzeXFZWTRkQm1LSmtRdGxXLWVJa040N3F0QUV4VDJXNVRKRGNhVkpyaHc?oc=5",
-          "title": "Archer Aviation Layoffs: 20% Cut Days After Buying Boeing’s Wisk",
-          "date": "2026-12-06"
-        }
-      ]
-    },
-    {
-      "company": "Playtika",
-      "kind": "감원",
-      "size": "",
-      "pct": "15%",
-      "note": "AI 및 수익 압박으로 2026년 들어 두 번째 15% 감원",
-      "sources": [
+          "name": "TechGig",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYU1xMFNFNURkTEl5MUwwMVVUOWJhZUJ2SDBsZkVmcGl0Z1hsZWR3Nm1oR3BhZExENnNJNXMzMFE2RFlYRk9kX3huRlpXWm9QYUFsd0g5eDJqOW1SY3RVWEJMZTlrY2JTckZzWjVrdEx6Mm9MS3FfWGdCempCS25nNEdmT1QwYzlvS0RTNXpGWmtkSmNKekdpN2xpbWZZVTA4UE01MWZfeEJVU2VlbGJyWXB0akJmOElGQ09wQkljeTAwRi1GOWJvMkJBNVNTVmw0d2VBYkUwS2dKRk1yazE2YUZBLTZoQ1Nod3ZwaHhXTW1oenfSAcMBQVVfeXFMTTVOTk1iQXFETEJGTUdLY1o4RzlRRmJfMGJQMktvMGFlSEZsRDJJa0xMbV91akYyUUZ4a2lzRzh2bmhaSVB3eF8xMjk5Ulh5bmxJRERwVnh6Vl8wM0l6TDllMDVaS2h1WGFsdlJFXzhBU3VQdmJVMVVnU3RVZUc5aFhfZm5iaV9PNV9HZm9YZFB4RGdGdGp4bUZSWjRGNjNYV01WaEVrUjAzejBCeG1zVW00cUxPVEhpOEJIcUZ5VUNVVmRV?oc=5",
+          "title": "Scale AI cuts dozens of jobs from frontier data division in restructuring",
+          "date": "2026-12-07"
+        },
         {
-          "name": "mxdwn Games",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQenlNeWJRV0J5a3VXeW1lOGlMOUFXUmpocFA2WFR6clV3UXVnaEpabl9zMGhqbEdBMnZaUC15anRlbUhwQktmYWlMZHYydDlYdmhHTTgtYWxkV090UUpXcUd5LXJtWWp6cVduMlY4REJWdHN6amY4Y2tGNHRsbGVpNHQyczF5djZZN2dDb2lOYkg5cDN4VmN0MkJVNHR6ODZQWGFVdFFWckZPbmh1V3dVY0RaSkp6LVBPSkHSAb8BQVVfeXFMTlVWZW8zUnZHT2RLRmpaamNCbERzUkFwTUZLa0ZrLWFIcU1nTWo0Sm1GTnFDZmZFYTA1bnlPcUxRQm5mZnNWa2JlTERQOEhDTXJqV1p3LXlsMzd6Y0h0bm1JRzlLOVpRTWRxTXltOTFRcDBiMG9xYkVFV0hTdVo0WC1YSGtwYlczdmVhTElEd01WVFRDd3ktandHRDIxcjg5WjA2VFNwb1VpUW9wZnFWWmtVLXA2YV9kVTdDOGFaelk?oc=5",
-          "title": "Playtika Announces Second 15% Workforce Reduction in 2026, Citing AI and Revenue Pressures",
-          "date": "2026-12-06"
-        }
-      ]
-    },
-    {
-      "company": "Teads",
-      "kind": "감원",
-      "size": "",
-      "pct": "17%",
-      "note": "부채와 매출 감소 위기 심화로 인력 감축",
-      "sources": [
-        {
-          "name": "CTech",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zaDZuQnJZMTlPTFd5Q3BENkxidFROdXhEbi1sTzY1Mi11MGR1R3o5SzVmYjdpekhOc1NiS1YxUG9YNDZaTzVRVFoyMmRfRlpVYThPLUhDQmI3V3hWci1TX1FSQmF6bEU?oc=5",
-          "title": "Teads cuts 17% of workforce as debt and declining revenue deepen crisis",
+          "name": "Storyboard18",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDNkUEltcDk1WG5GcWZVRzBYWVp3WmxkV3pTMkd1cDZKRXdnbzZuRHd5M1dSRHhkVlM4ZHdzRFNYUFB2NzlUU2VkREtfZXN5TUZGcGk1ZEp0NzlTSUVsSlJoTnFTcXlNV2FjZlNVQS1VMEdCVE0zbVdTaXFhMHJSUXRmam50dzYxTTNiaEp0TG53TTNuTjN5VkZYWndzLS1HT2xrUHBnMkxvbkJDTmxrVTB5bkswMEViRlFfWHh0REg5QlXSAcgBQVVfeXFMTjFKdEVEblV4Q2lzdEx0aGZmVXZvMkh4VDFWSFFXSlpoYzVqenJDZnR0TzIxYjZqaUx3Z2UxVUdZaUQtZ0VPek02RmRHelNDTmdUVjVmbnJqZGdXTmdXeE5qSGhGUE9CT3VvRFFFM1ZxTXZ3VmNWQmNON1F6YnhHWi1LOFRodl9aajhoM1gtNXRCZEF6N21mNl92NjJGNjlkQm54WlFrWnkwRnZZZW1aTFVWRVNGU1FGRTlITFdDUXYxSzZITnc5STM?oc=5",
+          "title": "Meta-backed Scale AI cuts dozens of jobs in fresh restructuring",
           "date": "2026-12-06"
         }
       ]
@@ -202,8 +181,8 @@
   "hiring": [
     {
       "company": "Anthropic",
-      "role": "AI 연구, 엔지니어링, 머신러닝, AI 안전",
-      "note": "AI 핵심 분야에서 667개 채용 기회 오픈",
+      "role": "AI 연구, 엔지니어링, 머신러닝, AI 세이프티",
+      "note": "2026년 기준 667개 규모의 대규모 직무 채용 기회를 오픈했어요.",
       "sources": [
         {
           "name": "Global South Opportunities",
@@ -217,26 +196,36 @@
   "roles": {
     "up": [
       {
-        "name": "AI 리서치·엔지니어링",
-        "why": "AI 모델 고도화 및 기술 안전성 확보 수요 급증"
+        "name": "Forward Deployed Engineer",
+        "why": "PM 없이 고객 현장에 직접 투입되는 직무로 급부상했어요."
       },
       {
-        "name": "숙련 엔지니어 및 기술직",
-        "why": "AI 도입 국면에서 경험 많은 시니어 가치 상승"
+        "name": "시니어 소프트웨어 엔지니어",
+        "why": "AI 도입 후 검증 가능한 고연차 수요가 18% 급증했어요."
       }
     ],
     "down": [
       {
-        "name": "엔트리 레벨(신입) 엔지니어",
-        "why": "AI 도구 대체로 단순 작업 축소 및 진입장벽 상승"
+        "name": "신입(Entry-Level) 엔지니어",
+        "why": "AI가 기초 코딩과 단순 업무를 대체해 채용문이 급감했어요."
+      },
+      {
+        "name": "프로덕트 매니저(PM)",
+        "why": "배포 엔지니어가 직접 고객을 대응하며 일부 기업서 배제돼요."
       }
     ]
   },
   "korea": [
     {
-      "company": "국내 채용 시장 전반",
-      "note": "공채서 AI 차단 시 응시자 43% 0점 기록, 역량 평가 방식 재검토 대두",
+      "company": "국내 기업 채용 전반",
+      "note": "AI 도구 차단 코딩 테스트서 응시자 43%가 0점을 받아 채용 방식 변화가 일고 있어요.",
       "sources": [
+        {
+          "name": "서울신문",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1NucTNxSS1KMWJvb1BubThJSUh1SGZ4eDhCX1U4UmZEN3EyUUdsenktM3lxVVRZZGM4YnFycUxsWTc4UGNLaWhtYWF5aGtXZTU5bWxWbFJ2bTM1TUtkNkp3ajhNNTlpWUtUX3poS1BMdHJ3WU5nWVAyalBlSDRPb09sazlENnNh?oc=5",
+          "title": "[단독] AI 막으니 응시자 43% ‘0점’, 상위 25%는 평균 55점 그쳐… 당신은 인재입니까[AI시대 채용 전쟁]",
+          "date": "2026-12-07"
+        },
         {
           "name": "서울신문",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XQjVhRmhHNU1EbUFhN29fc05nMS1PN1JiRUltbFRGZVAxNVBDeE1EbFhVYl9WQlNYbmJET1V0V0J1VWtaQ25OR3dBS2tYeEZXNHdDRFVHTQ?oc=5",
@@ -245,51 +234,116 @@
         },
         {
           "name": "서울신문",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1NucTNxSS1KMWJvb1BubThJSUh1SGZ4eDhCX1U4UmZEN3EyUUdsenktM3lxVVRZZGM4YnFycUxsWTc4UGNLaWhtYWF5aGtXZTU5bWxWbFJ2bTM1TUtkNkp3ajhNNTlpWUtUX3poS1BMdHJ3WU5nWVAyalBlSDRPb09sazlENnNh?oc=5",
-          "title": "[단독] AI 막으니 응시자 43% ‘0점’, 상위 25%는 평균 55점 그쳐… 당신은 인재입니까[AI시대 채용 전쟁]",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vVlNVaFR6cDIzNnV6d2VJeTVsQ2RMMU40WXVuRldoX3dSd3ZGWExUQVEweXg5VFBKdE91bHJvMF9aUTVlNnRyNjlPTkw0S3ByUHE3d085T0g5QXl0Y2M4N1FYR3V6TmM1YUg3NnhETjFQOHVqczBrRE56SQ?oc=5",
+          "title": "[단독]AI 막았더니 43%가 ‘0점’… 기업들 ‘AI 인재 뽑기’ 실험 중",
           "date": "2026-12-06"
         }
       ]
     },
     {
-      "company": "국내 기업 전반",
-      "note": "AI 활용 기업의 44%가 신입 채용 축소를 전망하며 내부 재교육 선호",
+      "company": "국내 AI 활용 기업",
+      "note": "AI 활용 기업의 44%가 향후 청년 및 신입 채용이 줄어들 것이라 답했어요.",
       "sources": [
         {
           "name": "매일경제",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rVHo3T2s4dmJxQVBSaElsY3U5WEVkeGVNQ0JCS2NwYmdoQmtHMzl6Wk9LS0VSZ3VuNFFKYjRrWXZDczFjS3ZUWXhKbHdWQQ?oc=5",
           "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
           "date": "2026-12-06"
-        },
+        }
+      ]
+    },
+    {
+      "company": "두산로보틱스",
+      "note": "평균 연봉 7,233만 원으로 국내 로봇 상장사 중 두 번째 처우 수준을 나타냈어요.",
+      "sources": [
         {
-          "name": "사례뉴스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tejhGdDhDLUM0OVM5bENuOHNBOTRDLU95NjgwNmlFemFtaDIzYmcwZ0I3eURoNDdMMEdEX3psUzFGZ2ZwRlVRdzdkdVZVMTMyc2Z2NXdMTkFtdW5USkNYZFpPN1dkX2IyLXBpczFCd9IBb0FVX3lxTE9tejhGdDhDLUM0OVM5bENuOHNBOTRDLU95NjgwNmlFemFtaDIzYmcwZ0I3eURoNDdMMEdEX3psUzFGZ2ZwRlVRdzdkdVZVMTMyc2Z2NXdMTkFtdW5USkNYZFpPN1dkX2IyLXBpczFCdw?oc=5",
-          "title": "새로 뽑기보다 안에서 바꾼다… 고용주 59%가 고른 직무 재구성",
-          "date": "2026-12-06"
+          "name": "티스토리",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sUEJZUTlMd3RzelhDeXNwa256ZDJ0MG5qRjJOQlVGQ2F3dGNWdHNqZ3ozZUxvUmNoZ1I5Mjl3dGJMVTUxZXJpQ1J5c2JzSDlqc3c?oc=5",
+          "title": "두산로보틱스 연봉 7,233만원은 로봇 상장사 둘째 — 유진로봇·뉴로메카·레인보우 4곳 맞대결",
+          "date": "2026-12-07"
         }
       ]
     }
   ],
   "items": [
     {
-      "id": "t20261207-00",
+      "id": "t20261207-02",
       "region": "global",
       "importance": "high",
-      "company": "Microsoft",
-      "title": "Microsoft, 6만 명 대상 대규모 자발적 퇴직 프로그램 추진",
-      "body": "마이크로소프트가 미국 내 6만 명 규모의 직원들을 대상으로 진행한 자발적 퇴직(Buyout) 접수 마감을 앞두고 있어요. 나델라 CEO는 잔류 의지와 적합성을 강조하며 조직 슬림화를 추진하고 있어요.",
-      "insight": "글로벌 빅테크 출신 엔지니어 및 플랫폼 기획 인력이 시장에 대거 유입될 수 있어 시니어 풀 소싱 기회로 활용 가능해요.",
+      "company": "테크 업계 전반",
+      "title": "신입 기피·시니어 쏠림, 1,000만 달러 패키지 등장",
+      "body": "AI 도구 도입으로 주니어 채용은 얼어붙은 반면 미국 시니어 채용 공고는 18% 증가했어요. 최상위 검증된 경력 인재는 약 990만~1,000만 달러 수준의 보상을 받아요.",
+      "insight": "이커머스 가격비교나 물류 최적화 아키텍처를 이끌 핵심 리드급은 보상을 차등 강화하고 주니어는 육성 체계로 전환해야 해요.",
       "tags": [
-        "Microsoft",
-        "자발적퇴직",
-        "빅테크"
+        "채용양극화",
+        "고연차선호",
+        "처우경쟁"
       ],
       "sources": [
         {
-          "name": "News Karnataka",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVhlUzRNSU8xUnM4RmdqeGtzQmhOb2x1dWQwQnlNYmRrOUdiM1dleHdpTHJFUjB5REp3VmQ5eGQ1SVlTaC1jVXItaHp2dHhlbEFYQXAzQ0E1X1pjRHhoTnNGa3NNOE43M1hDOGNUMnFkbnNxYkFmZ2JIU0FFS3BEV2pfQU16LUV4Zmt4VTl6Zi0wNnAwNTNUbQ?oc=5",
-          "title": "Microsoft 60,000 employee buyout nears deadline",
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJRW9PdXFSZnZfSVpEeXh4SDc0S21HVC00Si1LV0Z5T3M5eENBNWpNNlIzNzNTQVB0RW5Id0JiY0tVaUFqYml4VEhQb2hPZmlMOUNFYVlDUzdoX3ItMTkxUWR2R3RRR3gwUUp5Z3dmbk1zLVgxRlE?oc=5",
+          "title": "AI Reshapes the US Hiring Market: Fewer Entry-Level Jobs, Experienced Talent Commands approximately $9.9 Million Packages",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNHkxSl9jREZXX2IwR1RscGhmdElmSDR5NS1zWWFCT1RuSEJjVDktQUFjdXp1bHhDR2drTjc4U3pyRmpOcFhtcFBtWkR5R1E1blUydHItZWRBekNoeW9mVWNzeGpkemxhSW1DSDFfMGJYbU9fM2FOWV9FeFFETEQwZ1BnYnhrTkRnWTZUaUN6QUtrTDZROWNNYWdtNThwbXM4TWlLWDBlRS1Wdi16VEhLVnFPVk4xM3JkVmtuMkJZWmxSSU1uY3lVQkR2NlY?oc=5",
+          "title": "AI hiring boom rewards experience as entry-level opportunities shrink",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aeXY5am5vNHF1bWEyS3RXdFlvYW5yVHRuRjdkQm1yYzZBTDVDYzJDNXZQVk16d3NVYzR2ZFVURzNGX3hqUXFRVW9JZE5pWUc0YjZteFljdzhUSXllN2huRjdvRGg?oc=5",
+          "title": "AI Replaces Entry-Level Workers, Experienced Talent Gets $10 Million... U.S. Hiring Market at 'Opposite Extremes'",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lT3RFaEtNamhkbUsyaWNRTERST2NyRlhESnNDckFEQ2hYQ2lnd0w4M3N6V2FtcERvVVJkczM2NjJteGo1Zjl4UThvV1UwSm9OVU4xc1FR?oc=5",
+          "title": "'Skip the rookie, pay up for the veteran': Senior-level job postings in US surge 18% in a year",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVzV2M1RWZVEtMU16eTdNd1U4YVQ4VGdOOVYzSnpfcU1wUkxLalVUeUF3QllKNTFZNGpUX0VUN3VLTVlQSTNsV3hYekQ3YnhUTXVVeTcwTU5VMDQxYzFWVnBxMDU3TTZ6RG5XN29PbmNzT25wLUtiVlNMZnpmN1lxRUtYbWxhdDlyeWN3RnJlbm0?oc=5",
+          "title": "Entry-Level Hiring Is Weak as Demand for Veterans Rises: WSJ",
           "date": "2026-12-06"
+        },
+        {
+          "name": "www.ppss.kr",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UUFBVVM5cC1BN0ZSVGxlMy1oOGd1LTNoU0R5eWlRVy10N0Z0R2UtZk9tZWgwaW9CSzlpVHEtYkNoNEZWRjMzbVF0Z1laU2FGXy1KUGpSbWVMNm1laEUzaU5aTTQ?oc=5",
+          "title": "美 고연차 채용 공고 18% 증가...AI 확산에 신입·경력직 양극화 심화",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HbzBxTk50b2JaOURPU3ZSTV82V3pOZDFGa2Z4dWhWREo1YVBoQlBSaGFlQWFtMktTazV0ZnZsVHR5NHFfSlA3QVBSNk5wNFMybk53Nms1RllXdnBIRUptTTRNRlR5bTZU0gFuQVVfeXFMTldOZmRGZGNZd2VKQmRtTHo3dUhvSUZXRlZsMHJ3MENqcHhMNjcxYXhfbHBzTjRjeWhRYXZWT3pJTXpHNk9rTVFacGxVQ2JfRUdObW1pdWVxdEpOMG9Qcl9kcGFpZkhIejBRUjNrU3c?oc=5",
+          "title": "'승자와 패자' 나뉜 美 고용시장…AI가 키운 일자리 양극화",
+          "date": "2026-12-07"
+        }
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "id": "t20261207-01",
+      "region": "global",
+      "importance": "high",
+      "company": "Microsoft",
+      "title": "MS, 6만 명 대상 희망퇴직 마감 임박",
+      "body": "마이크로소프트가 미국 및 글로벌 직원 6만 명을 대상으로 자발적 퇴직 프로그램을 진행하며 마감 시한을 앞두고 있어요. 나델라 CEO는 성과 조직 개편 의지를 밝혔어요.",
+      "insight": "MS 글로벌 조직 출신의 클라우드, 플랫폼 아키텍트급 시니어 인재 유입 풀을 모니터링해야 해요.",
+      "tags": [
+        "Microsoft",
+        "희망퇴직",
+        "조직개편"
+      ],
+      "sources": [
+        {
+          "name": "TechGig",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWEV5TFNXbnVzYXdZaGZKcGY4NllnZFNldGx2T0pSOXQzNUR4NkRPeUxTcUpJRzE1X1NPaUpPTERoSURlZVBTTldXMU4xNnpiS0YwX3hlMEt6czlkeGJHVXFyMC1wc3ljb1NVVGFKYW1RUENCZ0liekhseWVpQWp0dVhPYjgyY3NQbE80YmZlWkJwRjVXckVSeHAyWmtuTjQtTmxZeFZVYWVxN3RiR3I0VnlsN09CcFBfUWZDaUxiMTBjcXU0S1RNWDlXRzQxaDFuSm1iUnRBaGRGMlJ5eW1OanpUbE42bm5Ob0lBbVU3dDZwLWtHMHRES29iRFd6d9IBxwFBVV95cUxPRC1QSldnMWFXYURKdDFvbVV4SjRlSm9YYTFGV3N3bGNwdFBzbndNekczSGJ5d3d4aVg4eUQ3ZHVKMk1sdXYtTEdCZ3A3UVZnZW9SRWQ3aklEdkVmUHlZM0pNeUFQVlNySmY4cFNUX3RSbmxXR0lXc0pEWXNLLTlhaklLQlVaYTR6eFp4M1VXUGxCZVA0ZUpidGxkXzl6SkJwS3MtQm5zTXZ3bGphX3liR0NjNFEyRTV2eUgyemxMbVhsSFVFeEtz?oc=5",
+          "title": "Microsoft voluntary exit offer deadline nears for US and international staff",
+          "date": "2026-12-07"
         },
         {
           "name": "The Times of India",
@@ -310,9 +364,9 @@
           "date": "2026-12-06"
         },
         {
-          "name": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSWtrZlFyS1IwMGZfcWJKS1F2YUx2WmdWcWQyQW9feHBGSDhCd1ZSVXVUR2pwb09MLXdWVXk2bm1UWXlkZjl1SERlYktDQ2cwb2t4UFR5V3h1X1JBWFNwWU8tdkxqS0JRRkpoT0VYUG9BVXI2ejYtZjVEQWJhdHpaeTdkazdackNfNGU5MGFvSm96dm5kUnY1SmtiRS16cHAwVzhsMzd3UnhKU0JicllnNjVjRzhqc3ptM1BzcDhRc0JSUlhqYWFKNmpoSm1LcktJdy1Sck56eDBrMEY1X2pXOThKaWlXNGlSRUdHdXNxcVZOcWQzN0FCcTJQTlZmQ0NlM2Nj0gGIAkFVX3lxTFBJR3lBSzFDSUFWanphRG5oLU16QmVIc2RGRzNTNU9TdkxqTDFyME1fWllPdzN0OHBvTkJUaElKV1hsUkJmM0NTZHB1eGtNLUdmZXpfN0RSaVBoYjFnZWFuRzRNQmFvM04xWEdGclFUNzVXbE00X0tjWjhlYll6RUFqWklNQWJua2Z4cU91N3FOQjVDMFhFNk4yMDE1dDlVRlY5WmxZd2x2UWpFazZ3bHRfWnFYWC1PMmh4ZmUzV25WNkw5aUVHMDdlLUMxQVBHYnlyMVROZ3RJZXF5R1QzV2VjbkEyWHlhT2xfeGc2VEtLWVJuX3dzdmROWWJIX3hGMmlPT1JFR29idw?oc=5",
-          "title": "Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible?",
+          "name": "News Karnataka",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVhlUzRNSU8xUnM4RmdqeGtzQmhOb2x1dWQwQnlNYmRrOUdiM1dleHdpTHJFUjB5REp3VmQ5eGQ1SVlTaC1jVXItaHp2dHhlbEFYQXAzQ0E1X1pjRHhoTnNGa3NNOE43M1hDOGNUMnFkbnNxYkFmZ2JIU0FFS3BEV2pfQU16LUV4Zmt4VTl6Zi0wNnAwNTNUbQ?oc=5",
+          "title": "Microsoft 60,000 employee buyout nears deadline",
           "date": "2026-12-06"
         },
         {
@@ -322,22 +376,34 @@
           "date": "2026-12-06"
         }
       ],
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     {
-      "id": "t20261207-01",
+      "id": "t20261207-00",
       "region": "global",
       "importance": "high",
-      "company": "미국 IT 업계 전반",
-      "title": "11월 미국서만 AI 영향 감원 2만 명 돌파… 누적 20만 명",
-      "body": "미국 내에서 지난 11월 한 달 동안 AI로 인한 감원 규모가 20,992명에 달한 것으로 나타났어요. 2023년 이후 누적 20만 명 이상이 AI 관련 구조조정으로 일자리를 잃었어요.",
-      "insight": "단순 운영 및 코딩 인력의 정리가 가속화되고 있으므로, 커넥트웨이브 전 직무의 JD를 AI 협업 및 문제 해결 역량 중심으로 개편해야 해요.",
+      "company": "미국 테크 업계 전반",
+      "title": "11월 美 AI 관련 감원 2만 명 돌파 및 양극화",
+      "body": "미국 기업의 11월 감원 규모가 75,321명에 달했으며 이 중 AI 관련 감원이 20,992명(28%)으로 17배 급증했어요. 글로벌 테크 감원도 16만 2천 명을 넘어섰어요.",
+      "insight": "글로벌 빅테크의 AI 구조조정으로 풀리는 이커머스·빅데이터 경력 인재를 선제적으로 타깃 소싱할 기회예요.",
       "tags": [
         "AI감원",
         "구조조정",
-        "채용동향"
+        "빅테크"
       ],
       "sources": [
+        {
+          "name": "NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGxqMGdNX29DTzUtNWp2b0ZYSG5tcDJaa2RDcEs3eVhZSFh6ZWJSLVZuTXFRVlc4TXpabmRqeVQxSkNSUlk5V0hUMUdPbmRER3R6Ung4aTc1X3dGc0p1VjFXWFhzR2hBMEc4YmtyRU8zaUZfaVVMa2E0REN5d0tQQTBJLWl0MDc1bEHSAY8BQVVfeXFMT1hhOUJ0RVNtR1gzY2hXYUJlRm82SDZGWXoxc21YN25iOHlRQUJWbjFMQ2VObjdFN1A1Q0h3cEpNcGcwdDZKelROcFlxRDk1QVB0ODFmdHdKdUlaOWJRa1hHb2VKdjNQb3ZaU3IzUzd0ck9QQ05OcnlsRm13WS01eGRrWHdOVjBPaDNuOWk4ZTQ?oc=5",
+          "title": "AI blamed for nearly 21,000 job cuts in November",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGJPVjR5WU5wNTgzZ2VTelRuRFl1YmMyZnlUbV8yTWtMUWRHcHF3TWpkVUV6RkpyZTJ4VHY2cnZmX0ljbHVRdTA4dEl6bTB6Xzh3YktzcHh4LXNneldrZS1WNGlmcUx2U1dleF93V1dmOHBGeFpURnAxZTZZV2ZtZE9CNHJkNmNGT3V4M2owdWZPcXYzOGYxd1RUTTUyZw?oc=5",
+          "title": "US firms cut 75,321 jobs in November; 28% AI-linked layoffs surge 17-fold",
+          "date": "2026-12-07"
+        },
         {
           "name": "The Times of India",
           "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTlM4R3VjVGhnQUhTREFuSTlmQ0ZUU3MwYnRmejV6cnNTekhRZmJYUnRyYjhCU2tQR2tFT1M2TXJCR09lV3haUEtRYVFHWkRWa1NXV0pzQjBiM2J3c3NpWmVmVnVDU2gyOUJRdzd2bzE2cWxYWDVOdjI1OTljNDBYLVN4VHFKS1RhQmdTUHhqTldlT054MVFScTRlcGRuRXBnWEhrd0dudW1RdHpZTU9HS1d4X0ZudG4ydWJmUVpaY0Y3c3B5dE9uMGdjVmI5N01CZ2lsaTFiTHlvNGlOX25tbXgyV3AwWFlTR3dtYk5hdnA4REk0Wmx1bXRTM0phZEgxYVBMZ0t2NmMtaXoxRExkMWdUOWNDcnNoNkxPZ9IBogJBVV95cUxOZnJ2X1dWdFVhOUo2UHZLTWRLNnROOTBTeDFySThVOVNqeDdQUm42c0FVYXM4TUhRc3JMWjR1b3FqT2RFYVRPb1cyRTVvdk5mY1VxSXM2ckp2TFZzeE51RTdWLWFwd2R4dXRVd3JhX0c4V1NNa3VBUFc0S2tPMFdJbFVQdnl4NG85Z2Q4MzBpcFNObGllNzZKa0I5b2ttd0luelFoVW0yYjRtbHhyUlBBUEo3OUpMZm5JZ0xmQzRVaXVwcldpUnhmTS0xWEYxQlhiNEs2R2NOLU96NFR0aWtaMnN4Sk1DT2w1Y3I4bUdrUW8xZVJXZUgwSW1UX0ROMEJSY1ItSlBISWs0U3dYU1NvWnk4TFQtdWNpZTVBYjVsdUlJUQ?oc=5",
@@ -345,98 +411,34 @@
           "date": "2026-12-07"
         },
         {
-          "name": "NewsNation",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGxqMGdNX29DTzUtNWp2b0ZYSG5tcDJaa2RDcEs3eVhZSFh6ZWJSLVZuTXFRVlc4TXpabmRqeVQxSkNSUlk5V0hUMUdPbmRER3R6Ung4aTc1X3dGc0p1VjFXWFhzR2hBMEc4YmtyRU8zaUZfaVVMa2E0REN5d0tQQTBJLWl0MDc1bEHSAY8BQVVfeXFMT1hhOUJ0RVNtR1gzY2hXYUJlRm82SDZGWXoxc21YN25iOHlRQUJWbjFMQ2VObjdFN1A1Q0h3cEpNcGcwdDZKelROcFlxRDk1QVB0ODFmdHdKdUlaOWJRa1hHb2VKdjNQb3ZaU3IzUzd0ck9QQ05OcnlsRm13WS01eGRrWHdOVjBPaDNuOWk4ZTQ?oc=5",
-          "title": "AI blamed for nearly 21,000 job cuts in November",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "The New York Sun",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNUVvOUhDZ0tpa1JYTDVKSlptY29BdlJaOFJHQnphWUdwMDJWUGJzaXZaVU16d254a2lmdzVnNzg5cnBZbXlSbjliYm01am5tTlBfUHZqczdERXl5WFVyY1pWNUNNNVh3alFZTWk0RjhWeGpnS3VISktoeHgtUlYwYmJ3ZWthUlhSWUxGZlhuVF92UTZnRG43dA?oc=5",
-          "title": "AI Tied to More Than 200,000 Layoffs Since 2023, New Report Finds",
-          "date": "2026-12-06"
+          "name": "Zee Business",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmJNUERzUF9IOVoxQ0wwM2lZYWtOQ25hV3JvT0ZQRjdwV0FRNTl3QWRwRlYycXI2UVI0UmhrY09aZWoxWlN5anRONEoxaGs4TkJqU2diSDEwTHZlVUtmMEN4YzhVX1FnZ2JrRm5mTlN2d0t4SnBZWWNWc2hHVUtxN2VJLTNjaDRhanZjMm9mVFRub3V2aXhPUGtMRUdMS1hpTWh0eHRFb3VWeFlMOVc4OXFpT3NLclhfSXRPV1Y1TTdJTVJWazFJ?oc=5",
+          "title": "Global tech layoffs cross 1.62 lakh in 2026; Amazon, Oracle, Meta among major companies",
+          "date": "2026-12-07"
         }
       ],
       "date": "2026-12-07"
     },
     {
-      "id": "t20261207-05",
-      "region": "korea",
-      "importance": "high",
-      "company": "국내 채용 시장 전반",
-      "title": "국내 기업 44% '신입 채용 감소' 전망, 내부 재배치 선호",
-      "body": "AI를 활용 중인 기업의 44%가 신입 채용 축소를 예상했으며, 고용주의 59%는 신규 채용보다 내부 인력 직무 재교육 및 재구성을 택하겠다고 답했어요.",
-      "insight": "무조건적인 신규 충원보다는 기존 임직원의 AI 리스킬링을 장려하고, 신규 채용 시에는 바로 실무에 투입 가능한 준경력 중심 선발이 유리해요.",
-      "tags": [
-        "신입채용",
-        "직무재교육",
-        "국내채용"
-      ],
-      "sources": [
-        {
-          "name": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ILVJqZXo2Ri04VUVRYV9RVG9EUURkOHBUQVc4Q2o2WmpNdEV0b3FRNW9EcVRCQnBmekZTMU5uLTd4bnRJTXVqbVFSYw?oc=5",
-          "title": "AI-Using Companies: 44% Expect Hiring of Young, Entry-Level Workers to Fall",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rVHo3T2s4dmJxQVBSaElsY3U5WEVkeGVNQ0JCS2NwYmdoQmtHMzl6Wk9LS0VSZ3VuNFFKYjRrWXZDczFjS3ZUWXhKbHdWQQ?oc=5",
-          "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "사례뉴스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tejhGdDhDLUM0OVM5bENuOHNBOTRDLU95NjgwNmlFemFtaDIzYmcwZ0I3eURoNDdMMEdEX3psUzFGZ2ZwRlVRdzdkdVZVMTMyc2Z2NXdMTkFtdW5USkNYZFpPN1dkX2IyLXBpczFCd9IBb0FVX3lxTE9tejhGdDhDLUM0OVM5bENuOHNBOTRDLU95NjgwNmlFemFtaDIzYmcwZ0I3eURoNDdMMEdEX3psUzFGZ2ZwRlVRdzdkdVZVMTMyc2Z2NXdMTkFtdW5USkNYZFpPN1dkX2IyLXBpczFCdw?oc=5",
-          "title": "새로 뽑기보다 안에서 바꾼다… 고용주 59%가 고른 직무 재구성",
-          "date": "2026-12-06"
-        }
-      ],
-      "date": "2026-12-06"
-    },
-    {
-      "id": "t20261207-03",
-      "region": "global",
-      "importance": "high",
-      "company": "Amazon",
-      "title": "Amazon, 1,000명 규모 추가 감원 및 물류 자동화 가속",
-      "body": "아마존이 직원들에게 출근 전 이메일 확인을 당부하며 약 1,000명의 인력을 감축했어요. 한편 라스베이거스 풀필먼트 센터에는 5,000대 로봇과 AI 패킹 시스템을 도입해 재고 효율을 50% 높였어요.",
-      "insight": "스윗트래커·몰테일의 풀필먼트 물류 운영 효율화를 위해 자동화 시스템을 제어하고 최적화할 수 있는 물류 IT 테크 인력 확보가 핵심이에요.",
-      "tags": [
-        "Amazon",
-        "물류자동화",
-        "인력감축"
-      ],
-      "sources": [
-        {
-          "name": "The Cool Down",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2xiaVF6NVVyQmgwSTE4Vnh0ZVktSHl1Y0pZMUQ5allkcHJMalN6el9BR002ZkdfS1pOcEFhOE0xVFV2dlM2OUVIYXh6VGhmbWZCeXhDeTZDSE1Ec2tva05qcDNVQ1ByMXVETXB0dkhXVDhGQ0lfVmhjTmhIc0FuS1dpVQ?oc=5",
-          "title": "Employees react as Amazon tells staff to check email, spam before work as it cuts nearly 1,000 jobs",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0NW8xR19VRWdid0ZlU0tMMmlUcGdwRkVCaUlmTFJQX29IR0dyUXhuem5iU1I0dGd2Mmw4RG5pVjZFRldJU09hZjBNU0E0TmxnQzVXS0ZhQ0wtblVYdGl1QV9ZOU5SZDRBeGphOUlNdGl4YUp1bEE?oc=5",
-          "title": "Inside Amazon's Las Vegas Fulfillment Center: 5,000 Robots, AI That Packs the Boxes, and 50% More Inventory",
-          "date": "2026-12-06"
-        }
-      ],
-      "date": "2026-12-06"
-    },
-    {
       "id": "t20261207-06",
       "region": "korea",
       "importance": "high",
-      "company": "국내 공채 채용 전반",
-      "title": "공채 테스트서 AI 차단하자 응시자 43% '0점' 속출",
-      "body": "국내 공채 실기 평가에서 AI 도구 사용을 제한하자 전체 응시자의 43%가 0점을 받고, 상위 25%의 평균 점수도 55점에 그치는 기현상이 나타났어요.",
-      "insight": "서류와 과제 전형에서 AI 대필 검증을 강화하는 한편, 면접에서는 AI 툴 차단 환경의 라이브 코딩이나 오프라인 실무 인터뷰 비중을 높여야 해요.",
+      "company": "국내 채용 시장 전반",
+      "title": "국내 평가 혁신: AI 차단 시 응시자 43% 0점",
+      "body": "국내 채용 테스트에서 생성형 AI 도구를 차단하자 응시자의 43%가 0점을 맞고 상위 25% 평균도 55점에 그치며 기초 개발 역량 검증 비상이 걸렸어요.",
+      "insight": "커넥트웨이브 개발자 채용 시 단순 코딩 과제는 지양하고 AI 보조 없는 순수 문제해결 역량 검증 테스트를 도입해야 해요.",
       "tags": [
-        "채용평가",
-        "AI검증",
-        "역량평가"
+        "역량검증",
+        "코딩테스트",
+        "채용평가"
       ],
       "sources": [
+        {
+          "name": "서울신문",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1NucTNxSS1KMWJvb1BubThJSUh1SGZ4eDhCX1U4UmZEN3EyUUdsenktM3lxVVRZZGM4YnFycUxsWTc4UGNLaWhtYWF5aGtXZTU5bWxWbFJ2bTM1TUtkNkp3ajhNNTlpWUtUX3poS1BMdHJ3WU5nWVAyalBlSDRPb09sazlENnNh?oc=5",
+          "title": "[단독] AI 막으니 응시자 43% ‘0점’, 상위 25%는 평균 55점 그쳐… 당신은 인재입니까[AI시대 채용 전쟁]",
+          "date": "2026-12-07"
+        },
         {
           "name": "서울신문",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XQjVhRmhHNU1EbUFhN29fc05nMS1PN1JiRUltbFRGZVAxNVBDeE1EbFhVYl9WQlNYbmJET1V0V0J1VWtaQ25OR3dBS2tYeEZXNHdDRFVHTQ?oc=5",
@@ -445,96 +447,54 @@
         },
         {
           "name": "서울신문",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1NucTNxSS1KMWJvb1BubThJSUh1SGZ4eDhCX1U4UmZEN3EyUUdsenktM3lxVVRZZGM4YnFycUxsWTc4UGNLaWhtYWF5aGtXZTU5bWxWbFJ2bTM1TUtkNkp3ajhNNTlpWUtUX3poS1BMdHJ3WU5nWVAyalBlSDRPb09sazlENnNh?oc=5",
-          "title": "[단독] AI 막으니 응시자 43% ‘0점’, 상위 25%는 평균 55점 그쳐… 당신은 인재입니까[AI시대 채용 전쟁]",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vVlNVaFR6cDIzNnV6d2VJeTVsQ2RMMU40WXVuRldoX3dSd3ZGWExUQVEweXg5VFBKdE91bHJvMF9aUTVlNnRyNjlPTkw0S3ByUHE3d085T0g5QXl0Y2M4N1FYR3V6TmM1YUg3NnhETjFQOHVqczBrRE56SQ?oc=5",
+          "title": "[단독]AI 막았더니 43%가 ‘0점’… 기업들 ‘AI 인재 뽑기’ 실험 중",
           "date": "2026-12-06"
         }
       ],
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     {
-      "id": "t20261207-04",
+      "id": "t20261207-05",
       "region": "global",
       "importance": "mid",
-      "company": "글로벌 테크 전반",
-      "title": "Scale AI·Playtika 등 중견 테크·게임사 연쇄 구조조정",
-      "body": "메타가 지원하는 Scale AI가 수십 명을 감원했고, 모바일 게임사 Playtika는 AI 도입과 수익 압박을 이유로 올해 두 번째 15% 감원을 발표했어요. 광고 테크 Teads도 17% 인력을 줄였어요.",
-      "insight": "광고 테크 및 데이터 라벨링 기업의 숙련 데이터 엔지니어와 비즈니스 분석 인력의 이직 수요를 포착해 플레이오토와 메이크샵 소싱에 연계할 만해요.",
+      "company": "Infosys",
+      "title": "인포시스 창업자 '신입 미채용은 10년 뒤 재앙'",
+      "body": "AI로 인해 신입 채용을 건너뛰는 것은 10년 뒤 시스템 아키텍트를 잃어버리는 비즈니스 킬러가 될 것이라며 주니어 채용과 파이프라인 유지 필요성을 경고했어요.",
+      "insight": "장기적인 다나와·에누리 서비스 운영을 위해 주니어를 완전히 배제하기보다 AI 도구를 활용해 시니어로 빠르게 육성하는 온보딩이 요구돼요.",
       "tags": [
-        "ScaleAI",
-        "Playtika",
-        "Teads",
-        "구조조정"
+        "신입채용",
+        "인재육성",
+        "아키텍트"
       ],
       "sources": [
         {
-          "name": "CTech",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zaDZuQnJZMTlPTFd5Q3BENkxidFROdXhEbi1sTzY1Mi11MGR1R3o5SzVmYjdpekhOc1NiS1YxUG9YNDZaTzVRVFoyMmRfRlpVYThPLUhDQmI3V3hWci1TX1FSQmF6bEU?oc=5",
-          "title": "Teads cuts 17% of workforce as debt and declining revenue deepen crisis",
-          "date": "2026-12-06"
+          "name": "The Register",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOVdpSHFLQXk3amdDaFNCS0VVaHhwNnJtY2VWcElTTnhnMXhiNXc5VzFual9KQ1E3QlV0dFI2dnRpeGk5bU9GY1JYVU11b1k5S001Zk83OGU0RU9oTGZXUXJrWVVpaEcwU0xCY0g4VjM2dmpYaHhjYUpuVDVjTXR5U0sxVWY3V0tRMzZmSDBGYVd5Uy1uN0p6MVZLdGFmTFJDOVBHbHJnQ1FWdTI0T213MEUyc3lIOHd3VmdPWUlSc2lpMUZWRFpta3h5M3poc2l5?oc=5",
+          "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+          "date": "2026-12-07"
         },
         {
-          "name": "Storyboard18",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDNkUEltcDk1WG5GcWZVRzBYWVp3WmxkV3pTMkd1cDZKRXdnbzZuRHd5M1dSRHhkVlM4ZHdzRFNYUFB2NzlUU2VkREtfZXN5TUZGcGk1ZEp0NzlTSUVsSlJoTnFTcXlNV2FjZlNVQS1VMEdCVE0zbVdTaXFhMHJSUXRmam50dzYxTTNiaEp0TG53TTNuTjN5VkZYWndzLS1HT2xrUHBnMkxvbkJDTmxrVTB5bkswMEViRlFfWHh0REg5QlXSAcgBQVVfeXFMTjFKdEVEblV4Q2lzdEx0aGZmVXZvMkh4VDFWSFFXSlpoYzVqenJDZnR0TzIxYjZqaUx3Z2UxVUdZaUQtZ0VPek02RmRHelNDTmdUVjVmbnJqZGdXTmdXeE5qSGhGUE9CT3VvRFFFM1ZxTXZ3VmNWQmNON1F6YnhHWi1LOFRodl9aajhoM1gtNXRCZEF6N21mNl92NjJGNjlkQm54WlFrWnkwRnZZZW1aTFVWRVNGU1FGRTlITFdDUXYxSzZITnc5STM?oc=5",
-          "title": "Meta-backed Scale AI cuts dozens of jobs in fresh restructuring",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "mxdwn Games",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQenlNeWJRV0J5a3VXeW1lOGlMOUFXUmpocFA2WFR6clV3UXVnaEpabl9zMGhqbEdBMnZaUC15anRlbUhwQktmYWlMZHYydDlYdmhHTTgtYWxkV090UUpXcUd5LXJtWWp6cVduMlY4REJWdHN6amY4Y2tGNHRsbGVpNHQyczF5djZZN2dDb2lOYkg5cDN4VmN0MkJVNHR6ODZQWGFVdFFWckZPbmh1V3dVY0RaSkp6LVBPSkHSAb8BQVVfeXFMTlVWZW8zUnZHT2RLRmpaamNCbERzUkFwTUZLa0ZrLWFIcU1nTWo0Sm1GTnFDZmZFYTA1bnlPcUxRQm5mZnNWa2JlTERQOEhDTXJqV1p3LXlsMzd6Y0h0bm1JRzlLOVpRTWRxTXltOTFRcDBiMG9xYkVFV0hTdVo0WC1YSGtwYlczdmVhTElEd01WVFRDd3ktandHRDIxcjg5WjA2VFNwb1VpUW9wZnFWWmtVLXA2YV9kVTdDOGFaelk?oc=5",
-          "title": "Playtika Announces Second 15% Workforce Reduction in 2026, Citing AI and Revenue Pressures",
-          "date": "2026-12-06"
+          "name": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWNxT20yaXQxcEdlUlZTQzM4M2J5dlV2RkRRT0VINE5mdU1OZ0VFdGJEeElrRDA3MjA0QW9hWk1tRHpDV3FYcW9NVS01R0RzM21yMnBaOFYxTDQ4WllwTTIwbE1nb2NsUXkzdWFuZEo1SFRMaVBPSWpZek1jNkd1NDA3UnM2UVRqdEp6MWhsVXd5dw?oc=5",
+          "title": "Infosys' Murthy: Skip Freshers, Lose Architects in 10 Yrs",
+          "date": "2026-12-07"
         }
       ],
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     {
-      "id": "t20261207-07",
-      "region": "global",
-      "importance": "mid",
-      "company": "글로벌 채용 시장 전반",
-      "title": "AI 시대 역설… 엔트리 기피 속 소통 역량과 숙련공 가치 상승",
-      "body": "WSJ 등 외신에 따르면 엔트리 레벨 일자리가 축소되는 반면 숙련 시니어 수요가 커지고 있어요. 한편 2,500명 채용 매니저 조사에서 소통 역량이 83%로 1위를 기록한 반면 AI 툴 활용력은 최하위였어요.",
-      "insight": "기본적인 개발 스킬 외에도 유관 부서와의 협업 및 커뮤니케이션 역량을 개발·기획 직군 평가표의 핵심 지표로 반영해야 해요.",
-      "tags": [
-        "엔트리레벨",
-        "시니어선호",
-        "소통역량"
-      ],
-      "sources": [
-        {
-          "name": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbkxFNGZoQnFCd0RFY1BjTDRCM255LWhhUE9PdGVpa0FSU3lWblFhT0RnVFllcmhVQVdMbDhaMlBJT3JyS3JZaHVQQk0zUUZHQ0VKR1NtZV8tS0pqdFNYc0xtSENvUGlhNDR5OFBlbFY4bkpKcTBaaDFRa2h3MUVTbEpBdGpvbVpaNkZWS3hNb1JiYlVRQWh5ZDdzaWdxZWlqTlc0?oc=5",
-          "title": "Veteran Workers Are the Winners in America’s AI Economy",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "FourWeekMBA",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVzV2M1RWZVEtMU16eTdNd1U4YVQ4VGdOOVYzSnpfcU1wUkxLalVUeUF3QllKNTFZNGpUX0VUN3VLTVlQSTNsV3hYekQ3YnhUTXVVeTcwTU5VMDQxYzFWVnBxMDU3TTZ6RG5XN29PbmNzT25wLUtiVlNMZnpmN1lxRUtYbWxhdDlyeWN3RnJlbm0?oc=5",
-          "title": "Entry-Level Hiring Is Weak as Demand for Veterans Rises: WSJ",
-          "date": "2026-12-06"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPalpSM0NnNzhtNTNEbjcyX3FicUd5ZEdYaUZJWEkzaFZnRU1XOGNlMHNIR21VcENLX2lFOEstMzNySXdBY1EzajZ0eUUtaVVzaHhQV0FFOV90Z3Awdkc2cVVRMTNwcF9YbVBWVk5vMmxwTEZ0N1JOY0QxTVBhUF8tYktvMldQeWxwU1ZVcW1GUG5uRzBU?oc=5",
-          "title": "Employers ranked AI tool skills last of 8 in a Gallup survey of 2,500 hiring managers. Communication came first, at 83%",
-          "date": "2026-12-06"
-        }
-      ],
-      "date": "2026-12-06"
-    },
-    {
-      "id": "t20261207-02",
+      "id": "t20261207-03",
       "region": "global",
       "importance": "mid",
       "company": "Anthropic",
-      "title": "Anthropic, 연구·엔지니어링 중심 667개 포지션 대규모 채용",
-      "body": "AI 전문 기업 Anthropic이 2026년 AI 연구, 엔지니어링, 머신러닝, AI 세이프티 분야에서 총 667개 포지션 채용을 진행하며 공격적인 인재 확보에 나섰어요.",
-      "insight": "생성형 AI 핵심 엔지니어링 인재 확보 경쟁이 치열해지므로, 다나와·에누리 검색 및 추천 모델 고도화를 위한 타깃형 처우 전략이 필요해요.",
+      "title": "앤트로픽, AI 및 엔지니어링 667개 포지션 오픈",
+      "body": "AI 연구, 머신러닝, 엔지니어링, AI 세이프티 분야에서 667개 규모의 적극적인 채용을 진행하고 있어요. 프론티어 AI 기업의 인재 흡수는 지속되고 있어요.",
+      "insight": "생성형 AI 및 LLM 파인튜닝 기술 역량을 갖춘 엔지니어 유치 경쟁이 심화되므로 현실적인 R&D 채용 전략이 필요해요.",
       "tags": [
         "Anthropic",
-        "AI채용",
-        "엔지니어링"
+        "대규모채용",
+        "AI엔지니어"
       ],
       "sources": [
         {
@@ -545,6 +505,52 @@
         }
       ],
       "date": "2026-12-07"
+    },
+    {
+      "id": "t20261207-04",
+      "region": "global",
+      "importance": "mid",
+      "company": "Serval",
+      "title": "PM 없는 조직, 고객 배포 엔지니어(FDE) 급부상",
+      "body": "Serval의 Jack Gaul은 별도 PM을 두지 않고 고객과 직접 소통하며 솔루션을 배포하는 Forward Deployed Engineer(FDE)가 가장 빠르게 성장하는 직무라고 강조했어요.",
+      "insight": "셀러 솔루션(메이크샵·플레이오토) 연동 조직에 단순 기획자보다 비즈니스와 구현을 겸비한 솔루션 엔지니어 직무 신설을 검토할 만해요.",
+      "tags": [
+        "FDE",
+        "직무변화",
+        "PM조직"
+      ],
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DRHlyRHpkYUpEQWV3QWc5RlNKTUJLQklMeDYxSnVUWHRQdlFYNzc3ZlY5djB2ZzFQWGZWX1hzdDhBVnVBUnZNd0ZoQzI0UkdBY0NRMkJIdEo3blk?oc=5",
+          "title": "Serval's Jack Gaul Says Forward Deployed Engineers Are the Fastest-Growing Tech Role — and His Company Has No Product Managers",
+          "date": "2026-12-07"
+        }
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "id": "t20261207-07",
+      "region": "korea",
+      "importance": "mid",
+      "company": "국내 채용 시장 전반",
+      "title": "국내 기업 44% 'AI 확산으로 신입 채용 축소 전망'",
+      "body": "국내 AI 활용 기업의 44%가 청년 및 신입 채용이 줄어들 것이라고 응답해 글로벌 추세와 동일한 신입 축소 흐름이 국내에서도 본격화되고 있어요.",
+      "insight": "신입 공채 규모를 줄이는 대신 즉시 전력화가 가능한 실무형 경력직 타깃 수시 채용으로 전형을 재편해야 해요.",
+      "tags": [
+        "국내채용",
+        "신입축소",
+        "수시채용"
+      ],
+      "sources": [
+        {
+          "name": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rVHo3T2s4dmJxQVBSaElsY3U5WEVkeGVNQ0JCS2NwYmdoQmtHMzl6Wk9LS0VSZ3VuNFFKYjRrWXZDczFjS3ZUWXhKbHdWQQ?oc=5",
+          "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
+          "date": "2026-12-06"
+        }
+      ],
+      "date": "2026-12-06"
     }
   ]
 }
