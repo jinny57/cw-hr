@@ -32,7 +32,10 @@
         "(CTO OR CPO OR CISO OR CHRO OR CAIO OR CEO OR 대표 OR 임원) (사임 OR 퇴임 OR 사의 OR 퇴사) (IT OR 플랫폼 OR 스타트업 OR 커머스 OR 핀테크)",
         "(서비스 종료 OR 사업 철수 OR 영업 중단) (플랫폼 OR 앱 OR 커머스)",
         "(유통 OR 금융 OR 증권 OR 카드사 OR 보험사) (희망퇴직 OR 구조조정 OR 인력감축)",
-        "(빅테크 OR 외국계 OR 글로벌) (감원 OR 채용동결 OR 한국 철수 OR 지사 축소) 한국"
+        "(빅테크 OR 외국계 OR 글로벌) (감원 OR 채용동결 OR 한국 철수 OR 지사 축소) 한국",
+        "(대기업 OR 통신사 OR 그룹사 OR 은행) (희망퇴직 OR 특별퇴직 OR 명예퇴직 OR 퇴직 프로그램)",
+        "(특별퇴직 OR 명예퇴직 OR 전직지원 OR 넥스트 커리어) 직원 신청",
+        "(SK OR KT OR LG유플러스 OR 삼성 OR 롯데 OR 신세계 OR 현대) (희망퇴직 OR 특별퇴직 OR 인력 감축)"
       ],
       "watch_companies": [
         "삼성전자",
@@ -55,10 +58,9 @@
     {
       "id": "trend",
       "name": "HR 트렌드",
-      "desc": "보상·평가·조직문화·HR테크·AI 활용·일하는 방식",
+      "desc": "보상·평가·조직문화·일하는 방식",
       "queries": [
         "(인사제도 OR 평가제도 OR 보상제도) 개편",
-        "(HR테크 OR AI채용 OR AI면접)",
         "(주4일제 OR 유연근무 OR 재택근무) 기업 도입",
         "(조직문화 OR 리더십) 임직원 제도",
         "(사내교육 OR 리스킬링 OR HRD) 직원"
@@ -110,6 +112,26 @@
       "teams": [
         "인사기획",
         "채용"
+      ]
+    },
+    {
+      "id": "work",
+      "name": "AI 이야기",
+      "desc": "기업 AI 도입·업무 활용, AI 채용·HR테크, AI 인재·규제, 생성형 AI 도구 변화, Microsoft 365·Copilot 장애·변경",
+      "queries": [
+        "(생성형 AI OR AI 에이전트) 기업 (도입 OR 업무 OR 활용)",
+        "(AI채용 OR AI면접 OR HR테크 OR AI 역량평가)",
+        "AI (인재 OR 조직 개편 OR 일자리 OR 업무 방식) 기업",
+        "(AI 기본법 OR AI 규제 OR AI 가이드라인) 기업",
+        "(ChatGPT OR 챗GPT OR Claude OR 클로드 OR Gemini OR 제미나이) (기업용 OR 업무 OR 출시 OR 업데이트)",
+        "(마이크로소프트 OR MS) 365 (장애 OR 먹통 OR 마비 OR 오류 OR 복구)",
+        "(아웃룩 OR 팀즈 OR Teams OR Outlook OR 셰어포인트 OR 원드라이브) (장애 OR 먹통 OR 접속)",
+        "(마이크로소프트 365 OR MS 365 OR M365 OR 코파일럿 OR Copilot) (요금 OR 가격 인상 OR 라이선스 OR 신기능 OR 업데이트)",
+        "Microsoft 365 outage"
+      ],
+      "teams": [
+        "인사기획",
+        "조직문화·HRD"
       ]
     }
   ],
