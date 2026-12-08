@@ -1,8 +1,540 @@
 {
  "meta": {
-  "updated": "2026-12-08T05:10+09:00"
+  "updated": "2026-12-09T03:52+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-09",
+   "article_count": 151,
+   "engine": "gemini-3.8-flash",
+   "headline": "AI 확산 속 신입 축소와 현장밀착형 FDE·플레잉매니저 수요 급증",
+   "summary": [
+    "미국 11월 감원 중 28%가 AI 원인으로 지목되며 빅테크의 감원 및 희망퇴직이 지속되고 있어요.",
+    "국내외 모두 신입 채용이 급감하고 경력직 공고가 9배에 달하는 등 경력 중심 재편이 뚜렷해요.",
+    "현장 배포 엔지니어(FDE)와 실무형 플레잉 매니저, 비개발 직군의 AI 활용 역량이 핵심으로 떠올랐어요."
+   ],
+   "numbers": [
+    {
+     "value": "75,321명",
+     "label": "미국 11월 발표 감원 규모 (28% AI 원인)",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTlM4R3VjVGhnQUhTREFuSTlmQ0ZUU3MwYnRmejV6cnNTekhRZmJYUnRyYjhCU2tQR2tFT1M2TXJCR09lV3haUEtRYVFHWkRWa1NXV0pzQjBiM2J3c3NpWmVmVnVDU2gyOUJRdzd2bzE2cWxYWDVOdjI1OTljNDBYLVN4VHFKS1RhQmdTUHhqTldlT054MVFScTRlcGRuRXBnWEhrd0dudW1RdHpZTU9HS1d4X0ZudG4ydWJmUVpaY0Y3c3B5dE9uMGdjVmI5N01CZ2lsaTFiTHlvNGlOX25tbXgyV3AwWFlTR3dtYk5hdnA4REk0Wmx1bXRTM0phZEgxYVBMZ0t2NmMtaXoxRExkMWdUOWNDcnNoNkxPZ9IBogJBVV95cUxOZnJ2X1dWdFVhOUo2UHZLTWRLNnROOTBTeDFySThVOVNqeDdQUm42c0FVYXM4TUhRc3JMWjR1b3FqT2RFYVRPb1cyRTVvdk5mY1VxSXM2ckp2TFZzeE51RTdWLWFwd2R4dXRVd3JhX0c4V1NNa3VBUFc0S2tPMFdJbFVQdnl4NG85Z2Q4MzBpcFNObGllNzZKa0I5b2ttd0luelFoVW0yYjRtbHhyUlBBUEo3OUpMZm5JZ0xmQzRVaXVwcldpUnhmTS0xWEYxQlhiNEs2R2NOLU96NFR0aWtaMnN4Sk1DT2w1Y3I4bUdrUW8xZVJXZUgwSW1UX0ROMEJSY1ItSlBISWs0U3dYU1NvWnk4TFQtdWNpZTVBYjVsdUlJUQ?oc=5",
+       "title": "US companies announce 75,321 job cuts in November, cite AI for 28% of layoffs; figure jumps 17 times in a",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "value": "15배",
+     "label": "FDE(현장 배포 엔지니어) 구인 수요 증가폭",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "서울경제",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VNk8xeTM4cXlmQkJjVy1OWjZUYThxbHJyMmdGdGQyOHoydGt2QVYtNEFma1JBRE91aGphTC1YODVLQmcxaGVTb0JJcnFoWTNWZWfSAVNBVV95cUxQU2hVOU4xQlNfWmptYi15OHJPVmVXQnJfYVVXOUZsMHlfdnloTGtyenprN1VfYTJ6NlkwUXJ5Qm5kTkxINFhPYkJYZkxhLWR6dUd4WQ?oc=5",
+       "title": "FDE가 뭐길래...취업 한파에도 구인수요 15배↑",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "value": "9배",
+     "label": "국내 신입 대비 경력직 채용 공고 배수",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "재경일보",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wbzBYTHdrY1JhQjJ3M0Vlb0EtZy1YTnFabzIxa0ktY2c5LXJ6djVUUFdGek1fVkxUWVBRZEF4c09sU2RUOU5wS0MxZw?oc=5",
+       "title": "경력직 공고 신입의 9배…개발자 채용 시장 축소 : 테크/과학",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "value": "50%",
+     "label": "Merlin 감원 인력 비율",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGZBSmR2NEltV1FGNWF5YVBIMGQ4NGxKMThickJoN0I4OHJNajdEVFUyNEw3YzFxODJvaTdQUjRJQTB1Y0NKMkdvNDZpbGtRbVVlTmozUTNLUmUwNFRhcmNMSGlQSExaYkVycmFrek1rclBkREJUZVl2UFVtMWJtOUhfZkRVTWZiMDJ2ZzliYVR6alBxRUw5R291SkhJeGhudlJNNV9BbS1KOXFpRTkyQQ?oc=5",
+       "title": "Autonomous Aviation Firm Merlin Cuts 50% of Workforce, Proposes Winding Down New Zealand Ops",
+       "date": "2026-12-09"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Merlin",
+     "kind": "감원",
+     "size": "전체 인력의 50%",
+     "pct": "50%",
+     "note": "자율비행 스타트업으로 뉴질랜드 사업 정리 추진 및 대규모 감원 단행",
+     "sources": [
+      {
+       "name": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGZBSmR2NEltV1FGNWF5YVBIMGQ4NGxKMThickJoN0I4OHJNajdEVFUyNEw3YzFxODJvaTdQUjRJQTB1Y0NKMkdvNDZpbGtRbVVlTmozUTNLUmUwNFRhcmNMSGlQSExaYkVycmFrek1rclBkREJUZVl2UFVtMWJtOUhfZkRVTWZiMDJ2ZzliYVR6alBxRUw5R291SkhJeGhudlJNNV9BbS1KOXFpRTkyQQ?oc=5",
+       "title": "Autonomous Aviation Firm Merlin Cuts 50% of Workforce, Proposes Winding Down New Zealand Ops",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "company": "Microsoft",
+     "kind": "자발적 퇴직",
+     "size": "대상자 60,000명 중 5% 미만 예상",
+     "pct": "5% 미만",
+     "note": "미국 내 자발적 퇴직 프로그램 마감 및 축소 추진",
+     "sources": [
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xUkZQX1RZMXh6dkxXejBTcE55WDQ3bC1HMGhhWFNMNTlka1NhUnB6eWY1NHFvcVVLTkxEQ1RiajF4UE5QeUtoZnhBbGFDS004eUJVakxVT3hYQURTNWE2WTlTRFhyeWM?oc=5",
+       "title": "Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "TechGig",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlZqTV9ZclV0aUhSd2hZMXNXRl9QU2lqY1F1aXdNcS1GWnRTRGV0b2Rra1hXOGZXeG45U3otRzVhSkRHanZkU3hKMG9Ob2RXUXdnSVVwVTdkV2t1X2ZEanFxTkJKZDJvclhlM0RLY2JMTFY0ZkNXUUNDQkdsSDZzdmtqZC1lc3hOY29QeUFOb0lYUnpVZ0wtTzJxc2tqUVM0X1ViRDlaLU1JX2tJRmtYU2xKelXSAboBQVVfeXFMTnN5Z0hrYWhXRkd6bzJKSlY5ckJKbWJzOF95cTdHQnRBUWhRRm9pOGJmYkpFWm5OOHhOdlpiaDloUGQzMF9iM1RCQkxZUnlaYjRjZG9RcDdQRlRYYnNjMVpEZ2g4UjFlYWRRR1BGT2RpbEtEa0J1VHdYRWR0eDdaUGJONGhSYURvQmhpVlFjUkZJY2RLdFVzRzdhbUJRUmZJQkoyOVFDVWtQeTdHaTF4Y0o4U3hLdTFVR3BB?oc=5",
+       "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "India Today",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMXZCaDEtTWtOZ21pd19vREpzTGlraVNic0hYOXZWVDVfVklXM1FNSnp0MnRkVmY5RklZWFZkWkVQd2FqSXJld3dqVVFLYWljUjFmS2FHY1dFRzdKU0NEeTFod1NvZjF6Q0tGaWwyZW5UbEtMSFVpdWlPQVU1Tzd3RUljeTJhSnVmS3ZDVngxX1VqZW1JT0V0Q0tmWnA1Q2xlTXl3UTZwd2xnWnUzZUpiNmktd3RtUjVULURaalhvV0UxSEw2M29BQlVTWExaMzMxR3EyeHUwRWQyZktyTnE4d250YWrSAeoBQVVfeXFMT2lOM1VyTTV2SFNBZ3hNQUhDM3NCN0ozOEJkU0h5bm5jTG5zeVFEbW05R2RnVHVUUW5oM0JBalMwUkZ1SFZYby1aNzJiRnRzdHZvb0tqTW9wNnBTUFVmOGVaVUMtZlJlWUpPdXBSalpzOTVWZDJJQjBIbld4dGI2TGgwYk5KVGhmS3h2bXAzSThGQVYxbV9hcm85ZFNOWno0eVBHS3ZYMDNSRGF5cG1lNTJydXhoZXZNQWstZlFESUYwWTBVYzZWek1UYlhuS2hyYXR2LW5MaXd2QXFxcHB4V2JEUXRSVkR1U3d3?oc=5",
+       "title": "Microsoft employee accepts voluntary exit offer, says manager is encouraging to quit",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Moneycontrol.com",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQWp4T3MyNUIxS2JxMVUwUGp2ZVJuLXRmTUhNeDNPYy1TWHYwVmN5SE1RSm9pQmZhNjVza2hza0h4UTZESHRhZm5hV2VoM2NDcFRVaVVJVVRsdjBDX0RCZFdHc2M0Q2pZVnpqbGtyVE83T2JTUE9DREE1NzEtY3NzSHQ2SVNRMm96V3ZkRlBqN2Y2RjZuR0prUDZBR3NqSkVsN2xPdlBiNGhYSTZ0ZkRpTm0yN2pMV2EzalhuYmtZaEVpeEpaZWFUUzdkU3BUcGt6Vlllb25Vd0VPSjZaQXZsY3hB0gHnAUFVX3lxTE8zajhLWkhfNjNoRmYxalpvZnZPcDBZYTl1am43NV9LdXpBc1NaMUdhcEgxcUE5X05tanhWU0VWeUV5NFZwaU03Y3l0R3IweHZPZFIxdkpDMFNkY0ZrWkFNWGdvLTRLM2l6YWVBZVlVOXRGQ1NUVEt6dm5DMTd4SE9qa0ROaXU0MHd0MVdOZTZtOWd2a3dGUDFaU19tcXluZjh6UGVnbS1QTmEweTBNSDQ3eWJYYlJoSTZOeE1Pc0huTHdWVWdzSk9XLWMxalUzVTJDM3FJYWhOT043VEtRSTRycVI5cVpQVQ?oc=5",
+       "title": "Microsoft techie wants to revoke VEO after accepting it, says manager isn't helping",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "company": "Canva",
+     "kind": "감원",
+     "size": "미기재",
+     "pct": "미기재",
+     "note": "성장 둔화 및 인력 감원 후 AI 어시스턴트 Cora 출시",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY2RVS09CajNiSDBSOS1IRGZKVVgyMDQwZ1NwNFE3NDlRcUZOZUhobERlVVhmdk0tZXhJRUtQMjVHOUxVdHZEMnBSTy1WRWo4WXFPYzYtYkZYck5FZU1EQ1IzZkJQUzdCcXZianl2MmFXMnZYbFI5ZGQxTW9BQWlkWlJJOHljMnE3WmFucWpaYVA3VlB2SU9WN0hvbGVhRjhjZHlHN3l3ZUFOUQ?oc=5",
+       "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "company": "Audi",
+     "kind": "감원",
+     "size": "12,500명",
+     "pct": "미기재",
+     "note": "구조조정 심화에 따라 12,500명 감원 및 수습 채용 동결 제안",
+     "sources": [
+      {
+       "name": "People Matters - HR News",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTU56aEhYZHNyeHh6OWFSc2FueFhGR3E5OVRxN05EQzJCRGgwYjFrWUhETmRWLWlMczNZcFhfbUo1TGQ0YXl2VVhVSW1QT21Hbm1GQlYzOV9GTVZXb1ZiRTF5aklmNjdRNW1GSDBTM1BBYklvbFh2MkMwaVlLR3dmOE9BamhpZFlrU1NaR1IxbGRZX1U0eEx0aDVycVU5RkdaTmJac3dUM0pVOWtTN0hieGVsZkdKNlRJMjNxcXFsb0o5b2V6?oc=5",
+       "title": "Audi proposes 12,500 job cuts, apprentice hiring freeze and wage reductions",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Automotive News",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVpwQTNQdl83SXJnTms5TFEyUHFXZDRHTkhMM1YxYW9Ea0wxRVZveklWQmZyNjVuZUFqbmFPMnFjZGdNdzh4RF9zVmdpS3RqaGgweTZZZlUwLUhYUTd2SzM5RnIwWWt3QndaX2hwMVdSS0h3bUZkem82S2FEQUlUc0FlNWtiZVZNV2FfbjNhQQ?oc=5",
+       "title": "Audi seeks to cut 12,500 more jobs as restructuring deepens",
+       "date": "2026-12-08"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "Google",
+     "role": "광고 엔지니어링/기획",
+     "note": "Gemini 앱 내부 광고 구축을 위한 신규 인력 채용 진행",
+     "sources": [
+      {
+       "name": "https://www.thekeyword.co/",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yd1VTLWNqVFRUZ2JvUGJwbXRnUHJkd1kwSnBrazBOcjBxSXlLZXdLZ0tBSnF2R0lMSC1vZ0lwVC0tS3pFUTM3UWR5UEtpVTgxM2RBQk5uRl84SVRiNUxYajdFam8zd3AzeGFR?oc=5",
+       "title": "Google Is Hiring to Build Ads Inside the Gemini App",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "company": "Anthropic",
+     "role": "AI 연구원(AI Researcher)",
+     "note": "인도 지원자 대상 연봉 약 7.6크로어 루피 조건으로 채용",
+     "sources": [
+      {
+       "name": "شبكة تواصل الإخبارية",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83OFk5cXA4TzBIUDVwbzFXZWFKQy1yS2c3WHh5ZTlteE84dHJEaUxKelYtRHY4cTZRZTBFQXlPZ1dQUXFwUHh4akg3d3lHNHdqcy1z?oc=5",
+       "title": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "company": "Range Finance",
+     "role": "AI 금융 서비스 직무",
+     "note": "AI 기반 자산관리 확장을 위해 306개 일자리 창출 계획",
+     "sources": [
+      {
+       "name": "Metaintro",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVFraHh3bk5HUm9LR25TUW5hRl9Xb0huN0dVLUdCSi1vT0NtdmotVkVTaWxYeEFYQ0doeGVrZnU2NE80OFlrM3l0VHMtVHhRU054TmZmVnJzMWtEUDFKbGV4TzVPZjBTNXJ4VzBXcDF0dXB5UE16SlliazlWS0VBM3FRV1dKZ1d4?oc=5",
+       "title": "Range Finance to Create 306 Fairfax County Jobs as It Bets on AI Wealth Advice for Everyone",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "company": "Inco AI",
+     "role": "엔지니어링(Engineering)",
+     "note": "4,500만 달러 시드 투자 유치로 엔지니어링 채용 확대",
+     "sources": [
+      {
+       "name": "Unite.AI",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVm56LWN6QW1vY1FKeXE0Z0pKWG5UdllqVW1jcDRMTW9DaTZaTnUtRm1kSGRhOXJOM3Z1elZyT3pvVThsdktXdTdiMnRnQ29NQWhYSjhDWWJrQk1fNUtQLUZXaHBFMTVteWRPaDZfUVRoMHNYVkJDVy1vcm9UdnVqZDItQU1aa2xYUU9JNlJVZw?oc=5",
+       "title": "Inco AI Raises $45M Seed to Expand Compute and Engineering Hiring",
+       "date": "2026-12-08"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "현장 배포 엔지니어(FDE)",
+      "why": "AI 모델의 고객사 비즈니스 현장 접목 수요로 구인 15배 급증"
+     },
+     {
+      "name": "플레잉 매니저(실무형 리더)",
+      "why": "팀장급 채용 중 6건이 관리뿐 아니라 직접 실무 수행 요구"
+     },
+     {
+      "name": "AI 세이프티/가드레일 전문가",
+      "why": "AI 오류 방지 역할에 연봉 20만~40만 달러 제시되며 급증"
+     }
+    ],
+    "down": [
+     {
+      "name": "신입/주니어 개발자",
+      "why": "경력직 공고가 신입의 9배에 달하고 채용 풀 축소"
+     },
+     {
+      "name": "단순 사무·경영지원직",
+      "why": "AI 자동화 도입으로 국내외 전반에서 신규 채용 급감"
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "유닛블랙",
+     "note": "개발자 영입 위해 외부 추천 제도 도입 및 추천인에게 최대 100만 원 지급",
+     "sources": [
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3FGa3pqcGVmUlRjbDRKVjllUE81YUdLRlNPb205TnVUY3J1WWZJbE1NejFoaGFzZm9vWG9uekYxbHZPS0dlMlZMb21VN0hjZlc4dUZnWFNOeng5TTdqdGI0REQ4a1hubTFEbERiZm1FT2NIdXhzUEFTc3N0d2dFb1ViVmRIVnJ0cGVWSlRhZU5neG5MM2VYUlJiZzAtLU1V0gGgAUFVX3lxTE9DcUZrempwZWZSVGNsNEpWOWVQTzVhR0tGU09vbTlOdVRjcnVZZklsTU16MWhoYXNmb29Yb256RjFsdk9LR2UyVkxvbVU3SGNmVzh1RmdYU056eDlNN2p0YjRERDhrWG5tMURsRGJmbUVPY0h1eHNQQVNzc3R3Z0VvVWJWZEhWcnRwZVZKVGFlTmd4bkwzZVhSUmJnMC0tTVU?oc=5",
+       "title": "유닛블랙, 개발자 채용 외부 인재 추천 제도 도입",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZcEVVQWpxMjZaY05JbTJ4TV9fU3lFdEdiRFJyMGFMc25mS0NpRGtBa1puRW9wY1pyQUlfV1p4V21aX2dteHpwN2xkTGhibWJ6WWFrOGhR?oc=5",
+       "title": "유닛블랙, 개발자 추천 채용에 현금 쏜다...추천인에 최대 100만원",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CMDNUT2J3emJrblZTanhudEVRVVFwdmJ0TWZCb0hUWWV5b2o2V3B1M2JBYmp5QlJhYnVhRC04bmlNTTNaSEJNY1A1OXROQQ?oc=5",
+       "title": "유닛블랙, 개발자 영입에 외부 네트워크 활용…추천인에 세후 100만 원 보상",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "company": "베이글코드",
+     "note": "AI 도입 확대 속에서 실전 역량 검증을 위해 게임잼 방식으로 인재 채용",
+     "sources": [
+      {
+       "name": "한국금융신문",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03cl8xUmpCdk5JVXVZZ1BUNFBFVFVzN1pGX1JQXy03Y0lodktzSG1walphMk0ydXlMQWEweElNbnRvNnNNWjg5V0ZFTHpJbC1tNGZXbFduc0I4SEJoRE9obXk4cHJSdFBvVnZBR3BnclpZaHpXd2Y4dzZTTWk?oc=5",
+       "title": "AI 도입 넓히는 베이글코드, 게임잼으로 인재 뽑는다",
+       "date": "2026-12-08"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20261209-01",
+     "region": "korea",
+     "importance": "high",
+     "company": "업계 전반",
+     "title": "팀장급 60% '플레잉 매니저' 요구 및 비개발 AI 역량 필수화",
+     "body": "팀장급 채용 공고 10건 중 6건이 실무를 겸하는 플레잉 매니저를 요구하고 있으며, 비개발 직군에서도 AI 활용 역량을 요구하는 비중이 채용공고의 85%로 전년 대비 35%p 증가했습니다.",
+     "insight": "메이크샵·플레이오토 조직 관리자 채용 시 실무 핸즈온(Hands-on) 역량을 검증하고, 비개발 직무 JD에도 생성형 AI 프롬프트 및 도구 활용을 필수 요건으로 명시해야 해요.",
+     "tags": [
+      "플레잉매니저",
+      "AI역량",
+      "팀장채용"
+     ],
+     "sources": [
+      {
+       "name": "플래텀(Platum)",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkN1JubkQ1QkduUkxmYjFQZWJfTE9sTExqaUxWbWhzeWxkTlpjX2ZfT0R6TnBqMHM0anB6RUtCYmNYd3l4MHJacA?oc=5",
+       "title": "팀장급 채용 10건 중 6건은 실무 겸하는 '플레잉 매니저' 요구, AI 활용 역량은 비개발 직군으로 확산",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "뉴스투데이",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2cGFXdWhqa2xvNk1oVlFWcFNoQ0ZyaFNmYkU0aG8ybG5KRXJJeXBfdVZPYnBWdWRPZGZra2EwZ2x1YjJuYmk2YldZdjc3QTgzNEEzTFRZaTAzUnJwd3c?oc=5",
+       "title": "\"비개발 직군도 AI 못 쓰면 안 뽑는다\"...채용공고 85%가 요구, 1년 새 35%포인트 늘었다",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "이뉴스투데이",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rR09mRzJ4R2YzcFh2UjMxOEZWb1JCQXl0YUhPcnpBSzlEeVJCbFh0TExGc0NieXl2a0MyME9KRzNnOGc0UDVmUy1kVU16TDhwREJUc3g1NC1YRmRnaHFpLWloRW4zU3lSRDduaFMyWUnSAXRBVV95cUxOamZTeEdjYW56RklCT1k2eVpQUTNCUVNxUzhVZG82Qi12TG9MRUlXWEI5UjFwcnNrdjluOV9iTXRUdnIzZ0RUX181UVNIZXY2aXAtbmd2cXJpTVljUkFYQWxIeXN3enpBTVhOTUVzUjR4bFBkMA?oc=5",
+       "title": "팀장도 실무 뛰어야 뽑힌다···경력직 채용시장 평가 기준 달라졌다",
+       "date": "2026-12-08"
+      }
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "t20261209-00",
+     "region": "korea",
+     "importance": "high",
+     "company": "업계 전반",
+     "title": "국내 채용 시장의 경력 쏠림 심화 및 신입·사무직 축소",
+     "body": "국내 채용 시장에서 경력직 공고가 신입 공고의 9배에 달하며 개발자 및 일반 사무·경영지원직의 채용 문이 좁아지고 있습니다. 기업들이 즉시 성과를 내는 인력을 선호함에 따라 엔트리 레벨 구인이 크게 위축되고 있습니다.",
+     "insight": "다나와·에누리 등 당사 이커머스 서비스의 신입 육성 부담을 줄이되, 2~4년 차 주니어 경력직 핀포인트 소싱 및 직무 적합도 중심 스크리닝이 필요해요.",
+     "tags": [
+      "신입채용축소",
+      "경력직선호",
+      "채용시장"
+     ],
+     "sources": [
+      {
+       "name": "KBC광주방송",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MR1R3WHR3eEZUVVgtUUNDQlN1VDNuTnh1NDBESklxanp5Z05NeUppWUZCY2ZOMW9mazJIYzFzU01iYlAwNkRMQldSOTZDUTdHN1Jyd3ZOS2dJRGh1TzhMSQ?oc=5",
+       "title": "한국도 미국도 \"신입은 안 뽑아요\"...사무·경영지원직도 급감",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "재경일보",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wbzBYTHdrY1JhQjJ3M0Vlb0EtZy1YTnFabzIxa0ktY2c5LXJ6djVUUFdGek1fVkxUWVBRZEF4c09sU2RUOU5wS0MxZw?oc=5",
+       "title": "경력직 공고 신입의 9배…개발자 채용 시장 축소 : 테크/과학",
+       "date": "2026-12-08"
+      }
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "t20261209-02",
+     "region": "korea",
+     "importance": "high",
+     "company": "업계 전반",
+     "title": "현장 배포 엔지니어(FDE) 수요 15배 급증",
+     "body": "AI 기술을 산업 현장과 고객사 환경에 직접 최적화하고 배포하는 FDE(Forward Deployed Engineer) 구인 수요가 15배 급증하며 엔지니어링 시장의 새로운 핵심 직무로 부상했습니다.",
+     "insight": "스윗트래커 물류 API 연동이나 셀러 솔루션 커스텀 도입 시 고객 접점 개발 역량을 갖춘 FDE 포지션을 신설해 B2B 연동 속도를 높여야 해요.",
+     "tags": [
+      "FDE",
+      "현장엔지니어",
+      "B2B개발"
+     ],
+     "sources": [
+      {
+       "name": "Nasscom",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPazU1eEY1MFBKdTdzZ0p6MnU1UWlTV3k0aXlsVFl6UVJBZ2pwbllUbkNvXzNlNlhoMHRQT0R3Zlh0ZG8yS0kxcnVHeDRsZHloNUM1ZVpPbTZIX2ZPVXB2M3p6aGVlLUVaSUNRSnFNM2lITDl1dUJ4VXhEMHJaT1JLLXFNYXBaOC1PZ01OUEIwVkxjVi1fZmEzbzVXUDBZU1NfaS1tZTMyOE01T0t2SmNBOTBhSTZRYXl6ODhvTU5Ga09wdw?oc=5",
+       "title": "The Forward Deployed Engineer: Why Tech Services Must Get This Role Right",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "서울경제",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VNk8xeTM4cXlmQkJjVy1OWjZUYThxbHJyMmdGdGQyOHoydGt2QVYtNEFma1JBRE91aGphTC1YODVLQmcxaGVTb0JJcnFoWTNWZWfSAVNBVV95cUxQU2hVOU4xQlNfWmptYi15OHJPVmVXQnJfYVVXOUZsMHlfdnloTGtyenprN1VfYTJ6NlkwUXJ5Qm5kTkxINFhPYkJYZkxhLWR6dUd4WQ?oc=5",
+       "title": "FDE가 뭐길래...취업 한파에도 구인수요 15배↑",
+       "date": "2026-12-08"
+      }
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "t20261209-03",
+     "region": "global",
+     "importance": "high",
+     "company": "미국 테크 업계 전반",
+     "title": "미국 11월 감원 75,321명 중 28%가 AI 영향",
+     "body": "미국 기업들의 11월 감원 발표 건수가 75,321명에 달했으며, 기업들이 감원 사유의 28%를 AI 도입으로 지목했습니다. AI로 인한 일자리 축소 영향이 전년 대비 17배 급증했습니다.",
+     "insight": "단순 오퍼레이션 중심 조직은 슬림화되는 반면 AI 워크플로우를 주도하는 인재 경쟁이 치열해지므로, 내부 인력 재배치 교육과 고숙련 타깃 채용을 병행해야 해요.",
+     "tags": [
+      "글로벌감원",
+      "AI대체",
+      "구조조정"
+     ],
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTlM4R3VjVGhnQUhTREFuSTlmQ0ZUU3MwYnRmejV6cnNTekhRZmJYUnRyYjhCU2tQR2tFT1M2TXJCR09lV3haUEtRYVFHWkRWa1NXV0pzQjBiM2J3c3NpWmVmVnVDU2gyOUJRdzd2bzE2cWxYWDVOdjI1OTljNDBYLVN4VHFKS1RhQmdTUHhqTldlT054MVFScTRlcGRuRXBnWEhrd0dudW1RdHpZTU9HS1d4X0ZudG4ydWJmUVpaY0Y3c3B5dE9uMGdjVmI5N01CZ2lsaTFiTHlvNGlOX25tbXgyV3AwWFlTR3dtYk5hdnA4REk0Wmx1bXRTM0phZEgxYVBMZ0t2NmMtaXoxRExkMWdUOWNDcnNoNkxPZ9IBogJBVV95cUxOZnJ2X1dWdFVhOUo2UHZLTWRLNnROOTBTeDFySThVOVNqeDdQUm42c0FVYXM4TUhRc3JMWjR1b3FqT2RFYVRPb1cyRTVvdk5mY1VxSXM2ckp2TFZzeE51RTdWLWFwd2R4dXRVd3JhX0c4V1NNa3VBUFc0S2tPMFdJbFVQdnl4NG85Z2Q4MzBpcFNObGllNzZKa0I5b2ttd0luelFoVW0yYjRtbHhyUlBBUEo3OUpMZm5JZ0xmQzRVaXVwcldpUnhmTS0xWEYxQlhiNEs2R2NOLU96NFR0aWtaMnN4Sk1DT2w1Y3I4bUdrUW8xZVJXZUgwSW1UX0ROMEJSY1ItSlBISWs0U3dYU1NvWnk4TFQtdWNpZTVBYjVsdUlJUQ?oc=5",
+       "title": "US companies announce 75,321 job cuts in November, cite AI for 28% of layoffs; figure jumps 17 times in a",
+       "date": "2026-12-08"
+      }
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "t20261209-04",
+     "region": "global",
+     "importance": "mid",
+     "company": "Microsoft",
+     "title": "Microsoft, 6만 명 대상 자발적 퇴직 프로그램(VEO) 마감",
+     "body": "Microsoft가 미국 내 6만 명의 적격 직원을 대상으로 자발적 퇴직(VEO) 프로그램을 12월 9일 마감하며, 전체 대상자의 5% 미만이 응할 것으로 전망하고 있습니다.",
+     "insight": "빅테크 구조조정으로 시장에 유입되는 글로벌/원격 엔지니어링 및 솔루션 아키텍트 인력을 몰테일 등 글로벌 물류 플랫폼 개발 포지션으로 적극 소싱할 기회예요.",
+     "tags": [
+      "마이크로소프트",
+      "희망퇴직",
+      "빅테크"
+     ],
+     "sources": [
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xUkZQX1RZMXh6dkxXejBTcE55WDQ3bC1HMGhhWFNMNTlka1NhUnB6eWY1NHFvcVVLTkxEQ1RiajF4UE5QeUtoZnhBbGFDS004eUJVakxVT3hYQURTNWE2WTlTRFhyeWM?oc=5",
+       "title": "Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "TechGig",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlZqTV9ZclV0aUhSd2hZMXNXRl9QU2lqY1F1aXdNcS1GWnRTRGV0b2Rra1hXOGZXeG45U3otRzVhSkRHanZkU3hKMG9Ob2RXUXdnSVVwVTdkV2t1X2ZEanFxTkJKZDJvclhlM0RLY2JMTFY0ZkNXUUNDQkdsSDZzdmtqZC1lc3hOY29QeUFOb0lYUnpVZ0wtTzJxc2tqUVM0X1ViRDlaLU1JX2tJRmtYU2xKelXSAboBQVVfeXFMTnN5Z0hrYWhXRkd6bzJKSlY5ckJKbWJzOF95cTdHQnRBUWhRRm9pOGJmYkpFWm5OOHhOdlpiaDloUGQzMF9iM1RCQkxZUnlaYjRjZG9RcDdQRlRYYnNjMVpEZ2g4UjFlYWRRR1BGT2RpbEtEa0J1VHdYRWR0eDdaUGJONGhSYURvQmhpVlFjUkZJY2RLdFVzRzdhbUJRUmZJQkoyOVFDVWtQeTdHaTF4Y0o4U3hLdTFVR3BB?oc=5",
+       "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "India Today",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMXZCaDEtTWtOZ21pd19vREpzTGlraVNic0hYOXZWVDVfVklXM1FNSnp0MnRkVmY5RklZWFZkWkVQd2FqSXJld3dqVVFLYWljUjFmS2FHY1dFRzdKU0NEeTFod1NvZjF6Q0tGaWwyZW5UbEtMSFVpdWlPQVU1Tzd3RUljeTJhSnVmS3ZDVngxX1VqZW1JT0V0Q0tmWnA1Q2xlTXl3UTZwd2xnWnUzZUpiNmktd3RtUjVULURaalhvV0UxSEw2M29BQlVTWExaMzMxR3EyeHUwRWQyZktyTnE4d250YWrSAeoBQVVfeXFMT2lOM1VyTTV2SFNBZ3hNQUhDM3NCN0ozOEJkU0h5bm5jTG5zeVFEbW05R2RnVHVUUW5oM0JBalMwUkZ1SFZYby1aNzJiRnRzdHZvb0tqTW9wNnBTUFVmOGVaVUMtZlJlWUpPdXBSalpzOTVWZDJJQjBIbld4dGI2TGgwYk5KVGhmS3h2bXAzSThGQVYxbV9hcm85ZFNOWno0eVBHS3ZYMDNSRGF5cG1lNTJydXhoZXZNQWstZlFESUYwWTBVYzZWek1UYlhuS2hyYXR2LW5MaXd2QXFxcHB4V2JEUXRSVkR1U3d3?oc=5",
+       "title": "Microsoft employee accepts voluntary exit offer, says manager is encouraging to quit",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Moneycontrol.com",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQWp4T3MyNUIxS2JxMVUwUGp2ZVJuLXRmTUhNeDNPYy1TWHYwVmN5SE1RSm9pQmZhNjVza2hza0h4UTZESHRhZm5hV2VoM2NDcFRVaVVJVVRsdjBDX0RCZFdHc2M0Q2pZVnpqbGtyVE83T2JTUE9DREE1NzEtY3NzSHQ2SVNRMm96V3ZkRlBqN2Y2RjZuR0prUDZBR3NqSkVsN2xPdlBiNGhYSTZ0ZkRpTm0yN2pMV2EzalhuYmtZaEVpeEpaZWFUUzdkU3BUcGt6Vlllb25Vd0VPSjZaQXZsY3hB0gHnAUFVX3lxTE8zajhLWkhfNjNoRmYxalpvZnZPcDBZYTl1am43NV9LdXpBc1NaMUdhcEgxcUE5X05tanhWU0VWeUV5NFZwaU03Y3l0R3IweHZPZFIxdkpDMFNkY0ZrWkFNWGdvLTRLM2l6YWVBZVlVOXRGQ1NUVEt6dm5DMTd4SE9qa0ROaXU0MHd0MVdOZTZtOWd2a3dGUDFaU19tcXluZjh6UGVnbS1QTmEweTBNSDQ3eWJYYlJoSTZOeE1Pc0huTHdWVWdzSk9XLWMxalUzVTJDM3FJYWhOT043VEtRSTRycVI5cVpQVQ?oc=5",
+       "title": "Microsoft techie wants to revoke VEO after accepting it, says manager isn't helping",
+       "date": "2026-12-08"
+      }
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "t20261209-05",
+     "region": "korea",
+     "importance": "mid",
+     "company": "유닛블랙",
+     "title": "개발자 영입 위한 외부 인재 추천 제도 및 현금 보상 도입",
+     "body": "유닛블랙이 개발자 채용을 위해 외부 네트워크를 활용한 인재 추천 제도를 도입하고, 추천인에게 세후 100만 원의 보상금을 지급하기로 결정했습니다.",
+     "insight": "개발자 소싱 채널 다변화를 위해 사내 추천 보상금뿐 아니라 외부 파트너/동문 네트워크 대상 오픈 추천 리워드 제도를 커넥트웨이브 전사에 시범 도입해 볼 만해요.",
+     "tags": [
+      "사외추천",
+      "개발자채용",
+      "보상제도"
+     ],
+     "sources": [
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3FGa3pqcGVmUlRjbDRKVjllUE81YUdLRlNPb205TnVUY3J1WWZJbE1NejFoaGFzZm9vWG9uekYxbHZPS0dlMlZMb21VN0hjZlc4dUZnWFNOeng5TTdqdGI0REQ4a1hubTFEbERiZm1FT2NIdXhzUEFTc3N0d2dFb1ViVmRIVnJ0cGVWSlRhZU5neG5MM2VYUlJiZzAtLU1V0gGgAUFVX3lxTE9DcUZrempwZWZSVGNsNEpWOWVQTzVhR0tGU09vbTlOdVRjcnVZZklsTU16MWhoYXNmb29Yb256RjFsdk9LR2UyVkxvbVU3SGNmVzh1RmdYU056eDlNN2p0YjRERDhrWG5tMURsRGJmbUVPY0h1eHNQQVNzc3R3Z0VvVWJWZEhWcnRwZVZKVGFlTmd4bkwzZVhSUmJnMC0tTVU?oc=5",
+       "title": "유닛블랙, 개발자 채용 외부 인재 추천 제도 도입",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZcEVVQWpxMjZaY05JbTJ4TV9fU3lFdEdiRFJyMGFMc25mS0NpRGtBa1puRW9wY1pyQUlfV1p4V21aX2dteHpwN2xkTGhibWJ6WWFrOGhR?oc=5",
+       "title": "유닛블랙, 개발자 추천 채용에 현금 쏜다...추천인에 최대 100만원",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CMDNUT2J3emJrblZTanhudEVRVVFwdmJ0TWZCb0hUWWV5b2o2V3B1M2JBYmp5QlJhYnVhRC04bmlNTTNaSEJNY1A1OXROQQ?oc=5",
+       "title": "유닛블랙, 개발자 영입에 외부 네트워크 활용…추천인에 세후 100만 원 보상",
+       "date": "2026-12-08"
+      }
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "t20261209-06",
+     "region": "global",
+     "importance": "mid",
+     "company": "Google",
+     "title": "Google, Gemini 앱 내 광고 구축 인력 신규 채용",
+     "body": "Google이 생성형 AI 어시스턴트인 Gemini 앱 내에 광고를 구축하고 수익화 모델을 만들기 위한 전문 인력 채용에 나섰습니다.",
+     "insight": "다나와·에누리의 가격비교 및 검색 서비스에 대화형 AI 검색 광고를 접목할 수 있도록, AI 검색 광고 수익화 경험을 갖춘 기획자·개발자 풀을 조기 확보해야 해요.",
+     "tags": [
+      "구글",
+      "광고채용",
+      "AI수익화"
+     ],
+     "sources": [
+      {
+       "name": "https://www.thekeyword.co/",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yd1VTLWNqVFRUZ2JvUGJwbXRnUHJkd1kwSnBrazBOcjBxSXlLZXdLZ0tBSnF2R0lMSC1vZ0lwVC0tS3pFUTM3UWR5UEtpVTgxM2RBQk5uRl84SVRiNUxYajdFam8zd3AzeGFR?oc=5",
+       "title": "Google Is Hiring to Build Ads Inside the Gemini App",
+       "date": "2026-12-09"
+      }
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "t20261209-07",
+     "region": "global",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "AI 리스크 방지하는 가드레일 전문가 고액 연봉 제시",
+     "body": "AI가 잘못된 결정을 내리지 않도록 모니터링하고 제어하는 직무 수요가 급증하며 20만 달러 이상, 월마트의 경우 최대 41만 6천 달러의 고액 연봉을 제시했습니다.",
+     "insight": "이커머스 가격 데이터 및 상품 카탈로그 자동 매칭 AI 모델의 오류를 검증하고 제어할 데이터 품질·가드레일 전담 인력 설계가 필요해요.",
+     "tags": [
+      "AI가드레일",
+      "고액연봉",
+      "AI신규직무"
+     ],
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm1rOTNkUGVfb2FQeWRzdjJnYV9MUnRGSjVEUW1ieHBIVUNEdnpucl9hU0RLUllINF9VQXk1Yk5MUHFUSjR3QVhianBYVkpWblQzdUVKeTJndU1QV2taX24xVXJsMFRlaDRVdzZWZjBJem1fc3l3clJ6N0VxZ2E1NzNsYmpRTndHcGExQ1J1aVJuaGRHX1RKR3FYWUxWT21Fdzl3U2FkNlVlVVl5dVpncU9oRG5QNlR1ZzA2aWlBUFpPNWZxTTdNRktaNG04TVZIUFlUYjBR?oc=5",
+       "title": "The hottest new job pays over $200k to stop AI doing ‘something dumb’—Walmart even offered $416K",
+       "date": "2026-12-08"
+      }
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "t20261209-08",
+     "region": "korea",
+     "importance": "low",
+     "company": "베이글코드",
+     "title": "게임잼 실무 과제형 전형으로 AI 인재 채용",
+     "body": "베이글코드가 AI 도입 확대 흐름에 발맞추어 서류 중심 평가 대신 게임잼 형태의 프로젝트 수행 전형을 통해 문제 해결 능력을 검증하는 인재 채용을 진행합니다.",
+     "insight": "생성형 AI를 이용한 허위 지원서가 늘어나는 상황에서, 코딩테스트를 넘어 실전 해커톤/과제형 면접으로 검증 방식을 고도화할 필요가 있어요.",
+     "tags": [
+      "실무검증",
+      "채용전형",
+      "게임잼"
+     ],
+     "sources": [
+      {
+       "name": "한국금융신문",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03cl8xUmpCdk5JVXVZZ1BUNFBFVFVzN1pGX1JQXy03Y0lodktzSG1walphMk0ydXlMQWEweElNbnRvNnNNWjg5V0ZFTHpJbC1tNGZXbFduc0I4SEJoRE9obXk4cHJSdFBvVnZBR3BnclpZaHpXd2Y4dzZTTWk?oc=5",
+       "title": "AI 도입 넓히는 베이글코드, 게임잼으로 인재 뽑는다",
+       "date": "2026-12-08"
+      }
+     ],
+     "date": "2026-12-08"
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "article_count": 145,
