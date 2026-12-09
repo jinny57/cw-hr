@@ -1,8 +1,615 @@
 {
  "meta": {
-  "updated": "2026-12-09T03:52+09:00"
+  "updated": "2026-12-10T02:19+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-10",
+   "article_count": 140,
+   "engine": "gemini-3.8-flash",
+   "headline": "빅테크 구조조정과 AI 주니어 채용 축소, 시니어 검증 강화",
+   "summary": [
+    "Spotify·MS 등 글로벌 빅테크는 감원과 희망퇴직으로 인력 효율화를 지속하고 있어요.",
+    "국내외에서 AI 코딩 확산으로 신입 채용 비중은 줄고 코드 검수 및 시니어 검증 장벽이 높아졌어요.",
+    "오픈AI 한국 대표 선임 및 테크 기업들의 AI 도입 가속으로 현장 중심 엔지니어 수요가 커져요."
+   ],
+   "numbers": [
+    {
+     "value": "400명",
+     "label": "Spotify 글로벌 구조조정 감원 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "SME Futures",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjVDQXJfcXc2c3djQkJxTWNiOWZZX3ZOMzNwakNRVWlhTHVOWDRDSjFJdHJnYU9LMDVkV2F0aU9yYWNuVVFqb3BLR2RfNnFoLUJoM1o3QkRuRjB0ODJRYXVpUVphQ1Y5cnRNbXljLVdOYkxzTmVxRHdXUFZuY0ZET2o1VXhyOG1KVjdGdW1QdndDUmRNOFNFLXplWUxWN2VPQnVYMEZmYUlYczRhYkpjaGg4NA?oc=5",
+       "title": "Spotify to lay off 400 employees, more job cuts possible in 2027 amid global restructuring",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Digital Music News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeUpNQTlsSEF0WTBTeEpUM1hnUzJ1RFpPb2ROVmFrVk5RV1BYRVJySldJOTJBNzhsUFc1SEV6MnhJX1hVX0E3YWFxbXVGWnBTblUzeTVyUWJpUTVJSi1uSHpBVzNoZGF6OXFFdEQyQThDcjNFWGhwWmxrcDVwRktpQUdKYw?oc=5",
+       "title": "Spotify Chops 400 Jobs Just In Time for Christmas (With Hundreds More Slated In ’27)",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2ppai1SV040cW8zM2pxcGNub2s0cnc4U0JkNEh0UXozOUNaMGRDbEViN1lRNzVmTlNvZ3Z2djdDOHdEZjhzYVYyS1FRaU5naEhvZ0ZFZ21KZ0pPbDhIUzk1TFI0SFdUcDVDcklmSDVXaTNVdVcyS1lHd2N5bVFRQW80RW9xM0Zna1JQUXRtNGhBTUtGR09jaGJWT0xxV1BPdVdYdA?oc=5",
+       "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Storyboard18",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeWRpbnRGMjlyV3AwbkZCM1pvSXZXRkEwQmNvbUQwSkdKalVkaTZlcng3cWszOUlJQ203d0pzdE5RbC1uc2JDVmowR1RWZ1FKeWpZVWx3RmUyaHFkcFRteU44WVRzRXJzTG1ialZaeHhQR3lKSXZRNk5kSEYya0pwRVdpdm50RmloSEp0aUJOdU9qV040NFBVbnNXOWpWeFlkcFVvVVg1OC13X0VndUJMQ25HRjhyT0xXdmgzY1Z5QzgyNHBpalEtYldKbUk2SlNsZm1VQXYwZGEyZklaT3RwbG1QbTBydUo5VF9Ca1FwcGxFMm_SAfgBQVVfeXFMTnpKU0lQLWk0Y2s3RnBHN0NZalFtcDBId1NvcmlRNFhseGdXRlRLbk5Cazk5aTFDUzYyUHhoazlIb3ZqZy1CXzZGN21tdkMwaWgxMURHODFYQTBuaWVyM09jUE1md2ZKZ3lvYWcwdGFLSElBa1EzLXp1NzJxc1FkZXhvNkxUTUJDcmp4QnQwV0dCZWlTNFBRaVNSVDBaUHVYTHp4eklHbUd5S2F1cUUzTHFHWVliRkl2aFdyRG9Sb2pjelgyTTY4ZVVOSG1BWThWdW8yZktlRzBiRjViLTJ5YWNuc0NFbTc3M3ltWWdMZC1SVjZ1VVd1QUc?oc=5",
+       "title": "Spotify layoffs: Music streaming giant to cut 400 jobs globally, another 250 positions at risk in 2027",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "value": "60,000명",
+     "label": "Microsoft 희망퇴직 대상 직원 수",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xUkZQX1RZMXh6dkxXejBTcE55WDQ3bC1HMGhhWFNMNTlka1NhUnB6eWY1NHFvcVVLTkxEQ1RiajF4UE5QeUtoZnhBbGFDS004eUJVakxVT3hYQURTNWE2WTlTRFhyeWM?oc=5",
+       "title": "Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYVdHQW15TWk0ajhIWkw5X1F5NzczUzJHVU9VRE02VlEzX25NbmtvTmYxZjRrSWhhLXctNU9NSmRrSjNlbk1JUGQyOFpZMkV1MDRZeGZSQ1BodldMelFCTl9DS1g5R0drWlB4aDlvcmlMTk91VFE?oc=5",
+       "title": "Microsoft Sees Under 5% Take-Up on 60,000-Worker Buyout as US Deadline Arrives",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "value": "14%",
+     "label": "미국 개발자 채용 중 신입 몫 비중",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "토큰포스트",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15S2tmb2pqUTMxeERKdVBGSXRTY0UxU3Ywb012Mzh5OEVielozekJyQkstVWhNdk9LdjZrNEE3ZmZJMVJseWh3Q0xjQWU4RzR1bEEzZG1pNNIBXEFVX3lxTE9Ha09FVjBKRmhPN1UzbTNqMWozVGpFQUdkRUxLUGEwZjlDWk1hclJJMWZja2g3Vm1ZZWpFeGp0Sy16T1NjZG90cWhBdDRqc21xSm1zb1luOGxLbVJu?oc=5",
+       "title": "美 개발자 채용, 신입 몫 14%로 축소…경력직 연봉은 26% 상승",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "value": "26%",
+     "label": "미국 경력직 개발자 연봉 상승률",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "토큰포스트",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15S2tmb2pqUTMxeERKdVBGSXRTY0UxU3Ywb012Mzh5OEVielozekJyQkstVWhNdk9LdjZrNEE3ZmZJMVJseWh3Q0xjQWU4RzR1bEEzZG1pNNIBXEFVX3lxTE9Ha09FVjBKRmhPN1UzbTNqMWozVGpFQUdkRUxLUGEwZjlDWk1hclJJMWZja2g3Vm1ZZWpFeGp0Sy16T1NjZG90cWhBdDRqc21xSm1zb1luOGxLbVJu?oc=5",
+       "title": "美 개발자 채용, 신입 몫 14%로 축소…경력직 연봉은 26% 상승",
+       "date": "2026-12-09"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Spotify",
+     "kind": "감원",
+     "size": "400명",
+     "pct": "",
+     "note": "AI 추진 및 글로벌 조직 개편에 따라 400명을 감원하고 네덜란드 사무소 폐쇄를 추진해요.",
+     "sources": [
+      {
+       "name": "SME Futures",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjVDQXJfcXc2c3djQkJxTWNiOWZZX3ZOMzNwakNRVWlhTHVOWDRDSjFJdHJnYU9LMDVkV2F0aU9yYWNuVVFqb3BLR2RfNnFoLUJoM1o3QkRuRjB0ODJRYXVpUVphQ1Y5cnRNbXljLVdOYkxzTmVxRHdXUFZuY0ZET2o1VXhyOG1KVjdGdW1QdndDUmRNOFNFLXplWUxWN2VPQnVYMEZmYUlYczRhYkpjaGg4NA?oc=5",
+       "title": "Spotify to lay off 400 employees, more job cuts possible in 2027 amid global restructuring",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Digital Music News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeUpNQTlsSEF0WTBTeEpUM1hnUzJ1RFpPb2ROVmFrVk5RV1BYRVJySldJOTJBNzhsUFc1SEV6MnhJX1hVX0E3YWFxbXVGWnBTblUzeTVyUWJpUTVJSi1uSHpBVzNoZGF6OXFFdEQyQThDcjNFWGhwWmxrcDVwRktpQUdKYw?oc=5",
+       "title": "Spotify Chops 400 Jobs Just In Time for Christmas (With Hundreds More Slated In ’27)",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2ppai1SV040cW8zM2pxcGNub2s0cnc4U0JkNEh0UXozOUNaMGRDbEViN1lRNzVmTlNvZ3Z2djdDOHdEZjhzYVYyS1FRaU5naEhvZ0ZFZ21KZ0pPbDhIUzk1TFI0SFdUcDVDcklmSDVXaTNVdVcyS1lHd2N5bVFRQW80RW9xM0Zna1JQUXRtNGhBTUtGR09jaGJWT0xxV1BPdVdYdA?oc=5",
+       "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "shattered.io",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZUlkVDJCOU5tVWlWUE4wMjBiWjU0Q3h1OWhIM1ZLRUtWSWZtM0FocWJORU8zLTBnS3Z2amNDdm9BSVYta0hyMUVFSmlkN0R2eEdJaVYyamVkM0J1RHdSQmtIMEw5ekwwTXpuSGZHNFJtR0JKRklYTU8xaHFpTlk2dHdHQ1UzQTBvZFpna1dxa2VWMHhWT2l1enpTX0N5MEU1bDdB?oc=5",
+       "title": "Spotify Layoffs: 400 Jobs, Dutch Office Closure Plan",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUZqZ2l1bEZYOEdYV2tRaHdnMkJxb19yUXBCMWZLWXdIX2xoSUpNWkpsaVNWdUx0YnUya3pUS01TQWF2WWRDdjd2VGZRb0tZc1M3SEc3OEF3cGVUZkpYM3lKTF9Mem5zcms3aTNHOTlIY1M2X2ZOOEtTc2p6NU9YNjFn?oc=5",
+       "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Storyboard18",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeWRpbnRGMjlyV3AwbkZCM1pvSXZXRkEwQmNvbUQwSkdKalVkaTZlcng3cWszOUlJQ203d0pzdE5RbC1uc2JDVmowR1RWZ1FKeWpZVWx3RmUyaHFkcFRteU44WVRzRXJzTG1ialZaeHhQR3lKSXZRNk5kSEYya0pwRVdpdm50RmloSEp0aUJOdU9qV040NFBVbnNXOWpWeFlkcFVvVVg1OC13X0VndUJMQ25HRjhyT0xXdmgzY1Z5QzgyNHBpalEtYldKbUk2SlNsZm1VQXYwZGEyZklaT3RwbG1QbTBydUo5VF9Ca1FwcGxFMm_SAfgBQVVfeXFMTnpKU0lQLWk0Y2s3RnBHN0NZalFtcDBId1NvcmlRNFhseGdXRlRLbk5Cazk5aTFDUzYyUHhoazlIb3ZqZy1CXzZGN21tdkMwaWgxMURHODFYQTBuaWVyM09jUE1md2ZKZ3lvYWcwdGFLSElBa1EzLXp1NzJxc1FkZXhvNkxUTUJDcmp4QnQwV0dCZWlTNFBRaVNSVDBaUHVYTHp4eklHbUd5S2F1cUUzTHFHWVliRkl2aFdyRG9Sb2pjelgyTTY4ZVVOSG1BWThWdW8yZktlRzBiRjViLTJ5YWNuc0NFbTc3M3ltWWdMZC1SVjZ1VVd1QUc?oc=5",
+       "title": "Spotify layoffs: Music streaming giant to cut 400 jobs globally, another 250 positions at risk in 2027",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "company": "Microsoft",
+     "kind": "자발적 퇴직",
+     "size": "60,000명 대상 (수락률 5% 미만 전망)",
+     "pct": "5% 미만",
+     "note": "6만 명 대상 희망퇴직 프로그램을 마감하며 고강도 몰입 조직 문화를 요구하고 있어요.",
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGtRbnJxVDNsUjJqTTNPRDRTcnRqTHZBd0l3X050QXo4czZYRUJoVUZkOGhJVzZtM1EwZURGT0x4WWNVTzBLNWVKX0FNQUptTUFxUXF1Ym94TVF1OUlsNzdBV0FMS0dGNmhSNlN1emNjYkxWdEZrQTJoeDFsOG1qMFQ1bGllcjYtV0VNdGJXaHRJQ1Y0ZFE?oc=5",
+       "title": "Microsoft Copilot chief Jacob Andreou says AI takes people “1,000% all in” as buyouts close",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeE9HOGE4TXZ5RDdpNUlVZHloVEx1S1pnTFZ5XzMzdjlkcFBidlFYMUFYQWxWQUNEaVFzOFdHTncwSW9JNm5FWFZ5dG9paEwxT2ZoMk04MVdnTHA0dUtZY3pGNW9pdEROcU03RXF2NDFEU01XVkU0ZzRZMFpQRU5QeHRhcmFseFB2bUNZYUZuZ09weUxLNDVCanZBdFpRVzJvVjRJVWJ2TkdVaUxqb0xQYnFFcTlzOU0?oc=5",
+       "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xUkZQX1RZMXh6dkxXejBTcE55WDQ3bC1HMGhhWFNMNTlka1NhUnB6eWY1NHFvcVVLTkxEQ1RiajF4UE5QeUtoZnhBbGFDS004eUJVakxVT3hYQURTNWE2WTlTRFhyeWM?oc=5",
+       "title": "Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYVdHQW15TWk0ajhIWkw5X1F5NzczUzJHVU9VRE02VlEzX25NbmtvTmYxZjRrSWhhLXctNU9NSmRrSjNlbk1JUGQyOFpZMkV1MDRZeGZSQ1BodldMelFCTl9DS1g5R0drWlB4aDlvcmlMTk91VFE?oc=5",
+       "title": "Microsoft Sees Under 5% Take-Up on 60,000-Worker Buyout as US Deadline Arrives",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "company": "Volkswagen",
+     "kind": "감원",
+     "size": "15,000명",
+     "pct": "",
+     "note": "최대 54,000달러 위로금을 내걸고 총 15,000명 규모의 감원 계획을 진행 중이에요.",
+     "sources": [
+      {
+       "name": "Quartz",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TQm45WGlfUExTdlBXc29EOTJYUThIS281V3cyazJTYkxwRzJMMHNzXzJmMXpNWTBIc3FYS3ZQMzJhV09vbkI1UDh4QU1uemV0TFV0NlZISFBlc1BMNFZIQjVYY2NjX1dYMjJUZ19weU9MZGFUZ0FEbQ?oc=5",
+       "title": "Volkswagen is offering workers up to $54,000 to sign voluntary exit deals",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "The Federal",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUgwUVZySEtxWXFFMnN2OGQ5MU0zbkNLcEFhQWhJOEpDX0FhajFtaWhSSUR2RThSVV9ibkdJelBkaWlCV2kyR1YwVjgwYWZsbS1YRmZzRkdfTXR0OFAyTmtLUEl5eWVrREJpbENPY19jWVFydnJqYTBwWWRZemk1YXZheEt6NmdYTDFTSURyajlfeWNiejI5dWpldjVkc3h1aDZGNk9ES0NpRmlzaHlvOHRpVFVPVXlH?oc=5",
+       "title": "Volkswagen plans to reduce workforce by 15,000 employees, sets aside 3.5 billion euros",
+       "date": "2026-12-09"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "Anthropic",
+     "role": "AI 연구원 및 로봇 공학 엔지니어",
+     "note": "최대 405,000달러(약 7.6억~7.7억 루피) 연봉을 제시하며 글로벌 인재 영입을 추진했어요.",
+     "sources": [
+      {
+       "name": "Moneycontrol.com",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb2tMS1ctcUk2Yko0OFR3UFdmNTE5TmJITE9GSDNGd3d3X0FYWjNEekFkeWZBbGZmQ29LTjM5Rzk2RGh6UGlvbG1zd1EzZXA3al9OWmpIUmFqTERCYndGRGs3V0o4aDNReXVsWGtBRUFDTTZfTTdVNVIyM0FVVVBaOGlOMWFJd0tsM29fY192LXVwdG1pRmUyWmpIbFIxUklKZnJZa3JySlBSYTE2Rl9zd1ppLXlralJObkE0M2xZQXZzeXNNTUpNWXVOZDVyNXgzQU5ZRldYaTItV0FraDNvOG5GS1JWX1VSeVHSAe8BQVVfeXFMTl9lcjMzVURzRUZqWlk4RnhGRmo0RTkzWEl3WG0tYTdGd0dDQXgxTkNrQ0tTNHhGVzB2d0wxQ0RRd1J0QkU1S0x6YzY3ejcyNWt0MUhOU0d3SWVNSVVJTldvdkMzNXc0c3Q2V09XcHdadUZNUHoxZmhCS0dmRkFkZ2cxXzd6Tlh3aTdtN0xjTXV5b0tIaE8xNGI1TTVHdWdUX2toWHJ3Y0xYcmZkRGZNUjZ4Mk9tcUhJY0VjN0lnLS1HTWJIOU9GTUczNFpBZmF4LXFlaDF6ZVZBNmpSclZfZDJrbk1VTktPS3ZwUXdEM2M?oc=5",
+       "title": "Anthropic jobs offer salaries of up to Rs 7.65 crore: Eligibility, skills and how Indians can apply",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Business Insider",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
+       "title": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "shattered.io",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3U4QmJkbkVSRDRFMTBPWXNQaGpldTEwV0YzQXpRRkYxWk44akYxNDNTcE9DLVptUzVqZWl2YU94Z3dBM1ZQZkk0R1hrWFByVGhZd2JJTTlIcHBNTU0ycDduODMteXFDcmlHZjZacU1NTmhuUlNfZG01WVdVSVpOY3dMbUhBZw?oc=5",
+       "title": "Anthropic Pulls Robot Job Post Paying Up to $405,000",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "BW People",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWxSZkVYdU02MkpHMUdxZVpuM1JiU2ZVckRGbDhoQk4zV3FoNnM1NUNUWm0yako2MU1keWR5NXBqaGRaVFotMmFRd0dyUDctNW93bk1rRU9WVmZzd240MXhDZDRwZ3pEcWh1VXg2MkdiSk51MW1KNjN4dXpsaTJtM2lIS01TckxXUnFZbWJFc0x5T1FLNkVwSm5B?oc=5",
+       "title": "Anthropic Offers Up To Rs 7.7 Crore Salary for AI Roles",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "company": "미국 행정부",
+     "role": "AI 사이버 엔지니어",
+     "note": "연방 네트워크 보안 강화를 위해 AI 역량을 갖춘 사이버 엔지니어를 적극 채용해요.",
+     "sources": [
+      {
+       "name": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MTm9GN1FmWGpTbU9HWGZfOTRGUHVIcGJZaU5zOEIzaHpRVFdSS1lOM2F3T1Q0bmxaMHA2aGRjWEl2dGhYMDNWeEx1eHpJak5tWWY4RzBqeEhKTFpaSjUwUVppdXlEZGJQM3pYZkV2VGVXN0MwQUE?oc=5",
+       "title": "Trump Administration Recruits AI-Savvy Cyber Engineers to Shore Up Federal Networks",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWI5TktuTGdZVDRPcG9hT0tMaTZhOE1MaW9SOEwySWM1NzVDeUhnV2ZYX3ZQai1BcC1QdWx2SEdxYmY2akYwbjRuMDg3R1kyZ1ZSZU4xVGc3WjZUcDZqbVNXbEhtMlV4QnpDUjRmNEpub0JWVGNQZm1IcVBoQTRXb0xRZFZZM0s3LXNBSlZrMVE5M1d4QTdtbnFtcDVLMnNiNTMyTUp6aw?oc=5",
+       "title": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
+       "date": "2026-12-09"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "Forward Deployed Engineer",
+      "why": "엔터프라이즈 AI 적용과 현장 배포 수요가 커지며 채용과 처우가 급상승하고 있어요."
+     },
+     {
+      "name": "AI 사이버 보안 엔지니어",
+      "why": "AI 도입에 따른 시스템 취약점 방어와 연방 네트워크 보안 수요가 증가했어요."
+     },
+     {
+      "name": "시니어 백엔드 및 코드 검수 개발자",
+      "why": "AI 생성 코드가 폭증하면서 아키텍처 설계와 검수 역량을 갖춘 숙련자 수요가 늘었어요."
+     }
+    ],
+    "down": [
+     {
+      "name": "주니어/신입 소프트웨어 개발자",
+      "why": "AI 코딩 툴 도입으로 신입 채용 비중이 14%까지 축소되고 요구 기준이 높아졌어요."
+     },
+     {
+      "name": "단순 콘텐츠/운영 기획자",
+      "why": "AI 에이전트 도입과 조직 효율화로 단순 반복형 운영 직무 채용이 축소되고 있어요."
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "오픈AI",
+     "note": "신임 한국 대표로 정기현 전 LG전자 부사장을 선임하며 국내 사업 확장에 나섰어요.",
+     "sources": [
+      {
+       "name": "브릿지경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2aFdKcXp3bk5TQkpTSTA3Z1lwYkpkSndzUTdDZmIxUDFsSHdpWVR5S3J1QjFGbnlicldkY3J5UzhTNm02VWg1a1ZiNktPWVNzUE9Ra29zaUtUdw?oc=5",
+       "title": "오픈AI, 신임 한국 대표에 정기현 전 LG전자 부사장",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "company": "마이크론",
+     "note": "HBM 핵심 인재 확보를 위해 파격적인 '서울 근무' 조건을 제시했어요.",
+     "sources": [
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83VlNRcVN5VmlmcmdmY0RVZVJIMnI4U2JnNGJ2TmFrOFZGZFdKeVloSTZaVTBnQV94UXYybUhpaHZiNUFadzBCQXc2dkJUUQ?oc=5",
+       "title": "마이크론, HBM 인재 확보…'서울 근무' 카드 꺼냈다",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "company": "유닛블랙",
+     "note": "우수 개발자 확보를 위해 외부 추천 제도를 도입했어요.",
+     "sources": [
+      {
+       "name": "미주중앙일보",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5saVJTXzFDMlBmMTFuYlpmZGZHVHBCb0xROHpEMDNTYmtnMno5RU1RU2YwcERob1dKUUtvSVVDMnoyd2o5MkVLOXJKbFk5RWdwTnpDeGEyTW1iT3FxRmZYWkJn?oc=5",
+       "title": "유닛블랙, 개발자 채용 ‘외부 추천 프로그램’ 시행",
+       "date": "2026-12-09"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20261210-00",
+     "region": "global",
+     "importance": "high",
+     "company": "Spotify",
+     "title": "Spotify, 연말 400명 글로벌 감원 단행",
+     "body": "Spotify가 AI 전환과 글로벌 운영 재정비를 이유로 400명을 감원해요. 네덜란드 사무소 폐쇄를 추진하며 2027년에도 250명 이상의 추가 감원 가능성이 제기되고 있어요.",
+     "insight": "글로벌 테크 인력 유동성이 높아진 시점이에요. 커넥트웨이브의 가격비교 및 데이터 검색 역량 강화를 위해 해외 테크 출신 인재 소싱 풀을 점검해볼 만해요.",
+     "tags": [
+      "Spotify",
+      "구조조정",
+      "감원"
+     ],
+     "sources": [
+      {
+       "name": "SME Futures",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjVDQXJfcXc2c3djQkJxTWNiOWZZX3ZOMzNwakNRVWlhTHVOWDRDSjFJdHJnYU9LMDVkV2F0aU9yYWNuVVFqb3BLR2RfNnFoLUJoM1o3QkRuRjB0ODJRYXVpUVphQ1Y5cnRNbXljLVdOYkxzTmVxRHdXUFZuY0ZET2o1VXhyOG1KVjdGdW1QdndDUmRNOFNFLXplWUxWN2VPQnVYMEZmYUlYczRhYkpjaGg4NA?oc=5",
+       "title": "Spotify to lay off 400 employees, more job cuts possible in 2027 amid global restructuring",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Digital Music News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeUpNQTlsSEF0WTBTeEpUM1hnUzJ1RFpPb2ROVmFrVk5RV1BYRVJySldJOTJBNzhsUFc1SEV6MnhJX1hVX0E3YWFxbXVGWnBTblUzeTVyUWJpUTVJSi1uSHpBVzNoZGF6OXFFdEQyQThDcjNFWGhwWmxrcDVwRktpQUdKYw?oc=5",
+       "title": "Spotify Chops 400 Jobs Just In Time for Christmas (With Hundreds More Slated In ’27)",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2ppai1SV040cW8zM2pxcGNub2s0cnc4U0JkNEh0UXozOUNaMGRDbEViN1lRNzVmTlNvZ3Z2djdDOHdEZjhzYVYyS1FRaU5naEhvZ0ZFZ21KZ0pPbDhIUzk1TFI0SFdUcDVDcklmSDVXaTNVdVcyS1lHd2N5bVFRQW80RW9xM0Zna1JQUXRtNGhBTUtGR09jaGJWT0xxV1BPdVdYdA?oc=5",
+       "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "shattered.io",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZUlkVDJCOU5tVWlWUE4wMjBiWjU0Q3h1OWhIM1ZLRUtWSWZtM0FocWJORU8zLTBnS3Z2amNDdm9BSVYta0hyMUVFSmlkN0R2eEdJaVYyamVkM0J1RHdSQmtIMEw5ekwwTXpuSGZHNFJtR0JKRklYTU8xaHFpTlk2dHdHQ1UzQTBvZFpna1dxa2VWMHhWT2l1enpTX0N5MEU1bDdB?oc=5",
+       "title": "Spotify Layoffs: 400 Jobs, Dutch Office Closure Plan",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUZqZ2l1bEZYOEdYV2tRaHdnMkJxb19yUXBCMWZLWXdIX2xoSUpNWkpsaVNWdUx0YnUya3pUS01TQWF2WWRDdjd2VGZRb0tZc1M3SEc3OEF3cGVUZkpYM3lKTF9Mem5zcms3aTNHOTlIY1M2X2ZOOEtTc2p6NU9YNjFn?oc=5",
+       "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Storyboard18",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeWRpbnRGMjlyV3AwbkZCM1pvSXZXRkEwQmNvbUQwSkdKalVkaTZlcng3cWszOUlJQ203d0pzdE5RbC1uc2JDVmowR1RWZ1FKeWpZVWx3RmUyaHFkcFRteU44WVRzRXJzTG1ialZaeHhQR3lKSXZRNk5kSEYya0pwRVdpdm50RmloSEp0aUJOdU9qV040NFBVbnNXOWpWeFlkcFVvVVg1OC13X0VndUJMQ25HRjhyT0xXdmgzY1Z5QzgyNHBpalEtYldKbUk2SlNsZm1VQXYwZGEyZklaT3RwbG1QbTBydUo5VF9Ca1FwcGxFMm_SAfgBQVVfeXFMTnpKU0lQLWk0Y2s3RnBHN0NZalFtcDBId1NvcmlRNFhseGdXRlRLbk5Cazk5aTFDUzYyUHhoazlIb3ZqZy1CXzZGN21tdkMwaWgxMURHODFYQTBuaWVyM09jUE1md2ZKZ3lvYWcwdGFLSElBa1EzLXp1NzJxc1FkZXhvNkxUTUJDcmp4QnQwV0dCZWlTNFBRaVNSVDBaUHVYTHp4eklHbUd5S2F1cUUzTHFHWVliRkl2aFdyRG9Sb2pjelgyTTY4ZVVOSG1BWThWdW8yZktlRzBiRjViLTJ5YWNuc0NFbTc3M3ltWWdMZC1SVjZ1VVd1QUc?oc=5",
+       "title": "Spotify layoffs: Music streaming giant to cut 400 jobs globally, another 250 positions at risk in 2027",
+       "date": "2026-12-09"
+      }
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "t20261210-01",
+     "region": "global",
+     "importance": "high",
+     "company": "Microsoft",
+     "title": "Microsoft, 6만 명 대상 희망퇴직 마감과 고강도 몰입 기조",
+     "body": "Microsoft가 미국 대상 6만 명 규모 희망퇴직을 마감했어요. Copilot 책임자는 AI 전환기 속에서 '1,000% 몰입'할 직무 문화를 강조하며 저성과자 및 비핵심 인력 조정을 시사했어요.",
+     "insight": "빅테크가 인력 규모 축소와 고몰입 문화를 강요하면서 피로감을 느끼는 경력직 이탈이 예상돼요. 다나와·메이크샵 플랫폼 개발 핵심 인력 유치 시 안정적 성장 기회를 어필할 수 있어요.",
+     "tags": [
+      "Microsoft",
+      "희망퇴직",
+      "조직문화"
+     ],
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGtRbnJxVDNsUjJqTTNPRDRTcnRqTHZBd0l3X050QXo4czZYRUJoVUZkOGhJVzZtM1EwZURGT0x4WWNVTzBLNWVKX0FNQUptTUFxUXF1Ym94TVF1OUlsNzdBV0FMS0dGNmhSNlN1emNjYkxWdEZrQTJoeDFsOG1qMFQ1bGllcjYtV0VNdGJXaHRJQ1Y0ZFE?oc=5",
+       "title": "Microsoft Copilot chief Jacob Andreou says AI takes people “1,000% all in” as buyouts close",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeE9HOGE4TXZ5RDdpNUlVZHloVEx1S1pnTFZ5XzMzdjlkcFBidlFYMUFYQWxWQUNEaVFzOFdHTncwSW9JNm5FWFZ5dG9paEwxT2ZoMk04MVdnTHA0dUtZY3pGNW9pdEROcU03RXF2NDFEU01XVkU0ZzRZMFpQRU5QeHRhcmFseFB2bUNZYUZuZ09weUxLNDVCanZBdFpRVzJvVjRJVWJ2TkdVaUxqb0xQYnFFcTlzOU0?oc=5",
+       "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xUkZQX1RZMXh6dkxXejBTcE55WDQ3bC1HMGhhWFNMNTlka1NhUnB6eWY1NHFvcVVLTkxEQ1RiajF4UE5QeUtoZnhBbGFDS004eUJVakxVT3hYQURTNWE2WTlTRFhyeWM?oc=5",
+       "title": "Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYVdHQW15TWk0ajhIWkw5X1F5NzczUzJHVU9VRE02VlEzX25NbmtvTmYxZjRrSWhhLXctNU9NSmRrSjNlbk1JUGQyOFpZMkV1MDRZeGZSQ1BodldMelFCTl9DS1g5R0drWlB4aDlvcmlMTk91VFE?oc=5",
+       "title": "Microsoft Sees Under 5% Take-Up on 60,000-Worker Buyout as US Deadline Arrives",
+       "date": "2026-12-09"
+      }
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "t20261210-02",
+     "region": "korea",
+     "importance": "high",
+     "company": "국내 테크 업계 전반",
+     "title": "AI 생성 코드 급증으로 시니어 '검수 부담' 심화 및 주니어 장벽 상승",
+     "body": "국내 테크 현장에서 개발자들이 AI 생성 코드로 인한 검수 부담에 직면하고 있어요. 미국 개발자 채용에서도 신입 몫은 14%로 감소한 반면 경력직 연봉은 26% 상승하는 양극화가 나타났어요.",
+     "insight": "단순 구현형 코딩 테스트 대신 'AI 산출물 검수 역량', '시스템 설계 및 트러블슈팅 능력'을 검증하는 실무 중심 기술 면접으로 평가 체계를 고도화해야 해요.",
+     "tags": [
+      "개발자채용",
+      "코드검수",
+      "신입감소",
+      "경력자선호"
+     ],
+     "sources": [
+      {
+       "name": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVmZRRERmbHNTM05aN29INzVINVE5eVRNc25iNzd1V3RmNl9vMEpDd0V6Ul9pZ3ZWWmc4UkdzMk9SaHhKVlQwWmhBLVUwejdyQURSckNXY0IyNEhpNTFqa1FHTUkwUFFGWjBOZ2EzaFBSZEcwVXczbUxwUjY0elJxZHVIcw?oc=5",
+       "title": "AI가 짠 코드 폭증… ‘검수의 늪’에 빠진 개발자",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "토큰포스트",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15S2tmb2pqUTMxeERKdVBGSXRTY0UxU3Ywb012Mzh5OEVielozekJyQkstVWhNdk9LdjZrNEE3ZmZJMVJseWh3Q0xjQWU4RzR1bEEzZG1pNNIBXEFVX3lxTE9Ha09FVjBKRmhPN1UzbTNqMWozVGpFQUdkRUxLUGEwZjlDWk1hclJJMWZja2g3Vm1ZZWpFeGp0Sy16T1NjZG90cWhBdDRqc21xSm1zb1luOGxLbVJu?oc=5",
+       "title": "美 개발자 채용, 신입 몫 14%로 축소…경력직 연봉은 26% 상승",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "플래텀(Platum)",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83WFp4V1FoOVRhTmNvMGhKam5YemlnOHJGUXcyVGZfTmozN0R0d19iUU9CVlBLalBMQmtHblN3VUFvMFN3UmRFLQ?oc=5",
+       "title": "\"코딩만 빨라져서는 회사가 빨라지지 않았다\"…스타트업 세 곳이 털어놓은 AI 전환의 실제",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "JTBC",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiQVNRMDJaOXA0VTZMUFVidXBHQnQ4a0VMUGJPN3pIQTRYV2t4a05vUTdJZU9GNVYzcE85Um5TQkJwUE5LTWUwUU9ZcDZsYUhiZEE?oc=5",
+       "title": "\"신입은 안 돼, 3년 숙성 시켜 와\"…2030년 경매장에 나온 개발자들",
+       "date": "2026-12-09"
+      }
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "t20261210-04",
+     "region": "global",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "고객 접점형 AI 'Forward Deployed Engineer(FDE)' 부상",
+     "body": "Palantir를 비롯한 엔터프라이즈 AI 기업들 사이에서 고객사 현장에 직접 들어가 AI 솔루션을 커스텀 구축하는 'Forward Deployed Engineer' 직무가 급부상하고 높은 연봉을 형성하고 있어요.",
+     "insight": "플레이오토, 메이크샵 등 대형 셀러 대상 솔루션을 제공하는 사업부에서 단순 엔지니어보다 비즈니스 문제를 현장에서 직접 해결하는 FDE 성격의 기술 인재 채용을 고려해볼 수 있어요.",
+     "tags": [
+      "FDE",
+      "기술지원",
+      "엔터프라이즈"
+     ],
+     "sources": [
+      {
+       "name": "explainx.ai",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejNaWndscDItaVlPRm5NNDRIdjROUXhWRjBXdVdHNU5wenpvdHF4bWJ2RkhKeHBpWmV5djJXS2Y2SjZxaVdlUWZzX2poWEQ5aEdsdGY0djNaclczdl8yZFYtbUNSYzkzaXAxUXVMYmJOR2hKaDZZR18yQVFSZUQ0NjBkZ1l3bVpFSnd0NFBDdHJ4aFBx?oc=5",
+       "title": "Forward Deployed Engineer Jobs: Titles, Employers, How",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "explainx.ai",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcjhObHJiekpZWldseFdyQkE5MjRxcmx4UUp1MEVMQTRPWUJCMnV1RG41RFN6UHNtMk5ZckVPeGFrdXpVYjA2UjNyQUo1aXNad0pNN25KdUdhbXAyUThJWVZ1S21yZHBDaWFEemx5NTBaYXJrYTNYM2tsWk8yME40WW5RNzVTZ2g4R0xz?oc=5",
+       "title": "Palantir Forward Deployed Engineer: The Role, the Interview Loop and the Pay",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "explainx.ai",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWJZNmxlVC1qZTVHMVp5S1JtZ0lVd0pWMnJ3T2ZWT1I1aE9KeU9qalc5YTM4NjBGUzItcFFrbnNmZ1ZiU2J0OHd5X3VwaDNBQ1RVcVNmSjdwRmpISFl0dHVGMEI4dGxxWkNBRG1hYW43ZTY2THZUNGFYT3VZYThuSGU2clpoYXE1RmZWWTdpajc4NW1oMVg4cUpUOA?oc=5",
+       "title": "Forward Deployed Engineer Salary Going Into 2027: Ranges by Source and Why They Differ",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "explainx.ai",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVE4tVFM5ZVc3bFpsaXdHS25rNVQyV0gzQUluTzZKWmdUYnFRd3pLQnpoRnA2UWVrSlFRRXhubEFYb2tpZ3lQYkR1X0RQQzU3R1J1NHZEMGltVmF2TUE5X0EyaTV2VGhxM2YtSExab1lKbFk0NDItNF8yNVlrNWhTRzhadVRIM2gzNXJTcHB2NVZIWTE0bHIzNVVDQU8yRTZJaW5KQlY1YTl3elZaOGc2ZEZkZnlLa1RMUzZN?oc=5",
+       "title": "Forward Deployed Engineer vs Software Engineer: 4-Role Guide",
+       "date": "2026-12-09"
+      }
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "t20261210-05",
+     "region": "korea",
+     "importance": "mid",
+     "company": "국내 채용 시장",
+     "title": "AI 채용 도구 확산과 역량 평가 패러다임 전환",
+     "body": "AI 면접과 실무 평가에서 단순 정답 제출보다 '문제 해결 과정'과 '비판적 사고'를 검증하는 방식으로 평가 모델이 변화하고 있어요.",
+     "insight": "지원자의 자기소개서와 과제물에 AI 활용이 보편화된 만큼, 지원서 필터링보다 대면/화상 인터뷰에서 과제 수행 논리와 대안 탐색 과정을 깊이 파고드는 평가 가이드가 필요해요.",
+     "tags": [
+      "채용프로세스",
+      "AI면접",
+      "역량평가"
+     ],
+     "sources": [
+      {
+       "name": "KEYE",
+       "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOaWx1Q3UwdFVwRzJuRTdMSHVDTkVfSERZcTRmNzBYdVZJeU5rREZjOUxmZG5WRGxmdUtWWTZSaXkxb1c4RnZqQjhKLTd4VUkwZUZhRmhHU09xZTNBRXdOeHhQX0F3NVF6R3FuOXJGTEIwOTlnX3pDRzBRRXF4TFBoNnpDak51bjk1RTUxV016V0JvdGJib0dHUTlxTEIzSjZQVmlrTDNUUENUaG5Wc3JtT09EN3VKMXZSeDFoUlZtcTB1MkZMX0k4MnVFclBWSE5MMEltWk9FemxSVjVQVGhwZU9BMUU3dE1KdGN1OUhvcl80UDRSMGdYSl9abWxacjd4SjdaSnVLQ3ZzLXJ2MjQzNmpqN005WDRBWDYzV3B2bVRZOGNqYm1kZ1JLdUV4SlIyQjEwOWMtWmJGeGZkTWpidVp1NHM5eXlOZmxWMkpqUW1aY1pLNVVkdWpPMEkxdHpQWnBianBYYTVPQTN1Q2VRNUxpMFNwTHNSUEVHWUZGOF9Ga1IxQ05JeHNXbkM1ak5zYmc?oc=5",
+       "title": "What job seekers should do as employers prioritize critical thinking over AI skills",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "포쓰저널",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JRjRTei10OGRtVWVabnJRdTF1RW5TQTJMR1diNnA1S2pkNEVKdE9MMzNhY3gzSzhPY2RNTVJXUXB1OXZVblZEUXR0RlVCS01WdjQxV1plZGxlck5yQjJJeUhkaw?oc=5",
+       "title": "AI 면접, 정답보다 문제해결 과정 본다..실무역량 평가 변화",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "포춘코리아",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fRHlpMTA4TzVLcUZNclNuZGYwcnZTbm1ubW1iZzZaXzUyeno0LUZ3QWJNQzYxUGlyTm9xQkJCaGwtcHMtOF9ycF85LTlGOEh5NnpiSXNFQzVWTXBDSkdXaktKMXRrb2JlU2Z2YXhCc3ZOQdIBdkFVX3lxTE5oc0ozV095b2hYQnlsbG00Z01SU05wRGFuRk1DNGpUbmlGOVZoSmd3QUppRlFGVkl1QjJaZGxYNkNYbllJOWlucGduYV9IY3d2Y3NudDB3NEMyd3dwWG03Ykd3dUdrSmZ6dzVPLUhhYlY2V21ScWc?oc=5",
+       "title": "AI만 잘 쓰면 된다더니…채용시장의 불편한 진실",
+       "date": "2026-12-09"
+      }
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "t20261210-03",
+     "region": "korea",
+     "importance": "mid",
+     "company": "오픈AI",
+     "title": "오픈AI, 정기현 전 LG전자 부사장 신임 한국 대표 선임",
+     "body": "오픈AI가 국내 엔터프라이즈 및 공공 생태계 확장을 위해 정기현 전 LG전자 부사장을 한국 대표로 영입했어요.",
+     "insight": "국내 빅테크 및 플랫폼 업계 전반에 LLM 비즈니스 적용 바람이 더 거세질 전망이에요. 커넥트웨이브 이커머스 추천 및 가격비교에 특화된 AI 엔지니어 확보 경쟁이 치열해질 수 있어요.",
+     "tags": [
+      "오픈AI",
+      "한국지사",
+      "AI리더십"
+     ],
+     "sources": [
+      {
+       "name": "브릿지경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2aFdKcXp3bk5TQkpTSTA3Z1lwYkpkSndzUTdDZmIxUDFsSHdpWVR5S3J1QjFGbnlicldkY3J5UzhTNm02VWg1a1ZiNktPWVNzUE9Ra29zaUtUdw?oc=5",
+       "title": "오픈AI, 신임 한국 대표에 정기현 전 LG전자 부사장",
+       "date": "2026-12-09"
+      }
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "t20261210-06",
+     "region": "global",
+     "importance": "low",
+     "company": "Anthropic",
+     "title": "Anthropic, 로봇 및 AI 핵심 연구원 대상 초고액 연봉 제시",
+     "body": "Anthropic이 최대 405,000달러(약 7.6억~7.7억 루피) 규모의 보상을 내걸며 로봇 및 최상위 AI 인재 유치에 나섰어요.",
+     "insight": "원천 기술 연구 인력의 처우가 극단적으로 상승하고 있어, 당사는 원천 모델 개발보다는 이커머스 도메인 특화 활용 역량을 갖춘 실무형 인재 채용에 집중하는 것이 효과적이에요.",
+     "tags": [
+      "Anthropic",
+      "초고액연봉",
+      "AI인재전쟁"
+     ],
+     "sources": [
+      {
+       "name": "Moneycontrol.com",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb2tMS1ctcUk2Yko0OFR3UFdmNTE5TmJITE9GSDNGd3d3X0FYWjNEekFkeWZBbGZmQ29LTjM5Rzk2RGh6UGlvbG1zd1EzZXA3al9OWmpIUmFqTERCYndGRGs3V0o4aDNReXVsWGtBRUFDTTZfTTdVNVIyM0FVVVBaOGlOMWFJd0tsM29fY192LXVwdG1pRmUyWmpIbFIxUklKZnJZa3JySlBSYTE2Rl9zd1ppLXlralJObkE0M2xZQXZzeXNNTUpNWXVOZDVyNXgzQU5ZRldYaTItV0FraDNvOG5GS1JWX1VSeVHSAe8BQVVfeXFMTl9lcjMzVURzRUZqWlk4RnhGRmo0RTkzWEl3WG0tYTdGd0dDQXgxTkNrQ0tTNHhGVzB2d0wxQ0RRd1J0QkU1S0x6YzY3ejcyNWt0MUhOU0d3SWVNSVVJTldvdkMzNXc0c3Q2V09XcHdadUZNUHoxZmhCS0dmRkFkZ2cxXzd6Tlh3aTdtN0xjTXV5b0tIaE8xNGI1TTVHdWdUX2toWHJ3Y0xYcmZkRGZNUjZ4Mk9tcUhJY0VjN0lnLS1HTWJIOU9GTUczNFpBZmF4LXFlaDF6ZVZBNmpSclZfZDJrbk1VTktPS3ZwUXdEM2M?oc=5",
+       "title": "Anthropic jobs offer salaries of up to Rs 7.65 crore: Eligibility, skills and how Indians can apply",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Business Insider",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
+       "title": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "shattered.io",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3U4QmJkbkVSRDRFMTBPWXNQaGpldTEwV0YzQXpRRkYxWk44akYxNDNTcE9DLVptUzVqZWl2YU94Z3dBM1ZQZkk0R1hrWFByVGhZd2JJTTlIcHBNTU0ycDduODMteXFDcmlHZjZacU1NTmhuUlNfZG01WVdVSVpOY3dMbUhBZw?oc=5",
+       "title": "Anthropic Pulls Robot Job Post Paying Up to $405,000",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "BW People",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWxSZkVYdU02MkpHMUdxZVpuM1JiU2ZVckRGbDhoQk4zV3FoNnM1NUNUWm0yako2MU1keWR5NXBqaGRaVFotMmFRd0dyUDctNW93bk1rRU9WVmZzd240MXhDZDRwZ3pEcWh1VXg2MkdiSk51MW1KNjN4dXpsaTJtM2lIS01TckxXUnFZbWJFc0x5T1FLNkVwSm5B?oc=5",
+       "title": "Anthropic Offers Up To Rs 7.7 Crore Salary for AI Roles",
+       "date": "2026-12-09"
+      }
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "t20261210-07",
+     "region": "korea",
+     "importance": "low",
+     "company": "마이크론",
+     "title": "마이크론, HBM 핵심 인재 유치 위해 '서울 근무' 조건 제시",
+     "body": "반도체 외자계 기업 마이크론이 우수 엔지니어 확보를 위해 지방 사업장 대신 '서울 근무' 조건을 파격적으로 내걸었어요.",
+     "insight": "근무지 및 유연근무제는 테크 인재 유치 시 강력한 무기예요. 커넥트웨이브의 서울 근무 환경과 협업 방식을 어필하여 수도권 거주 핵심 인력을 적극 공략해야 해요.",
+     "tags": [
+      "마이크론",
+      "근무조건",
+      "인재확보"
+     ],
+     "sources": [
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83VlNRcVN5VmlmcmdmY0RVZVJIMnI4U2JnNGJ2TmFrOFZGZFdKeVloSTZaVTBnQV94UXYybUhpaHZiNUFadzBCQXc2dkJUUQ?oc=5",
+       "title": "마이크론, HBM 인재 확보…'서울 근무' 카드 꺼냈다",
+       "date": "2026-12-09"
+      }
+     ],
+     "date": "2026-12-09"
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "article_count": 151,
