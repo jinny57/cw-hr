@@ -1,6 +1,352 @@
 {
  "weeks": [
   {
+   "id": "2026-W50",
+   "label": "12월 2주차",
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "days": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "coverage": [
+    "2026-12-07",
+    "2026-12-13"
+   ],
+   "final": true,
+   "headline": "빅테크는 지금 실무형 AI와 현장 인력 집중 채용 중",
+   "emph": "실무형 AI와 현장 인력",
+   "lede": "신입 채용이 얼어붙고 빅테크의 감원이 이어지는 가운데, 공고 현장에서는 제조·물류와 실제 비즈니스에 AI를 적용하는 Applied AI 수요가 뚜렷한 상승세를 보이고 있어요.",
+   "tags": [
+    "Applied AI",
+    "물류·현장 채용",
+    "신입 축소",
+    "빅테크 구조조정"
+   ],
+   "numbers": [
+    {
+     "value": "20,992명",
+     "label": "11월 미국 AI 관련 감원 규모",
+     "note": "Challenger 보고서 기준 전체 감원의 28%",
+     "dir": "down"
+    },
+    {
+     "value": "18%",
+     "label": "미국 내 시니어급 채용 공고 증가율",
+     "note": "AI 도입 후 즉시 전력 시니어 선호 심화",
+     "dir": "up"
+    },
+    {
+     "value": "49.5%",
+     "label": "신입 채용 축소 예상한 국내 대기업",
+     "note": "국내 대기업 설문조사 집계치",
+     "dir": "down"
+    }
+   ],
+   "numbers_note": "신입 자리는 줄고 검증된 즉시 전력과 시니어 수요만 커져요.",
+   "layoffs": [
+    {
+     "company": "Microsoft",
+     "badge": "희망퇴직",
+     "note": "6만 명 대상 자발적 퇴직 프로그램 마감"
+    },
+    {
+     "company": "Canva",
+     "badge": "-22%",
+     "note": "성장 둔화 속 1,271명 감원 단행"
+    },
+    {
+     "company": "Boeing",
+     "badge": "2,500명",
+     "note": "연말 앞두고 본격 인력 감축 착수"
+    },
+    {
+     "company": "Spotify",
+     "badge": "400명",
+     "note": "호실적 속에서도 글로벌 조직 효율화"
+    },
+    {
+     "company": "Oracle",
+     "badge": "546명",
+     "note": "부채 압박 속 프로젝트 인력 감축"
+    },
+    {
+     "company": "Merlin",
+     "badge": "-50%",
+     "note": "자율비행 스타트업 전사 인력 절반 감원"
+    }
+   ],
+   "layoffs_note": "실적과 무관하게 상시 인력 효율화와 체질 개선이 이어져요.",
+   "roles": {
+    "up": [
+     "제조·물류·현장 (+0.4%p)",
+     "Applied AI·AI 제품 개발 (+0.4%p)",
+     "HR·채용 (+0.3%p)",
+     "데이터 (+0.2%p)"
+    ],
+    "down": [
+     "ML 엔지니어·ML 인프라 (-0.4%p)",
+     "보안 (-0.3%p)",
+     "FDE·AI 도입 엔지니어 (-0.2%p)"
+    ]
+   },
+   "roles_note": "순수 모델 개발보다는 물류 현장과 실제 서비스에 AI를 적용하는 Applied AI가 확실한 상승세를 타요.",
+   "jobs": {
+    "from": "2026-12-06",
+    "to": "2026-12-13",
+    "compared": true,
+    "total": 21986,
+    "companies": 15,
+    "up": [
+     {
+      "id": "field",
+      "name": "제조·물류·현장",
+      "n": 3884,
+      "d": 149,
+      "pp": 0.4
+     },
+     {
+      "id": "applied_ai",
+      "name": "Applied AI·AI 제품 개발",
+      "n": 287,
+      "d": -2,
+      "pp": 0.4
+     },
+     {
+      "id": "people",
+      "name": "HR·채용",
+      "n": 482,
+      "d": -17,
+      "pp": 0.3
+     },
+     {
+      "id": "data",
+      "name": "데이터",
+      "n": 905,
+      "d": -13,
+      "pp": 0.2
+     }
+    ],
+    "down": [
+     {
+      "id": "ml_eng",
+      "name": "ML 엔지니어·ML 인프라",
+      "n": 544,
+      "d": -46,
+      "pp": -0.4
+     },
+     {
+      "id": "security",
+      "name": "보안",
+      "n": 592,
+      "d": -7,
+      "pp": -0.3
+     },
+     {
+      "id": "fde",
+      "name": "FDE·AI 도입 엔지니어",
+      "n": 477,
+      "d": -33,
+      "pp": -0.2
+     },
+     {
+      "id": "design",
+      "name": "디자인·UX",
+      "n": 263,
+      "d": 2,
+      "pp": -0.2
+     }
+    ],
+    "new_titles": [
+     {
+      "title": "Infirmier(ère) de Prévention et Santé Au Travail, Workplace Health and Safety",
+      "family": "기타",
+      "companies": [
+       "Amazon"
+      ]
+     },
+     {
+      "title": "Applied AI Architect,Cybersecurity",
+      "family": "Applied AI·AI 제품 개발",
+      "companies": [
+       "Anthropic"
+      ]
+     },
+     {
+      "title": "Senior AI Applications Engineer, Finance",
+      "family": "ML 엔지니어·ML 인프라",
+      "companies": [
+       "Instacart"
+      ]
+     },
+     {
+      "title": "AI Platform Data Engineer II, APO (Agent Platform Organization)",
+      "family": "Applied AI·AI 제품 개발",
+      "companies": [
+       "Amazon"
+      ]
+     },
+     {
+      "title": "Forward Deployed Engineering Partner Manager",
+      "family": "FDE·AI 도입 엔지니어",
+      "companies": [
+       "SpaceX"
+      ]
+     },
+     {
+      "title": "Spécialiste Sécurité au Travail, Workplace Health and Safety",
+      "family": "기타",
+      "companies": [
+       "Amazon"
+      ]
+     }
+    ],
+    "new_count": 54,
+    "ai_creep": [
+     {
+      "id": "gtm",
+      "name": "영업·마케팅·고객",
+      "rate": 55,
+      "delta": 1
+     },
+     {
+      "id": "mobile_fe",
+      "name": "프론트엔드·모바일",
+      "rate": 55,
+      "delta": -2
+     },
+     {
+      "id": "security",
+      "name": "보안",
+      "rate": 52,
+      "delta": 2
+     },
+     {
+      "id": "product",
+      "name": "PM·TPM",
+      "rate": 51,
+      "delta": 0
+     },
+     {
+      "id": "design",
+      "name": "디자인·UX",
+      "rate": 51,
+      "delta": 0
+     }
+    ],
+    "ai_share": 13.3,
+    "ai_share_delta": -0.2
+   },
+   "new_titles_note": "현장 안전 보건 관리자와 금융·보안 도메인 특화 AI 아키텍트 직무가 새로 등장했어요.",
+   "ai_note": "영업·마케팅(55%)과 프론트엔드(55%)를 필두로 일반 직무 2개 중 1개는 AI 역량을 요구해요.",
+   "korea": [
+    {
+     "company": "국내 주요 대기업",
+     "note": "49.5%가 신입 축소 전망, 96.1%는 AI 역량 평가 도입 준비"
+    },
+    {
+     "company": "국내 채용 평가사",
+     "note": "AI 도구 차단 코딩 테스트서 응시자 43%가 0점 기록"
+    },
+    {
+     "company": "오픈AI 코리아",
+     "note": "정기현 전 LG전자 부사장 신임 한국 대표로 공식 선임"
+    },
+    {
+     "company": "CJ올리브영",
+     "note": "단순 코딩 대신 비즈니스 문제 정의 및 기획 역량 강조"
+    },
+    {
+     "company": "베이글코드",
+     "note": "서류 대신 게임잼 프로젝트 방식으로 실전 개발 역량 검증"
+    }
+   ],
+   "korea_note": "국내도 단순 코딩보다 문제 해결과 실무 AI 활용 역량을 직접 검증해요.",
+   "actions": [
+    {
+     "title": "다나와·에누리 AI 과제 검증",
+     "detail": "AI 차단 시 역량 격차가 드러나는 만큼 이커머스 가격비교 도메인 문제 해결형 실무 과제를 설계해요."
+    },
+    {
+     "title": "물류 직군 현장 채용 강화",
+     "detail": "빅테크 물류·현장직 공고가 증가하는 흐름에 맞춰 몰테일·스윗트래커 물류 전문 인재 파이프라인을 점검해요."
+    },
+    {
+     "title": "비개발 직군 AI 활용 평가",
+     "detail": "영업·마케팅 등 GTM 직무 55%가 AI를 요구하므로 메이크샵·플레이오토 셀러 솔루션 직군에 AI 역량 질문을 신설해요."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTlM4R3VjVGhnQUhTREFuSTlmQ0ZUU3MwYnRmejV6cnNTekhRZmJYUnRyYjhCU2tQR2tFT1M2TXJCR09lV3haUEtRYVFHWkRWa1NXV0pzQjBiM2J3c3NpWmVmVnVDU2gyOUJRdzd2bzE2cWxYWDVOdjI1OTljNDBYLVN4VHFKS1RhQmdTUHhqTldlT054MVFScTRlcGRuRXBnWEhrd0dudW1RdHpZTU9HS1d4X0ZudG4ydWJmUVpaY0Y3c3B5dE9uMGdjVmI5N01CZ2lsaTFiTHlvNGlOX25tbXgyV3AwWFlTR3dtYk5hdnA4REk0Wmx1bXRTM0phZEgxYVBMZ0t2NmMtaXoxRExkMWdUOWNDcnNoNkxPZ9IBogJBVV95cUxOZnJ2X1dWdFVhOUo2UHZLTWRLNnROOTBTeDFySThVOVNqeDdQUm42c0FVYXM4TUhRc3JMWjR1b3FqT2RFYVRPb1cyRTVvdk5mY1VxSXM2ckp2TFZzeE51RTdWLWFwd2R4dXRVd3JhX0c4V1NNa3VBUFc0S2tPMFdJbFVQdnl4NG85Z2Q4MzBpcFNObGllNzZKa0I5b2ttd0luelFoVW0yYjRtbHhyUlBBUEo3OUpMZm5JZ0xmQzRVaXVwcldpUnhmTS0xWEYxQlhiNEs2R2NOLU96NFR0aWtaMnN4Sk1DT2w1Y3I4bUdrUW8xZVJXZUgwSW1UX0ROMEJSY1ItSlBISWs0U3dYU1NvWnk4TFQtdWNpZTVBYjVsdUlJUQ?oc=5",
+     "title": "AI blamed for 20,992 US job cuts in November alone: What the latest layoffs mean for Indian students purs",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lT3RFaEtNamhkbUsyaWNRTERST2NyRlhESnNDckFEQ2hYQ2lnd0w4M3N6V2FtcERvVVJkczM2NjJteGo1Zjl4UThvV1UwSm9OVU4xc1FR?oc=5",
+     "title": "'Skip the rookie, pay up for the veteran': Senior-level job postings in US surge 18% in a year",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Metaintro",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDQ0RzNTdENCYUJHeTBDRGZiVXp5V1JMbHhXYUd2U3JRN0ZRTm15bl9FZzJDLVlxSDUwWUFqeFJLbmhIMnozNF9xaUp6YmREN01RM1NWd09FZUVuMjRLcEpFcUFJX2xGd3N1MVZ4OGE0clBPaU5pWERPZXVpNHBUZy1RTHZYX2oyZ3BwYTF6dkdkdDA3aWJCR2NKU0d5STNT?oc=5",
+     "title": "49.5% of Large Korean Firms Expect Fewer Entry-Level Hires as 96.1% Add or Prepare AI Skill Tests",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "서울신문",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1NucTNxSS1KMWJvb1BubThJSUh1SGZ4eDhCX1U4UmZEN3EyUUdsenktM3lxVVRZZGM4YnFycUxsWTc4UGNLaWhtYWF5aGtXZTU5bWxWbFJ2bTM1TUtkNkp3ajhNNTlpWUtUX3poS1BMdHJ3WU5nWVAyalBlSDRPb09sazlENnNh?oc=5",
+     "title": "[단독] AI 막으니 응시자 43% ‘0점’, 상위 25%는 평균 55점 그쳐… 당신은 인재입니까[AI시대 채용 전쟁]",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ncGZFX29QTHpTenF2OUtfZXkxNTlCeW5jOGJGNEZUMVFsWmJkWkxmd2hVaFVtYVFQTGRiLXUxT1BBUDlFYm1hVmRVb19WYjRsT3c?oc=5",
+     "title": "Claude maker Anthropic has offered annual salaries ranging from $500,000 to $850,000 (approximately Rs 4.63 crore to Rs 7.86 crore) for research engineers and research scientists to develop more autonomous AI systems. The company has also expressed",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "요즘IT",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw?oc=5",
+     "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
+     "date": "2026-12-12"
+    },
+    {
+     "name": "FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUnNQeUNCV0dLeFhDTFZVVWMxTnVncDJpVjJvbjlRRnpUbUFOOHB3ck1WUWtSWDdqdXZKb1pXV05GTW1nTWszMmlINlZVOWVaMXhlTF9NNFFxTFpZaVd1MnNRempmUkhMdWU3TmQ1bHhYUkJrNUIxa2hnaVZfWjRZMmRfUm84a1FhMmJmNTJEZw?oc=5",
+     "title": "OpenAI Lists 237 Go-to-Market Jobs, 3.3x Its 72 in Research",
+     "date": "2026-12-12"
+    },
+    {
+     "name": "Superpower Daily",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWnlTOEdQclVQR1U5cmNfT2N4SGFiOWtxSXlfMDBFYTVrQTFtaUJIS0dWZnFyRGEwV1paMHhQN2NtZlJWM3E4RDhTMDg4ai1KSGFtM3hvbGhDNjhHUlo1YUlQTHV4cFc2U2pPRFFkV2l0QTlZdEItczFBQ0NBSl9IcVhIbC1YSmZGb0kyVy1EemNBYmlOWVZMR2RsajFxNE95QkxESHJZSmRfZw?oc=5",
+     "title": "Indeed data shows 6,940% jump in job ads for engineers who put AI to work",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "SME Futures",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjVDQXJfcXc2c3djQkJxTWNiOWZZX3ZOMzNwakNRVWlhTHVOWDRDSjFJdHJnYU9LMDVkV2F0aU9yYWNuVVFqb3BLR2RfNnFoLUJoM1o3QkRuRjB0ODJRYXVpUVphQ1Y5cnRNbXljLVdOYkxzTmVxRHdXUFZuY0ZET2o1VXhyOG1KVjdGdW1QdndDUmRNOFNFLXplWUxWN2VPQnVYMEZmYUlYczRhYkpjaGg4NA?oc=5",
+     "title": "Spotify to lay off 400 employees, more job cuts possible in 2027 amid global restructuring",
+     "date": "2026-12-10"
+    },
+    {
+     "name": "위런치",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5YWdnd3hYUjVEOGhqd3RXSTFNVVk0NnBMYzNCalByREtmTDhSZUlMekZHcjJzZDNKUWNFc2NaWV9rWGtkQXY0RWVHSFJIblVxZmkzVUJmR05qa0pFTjhNWjFrS04?oc=5",
+     "title": "오픈AI 코리아, 신임 한국 대표에 정기현 전 LG전자 부사장 선임",
+     "date": "2026-12-13"
+    }
+   ],
+   "engine": "gemini-3.8-flash",
+   "created": "2026-12-14T03:07+09:00"
+  },
+  {
    "id": "2026-W49",
    "label": "12월 1주차",
    "start": "2026-11-30",
