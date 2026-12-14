@@ -65,9 +65,569 @@
     ]
    }
   ],
-  "updated": "2026-12-14T02:57+09:00"
+  "updated": "2026-12-15T00:41+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-15",
+   "window_days": 1,
+   "article_count": 368,
+   "engine": "gemini-3.8-flash",
+   "headline": "원스토어 등 구조조정과 MS 클라우드 장애 발생",
+   "points": [
+    "원스토어 인력 60% 감축 논란 및 주요 금융·제조사 희망퇴직 확산",
+    "MS 애저·365 대규모 글로벌 장애로 사내 업무 인프라 리스크 점검 필요",
+    "2027년 노동법 개정 및 고용부 위험성평가 개편 안내서 발표"
+   ],
+   "items": [
+    {
+     "cat": "labor",
+     "importance": "high",
+     "company": "고용노동부",
+     "title": "노동부, 제도 개편 반영 '사업장 위험성평가 안내서' 전면 개정 배포",
+     "body": "고용노동부가 노동자대표 참여 보장과 실시 시기 정비 등 제도 개편 사항을 반영한 위험성평가 실무 안내서를 전면 개정 배포하고 미이행 시 과태료 처분을 예고했어요.",
+     "insight": "물류센터(몰테일 등) 및 사옥 현장의 안전보건 규제 기준이 한층 강화되었어요.",
+     "action": "물류 및 현장 부서와 협력해 개편된 위험성평가 지침을 점검하고 사업장 평가 체계를 갱신해 보세요.",
+     "teams": [
+      "노무·ER",
+      "인사기획"
+     ],
+     "tags": [
+      "고용노동부",
+      "위험성평가",
+      "산업안전",
+      "과태료"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "한국미래일보",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QTGVJelVYQXBKRkhDRlpoXy1ZYUtUcWJXYUNWRldFZHE0b0JLZlF3dzQyMllsMEVrWU1vX1FKbURNa2RVdE1wZWpzN2JKZmdIM3k2bTJ5TzVpamZ4MXlLRmhaYzgyRWpuLXdOekt0VUItQQ?oc=5",
+       "title": "위험성평가 제도 개편 완벽 반영, 실무 안내서 전면 개정 배포",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "안전저널",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12SHo5NGhUbTNjNXRkNTJDM2ExZFFnN2RiOTN0NndkbERyN0w4eWdqV0syUkhUQjZtY3o0bDNzbkxfR1pPVHh2eTJtWHo2M0h3dUpucF84RzN1OWxLUzJiZ2JQWm5LenM?oc=5",
+       "title": "노동부, 개편된 위험성평가 안내서 배포",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "아웃소싱타임스",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52ZWFkTTF5ME1NM1o4bUFxMXpmT3pDN3N2S1ptdWJSWXVlUFMtb0JBa0lDR240TTkxM2xrSHJpbEFIOEl1Q2JwdTFVZC1sWHREWlJfSFNGd3R4OFdiR2t3NTIxRDlaNHFTcV9rRHFoaW13dw?oc=5",
+       "title": "[정책뉴스] 위험성평가 사업장 안내서 전면 개정...위반시 과태료 적용",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "세이프티퍼스트닷뉴스",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IMGxMOVRpZHU1bm9aUDltZHBwM2dlbVNPeUZ6eTZfVjFFeGJaWlBITnVmS1I1VUM2cHVtY3FuNVlRekxUQWZtS2J2NUIyNExRQXp4ZlJVakFOckZodk9WeTY4V1ZGMkRuMnl1TlZkaw?oc=5",
+       "title": "'2027 제도 개편' 반영한 위험성평가 안내서 나왔다…노동자대표 참여·실시 시기 정비 담아",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "뉴스후플러스",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0Tzc4NDRya0gwWGNDVU03RVp4Q0kycjNGbjBIMF9RSmowemJ2dXVGN3cyTzVSR29kWnRyeTMxU0t5TzdZY2pCbzlaNFF6aTAyU2NYRGZyb1hBeGdNQmtSZHlLdHRJZzZVQTkteHhR?oc=5",
+       "title": "고용부, 위험성평가의 길잡이 '사업장 안내서' 배포",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "대한전문건설신문",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43T1BLcGE5bTlib1I0UXl3NHEzU2x2eDctQVFBMU1uajM2Unp2bjVrWE1ZVXd0MVVpZWg4SnFvXzZ4TjFXSUp4MXBHb3o1NzltWjE1WHhRZm9OWW1rbVdaWHdYRzRjSDRy0gFsQVVfeXFMUGg2c0F0TDJPWkhwWEtLQWp6MFByOTRqSEpRZDVOZTFsMnhnLUV5UnQ4cFFfNktIdkhkYmNZcmh1M1hZUG5jbVV0V3ZzeHNfaW9tVzUwdV9SLVEtVDNGQVFnVUpsanhmYjlNVkJQ?oc=5",
+       "title": "노동부, 제도 개편 반영한 사업장 위험성 평가 안내서 배포",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14",
+     "id": "20261215-03"
+    },
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "롯데손해보험",
+     "title": "롯데손보, 신한금융 편입 앞두고 고강도 희망퇴직 단행",
+     "body": "신한금융 편입을 앞둔 롯데손해보험이 실질 인수가 조정 및 고강도 체질 개선을 위해 희망퇴직 접수에 돌입했어요. 금융권 전반으로 감원 바람이 확산되고 있어요.",
+     "insight": "인수합병 전후 인력 효율화 과정에서 금융 및 경영지원 전문 인력이 다수 풀리고 있어요.",
+     "action": "재무·회계, 데이터, 경영기획 경력직 채용 풀 확대를 위해 이직자 DB를 확보해 보세요.",
+     "teams": [
+      "채용",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "롯데손해보험",
+      "희망퇴직",
+      "M&A",
+      "금융권"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "M&A 전 대규모 희망퇴직 — 재무·경영관리 인력 시장 유입"
+     },
+     "sources": [
+      {
+       "name": "뉴스토마토",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xQXp3bU1JUUo1dTlCanB1UElXR2VlTllvby1uQVNGV0haYUVRZllVZ2JKbjgwTXQyY2h3RnpkUGRYa1pJcW5pTF94Nkw5eF9fX1Iyd3h1dzBtSnZ2QkhubQ?oc=5",
+       "title": "롯데손보 희망퇴직, 신한금융 '실질 인수가' 낮추기 포석",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "PRESS9",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pb2VOUENhWWVYeTJKOVlNSUZnWWtDcko0LUtZTUVFT1c3Nnl4ZV9SSmdnSWhKX3gtOTctLVUxa0wzTFdmLXlpcGIxc00zZFBDN19zNGZ3d04yOEE3ZC1SUGU3ME5IQQ?oc=5",
+       "title": "롯데손보, 신한금융 편입 앞두고 희망퇴직 돌입",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "서울경제TV",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpT1FBM2tqS3JHa2tKbW1FeWF5NklHanI4dGtMYWtDSXlENFliZE0xRDJjLXN1UkFSX1NMcnNlaW1La2hCaElFZms0QUQ2TnlIaURNMzYyZl83X3ZGZFhlOGYzZWg?oc=5",
+       "title": "신한금융, 보험사업 재편 속도…손보 경쟁력 강화",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "비즈워치",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wVEE1aE1EMDQ1ZWJCd2xQT19RV0Q1bnRCQXhDTFVDRGI3RVNyV0lMMGhrY1F6UGx4TnFjNFRFaVBOb3BTUHNwWDRXZEVYc09rMTBseXVYMTBhWW42VFdoTnVLMWgwUXlURE5N?oc=5",
+       "title": "신한 품 안기는 롯데손보 '고강도 체질 개선'",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14",
+     "id": "20261215-02"
+    },
+    {
+     "cat": "ecom",
+     "importance": "mid",
+     "company": "쿠팡",
+     "title": "개인정보위·플랫폼 CEO 회동, 쿠팡 로저스 대표 보안 투자 강조",
+     "body": "개인정보보호위원회가 쿠팡, 네이버 등 주요 플랫폼 대표들을 소집해 AI 시대 보안 투자와 예방 체계를 주문했어요. 쿠팡은 하루 3억 7천만 원 수준의 보안 투자를 공개했어요.",
+     "insight": "이커머스 업계 전반에 개인정보 보호 및 AI 보안 인력에 대한 수요와 투자가 급증하고 있어요.",
+     "action": "그룹 내 보안 및 개인정보보호 전담 조직의 인력 적정성과 채용 계획을 점검해 보세요.",
+     "teams": [
+      "인사기획",
+      "노무·ER"
+     ],
+     "tags": [
+      "쿠팡",
+      "네이버",
+      "개인정보보호",
+      "보안투자"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03TUw5UVF5M25FZVJDV0JkLUNaQVRuN2VUcnpSV1hTOWtmTXZYc1gycnY1YUUtRWx2VlJjVWhQRG0waDZ2eG96UDNZbWV0QXNFWHowRWVaN1lfV1R6TGZoS9IBYEFVX3lxTE03TUw5UVF5M25FZVJDV0JkLUNaQVRuN2VUcnpSV1hTOWtmTXZYc1gycnY1YUUtRWx2VlJjVWhQRG0waDZ2eG96UDNZbWV0QXNFWHowRWVaN1lfV1R6TGZoSw?oc=5",
+       "title": "정부, 플랫폼에 개인정보유출 예방투자 주문…기업들 \"세제 지원을\"",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTDh3bG16M2NOUmZnRVdKcjhETVpSQTh3djZYcXVsc05LTFdkdDB4MUVudzFZT2p5VWtHQ1JiR3UzalNsQS1sZm8yWVVBLWd3TG1fdTRiQXhmZkFsdVBQbU42MHFLZllPVjkyQnktUklnUU1XSFhCWTlqanJfckw5SnVB0gGWAUFVX3lxTE55ckhOOVh1T0w3X0VLYnVnc0lWUEtRS2ZMUXJSV3FYUlV1OGd4aExfTU9tXzNCdXZyVUJlU0tCUVZ3a2VtYnJlS1hOdnlZRHhHdkpVamgxTVpYNEZfelRxdFBYYjhEOHNySlg4b0NmWFdwMm5xd2pHUnZ0dnJjbUJpNkNQLVZtMHktMEkxd21lQkV4ajh1QQ?oc=5",
+       "title": "개인정보위, 주요 플랫폼 CEO와 간담회…사이버 위협 대응·AI 에이전트 논의",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fblRPd1pPSXRyRllKRWJPWXQyOXVkTWJPU3RBdEVOZGhHU0Q5eTRaSEJ3OGNRcnhzUi0zUC1qY2NqRVNTREhLaHBxUkplQmR5dGdzbk9BQUJvZWRRSkRJWDV2eDcyVEk?oc=5",
+       "title": "플랫폼 업계, 보안투자 인센티브 확대 요구…AI 에이전트 기준 마련도 촉구",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByM09XaWI2bkdKM2xKQnA2dU9uUUpBTlByU3RMa1psV19EU2JUekRGcmdBT2NiSnZpNzZ3RDlxRmhEaUtGZ00xX1Yybm51dw?oc=5",
+       "title": "로저스 쿠팡 대표, 정보 유출 사태 1년 만에 정부와 대면…협력 의지 강조",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "매일경제",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtTk1MakNoZmE0bHMzdGhIY2sweWNXSm15bmFCeDVsM2VaQUFBYTRRa1d1WF9fLXZnejA3R3VzZFhLd3c3Mnc?oc=5",
+       "title": "“정부와 협력” 세 번 강조한 쿠팡 대표…정보 유출 사태 1년 만에 달라졌다",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "보안뉴스",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3YnQ3d0w2WHN3aFgzd0Rib1V6YWxxZEJTdDFNSUlDWTZrZUFrWHNMT0x2cnFqLTVqdEQtb0RHalJXWUluaHg4aXVUZjIzdVBjR3Fla0VZUXU0dEh0Zlo5VE5TeWx5M3A3SnRB?oc=5",
+       "title": "개인정보위원장, 쿠팡 등 플랫폼 대표 만나... “AI 시대 개인정보 유출 사전예방 논의”",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Mb0pEQ01JeUszUGw5VHBBUngxRFdhZHdLNkNPNjZPWEFrb0xYR3ZuVXZiOEhKcmk1Ul9YVTl5VmdTRlBZRTd6YXNDNV9UV0lBUFd6YVcwYlRaZw?oc=5",
+       "title": "1년 만에 공식석상 참석한 쿠팡 로저스 대표…정부와 '관계개선' 시그널",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "동아일보",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TQkYzOV83R3E4Z3owMEtBVnVhLU5kQ3BnaWI0S19JcjFwbXZxNkNkRHhzay12VG1MVWlTc3IyYnFTS2JEZ0xqTzFWb3VlN0ptRXFPLWR4MVVMYWtzdEs2RUU1UjM2b01kYV9XSnZsQndwM0RzQkE?oc=5",
+       "title": "쿠팡, 정부와 화해 분위기…개보위 간담회서 로저스 대표 “책임있는 파트너 되겠다”",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "소셜밸류",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12NWZZZVZBRkU3dmxQVDN1QmJwbFVVR3B5QjJxS284SmcyWHNvQUNaY0tZaXR6ckFZVHJzUGkybHRWTDU0VTdSbFl0eU5mczUxRlAwdUpWZ3hBSWFiRUItSWFnWdIBbEFVX3lxTFBsdTJDT3N4VXJ6ajZfUlcwbF9yYUZfREJLNjVBWHFPa2tvTE93RW5GM1IyRUdvRjRPZVlTXzN1R05fQTM0OG9hX3pTR1duY25vNVBvWWd4NWRqeEVCbHNodXJjWWZFazlPWmJwRw?oc=5",
+       "title": "로저스 쿠팡 대표 “정보보호에 하루 3억7000만원 투자…삼성전자 이어 2위”",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "서울경제TV",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYVUtZbDU0bW5VZlVUM3ppWEFSQ1lMYzktbVZ6R3lIc3VVZkoxWkpNZkJDOVRlX3BKVDBReDVVZXEzaTRMTjR3NHhqM3k5SHFLcU42YzVLUHRHekV6dVdreEpqbi0?oc=5",
+       "title": "쿠팡 로저스 “정보보호 하루 3.7억…민관 협력 필요”",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "비즈니스포스트",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96MTl2WjlKVFFscFFVMk5lUGFldWtUZkxlN3pCY1pDTWtPV2hCQUVSU01XOUJfNXkxRWRNMHVPV3BObFIzc0FpQzh5bmU0UFhLQURUY0JjMlNkV2VrbndLdkY3ZU1Fb3NURzdsWjI4OXBXMjg?oc=5",
+       "title": "개인정보위 네이버·카카오·쿠팡 대표 소집, \"예방 중심 개인정보 보호체계로 전환해야\"",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14",
+     "id": "20261215-08"
+    },
+    {
+     "cat": "work",
+     "importance": "high",
+     "company": "마이크로소프트",
+     "title": "MS 애저 및 M365 글로벌 장애 발생, 11시간 만에 복구",
+     "body": "마이크로소프트 클라우드 애저와 M365에 글로벌 장애가 발생해 전 세계 기업의 아웃룩 이메일과 팀즈 등 협업 도구가 먹통이 되었다가 11시간 만에 복구되었어요.",
+     "insight": "M365 기반 협업 체계를 운영 중인 커넥트웨이브 전사에 업무 마비 위험이 상존함을 보여줘요.",
+     "action": "클라우드 서비스 장애 발생 시 부서 간 소통 및 대체 비상 연락 체계를 미리 점검해 보세요.",
+     "teams": [
+      "인사기획",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "마이크로소프트",
+      "M365",
+      "애저",
+      "업무인프라"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kREgyZ3diTVFLTnhweWZweGthT19zTzBpYlE0RDQ1bWpoekhUclIzbmU2aHJPakxRME5zN2oxdVRHNFd0VUFIMjVpVjl2TzFQUEtxMXpfMUhhZnPSAWBBVV95cUxOZmM5ZzJWZkl2dEdDcnE0bHlCVVI1cWZFUUU0RXhnc2ZBMm1pVldEUTBaMWlvRWNYZWIwNFJPTDh1YUZOQ29JVjVETzVDWXhkVk9pTTZaTng0UWpwVjctRXk?oc=5",
+       "title": "MS 클라우드 '애저', 글로벌 장애 발생…11시간만에 사실상 복구(종합)",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "위키트리",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tM3h4MDlBTk50enNBV2hmVGluNi02TjM0MEEzOTRFd0FMdVVzb1YtWlN0SFlIN2tMeWNaaFZ3R2ZQbjZvRTk0TFprSFVNQ3J3SUNCTWh3?oc=5",
+       "title": "영국원자력청 사이버 침해…마이크로소프트 365 차단에 직원 이메일·팀즈 먹통",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "지이코노미",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUDh6alctNFRPM2hTWlcwbGxYSTJKR1Q4MTRRcFJodWhNbTNRMUR1MEc2a2RpZmVwaUxNemtCTW4zS1VmU25nbDRKMWFXQWc1RUQ5ZnNpWmVrMjRPbncxWGl1d1FmcTg?oc=5",
+       "title": "메타·MS 잇단 서비스 장애…AI 먹통에 항공편 결항까지, 글로벌 디지털 인프라 ‘흔들’",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14",
+     "id": "20261215-00"
+    },
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "원스토어",
+     "title": "원스토어, 인력 '250명→100명' 대규모 감축 논란",
+     "body": "앱마켓 플랫폼 원스토어가 전체 인력을 250명에서 100명 수준으로 60% 감축하는 회의록이 유출되어 구조조정 논란에 휩싸였으며 사측은 공식 해명에 나섰어요.",
+     "insight": "플랫폼 개발, 사업기획, 운영 분야의 우수 인력이 시장으로 대거 유출될 가능성이 매우 높아요.",
+     "action": "원스토어 출신 플랫폼 개발자 및 사업 기획 핵심 인력을 타깃 소싱해 보세요.",
+     "teams": [
+      "채용"
+     ],
+     "tags": [
+      "원스토어",
+      "구조조정",
+      "인력감축",
+      "플랫폼"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "대규모 감축 추진 — 플랫폼 개발·기획 인력 시장 유입 예상"
+     },
+     "sources": [
+      {
+       "name": "블로터",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBM3IzOENNNDBKUW5jQ3FrTXNFZmx1NTk4aUcxQUJjZnJ3bWllaDE0WWxHY1FNRzRldDU3WE1ENGN3ZjdfV05nRjgtTDVjTjJZeXlSMXozTExxb0I0QTdzM09PdUl3Qklm0gFsQVVfeXFMUDlFVXlzNE5BUDNwY0FpSGtLZXpEakJmVElfSXA5eE4xM0steFdqSXlOTTFISEZ2eWdWYzh5LXJkaU1IUS1xSDR3SVl2Wl9JRFV6b2hXUUd1MzhnNnpYM1oydXVUUlVseG1ZZ0h5?oc=5",
+       "title": "구조조정 없다던 장현국…원스토어 직원 '250명→100명' 감축",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "한국정경신문",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pNHRzX01GaloxN0Foc1ZkUTdmM09FU3d2aVJUVjJ0RmVGa1JJbWJ6OWxPZkttODZJd1h3blEwcGtIZGlIdkd1bEZpYmVXaTFtQlE?oc=5",
+       "title": "원스토어, ‘250명→100명’ 회의록 논란..“감축 계획 아냐” 해명",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14",
+     "id": "20261215-01"
+    },
+    {
+     "cat": "labor",
+     "importance": "high",
+     "company": "업계 전반",
+     "title": "2027년 노동법 개정 예고… 시간 단위 연차 법제화 및 고용보험 개편",
+     "body": "2027년부터 최저임금과 국민연금 요율 조정 외에도 고용보험 적용 기준 전환, 시간 단위 연차휴가 법제화, 임금구분 기준 변경 등 주요 제도 개편이 예고되었어요.",
+     "insight": "근태 시스템 개편과 취업규칙 변경 등 인사제도 사전 정비가 불가피해요.",
+     "action": "시간 단위 연차휴가 도입 및 보험료율 변경에 따른 취업규칙 개정 항목을 미리 리스트업해 보세요.",
+     "teams": [
+      "노무·ER",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "노동법개정",
+      "연차휴가",
+      "고용보험",
+      "취업규칙"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/2027-labor-law-amendments",
+       "title": "2027년 노동법 개정 및 주요 제도 변경 사항 8가지 2027년에는 최저임금 인상과 국민연금 보험료율 조정 외에도 고용보험 적용 기준 전환, 시간 단위 연차휴가의 법제화, 임금구분... 2026-12-01",
+       "date": "2026-12-15"
+      }
+     ],
+     "date": "2026-12-15",
+     "id": "20261215-04"
+    },
+    {
+     "cat": "market",
+     "importance": "mid",
+     "company": "고용노동부",
+     "title": "청년 고용보험 가입자 51개월 연속 감소… 경력직 선호와 AI 확산 여파",
+     "body": "고용부 11월 통계에서 29세 이하 청년층 고용보험 가입자가 51개월 연속 감소세를 기록했어요. 기업들의 AI 활용 확대와 주니어 채용 축소, 경력직 선호가 원인으로 꼽혀요.",
+     "insight": "주니어 인재 채용 시 즉시 전력감보다는 육성 중심 접근이 필요하며 채용 전략 조정이 요구돼요.",
+     "action": "신입 및 주니어 채용 시 AI 리터러시 평가 기준을 도입해 실무 투입 기간을 단축해 보세요.",
+     "teams": [
+      "채용",
+      "인사기획"
+     ],
+     "tags": [
+      "청년고용",
+      "경력직선호",
+      "고용보험",
+      "채용트렌드"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "고용노동부 보도자료",
+       "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20401",
+       "title": "2026년 11월 고용행정 통계로 본 노동시장 동향",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "아시아투데이",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nbTJhSDc3Z3pSZkp3M1BXOVN2cG9yM3FfTml1djBKUGl3Ul9PX1lJai11Z0dINFItdUZTMmRIRnNRZ2dKNFFsU2tka05LTlZqVlg5dk5CS19pcDdEUmp0UVhGSmJUN3pZcVFleA?oc=5",
+       "title": "29세 이하 고용보험 가입자 51개월째 감소…경력직 선호·AI 확산도 요인",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0NYOUhjOTNzWjBHeUxBRnNxalphZjZ1RWpCV004VHlzVGxfRXZKWTdaV3dhb21HMmlZQTMyRnFYTU12RExpTzQ2ZFJMN0t2QzVST3hpZE11TUpVRHAtNXhMbk56ckplVVBDSkY0Ykk0ZnhJc2ZnLUNDY2dtX3Q4Y1gzamtpaTdreHfSAZ4BQVVfeXFMUGVnamNmLUhFUWtTRXRXWEU1OWF3cE9yWDZ6ZTlRTUFNTzF6ZXJhcDEwVVh3WVNZa09QRUh0QTQxLXhRXzBWSEkwdUptek5yakxWbGNiLXByR0h1Z3NYOF8xdS01YXBQb3I5TVI3SGhHZzRCeVA1Y29JYnVEWnJIMHVVN1R0LXloaFVxMHZKWHNOZWlhdEJncV9PVjNFcFE?oc=5",
+       "title": "AI 확산·경력직 선호에 청년 고용 위축… 29세 이하 고용보험 가입자 51개월째 감소",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "한경매거진",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4NzBJdTdsblVnTDRpUC1BbVpuU0s0NWdLMTdKbVg4S0Z0VFlwbERPdzVzaFh4UFRCNE9fZVFCZW9ZMXlWY3NJX28xY0k4czRnUmMxZTNadXdSN1A5OEpuQzdDMXBUbVc2bGdtUA?oc=5",
+       "title": "AI에 밀리고 경력직에 치이고…청년 일자리의 위기",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "매일신문",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwWTFqZVI5cFVveUtGdkYwLUFZVlJLYkVsOTJSQTFwSHBpSXQ0SGxENDdLQktXYXBjX01YVW9GSE1nOXB0cUQwNlBDbUhJOXZLQWtMMkM4bjh4VDAwOThQYzF3?oc=5",
+       "title": "청년 일자리 51개월 연속 감소…역대 최장기 한파, AI 확산 및 경력직 선호 영향",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kcGM3S1JkRGx4ZDVHNHRwMEpNaldtYm5KNGRNVHg0R3VtVkZUeF9DMEtSRmtKbDRGTVVHby03eEhfY3ItNlctblNaWQ?oc=5",
+       "title": "고용노동부, 고용행정 통계로 본 11월 노동시장 동향 발표",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "한겨레",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VWmFIdjBYeFpRMFU2cTFtTkxtU1RYcVRCdWJyeTJVTDBVOU55bmxOVmJWeXhVVU93T1UwTlV5QmMxRHIwZEZMSFlxSldxWEEyMXJWc3p0SlZ2WHZUUFE3OVFjMmQ?oc=5",
+       "title": "29살 이하 청년 고용보험 가입자 51달째 감소…경력직 선호·AI로 신입 사라져",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-15",
+     "id": "20261215-07"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "SK텔레콤",
+     "title": "공공 연계 '모두의 AI' 출시… 통신 3사 채용·일정 보조 기능 확장",
+     "body": "정부와 통신 3사가 협력한 '모두의 AI'가 출시되었어요. SK텔레콤의 에이닷올은 채용공고 분석 및 자기소개서 첨삭, 면접 팁 등 구직 보조 기능을 전면에 내세웠어요.",
+     "insight": "지원자들의 AI 활용 역량과 서류 작성이 고도화됨에 따라 기존 서류 평가의 변별력이 약화될 수 있어요.",
+     "action": "채용 전형에서 AI 기반 서류 평가 검증 도구나 직무 역량 인터뷰 검증 방식을 강화해 보세요.",
+     "teams": [
+      "채용",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "AI채용",
+      "모두의AI",
+      "에이닷",
+      "HR테크"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "경향신문",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VeFdRVlBxaHR2cDhNdjROUElrRlAtODFSWVhJX3VNRExEVU9yQU1aNmxkNkExdWRHQjYzY1BiVGpheEl5TkZqTlJSZEdkVk10S0pCUzctOEgwZw?oc=5",
+       "title": "‘모두의 AI’ 3사 뭐가 다를까…SKT 업무 대행·KT 복지 안내·카카오 일정 관리 ‘공공서비스 연계’",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "한국보험신문",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qWTlPRmFNLVJPM2Z6SHd6SHdRTU1LSTNaT1dEdUNiM3dQQWZrYWIzdGpSSlQ3RzdlelFQUjc5ZTJOcHdlZlp6Y1E0NHBENHM3dld5SDJuTU5YU1B6YXRhVmhRUms3dk1qWHpR0gFvQVVfeXFMTXZPdDVybEVfV25UXzJDLWtROHZjRDg1LWU3c1dQLU5aa0wzWTNINmE4eHZGakZjRzZhSlJ4OWpvQjlHWnZqd09BT1R6Qm9DLUhhYUVxOHFfcC0yRWxRYkRpSENrTFl5NDlJWnV3NTZR?oc=5",
+       "title": "국민 누구나 전화·카톡으로 공공서비스 신청까지… ‘모두의 AI’ 15일 출시",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "대한민국 정책브리핑",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON25mbG9zT0VzWjZoTmFGWjlSN0FvMUtUYWlGUmxERDJnU2lRYUdUQ2syY3dYdjdrYjd1TURjTFBxRGxLRjZ2YkJTcllFbWF1Ykk4azJJNHE3eTBSdjdxblgwRHdQZnZ5a0NCTkVrUlBLN1I1OThVZ092NXhhUndydzVSTFM?oc=5",
+       "title": "채용공고 분석부터 자기소개서 첨삭·면접 팁까지! '모두의 AI 에이닷올'",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14",
+     "id": "20261215-09"
+    },
+    {
+     "cat": "market",
+     "importance": "mid",
+     "company": "신한은행",
+     "title": "신한은행, 역대 최대 실적에도 전사 희망퇴직 접수",
+     "body": "신한은행이 사상 최대 이익 달성에도 불구하고 조직 비대화를 막고 미래 투자를 위해 연말 전사 희망퇴직 접수를 단행했어요.",
+     "insight": "금융 대기업의 선제적 감원으로 인해 IT·데이터 및 금융 전문 인재의 이직 수요가 늘고 있어요.",
+     "action": "핀테크 솔루션 및 페이먼트 관련 전문 경력직 인재 소싱 풀을 확장해 보세요.",
+     "teams": [
+      "채용"
+     ],
+     "tags": [
+      "신한은행",
+      "희망퇴직",
+      "금융권",
+      "인재유입"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "전사 희망퇴직 진행 — IT·금융 전문 인력 시장 유출"
+     },
+     "sources": [
+      {
+       "name": "CEO저널",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPMmdHRXlVN0JoeEJucVNaTVZnS0htTzRGY185QmZEaERrMVQ2ckRnUzNpaG1SNXc0ZlpuaGpld0pmV2g2WkoxV3EydXJ3YlA4dFIza3RjclZFcDBDcG1NS1ROenVMazNrN2dn0gFrQVVfeXFMUE8yZ0dFeVU3Qmh4Qm5xU1pNVmdLSG1PNEZjXzlCZkRoRGsxVDZyRGdTM2lobVI1dzRmWm5oamV3SmZXaDZaSjFXcTJ1cndiUDh0UjNrdGNyVkVwMENwbU1LVE56dUxrM2s3Z2c?oc=5",
+       "title": "정상혁 신한은행장, 역대 최대 이익에도 희망퇴직 접수",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14",
+     "id": "20261215-05"
+    },
+    {
+     "cat": "market",
+     "importance": "mid",
+     "company": "코카콜라음료",
+     "title": "코카콜라음료, 45세 이상 대상 희망퇴직 확산",
+     "body": "식음료 및 주류업계 전반으로 인력 효율화 바람이 불며 코카콜라음료가 만 45세 이상 임직원을 대상으로 희망퇴직을 추진하고 있어요.",
+     "insight": "제조·유통 대기업의 시니어 인력 대상 구조조정이 가속화되고 있어요.",
+     "action": "영업관리 및 오프라인 물류 운영 분야의 시니어 전문가 영입 가능성을 검토해 보세요.",
+     "teams": [
+      "채용"
+     ],
+     "tags": [
+      "코카콜라음료",
+      "희망퇴직",
+      "유통",
+      "시니어"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "mid",
+      "signal": "45세 이상 희망퇴직 — 영업·물류 관리 인력 시장 유입"
+     },
+     "sources": [
+      {
+       "name": "CEO저널",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5dE94UTRBQzlxTUcxZldya0VqS3dPUW1TXzNkeS1QSmdCSDQ4LVdWcGdMbjk3VnhDdmpMeDlIelI3cTk4NHd2NUItNm42SzFRZmNGaHMxeVFVM3pNdzVlYzRHc0twNVNOZzFn0gFrQVVfeXFMUDl0T3hRNEFDOXFNRzFmV3JrRWpLd09RbVNfM2R5LVBKZ0JINDgtV1ZwZ0xuOTdWeEN2akx4OUh6UjdxOTg0d3Y1Qi02bjZLMVFmY0ZoczF5UVUzek13NWVjNEdzS3A1U05nMWc?oc=5",
+       "title": "음료·주류업계 희망퇴직 확산…코카콜라음료 45세 이상 대상",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14",
+     "id": "20261215-06"
+    },
+    {
+     "cat": "ecom",
+     "importance": "low",
+     "company": "메이크샵",
+     "title": "NHN페이코 해킹 사고 여파, 커머스 연동 플랫폼 보안 경각심 고조",
+     "body": "NHN페이코 해킹 사태 여파로 카페24와 메이크샵 등 연동 이커머스 솔루션 업계의 보안 위험이 재조명되며 플랫폼 연결 보안 관리가 화두로 떠올랐어요.",
+     "insight": "그룹 핵심 솔루션인 메이크샵의 대외 신뢰도 유지를 위해 정보보호 인력 및 대응 역량 강화가 중요해요.",
+     "action": "사내 결제 연동 및 파트너십 API 관련 보안 담당 인력 충원 현황을 확인해 보세요.",
+     "teams": [
+      "인사기획"
+     ],
+     "tags": [
+      "메이크샵",
+      "카페24",
+      "페이코",
+      "보안인프라"
+     ],
+     "our_group": true,
+     "sources": [
+      {
+       "name": "한국아이닷컴",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51VVdMVXFjT3RodDNEYnJmQVFhRXk5c2IzZGliR2U0ZFV0YVN2Q09WLVpTVlFRbVF2cnU2Um5iQ1VuYThJRDcxa25VWjFpTHNZM1EybmJCY0tITTFJaEJMblJ1VThtdURrUTcw0gFvQVVfeXFMTWJ6LVE5RU1lY2ZMbDRmSFJTSlV3WGtzQVVZWjY3djJmNENQY3FMODRtYTJtNjlYYi1mR0Q1ZG1HWHdEREdCNEVIbTBDNlhlVUt2cU5NN2ZkRkpyYTlPemVLX0EySm5wNnJ0eVFCa0dF?oc=5",
+       "title": "NHN페이코 해킹 불똥 튄 카페24·메이크샵…이커머스 '연결의 역설'",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14",
+     "id": "20261215-10"
+    },
+    {
+     "cat": "trend",
+     "importance": "low",
+     "company": "잡코리아",
+     "title": "달라진 육아지원 제도… HR 실무 적용 및 지원책 점검 필요",
+     "body": "정부의 육아지원 제도 확대에 맞춰 기업 HR이 수정해야 할 근태·휴직 기준과 실질적인 활용 방안이 안내되었어요.",
+     "insight": "우수 인재 유출을 방지하고 일·가정 양립 문화를 정착시키기 위한 제도 리뉴얼이 필수적이에요.",
+     "action": "당사 육아휴직 및 단축근무 제도를 정부 최신 개정안에 맞추어 점검해 보세요.",
+     "teams": [
+      "보상·복리후생",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "육아지원",
+      "일가정양립",
+      "모성보호",
+      "복리후생"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "잡코리아 HR 뉴스",
+       "url": "https://www.jobkorea.co.kr/Corp/Lounge/News_View?GI_Trend_News_No=1090&Page=1&psTab=10&selText=",
+       "title": "달라진 육아지원 제도, HR이 바꿔야 할 것과 활용할 수 있는 것",
+       "date": "2026-12-15"
+      }
+     ],
+     "date": "2026-12-15",
+     "id": "20261215-11"
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "window_days": 1,

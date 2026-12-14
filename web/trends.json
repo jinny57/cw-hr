@@ -1,8 +1,511 @@
 {
  "meta": {
-  "updated": "2026-12-14T03:06+09:00"
+  "updated": "2026-12-15T00:53+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-15",
+   "article_count": 144,
+   "engine": "gemini-3.8-flash",
+   "headline": "빅테크의 AI 중심 조직 재편과 인재 양극화 심화",
+   "summary": [
+    "마이크로소프트와 오픈AI 등 빅테크는 대규모 인력 감축과 핵심 AI 인재 영입을 동시에 진행하고 있어요.",
+    "SaaS 분야 채용은 7% 감소한 반면 Hacker News 공고 4건 중 1건은 AI 에이전트를 언급하고 있어요.",
+    "엔비디아는 주가 변동 속 인재 이탈을 막기 위해 추가 주식 보상을 지급하며 핵심 인력 방어에 나섰어요."
+   ],
+   "numbers": [
+    {
+     "value": "60,000명",
+     "label": "마이크로소프트 희망퇴직 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "36Kr",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UUlN6QXBKYmtEeUl0ZldkeXQ5cmdlaFNmX1R4Zjd2ekRZWDljNXNXMVBEOGVETXZGcFdvQ25rRHNCRFBzSy11dnVNOFM2akFQR2pz?oc=5",
+       "title": "Is 1000% Devotion Required to Keep Your Job? Post-Microsoft 60,000-Employee Buyout, 33-Year-Old Copilot Head’s Controversial Remarks Expose 12-Hour Daily Work Culture",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "value": "3,200명",
+     "label": "마이크로소프트 엑스박스 감원 예정 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "People Matters - HR News",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlJNUzlNQ1VjZU1kb3djdTdQeld4b041X183WGNRNXIzME90UGg4MjFfbWlHYjJxLWpfWHNBOGFicHJMVzFNUl9VWlNxQkd0T0gtQmRkNF9xWXhyZG03Rl9PaUdtOExjRHRUbzFFdlhoLVdXMjR5cnJ6TUpBLTNoN3RNaXhvbExYNHMzTHdTbFUyVjBjQXViQW8zN3NWNE5YdUROZS1ZVFFkd19Uel85RXZyUk9TY09VTW04MlN0RDBhNTF2UkZzZlBYODhHa0U?oc=5",
+       "title": "Xbox under Asha Sharma: Employee confidence falls as Microsoft plans 3,200 job cuts",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "BW People",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFFqRVRoNlY0UURNaXFPU0hTZUtWcU5VcXg4U3c2QVc3VWM5ZDZvV08wVmtjcXI5UzIxcWxfbnp6amx4NDBmSUxrVDdEXzFzTzBsTlp5ODVHOExtVG56Nm9JMTdRTHdMX1J0NGVONHFOclltQjR4VWZZaVBXSzlsS0thd2hHODZpeWFPSmd3WDlKQ3cxSUEyUEkyLXFCR1Z0VVFfUGU2RHpQUjMxd0sxSg?oc=5",
+       "title": "Employee Confidence Slips At Xbox As Microsoft Prepares Further Job Cuts",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "value": "25%",
+     "label": "Hacker News 채용 공고 중 AI 에이전트 언급 비중",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZnUwVU5HRTJ4c2dmbEtzaFlfeFViLTFyZ2RkZ0VveTZ4YXdTRWE0dUc1bFpLSkVVck0ydXN4cEliYlBTNFVFTmZodDRLR21fWXRRMm1nU3JkRVNXVUhWUll1T3RJNTduSXU1Q0JZLVE5dEN4TG9oNDQzMmxnY011NEJzUEctd0Nf?oc=5",
+       "title": "1 in 4 Hacker News Hiring Posts Now Mention AI Agents",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "value": "7%",
+     "label": "SaaS 업계 채용 감소율",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "People Matters - HR News",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMzFzRDJoRkVncTJCdm1BcmlFa0FUNGNVMTYtX19rcU1CRU44TVJGWHhKaWdYbGgybFNodjVTY0tfMTJRQnlDNFVVTzloLXlhbFZ6a3EzQzNUajBJQ2h5VFYybG8yaGJ0RUlDSVF3LWQxMG9mamJsZDJrQnA5eTg5akRNaFVwUzF3ZkI1N1RDS094cEVJdkxIQVc4eVpFOGdXS0wzU00xQkcyMmJOTVE4UDI0V0ZGOGxILTBkd19TRk9KTUhFODFBUzRrRUYtUFNJ?oc=5",
+       "title": "Hiring in SaaS sector falls 7 pc; focus shifts to specialised skills: Report",
+       "date": "2026-12-14"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Microsoft",
+     "kind": "자발적 퇴직",
+     "size": "60,000명",
+     "pct": "",
+     "note": "코파일럿 중심 조직 개편과 12시간 근무 문화 속 희망퇴직 단행",
+     "sources": [
+      {
+       "name": "36Kr",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UUlN6QXBKYmtEeUl0ZldkeXQ5cmdlaFNmX1R4Zjd2ekRZWDljNXNXMVBEOGVETXZGcFdvQ25rRHNCRFBzSy11dnVNOFM2akFQR2pz?oc=5",
+       "title": "Is 1000% Devotion Required to Keep Your Job? Post-Microsoft 60,000-Employee Buyout, 33-Year-Old Copilot Head’s Controversial Remarks Expose 12-Hour Daily Work Culture",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "ETHRWorld",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnl4cnE4LUV6N1piZVJsbnhkalpqR2Y2U3doUjJHYnZlUzZsbXNvSVhydDNhMDN0UVJPSzljSERBQ3RuV1RFM245bG9hX3ZyM2ZIMWROS3JKSDAwa2dESVV0SThGb052ZUtWT0cxZjluMmZEV3lGZmF2c3ZraGlUZExaRTlrbmNJVWs1b09SaS03RnhmbkRHM3Z3b1NYMVRZTEtQalF2QmRUdzdDUnpha2tRZXN6eXZQa3F4VkJrQ2lmVmtvTlFIS25yWVRTX1hoRjZnM25QSFd5X0lqRXRzblYwcm1DZ1JuMEtvdmdGUERZR3V0akF30gH8AUFVX3lxTFBFSjNxQkZ1VER1ZWF6S085R1VsdnhpSXhfSzBMYnNHRUwwUVhONVdMdDZpTHF1c3R1TjhpV0dxaDI5a3pxRWVubUFuZVV3blRzUkxlVnhIeXFxX25vNkdERGNNLTB6MERhYzFXX3VwZEF6WUJpaElUSlYyVG05RVJjeDJIVlc5U3NDdm5Hb0RuTzBqWUdYY3FwSVlzSGhDODJVeXJsRDhValUtVkszcFpWcWdpUW94eU1ZRTFrMHJzSmdEbGxITGowdHNQYklhVHVBd3lYVy1qSTN6VGxHZzdLUFlGbERUVVkyZDUxRFZkUUFleUx3cTVFelktMg?oc=5",
+       "title": "Microsoft Copilot chief defends intense AI work culture as voluntary buyouts offer employees an exit",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "News18",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdTFUQ3RqX1lUU2tJaGdXV3FwN29ad1Q2R3UzY184SE1SMTRpLUdfQ3I3Wk41c243OW52bWRaUUI5Mk85aERBMXE3X2xYYjI5NV9faml6R0ZOV2toM1RhYmRKSlZtZEVpNjhyUUd0LWxSRkdEQ3ltd0RQSXVGTDBrZUh5NGlXemx6ZVhwMkswd3RZdDZvc2toTTVQSDZGLUp0UURiY3RMUUdUSU5GQ2Z2ZFJpcl9BLUdlbFBIQ3NSclZRYlFoMTlpNVNsY2c2d1V3MlNZQlhBdDJMVUN3dTFVM19Hb2JVd9IB6wFBVV95cUxOdW9ZakZMNE1wZ0JvSzNiVlgtbTUxWExyVTVyd2hjaG56RzVWZjVVX1VQNXNKMzFOYm4wbUJlWWZhcWtzTG5oVS1JS2tLb0hLd3I1M2x3ZmNELUt1cXdBMXdxa2UxVGFnaWR1dk5Wbk1WUlVkenFUYlAtb1EzZVVfQV9kTU9WdUxBa2ZnOVVpZndMdk0zaTZBaGUxTkxqT1JRa0owVTZtNUZBS1U5NWRxajRIaGtfVVNHTnZrSVo2Y2JwUTBEaWprR2FZMDlmdjZ1a205M1dFTW9hY1pTSmRiSFlJTUtIRmlqVTZF?oc=5",
+       "title": "Microsoft Director Chooses Family Over Work, Accepts Voluntary Exit Offer After 21 Years: ‘It’s Been A Priv",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "company": "Microsoft",
+     "kind": "감원",
+     "size": "3,200명",
+     "pct": "",
+     "note": "엑스박스 부문 조직 개편에 따른 감원 계획",
+     "sources": [
+      {
+       "name": "People Matters - HR News",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlJNUzlNQ1VjZU1kb3djdTdQeld4b041X183WGNRNXIzME90UGg4MjFfbWlHYjJxLWpfWHNBOGFicHJMVzFNUl9VWlNxQkd0T0gtQmRkNF9xWXhyZG03Rl9PaUdtOExjRHRUbzFFdlhoLVdXMjR5cnJ6TUpBLTNoN3RNaXhvbExYNHMzTHdTbFUyVjBjQXViQW8zN3NWNE5YdUROZS1ZVFFkd19Uel85RXZyUk9TY09VTW04MlN0RDBhNTF2UkZzZlBYODhHa0U?oc=5",
+       "title": "Xbox under Asha Sharma: Employee confidence falls as Microsoft plans 3,200 job cuts",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "BW People",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFFqRVRoNlY0UURNaXFPU0hTZUtWcU5VcXg4U3c2QVc3VWM5ZDZvV08wVmtjcXI5UzIxcWxfbnp6amx4NDBmSUxrVDdEXzFzTzBsTlp5ODVHOExtVG56Nm9JMTdRTHdMX1J0NGVONHFOclltQjR4VWZZaVBXSzlsS0thd2hHODZpeWFPSmd3WDlKQ3cxSUEyUEkyLXFCR1Z0VVFfUGU2RHpQUjMxd0sxSg?oc=5",
+       "title": "Employee Confidence Slips At Xbox As Microsoft Prepares Further Job Cuts",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "company": "Capricor Therapeutics",
+     "kind": "감원",
+     "size": "45%",
+     "pct": "",
+     "note": "신약 FDA 승인 거절 및 CEO 사임에 따른 감원",
+     "sources": [
+      {
+       "name": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT3dzdmtBdWQtYU15UWVvYXZpZnpBRm85eVN6ekJ3WkEzclJkbmFyTTdHdkVqckFOd3EtUmcyTXFzdWZaSzc1cm9Sclk3ZFF2YUhyWF9iVnFnYXdmTi0zeWdJTG5ad25ybWRRTWgwWDU3ZUp4T0JudkdXV1BUUGxsUnAyc1djS1A1UXdRV2xJd0trbUNEbUNTZmI5U09SRHNwcWJram5hZjEyejI1WHJpd09nUVNCSFhfUlpBWm9OWmp1UF9UR3VCVU5R?oc=5",
+       "title": "Capricor Therapeutics Cuts 45% of Workforce and CEO Linda Marbán Resigns Following FDA Rejection of Deramiocel",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "company": "Moon Active",
+     "kind": "감원",
+     "size": "200명",
+     "pct": "",
+     "note": "역대 최고 매출에도 불구하고 200명 규모 감원 준비",
+     "sources": [
+      {
+       "name": "mxdwn Games",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNkJ6cENEcVV4c3pBcEE3VnIxS2RFSUJxN3ZlcTZOOTZTY2NIT25LUFg2YnZEOGZWVjhvR1NCRklTVGxubjhTcjZmS3l0M3YyQmZhWjU4c3VPLWtVczhueEFsN3VHWFJxUElaNWpHME10cUhNZXRmN1NvSjNfM1RGa2dPR1FBYU9pSnBqUHpfdzZlQ1dlRDhmYVJ3TlZ0d3VJbjJfWmpBT3l0d1VPRmRNbHFBVlM1QdIBtgFBVV95cUxNNkJ6cENEcVV4c3pBcEE3VnIxS2RFSUJxN3ZlcTZOOTZTY2NIT25LUFg2YnZEOGZWVjhvR1NCRklTVGxubjhTcjZmS3l0M3YyQmZhWjU4c3VPLWtVczhueEFsN3VHWFJxUElaNWpHME10cUhNZXRmN1NvSjNfM1RGa2dPR1FBYU9pSnBqUHpfdzZlQ1dlRDhmYVJ3TlZ0d3VJbjJfWmpBT3l0d1VPRmRNbHFBVlM1QQ?oc=5",
+       "title": "Coin Master Developer Moon Active Prepares to Cut 200 Jobs Despite Record Revenue",
+       "date": "2026-12-14"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "OpenAI",
+     "role": "엔지니어링 및 공급망 인재",
+     "note": "애플 인재 400명 영입 및 중국 법인 설립 추진",
+     "sources": [
+      {
+       "name": "36Kr",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tTkhtOFNLbjNPZk9aTGNiR3czNFY5VG94a0NqVy1NR3hVQTdmVVJBdGMxRmVzWlZjdHd1Z2JHWmpDeTVrRVlVV3h4NlJYc2J2RzVz?oc=5",
+       "title": "OpenAI vs Apple High-Stakes Showdown: 400 Talents Poached, Apple Supply Chain Members Won Over, and China Entity Establishment",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "company": "Anthropic",
+     "role": "AI 전문 인력",
+     "note": "주간 55개 AI 관련 일자리 순증",
+     "sources": [
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2NJM1N3d3EtVjJIVFQ1ei1vOUtHVm1raTFmYnc1QzJ3UWZFWEh3ZldRa3RKbEpraXBmU1R1WlJhcXdfLUVXT1FndmdBcFZaUmVBbEdqZFR6WXBrTHRxQkJjeVJKMDZ5TFdHckczMi02MlRfd2hlSV9iZjBhQW5PN3E1eVpMOG42RUFkMDlsQ1YzWExa?oc=5",
+       "title": "Who Added and Cut AI Jobs This Week: Anthropic +55, Databricks -44",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "company": "Nvidia",
+     "role": "Chief Compliance Officer",
+     "note": "규제 대응을 위한 최고 컴플라이언스 책임자 채용",
+     "sources": [
+      {
+       "name": "Fast Company Middle East",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEhiN3otOWxkRVlEOHFEV3BXSHJ2MldGdkFrY3ZuNVZmbWg5Rld0U2Y1a2t2QWpWcVlPN0dTaF81Wjh0bjhYUDU4ckE4YWV1VldfeFRXOFYzUy1kOWMyYU43UXd6VjIybHhsNjEtUHlxeHlhalEtMkRKX1FjSmQ2RlNkc25tX3F2Y1ZWX3ZKWU1yZ3pRdk9KS0Jldndrd004MUJSWldadXpGdw?oc=5",
+       "title": "Nvidia is hiring a chief compliance officer. Is it too little, too late?",
+       "date": "2026-12-14"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "AI 에이전트 엔지니어",
+      "why": "채용 공고 내 수요 급증 및 고연봉 제시"
+     },
+     {
+      "name": "사이버 보안 전문가",
+      "why": "글로벌 인프라 및 보안 위협 증가"
+     },
+     {
+      "name": "AI 안전 엔지니어",
+      "why": "AI 모델 신뢰성 및 안전성 확보 수요 급증"
+     }
+    ],
+    "down": [
+     {
+      "name": "범용 SaaS 소프트웨어 엔지니어",
+      "why": "SaaS 채용 7% 감소 및 특화 스킬 위주 재편"
+     },
+     {
+      "name": "주니어 뱅커 및 지원직",
+      "why": "투자은행 주니어 감원 및 자동화 확대"
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "SK인텔릭스",
+     "note": "전 마케팅본부장 해고무효 소송 패소로 임원 고용 리스크 부각",
+     "sources": [
+      {
+       "name": "www.ebn.co.kr",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MVzZ6ZjZ5WmdwRWhRYkFjLVRmLTFSVkQzX0lpZ0JZOUdhVEsxMHlucVhhVWpaajNHanh2SThGYkNnWXQ3WU9BbzhwRFJmQ2ZnZy15d3RFdkMxajRqdUJfTnltYUd0STZo?oc=5",
+       "title": "SK인텔릭스 전 마케팅본부장, 해고무효 소송서 패소",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "company": "오리누",
+     "note": "인도 SW 개발팀을 활용해 시차를 극복하고 CES 혁신상 수상",
+     "sources": [
+      {
+       "name": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00SUFoSlNyZmxldFBqQmlaRUZ1VG1uajNVZVJEdXE5bm1QMGJFZzVUVVoweExzY3c4WVV4Vll3a3BpeFZFTmJwbkozNUZBUWlvbzBhdVUxSW0teTdo?oc=5",
+       "title": "'시차 3.5시간' 넘은 오리누, 인도 인재 품은 SW개발팀으로 'CES 혁신상'",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "company": "삼성 SSAFY",
+     "note": "수료생 취업률 85%를 기록하며 기업 맞춤형 AI 인재 공급",
+     "sources": [
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY19pUmp1NFA0YWh6N0IwQUZ6dGszSV9YVTFjck5LaWRGYkdaeHBEeG12VlZJclRQd25PVGdoN3dQbF9IM1BtXzZ2NUVVNUc5RXVYZUVIdXREVVR0NVpDMVNTbGVpVHQtd01TeEgxMFFFMk8tRktubjZIMklra0V4ag?oc=5",
+       "title": "수료생 85%가 취업…삼성 SSAFY, 기업이 찾는 AI 인재 키운다",
+       "date": "2026-12-14"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20261215-00",
+     "region": "global",
+     "importance": "high",
+     "company": "Microsoft",
+     "title": "마이크로소프트의 대규모 인력 감축과 AI 고강도 조직 개편",
+     "body": "마이크로소프트는 6만 명 규모의 희망퇴직을 진행했으며 엑스박스 부문에서도 3,200명 규모의 감원을 준비하고 있어요. 코파일럿 총괄의 12시간 근무 문화 발언과 함께 21년 차 디렉터가 퇴사하는 등 AI 집중 전환 과정에서 조직 내 피로도가 커지고 있어요.",
+     "insight": "빅테크의 강도 높은 근무 환경과 감원에 지친 베테랑 시니어 개발자 및 리더급 인재를 커넥트웨이브의 안정적 개발 조직으로 리크루팅할 수 있는 기회예요.",
+     "tags": [
+      "마이크로소프트",
+      "감원",
+      "조직문화",
+      "시니어소싱"
+     ],
+     "sources": [
+      {
+       "name": "36Kr",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UUlN6QXBKYmtEeUl0ZldkeXQ5cmdlaFNmX1R4Zjd2ekRZWDljNXNXMVBEOGVETXZGcFdvQ25rRHNCRFBzSy11dnVNOFM2akFQR2pz?oc=5",
+       "title": "Is 1000% Devotion Required to Keep Your Job? Post-Microsoft 60,000-Employee Buyout, 33-Year-Old Copilot Head’s Controversial Remarks Expose 12-Hour Daily Work Culture",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "People Matters - HR News",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlJNUzlNQ1VjZU1kb3djdTdQeld4b041X183WGNRNXIzME90UGg4MjFfbWlHYjJxLWpfWHNBOGFicHJMVzFNUl9VWlNxQkd0T0gtQmRkNF9xWXhyZG03Rl9PaUdtOExjRHRUbzFFdlhoLVdXMjR5cnJ6TUpBLTNoN3RNaXhvbExYNHMzTHdTbFUyVjBjQXViQW8zN3NWNE5YdUROZS1ZVFFkd19Uel85RXZyUk9TY09VTW04MlN0RDBhNTF2UkZzZlBYODhHa0U?oc=5",
+       "title": "Xbox under Asha Sharma: Employee confidence falls as Microsoft plans 3,200 job cuts",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "SME Futures",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYmY2SVpFTWFqazRWdFpxaVlSNVp6WTFOeGhERDVBVHpJRUs2bXhfbWQ0cHZvaHNLd0pBdUxTUm1ZTGx2ZHN5eGhmcUNvMjNncVhCc3d6QlA3VjQ0Tlk5TkwtNzVyMXRRZFMydFVHdl9LQ3NrczdBQlh1d1A4TE94eXNqX2Q3b0kzOU5mNG93RjZJUUVJTExBZWdZREFiRUlrQjZ1NEpOQ3NpZzJfTmFaWEdSOWpidF9zek04LVlRendsU1E?oc=5",
+       "title": "'Work until you can': Microsoft employee quits after 9 years without another job offer, cites AI pressure",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "ETHRWorld",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnl4cnE4LUV6N1piZVJsbnhkalpqR2Y2U3doUjJHYnZlUzZsbXNvSVhydDNhMDN0UVJPSzljSERBQ3RuV1RFM245bG9hX3ZyM2ZIMWROS3JKSDAwa2dESVV0SThGb052ZUtWT0cxZjluMmZEV3lGZmF2c3ZraGlUZExaRTlrbmNJVWs1b09SaS03RnhmbkRHM3Z3b1NYMVRZTEtQalF2QmRUdzdDUnpha2tRZXN6eXZQa3F4VkJrQ2lmVmtvTlFIS25yWVRTX1hoRjZnM25QSFd5X0lqRXRzblYwcm1DZ1JuMEtvdmdGUERZR3V0akF30gH8AUFVX3lxTFBFSjNxQkZ1VER1ZWF6S085R1VsdnhpSXhfSzBMYnNHRUwwUVhONVdMdDZpTHF1c3R1TjhpV0dxaDI5a3pxRWVubUFuZVV3blRzUkxlVnhIeXFxX25vNkdERGNNLTB6MERhYzFXX3VwZEF6WUJpaElUSlYyVG05RVJjeDJIVlc5U3NDdm5Hb0RuTzBqWUdYY3FwSVlzSGhDODJVeXJsRDhValUtVkszcFpWcWdpUW94eU1ZRTFrMHJzSmdEbGxITGowdHNQYklhVHVBd3lYVy1qSTN6VGxHZzdLUFlGbERUVVkyZDUxRFZkUUFleUx3cTVFelktMg?oc=5",
+       "title": "Microsoft Copilot chief defends intense AI work culture as voluntary buyouts offer employees an exit",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "BW People",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFFqRVRoNlY0UURNaXFPU0hTZUtWcU5VcXg4U3c2QVc3VWM5ZDZvV08wVmtjcXI5UzIxcWxfbnp6amx4NDBmSUxrVDdEXzFzTzBsTlp5ODVHOExtVG56Nm9JMTdRTHdMX1J0NGVONHFOclltQjR4VWZZaVBXSzlsS0thd2hHODZpeWFPSmd3WDlKQ3cxSUEyUEkyLXFCR1Z0VVFfUGU2RHpQUjMxd0sxSg?oc=5",
+       "title": "Employee Confidence Slips At Xbox As Microsoft Prepares Further Job Cuts",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "News18",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdTFUQ3RqX1lUU2tJaGdXV3FwN29ad1Q2R3UzY184SE1SMTRpLUdfQ3I3Wk41c243OW52bWRaUUI5Mk85aERBMXE3X2xYYjI5NV9faml6R0ZOV2toM1RhYmRKSlZtZEVpNjhyUUd0LWxSRkdEQ3ltd0RQSXVGTDBrZUh5NGlXemx6ZVhwMkswd3RZdDZvc2toTTVQSDZGLUp0UURiY3RMUUdUSU5GQ2Z2ZFJpcl9BLUdlbFBIQ3NSclZRYlFoMTlpNVNsY2c2d1V3MlNZQlhBdDJMVUN3dTFVM19Hb2JVd9IB6wFBVV95cUxOdW9ZakZMNE1wZ0JvSzNiVlgtbTUxWExyVTVyd2hjaG56RzVWZjVVX1VQNXNKMzFOYm4wbUJlWWZhcWtzTG5oVS1JS2tLb0hLd3I1M2x3ZmNELUt1cXdBMXdxa2UxVGFnaWR1dk5Wbk1WUlVkenFUYlAtb1EzZVVfQV9kTU9WdUxBa2ZnOVVpZndMdk0zaTZBaGUxTkxqT1JRa0owVTZtNUZBS1U5NWRxajRIaGtfVVNHTnZrSVo2Y2JwUTBEaWprR2FZMDlmdjZ1a205M1dFTW9hY1pTSmRiSFlJTUtIRmlqVTZF?oc=5",
+       "title": "Microsoft Director Chooses Family Over Work, Accepts Voluntary Exit Offer After 21 Years: ‘It’s Been A Priv",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "t20261215-02",
+     "region": "global",
+     "importance": "high",
+     "company": "Nvidia",
+     "title": "엔비디아, 주가 급락 대응해 핵심 인재용 주식 추가 지급",
+     "body": "엔비디아는 주가 급락 이후 핵심 기술 인력의 이탈을 막기 위해 추가 주식을 지급하기로 했어요. 최근 퇴사한 동문들의 41%가 해외에서 창업하는 등 인재 유출 방어가 최우선 과제로 떠올랐어요.",
+     "insight": "글로벌 테크 기업들은 인재 락인을 위해 주식 보상을 적극 활용해요. 커넥트웨이브 핵심 개발 인재 유지(Retention)를 위한 보상 체계 다변화가 필요해요.",
+     "tags": [
+      "엔비디아",
+      "스톡그랜트",
+      "인재유지",
+      "처우"
+     ],
+     "sources": [
+      {
+       "name": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcDR0aVQ4R1VLaFVHTUFtU0ZJZkJFZ0ZmX1UwZUE4Y29Oa0ZxRXhrZmFRXzlyNUlieXlUb05fdDRkb2FhMFBxM2hfYlVMNlpuX0VPVFFrbDAtUzBkQWx1Y0d0NEo2b3F4ZjhzNXRzbFg4MUdhTDZ0cTBiWWl1RWNfSnA1WnI1R2xy?oc=5",
+       "title": "NVIDIA Grants Additional Shares to Retain Talent After Stock Plunge",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZFZibnpXMmVOYlNPY2JhdXF6XzBIZHk3dzFHemQzcUp4d2w1eVNzREVqWXd3R1hLQlVhRDNIWUdDTVhCS09mSFJ3NmtEV24ydTliNUlkdksxbHJPclhRa2V0a1Z0aG8wSmNaU2Z2MTdZWUdKb294TFhjUi1DbHJINDdn?oc=5",
+       "title": "Nvidia’s Alumni Build Abroad: 41% of Their Companies Are Based Outside the US",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "t20261215-01",
+     "region": "global",
+     "importance": "high",
+     "company": "OpenAI",
+     "title": "오픈AI, 애플 핵심 인재 400명 대거 영입",
+     "body": "오픈AI가 애플에서 400명의 인재를 영입하고 공급망 전문가를 확보하며 글로벌 하드웨어 및 서비스 확장을 꾀하고 있어요. 동시에 중국 엔티티 설립을 추진하는 등 글로벌 인재 쟁탈전을 주도하고 있어요.",
+     "insight": "빅테크 간 하드웨어-AI 융합 인재 유치전이 치열해요. 커넥트웨이브도 커머스 AI 에이전트 구축을 위한 테크 리드 포지션에 파격적인 유인책을 마련해야 해요.",
+     "tags": [
+      "오픈AI",
+      "애플",
+      "인재영입",
+      "AI엔지니어"
+     ],
+     "sources": [
+      {
+       "name": "36Kr",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tTkhtOFNLbjNPZk9aTGNiR3czNFY5VG94a0NqVy1NR3hVQTdmVVJBdGMxRmVzWlZjdHd1Z2JHWmpDeTVrRVlVV3h4NlJYc2J2RzVz?oc=5",
+       "title": "OpenAI vs Apple High-Stakes Showdown: 400 Talents Poached, Apple Supply Chain Members Won Over, and China Entity Establishment",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "t20261215-04",
+     "region": "global",
+     "importance": "mid",
+     "company": "Kroger",
+     "title": "미 노동부, 크로거의 감원 후 외국인 채용 프로그램 조사",
+     "body": "크로거가 기존 인력을 감원한 뒤 해외 인력을 채용하는 과정에서 미 노동부의 조사를 받게 되었으며, 외국인 노동자 인증 발급이 잠정 중단되었어요.",
+     "insight": "인건비 효율화를 위한 원격·외국인 개발자 채용 시 법적 리스크와 기존 정규직 직원들의 반발 등 노무 관리 리스크를 철저히 검토해야 해요.",
+     "tags": [
+      "크로거",
+      "노동부",
+      "해외채용",
+      "컴플라이언스"
+     ],
+     "sources": [
+      {
+       "name": "HR Executive",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXRENzZvNk1BVGJobFc3RjhabUt0Y1JJOVc1RzNDc1ZhY1ZOMUVWRnJlYlh3bUtzakR4eXVTLXBnSzBPQ2Z5VkpiRDFxVU1XbWxpU0pKOHBfbmhhRG9JQXBfcU5sRGRTVGNiZmRJRldVLVoxSGgtTUNJSVozQ3pMaEJ2VEVhMFRmTmluT2dn?oc=5",
+       "title": "Kroger faces federal probe over foreign hiring after layoffs",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "WHAS11",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaElVaXktWHIwSkQ3N2NrcWN4dkFydXFIel9UNWRkZWJpWk4zVTMtNHF3aHp2MmdnNDFldGZQOHJBR1JLQUlHRmw3RE5LUFRtSndVdDE5TDJGT2ctZlVuS1o3MlUwTHdrVWVqb3Y5TXF1bUZaTW1TQ3lfNVRILVJpcnlKQmg4NEhJcUNpckU3YVNFWVctUFJVclh2QTFJX1pDY250M19KMTc4Y21CQnVwN3pHazFERU11Zk84aWswcmU2d3d6MzVrRXlvb20tbGRWZlM1MjF6bHhkRnRNdFNIM2FTbDIxT1hpVmVxNWh6R3ctbU5JdnJsWGZBOVhuQmc4?oc=5",
+       "title": "Labor Department suspends foreign worker certifications for Kroger amid investigation",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "WBIR",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc3UzMmk4SVN3cDl5UmljOTNiLUtyS2Y5d0VEZ1VWN3NpZ0Y5endzM0ptSGFkTFd6elFHTl9hQUpsYm0zcHhLdW8yNTN5ZW5mX1BNdFh2dzhQOWQtdGhScjU1a1BRXzc1azhWaE5BbU1sck5FbDZXak9JbHRwX3JsT0lOWENvWDRRLXVxbmtSbkZ2NUxNdmhXWUY3a1hJZ0JXTGlOd1JuR3lEU1hHTkFUMEFuRnJLTmRsRVo3N1gtWDN6UnhydGhZT1FjOG5xSkpBMEJiSU40ZldrWkdyQWw2MVdn?oc=5",
+       "title": "U.S. Department of Labor investigating Kroger's foreign labor programs",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "t20261215-03",
+     "region": "global",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "Hacker News 공고 4건 중 1건 AI 에이전트 채용",
+     "body": "Hacker News의 테크 채용 공고 중 25%가 'AI 에이전트'를 명시하기 시작했어요. 반면 전통 SaaS 부문 채용은 7% 감소하며 소프트웨어 직군 채용이 범용 개발에서 AI 에이전트 특화 스킬로 급격히 재편되고 있어요.",
+     "insight": "다나와·에누리 가격비교 및 셀러 자동화 기능에 적용할 자율형 AI 에이전트 개발 경험자를 선제적으로 JD에 명시하고 우대 조건으로 설정해야 해요.",
+     "tags": [
+      "AI에이전트",
+      "SaaS",
+      "채용트렌드",
+      "JD개편"
+     ],
+     "sources": [
+      {
+       "name": "People Matters - HR News",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMzFzRDJoRkVncTJCdm1BcmlFa0FUNGNVMTYtX19rcU1CRU44TVJGWHhKaWdYbGgybFNodjVTY0tfMTJRQnlDNFVVTzloLXlhbFZ6a3EzQzNUajBJQ2h5VFYybG8yaGJ0RUlDSVF3LWQxMG9mamJsZDJrQnA5eTg5akRNaFVwUzF3ZkI1N1RDS094cEVJdkxIQVc4eVpFOGdXS0wzU00xQkcyMmJOTVE4UDI0V0ZGOGxILTBkd19TRk9KTUhFODFBUzRrRUYtUFNJ?oc=5",
+       "title": "Hiring in SaaS sector falls 7 pc; focus shifts to specialised skills: Report",
+       "date": "2026-12-14"
+      },
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZnUwVU5HRTJ4c2dmbEtzaFlfeFViLTFyZ2RkZ0VveTZ4YXdTRWE0dUc1bFpLSkVVck0ydXN4cEliYlBTNFVFTmZodDRLR21fWXRRMm1nU3JkRVNXVUhWUll1T3RJNTduSXU1Q0JZLVE5dEN4TG9oNDQzMmxnY011NEJzUEctd0Nf?oc=5",
+       "title": "1 in 4 Hacker News Hiring Posts Now Mention AI Agents",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "t20261215-05",
+     "region": "korea",
+     "importance": "mid",
+     "company": "오리누",
+     "title": "국내 스타트업, 인도 개발팀 협업으로 기술 성과 창출",
+     "body": "국내 기업 오리누가 3.5시간 시차의 인도 SW 엔지니어링 팀을 원격으로 구성해 CES 혁신상을 수상하는 등 해외 테크 인재 활용 성공 모델을 제시했어요.",
+     "insight": "커넥트웨이브 물류·셀러 솔루션 시스템 고도화를 위해 인도 등 글로벌 원격 엔지니어링 풀을 활용하는 하이브리드 소싱 전략을 검토할 가치가 있어요.",
+     "tags": [
+      "인도개발자",
+      "글로벌소싱",
+      "원격근무",
+      "스타트업"
+     ],
+     "sources": [
+      {
+       "name": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00SUFoSlNyZmxldFBqQmlaRUZ1VG1uajNVZVJEdXE5bm1QMGJFZzVUVVoweExzY3c4WVV4Vll3a3BpeFZFTmJwbkozNUZBUWlvbzBhdVUxSW0teTdo?oc=5",
+       "title": "'시차 3.5시간' 넘은 오리누, 인도 인재 품은 SW개발팀으로 'CES 혁신상'",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "t20261215-06",
+     "region": "global",
+     "importance": "low",
+     "company": "Anthropic / Databricks",
+     "title": "AI 기업 간 인력 지형 분화: 앤트로픽 순증, 데이터브릭스 감원",
+     "body": "한 주간 앤트로픽은 55개의 AI 일자리를 순증시키며 적극적인 채용을 이어간 반면, 데이터브릭스는 44개 일자리를 감축하며 AI 인프라 기업 간 격차가 나타났어요.",
+     "insight": "AI 기업이라도 비즈니스 수익성에 따라 감원 대상이 될 수 있으므로, 데이터 엔지니어링 인재 소싱 시 대상 기업의 사업 현황을 면밀히 분석해야 해요.",
+     "tags": [
+      "앤트로픽",
+      "데이터브릭스",
+      "채용동향"
+     ],
+     "sources": [
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2NJM1N3d3EtVjJIVFQ1ei1vOUtHVm1raTFmYnc1QzJ3UWZFWEh3ZldRa3RKbEpraXBmU1R1WlJhcXdfLUVXT1FndmdBcFZaUmVBbEdqZFR6WXBrTHRxQkJjeVJKMDZ5TFdHckczMi02MlRfd2hlSV9iZjBhQW5PN3E1eVpMOG42RUFkMDlsQ1YzWExa?oc=5",
+       "title": "Who Added and Cut AI Jobs This Week: Anthropic +55, Databricks -44",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "t20261215-07",
+     "region": "korea",
+     "importance": "low",
+     "company": "국내 이커머스/뷰티",
+     "title": "K뷰티 성장세로 풀필먼트·오퍼레이션 인재 품귀 현상",
+     "body": "연매출 1조 원을 넘어서는 K뷰티 기업들이 늘어나면서 글로벌 물류 및 물류센터 오퍼레이션 인력 확보 경쟁이 치열해지고 있어요.",
+     "insight": "몰테일과 스윗트래커의 글로벌 이커머스 풀필먼트 역량 강화를 위해 크로스보더 오퍼레이션 전문가에 대한 경쟁력 있는 처우 설계가 필요해요.",
+     "tags": [
+      "오퍼레이션",
+      "물류채용",
+      "몰테일",
+      "스윗트래커"
+     ],
+     "sources": [
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43NkwwMmM1OGZWenIzaHVZa2xZdFBoU1I3QjlvSjJ2X2RQOENEVF8wYnp2YU03SXM2TVFBZFVYem1OODFqSFl4YUJrdzlIQQ?oc=5",
+       "title": "K뷰티 '1조 클럽' 늘어나자 채용 지형도 바뀐다…오퍼레이션 인재 확보전",
+       "date": "2026-12-14"
+      }
+     ],
+     "date": "2026-12-14"
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "article_count": 131,
