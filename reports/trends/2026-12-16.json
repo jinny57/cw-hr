@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-16",
+  "article_count": 143,
+  "engine": "gemini-3.7-flash",
+  "headline": "빅테크 구조조정 지속과 AI 실무 역량 중심 채용 재편",
+  "summary": [
+    "노키아와 산탄데르 등 글로벌 기업의 감원·조직 슬림화 기조가 이어지고 있어요.",
+    "일반 주니어 채용은 축소되고 Agentic AI, FDE 등 실무 직무 수요가 급증해요.",
+    "국내 테크업계도 단순 직무 대신 AI 도입 및 현장 적용 전문가 채용에 집중해요."
+  ],
+  "numbers": [
+    {
+      "value": "205명",
+      "label": "노키아 핀란드 자발적 퇴직 감원 인원",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "People Matters - HR News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGRJLVFLbHdsUW9YaDJVU3Y3NTNkUW5FeVJfejdaaU9hWlVsTE9aN19vcHlNOVFVRHhfUkpINGhFLVE3Q1JZcDdHazR2RWdudTNXQkZjd1NvcW4tczNxdmVoNXdUSnc3amhCZzVKaHV6QjVFWnZSc1ZhQ3RHcDNReENKSFZrQmhDaDBRTDdrdnN0cHZVWnNtb1p1WkhZMDRhUlVfRThLcFFCOHFzeklhd3RwSmg?oc=5",
+          "title": "Nokia joins 2026 voluntary exit wave, cuts 205 jobs in Finland",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMld3bmFtMFZXcGNpRDNMR3QxQ1E0cm5UanVoOWVncTdWVjVCcnp2a2tyYS1xai1oQ0FHN2JiR2dYVU9xVWVOd1FmVk80QjJVWlF4MGUxTkhEWFRwdHdqQXNVbVhLTFBuUElwcDhFNE15Sndpc2h5emxybVROdUxydmRISlBlTjFxMVhSU1RSaHVFR0ljNTFpSUtBbXVUck1FWVJSVG4wZEJHZTJZQ1duWUdZS0g3R0NCakFsN1V2eHhIa29X0gHKAUFVX3lxTE1vTXAwN2RMV0JabHUtWE1LQ3VXR3o0Ym9JWC1ULVhTeHJlSW94bmRPQWJQV2ZGbjF3VnhseGRuVHhueHhULTBNVE9qOGszU21obDJEbEQ1cHJkRVJtWlBXc3NIdFNqdXZDRnlDYzUxLTBhZHBXN09CSlM1QmJqWUVXc0JvWGczWFZrT3FQc3R3OURpQ19SeTc5UlNqOC11T3FGQ3V5RENjMm52YkEwSUxpMU45cFJKZG1RWkJ0bXdMN1ZMVkdUMXg0Z1E?oc=5",
+          "title": "Nokia cuts 205 jobs, says many employees are taking voluntary exit",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSG1DWkJrMEdaT1BQeDB2OHdJOGNVSEowTWloNWlBeEpCX3VndjBmR21kaV9kSjBOUktNSUhWYTVTckhfb3p0clpnam4weFdZM1JDY3ZUMXAyZllnanlEaVU2RVdON2p6R0JvaE9yNmNmUHg5bmhEYmJyWFZTRmpmLVdxRzJWT1NqdVQ0YjlXeFpNdVBxQmd5R1duTi1pYjAyOWFza3lzQ3NHbFU?oc=5",
+          "title": "Nokia cuts 205 jobs in Finland with voluntary exit packages",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "value": "600+개",
+      "label": "아마존 메리언 카운티 신규 일자리 수",
+      "dir": "up",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXpHQk5HM3NlSGQ0clJOZXdBVUE2ekRMNU5hWTg3UkpwdlJBUV9aZC1KdmNYVlpRS3l2RkpJVGxXTTJtSG0za3lBZl9SczBuM0k4WHpGemxvREZJd3RyUldiZnNVeWJoWjZYYmVTOVdGU2gtV0Q4bk9zcEI2eWVwNGxHU0E?oc=5",
+          "title": "600+ Amazon Jobs Come to Marion County: What to Know",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "value": "$153,000",
+      "label": "2027년 Agentic AI 공고 중간 연봉",
+      "dir": "up",
+      "sources": [
+        {
+          "name": "EIN Presswire",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGxFUTk5Tk9lM2ozRUwzdzBvWWkteUVEdDJOTHFoNjZuZlE3UWptTU1XWHFIUmtTWVFiR2g2MjJxR1YwUlN2SzViSFJiZVF1U2plV3dEdmFOd3ItQS1jMW9LV0VqM3VPTGV6WVc3VGhEaUphNFc3dGZpdUtzZ3liOC1DMDFYMGh6VEFpQ2c5azN2U0FkNHBSblZnc0pJcl9sMndtQTRoRnFCQVZwU0NWZHhCS0RzVzd2WlZZd1M1ZUZkQ3BSZzBfYTdMYXg2TE5VTHc?oc=5",
+          "title": "VALiNTRY Compares 2027 Salesforce and AI Pay: Agentic AI Postings Lead at a $153,000 Median",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "layoffs": [
+    {
+      "company": "Nokia",
+      "kind": "자발적 퇴직",
+      "size": "205명",
+      "pct": "",
+      "note": "핀란드 사업장에서 자발적 퇴직 패키지를 통해 205명을 감원해요.",
+      "sources": [
+        {
+          "name": "People Matters - HR News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGRJLVFLbHdsUW9YaDJVU3Y3NTNkUW5FeVJfejdaaU9hWlVsTE9aN19vcHlNOVFVRHhfUkpINGhFLVE3Q1JZcDdHazR2RWdudTNXQkZjd1NvcW4tczNxdmVoNXdUSnc3amhCZzVKaHV6QjVFWnZSc1ZhQ3RHcDNReENKSFZrQmhDaDBRTDdrdnN0cHZVWnNtb1p1WkhZMDRhUlVfRThLcFFCOHFzeklhd3RwSmg?oc=5",
+          "title": "Nokia joins 2026 voluntary exit wave, cuts 205 jobs in Finland",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMld3bmFtMFZXcGNpRDNMR3QxQ1E0cm5UanVoOWVncTdWVjVCcnp2a2tyYS1xai1oQ0FHN2JiR2dYVU9xVWVOd1FmVk80QjJVWlF4MGUxTkhEWFRwdHdqQXNVbVhLTFBuUElwcDhFNE15Sndpc2h5emxybVROdUxydmRISlBlTjFxMVhSU1RSaHVFR0ljNTFpSUtBbXVUck1FWVJSVG4wZEJHZTJZQ1duWUdZS0g3R0NCakFsN1V2eHhIa29X0gHKAUFVX3lxTE1vTXAwN2RMV0JabHUtWE1LQ3VXR3o0Ym9JWC1ULVhTeHJlSW94bmRPQWJQV2ZGbjF3VnhseGRuVHhueHhULTBNVE9qOGszU21obDJEbEQ1cHJkRVJtWlBXc3NIdFNqdXZDRnlDYzUxLTBhZHBXN09CSlM1QmJqWUVXc0JvWGczWFZrT3FQc3R3OURpQ19SeTc5UlNqOC11T3FGQ3V5RENjMm52YkEwSUxpMU45cFJKZG1RWkJ0bXdMN1ZMVkdUMXg0Z1E?oc=5",
+          "title": "Nokia cuts 205 jobs, says many employees are taking voluntary exit",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSG1DWkJrMEdaT1BQeDB2OHdJOGNVSEowTWloNWlBeEpCX3VndjBmR21kaV9kSjBOUktNSUhWYTVTckhfb3p0clpnam4weFdZM1JDY3ZUMXAyZllnanlEaVU2RVdON2p6R0JvaE9yNmNmUHg5bmhEYmJyWFZTRmpmLVdxRzJWT1NqdVQ0YjlXeFpNdVBxQmd5R1duTi1pYjAyOWFza3lzQ3NHbFU?oc=5",
+          "title": "Nokia cuts 205 jobs in Finland with voluntary exit packages",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "Santander",
+      "kind": "감원",
+      "size": "2,000명 미만",
+      "pct": "",
+      "note": "스페인 테크 부문 계획 감원 규모를 2,000명 미만으로 축소 조정했어요.",
+      "sources": [
+        {
+          "name": "Global Banking & Finance Review",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWdaVWwxSlZfOTlKN3pCdWdNcUZQOGFYT3lTT1Bhc0FmVVRiWTBGbFhGdDN1dFduekR5YWpuRmVLakZ2b3NmbmdGZ21zU3VIWU5HV09VWmpIQ3VlMkliWlBHNUM0REpNVEZPRER2dXhTVUFkTnVxeWQxS1lwekh2VXRtS2l2ZFNSZ0ZWaGRDMlRsenpyNVpHUmhicUw2YmM?oc=5",
+          "title": "Santander Reduces Planned Tech Unit Job Cuts to Below 2,000 in Spain",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "company": "Boeing",
+      "kind": "감원",
+      "size": "835명",
+      "pct": "",
+      "note": "워싱턴주 생산 차질 여파로 800명 이상의 직원을 감원해요.",
+      "sources": [
+        {
+          "name": "KOMO",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOWlZURWlwM18weWhKcXN0dTlELXQ1SHh1LVpLTW0xcWhPczNzWUZNOWVjcVpqOE1nNGxZamFyV3NkYmNxRVMxdVZiRWRPS2ZkeERWdUZRSVJnVUl2YlIzOThYRWEwOHJQY2k1X0F4eFBXS1RiXzlkNURRT3UwWl9GZE84dENHaU1Ub1YxR0Q0ekJNVEVqOU93T0lLQUJwa3hBT25pamdKRklqRjljSGd6bXFPYzZNOTc3Ti1iMjlZSTF0TWJYRWwyYWQ5REhMUDFJQnRhWFpfRUhrdVp5d1R4MjlIZnVzNkxCOTM3NjhDR3J2dFdzWnMyMzhxSVpVRHM1REJXajBZTWkyY3BsNlFTbVlJYUtLSmxoSmxURWdaVmR0dno3QTVJU1h2RQ?oc=5",
+          "title": "Boeing provides details on layoffs; 800+ Washington workers losing jobs",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Outlook India",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTmpkb0VaUE4wVGhWNEVlMGlQYURkX1JRbm1VaDMyTzhjNGVvdzJZRjg4UVg1bG1YOThqdlZpSFdrRTFIR2JPVWRkcFQ0cTFsaGVLcWUyX0p0cWVkRUdLNF95MWY0Y2xlenNkdkhOTEppaF8xTDRPdHdKSWUzblVXbXFraFVjWFRsTUJnRGxWdVhhb0czSi1TVWlCbXlwNUtOOW1fRlRSNXNDUlnSAbgBQVVfeXFMUDdkTnRPZEV6V0tRVmQ1YTBYS1o1WmVEUWV3VHFZVFpuWm13TURHVVNYODJteXpNSDBEaW9TNTRWMDhMYXhnTjJQaW5XaWNhNXVPeGlYOW9oVDYzLU1sdFA3R2NlR2V0TUVEdlo2RDZTZmlYUlRQYnpNeUkxNlAtV1p0MDBtWTYzc0s3UTdEWm82M3RsMUxvWTVfWEJsbURHLTVQRy13dHFWMXhYRXF0M2pGd0dmNkFUWQ?oc=5",
+          "title": "Boeing Layoffs: 835 Jobs To Go In Washington In 2027 As 737 MAX Production Faces Hurdles",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "KIRO 7 News Seattle",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVzNWSUZrUW5RNVdzeWt3NGFEQW5SWU9EaHliS3R6alJsM2RucTQ5eWpVQ2RseUxJcXRyUmpveUFEdjRrckZ3OElZdDVfT0pHZ0hLT0NrVmtJMGpzRWE0dzFsVU1RaHZKaWM3RnNXQUtmNjVjY2h1OFhyV2MxeGFXdDhYRV9icjEtY3Z4T1hMLXdIU3kzdEVWRi1Xd0poRll6cFR3aUF0QWc0ZUdJenlOMUpldW9tRVRzYTVYcWQydzIzUDFXbzByWEc2aVpjcjdi0gHkAUFVX3lxTE5DZTJWZjVSdGlDaWhMSHB1U0VqbGtNRHoyc0dOZ281N2VnODhNMGpZZ29kZ2w3aEgzNDVwY0NfMC1ZbnVjaV9iNFRCN0t1TEZHdlBtSG9CMm1OTjY3S0ozMmtDYy1hTGpmbkFrUWR1QlZQRXFRQUhhcUpxNUJIRDk0anhRbnVaVjEwT2JVZlNxYUdoNXowQ0NaWFFLOXdYWHFoQ2wwSUtINnhJZUZXRWw2UjBZa1E4T01fQjBNc2xrRG1za3FndFFSekhIcnVTU25oWW1DeGpMZHBPQzJZWHVzT28xdw?oc=5",
+          "title": "Boeing layoffs affect more than 800 employees across multiple WA locations",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "Zong",
+      "kind": "감원",
+      "size": "약 150명",
+      "pct": "",
+      "note": "보상금 지급 없이 약 150명의 직원을 해고한 것으로 알려졌어요.",
+      "sources": [
+        {
+          "name": "TechJuice",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVHN3aWpNaE1PdGNUTjVuT0NZNmFGWE5ISU82WTEwQlF5TDNzZTRLT3hRUGZBSllTTC1HOWdxWTI3MjhPb2JvbHR1ZGd2bV9KTDVIU0gxRXhkY2RtV3RsQmNNTkZZTlRyNE9HN1lnT3JidkMtTmdlZ0RlQkd3UWtBTWhDRGxrT3kwTHR2RGZsRzRjWjBVQ3ZXLUdzMnpmTnJCd185Q3FFOG1WOS1QZllQaU9QVVFuZ0V0N2M1clJZbWdZNlI0Vm1GNGwtRndpdXc1UGhMT2F3TTNwMHlRZTZlU0tCLW9QRVdw?oc=5",
+          "title": "Around 150 Zong Employees Reportedly Fired Without Compensation",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "hiring": [
+    {
+      "company": "Amazon",
+      "role": "물류 및 운영 인력",
+      "note": "인디애나주 메리언 카운티에 600개 이상의 신규 일자리를 창출해요.",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXpHQk5HM3NlSGQ0clJOZXdBVUE2ekRMNU5hWTg3UkpwdlJBUV9aZC1KdmNYVlpRS3l2RkpJVGxXTTJtSG0za3lBZl9SczBuM0k4WHpGemxvREZJd3RyUldiZnNVeWJoWjZYYmVTOVdGU2gtV0Q4bk9zcEI2eWVwNGxHU0E?oc=5",
+          "title": "600+ Amazon Jobs Come to Marion County: What to Know",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "company": "인핸스",
+      "role": "FDE(Forward Deployed Engineer)",
+      "note": "경력직 대규모 채용으로 내년 초까지 전체 인원을 50% 증원해요.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kR0V2MFF2RzQtN1RYSlZCNHdHXzFrUEtZYlM0YWNqeTRBcTJ5TWlaN3BNdWZKdk5DckMxUWZqUXB0a1plTkZmb2I5N085b25rMXc2d1RKTGlJWm9teWZtX2JMclZoRnpiSEE?oc=5",
+          "title": "인핸스, 대규모 FDE 경력직 채용...내년 초 50% 증원",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "up": [
+      {
+        "name": "Agentic AI 엔지니어",
+        "why": "중간 연봉 $153,000을 기록하며 글로벌 공고 수요 급증"
+      },
+      {
+        "name": "FDE (Forward Deployed Engineer)",
+        "why": "고객사 현장 AI 적용 수요 확대로 국내외 적극 채용"
+      },
+      {
+        "name": "클라우드 및 보안 엔지니어",
+        "why": "테크 인프라 수요 견고 및 인도 GCC 등 글로벌 채용 확대"
+      }
+    ],
+    "down": [
+      {
+        "name": "QA/테스팅 엔지니어",
+        "why": "AI 도구 대체로 채용 수요 및 비중 지속 하락"
+      },
+      {
+        "name": "신입/주니어 코더",
+        "why": "AI 코딩 툴 확산으로 진입 장벽 상승 및 신입 채용 축소"
+      }
+    ]
+  },
+  "korea": [
+    {
+      "company": "인핸스",
+      "note": "FDE 경력직을 대규모 채용하며 내년 초 인력을 50% 늘려요.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kR0V2MFF2RzQtN1RYSlZCNHdHXzFrUEtZYlM0YWNqeTRBcTJ5TWlaN3BNdWZKdk5DckMxUWZqUXB0a1plTkZmb2I5N085b25rMXc2d1RKTGlJWm9teWZtX2JMclZoRnpiSEE?oc=5",
+          "title": "인핸스, 대규모 FDE 경력직 채용...내년 초 50% 증원",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "게임업계 전반",
+      "note": "일반 채용은 축소하고 AI 실무 인재 위주로 선별 채용을 진행해요.",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NMTN4cG5ib2F1ay1TSDd4RS05Mzl0MUhVVFV2c0M4TmZla25TX2tDQlBFQzgzZ0N4NmQ2aTVwc1R4R3RROWNQUUh0NFNnVTltZHdDOG9UOUt0RkdNd0Q4SUtpTFlYYnfSAWxBVV95cUxPalZ3MHdyaTFNd1BoWXRqS2dLZ1FRcXlhTFBRVW9Bdm80aWRIWl9pdW90QTE2ODFiNDl4VXUzSkdMSDJncWViMk85RTZ2Q0Z3ZUJnYzVwSUMyZFlJcmt1TDNoWXhMZnVXcVM3a3g?oc=5",
+          "title": "채용 문 걸어 잠근 게임업계, 'AI 인재'에게만 문 열었다",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "company": "올리브랩스",
+      "note": "국제물류 AI 스타트업으로 시드 투자를 유치하며 역량을 확장해요.",
+      "sources": [
+        {
+          "name": "어패럴뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rS2IwZG5HaVJaNDNEbS1rS0NvRlBGYk96RjJMUlR0Tkl6QWE1STV6c3dSSG81VUQ3QzBxd1pOTzlkVGlfSU5ndU1PMm1sMDZZTjh1ZnhYWUkyUTlxc0RRdzVQQzhBczVPWW9vY2laQTN2alN5d0E?oc=5",
+          "title": "국제물류 AI 스타트업 ‘올리브랩스’, 시드 투자 유치",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93OTRnbkdyWkZxOWE2X01tcHViYnk3TEtaNXNtRGtMTWdTSWJfcnZKZDVHRFN3UVM4cVlIak1MMHlBLXBOY2NfRkNNbjd1QTR4Zk5hdFNKc1drenZWcjJmdG1qLUtOWmxwc2dz0gFvQVVfeXFMTWotR0hXMVF3WHdEOXE5M2NIb2ZRQ3FSX3JwZzFEMFhwbkYxMWx2UWhaT2ppT0FLWXU2bzltaHFYSDFvSUd3YzFhWHR2MklCaE9CYzlxRmozNHdpN2hmRm5oSWNEMnBwVUhxemJfSl84?oc=5",
+          "title": "올리브랩스, 카카오벤처스·베이스벤처스 시드 투자 유치",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "t20261216-00",
+      "region": "global",
+      "importance": "high",
+      "company": "Nokia",
+      "title": "노키아, 핀란드서 205명 자발적 퇴직 단행",
+      "body": "노키아가 핀란드 사업장에서 자발적 퇴직 패키지를 통해 총 205명의 직원을 감원하기로 했어요. 글로벌 통신 및 테크 업계 전반의 인력 효율화 기조가 지속되는 양상이에요.",
+      "insight": "글로벌 테크 인력 풀의 유동성이 유지되는 시점이에요. 해외 네트워크/인프라 출신 시니어 인재 소싱 시 안정적인 처우 패키지 제시가 유효해요.",
+      "tags": [
+        "감원",
+        "통신테크",
+        "인력조정"
+      ],
+      "sources": [
+        {
+          "name": "People Matters - HR News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGRJLVFLbHdsUW9YaDJVU3Y3NTNkUW5FeVJfejdaaU9hWlVsTE9aN19vcHlNOVFVRHhfUkpINGhFLVE3Q1JZcDdHazR2RWdudTNXQkZjd1NvcW4tczNxdmVoNXdUSnc3amhCZzVKaHV6QjVFWnZSc1ZhQ3RHcDNReENKSFZrQmhDaDBRTDdrdnN0cHZVWnNtb1p1WkhZMDRhUlVfRThLcFFCOHFzeklhd3RwSmg?oc=5",
+          "title": "Nokia joins 2026 voluntary exit wave, cuts 205 jobs in Finland",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMld3bmFtMFZXcGNpRDNMR3QxQ1E0cm5UanVoOWVncTdWVjVCcnp2a2tyYS1xai1oQ0FHN2JiR2dYVU9xVWVOd1FmVk80QjJVWlF4MGUxTkhEWFRwdHdqQXNVbVhLTFBuUElwcDhFNE15Sndpc2h5emxybVROdUxydmRISlBlTjFxMVhSU1RSaHVFR0ljNTFpSUtBbXVUck1FWVJSVG4wZEJHZTJZQ1duWUdZS0g3R0NCakFsN1V2eHhIa29X0gHKAUFVX3lxTE1vTXAwN2RMV0JabHUtWE1LQ3VXR3o0Ym9JWC1ULVhTeHJlSW94bmRPQWJQV2ZGbjF3VnhseGRuVHhueHhULTBNVE9qOGszU21obDJEbEQ1cHJkRVJtWlBXc3NIdFNqdXZDRnlDYzUxLTBhZHBXN09CSlM1QmJqWUVXc0JvWGczWFZrT3FQc3R3OURpQ19SeTc5UlNqOC11T3FGQ3V5RENjMm52YkEwSUxpMU45cFJKZG1RWkJ0bXdMN1ZMVkdUMXg0Z1E?oc=5",
+          "title": "Nokia cuts 205 jobs, says many employees are taking voluntary exit",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSG1DWkJrMEdaT1BQeDB2OHdJOGNVSEowTWloNWlBeEpCX3VndjBmR21kaV9kSjBOUktNSUhWYTVTckhfb3p0clpnam4weFdZM1JDY3ZUMXAyZllnanlEaVU2RVdON2p6R0JvaE9yNmNmUHg5bmhEYmJyWFZTRmpmLVdxRzJWT1NqdVQ0YjlXeFpNdVBxQmd5R1duTi1pYjAyOWFza3lzQ3NHbFU?oc=5",
+          "title": "Nokia cuts 205 jobs in Finland with voluntary exit packages",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "id": "t20261216-02",
+      "region": "korea",
+      "importance": "high",
+      "company": "인핸스",
+      "title": "인핸스, FDE 경력 대규모 채용으로 50% 증원 추진",
+      "body": "AI 스타트업 인핸스가 고객 현장에서 AI 모델을 최적화하고 배포하는 FDE(Forward Deployed Engineer) 경력을 대규모 채용해 내년 초 인력을 50% 늘려요.",
+      "insight": "솔루션 도입 지원과 현장 기술 엔지니어링이 중요한 플레이오토·메이크샵 조직에 FDE 형태의 직무 체계를 벤치마킹할 필요가 있어요.",
+      "tags": [
+        "국내채용",
+        "FDE",
+        "AI인재"
+      ],
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kR0V2MFF2RzQtN1RYSlZCNHdHXzFrUEtZYlM0YWNqeTRBcTJ5TWlaN3BNdWZKdk5DckMxUWZqUXB0a1plTkZmb2I5N085b25rMXc2d1RKTGlJWm9teWZtX2JMclZoRnpiSEE?oc=5",
+          "title": "인핸스, 대규모 FDE 경력직 채용...내년 초 50% 증원",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "브런치",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwTU82OHR4UjRSc3lkU1FJUU56WW9FZU1RQi1CUkhpcEN5Ukl0TEVwNXdTSWNjVlBDX2sxQlRoVTNsYk9BQnYwYTZtQzF2ZWZlc0lB?oc=5",
+          "title": "AI FDE의 업무와 필요한 역량",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "id": "t20261216-01",
+      "region": "global",
+      "importance": "high",
+      "company": "업계 전반",
+      "title": "Agentic AI 인력 수요 폭증, 중간 연봉 $153,000 기록",
+      "body": "VALiNTRY 분석에 따르면 에이전틱 AI 관련 직무 공고가 늘면서 2027년 기준 중간 연봉이 15만 3천 달러에 달하고 있어요. 단순 모델 개발을 넘어 업무 자동화 에이전트 구축 역량이 핵심으로 떠올랐어요.",
+      "insight": "다나와·메이크샵 등 그룹 플랫폼에 결합할 AI 에이전트 인재 선점이 급무예요. JD에 구체적인 Agent 프레임워크 구축 역량을 명시해야 해요.",
+      "tags": [
+        "AgenticAI",
+        "개발자처우",
+        "직무트렌드"
+      ],
+      "sources": [
+        {
+          "name": "EIN Presswire",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGxFUTk5Tk9lM2ozRUwzdzBvWWkteUVEdDJOTHFoNjZuZlE3UWptTU1XWHFIUmtTWVFiR2g2MjJxR1YwUlN2SzViSFJiZVF1U2plV3dEdmFOd3ItQS1jMW9LV0VqM3VPTGV6WVc3VGhEaUphNFc3dGZpdUtzZ3liOC1DMDFYMGh6VEFpQ2c5azN2U0FkNHBSblZnc0pJcl9sMndtQTRoRnFCQVZwU0NWZHhCS0RzVzd2WlZZd1M1ZUZkQ3BSZzBfYTdMYXg2TE5VTHc?oc=5",
+          "title": "VALiNTRY Compares 2027 Salesforce and AI Pay: Agentic AI Postings Lead at a $153,000 Median",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "id": "t20261216-03",
+      "region": "global",
+      "importance": "mid",
+      "company": "Amazon",
+      "title": "아마존, 메리언 카운티에 600개 이상 신규 일자리 창출",
+      "body": "아마존이 인디애나주 메리언 카운티 사업장 확장에 맞춰 600개 이상의 일자리를 공급하기로 했어요. 30분 초고속 배송 등 풀필먼트 거점 확대에 따른 현장 물류 인력 증원이에요.",
+      "insight": "몰테일과 스윗트래커 등 물류 거점 고도화 시 현장 운영직의 빠른 수급 전략과 지역 단위 채용 채널 확충 방안을 참고하기 좋아요.",
+      "tags": [
+        "아마존",
+        "물류채용",
+        "풀필먼트"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXpHQk5HM3NlSGQ0clJOZXdBVUE2ekRMNU5hWTg3UkpwdlJBUV9aZC1KdmNYVlpRS3l2RkpJVGxXTTJtSG0za3lBZl9SczBuM0k4WHpGemxvREZJd3RyUldiZnNVeWJoWjZYYmVTOVdGU2gtV0Q4bk9zcEI2eWVwNGxHU0E?oc=5",
+          "title": "600+ Amazon Jobs Come to Marion County: What to Know",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "WLWT",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUw1emJPMGdta0RDN2UySlZjWGFxc1l1V3FWLU9iOHRfU1BSNVZDam80ekhHUTNmazM1d2h4bVZ0all5QnhLcWNDZUV6TE9uTHhRYk53SzVpWFZzSTJkTGpEdHZOY291N2pZLThQbnZtT05reW04VWxqdzJCQmRRdE4xWl9YV1FZN0hJQlBaSThncG8?oc=5",
+          "title": "Amazon 30-minute delivery expands to Cincinnati area",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQjNyWlozdzZVcUpSVnF2a1lGaGVYM3dDSWJ6bXdfRFpCR1lIUEk5Qlhvb01ORzhEVVFaQjRWNWxGOXRmY0gxdFVKelc5MUhCN25mVWhzdGlMc0NBLVAwbVFNclBpdlU3T3hLRVVSaENXUTN0N1M1RGJncTM3N19LY0YyNXg0blN6UUFzUmx2UmhYZEdj?oc=5",
+          "title": "Amazon Now expands 30-minute delivery to 300+ cities",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "id": "t20261216-04",
+      "region": "global",
+      "importance": "mid",
+      "company": "업계 전반",
+      "title": "인도 GCC 채용 지형 변화: 클라우드·보안 급증, 테스팅 하락",
+      "body": "2026년 인도 글로벌 역량 센터(GCC) 채용 트렌드 조사 결과, 클라우드와 보안 수요는 견조하게 상승한 반면 전통적인 소프트웨어 테스팅 직무는 뚜렷한 감소세를 보였어요.",
+      "insight": "코빗·코파일럿 등 자동화 도구 도입으로 단순 QA 인력 채용은 최소화하고, 클라우드 아키텍트와 인프라 보안 인력 채용에 가중치를 두어야 해요.",
+      "tags": [
+        "GCC",
+        "직무수요",
+        "클라우드",
+        "QA"
+      ],
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJmak9ZWTM5cU0tallmT1NsMU56dGNFS1lJU2cwLWREekxad2xnUHdmbmNfcHlBY1c4M2hsWTdock4yTVVJMmMtNkRXWFdXZWFlUnkwM3FrdzdzNXlYT3NVOWRFcUQ2cEJISUtIaVVvazRZSEI5Q2pBQVhfZUtDbWJwQ2dycUpwa0lVcmM3c2w4YzRoYlBpTGNpV3I0aWd5?oc=5",
+          "title": "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Moved to Copilots and Governance",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtNURJS1Rrd0ZFcURmRjE5Qk5aVzVQd0FYbk5DSzNzWUpoaHRBZ0EzWENHTzljampkZGFVQ0NoT2k2dUhSS2FOMlJtVldfQXgtMldUMV9YZDkwcG5ENXk1OVNsOA?oc=5",
+          "title": "India's GCC Hiring Map 2026: Cloud and Security Up, Testing Down",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "id": "t20261216-05",
+      "region": "korea",
+      "importance": "mid",
+      "company": "국내 게임 및 테크업계",
+      "title": "국내 채용 한파 속 AI 인재 위주 타깃 채용 확산",
+      "body": "게임업계를 비롯한 국내 주요 IT 기업들이 신규 공채와 일반 개발직 채용 문은 닫고, 실무 즉시 투입이 가능한 소수의 AI 전문 인재만 집중적으로 채용하고 있어요.",
+      "insight": "일반 개발자 풀이 풍부해진 만큼 다나와·에누리의 검색/추천 로직을 고도화할 검증된 AI 및 머신러닝 경력자를 타깃 헤드헌팅하기 유리해요.",
+      "tags": [
+        "국내채용",
+        "수시채용",
+        "AI전문인력"
+      ],
+      "sources": [
+        {
+          "name": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NMTN4cG5ib2F1ay1TSDd4RS05Mzl0MUhVVFV2c0M4TmZla25TX2tDQlBFQzgzZ0N4NmQ2aTVwc1R4R3RROWNQUUh0NFNnVTltZHdDOG9UOUt0RkdNd0Q4SUtpTFlYYnfSAWxBVV95cUxPalZ3MHdyaTFNd1BoWXRqS2dLZ1FRcXlhTFBRVW9Bdm80aWRIWl9pdW90QTE2ODFiNDl4VXUzSkdMSDJncWViMk85RTZ2Q0Z3ZUJnYzVwSUMyZFlJcmt1TDNoWXhMZnVXcVM3a3g?oc=5",
+          "title": "채용 문 걸어 잠근 게임업계, 'AI 인재'에게만 문 열었다",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "폴리뉴스 Polinews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96M21iNWNZdXBqY3JTX3J6Z00yd2NhRGd3NTUxYWE2UXZBRFlEX2VJSkU4RFJrR0FtWGdYUGpjVWVreVBtb0FJaUFpYjhUTEYtVWVZc2JOSGpLWk5zY1B2bV9iNVY2NEVySDA5eURn?oc=5",
+          "title": "[산업진단] AI·로봇 확산에 좁아지는 신입 門···10년 뒤 대기업 채용 지형은",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "id": "t20261216-06",
+      "region": "global",
+      "importance": "low",
+      "company": "Santander",
+      "title": "산탄데르, 스페인 테크 부문 감원 규모 2,000명 미만으로 축소",
+      "body": "스페인 산탄데르 은행이 기술 부문 구조조정 계획을 협상하면서 당초 계획했던 테크 유닛 인력 감축 규모를 2,000명 미만 수준으로 낮추기로 합의했어요.",
+      "insight": "해외 금융·핀테크 기업의 기술 조직 재편 여파로 현지 시니어 인프라 엔지니어들의 이직 의사가 높아질 수 있어 원격 협업 포지션 소싱 시 참고돼요.",
+      "tags": [
+        "산탄데르",
+        "금융테크",
+        "조직개편"
+      ],
+      "sources": [
+        {
+          "name": "Global Banking & Finance Review",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWdaVWwxSlZfOTlKN3pCdWdNcUZQOGFYT3lTT1Bhc0FmVVRiWTBGbFhGdDN1dFduekR5YWpuRmVLakZ2b3NmbmdGZ21zU3VIWU5HV09VWmpIQ3VlMkliWlBHNUM0REpNVEZPRER2dXhTVUFkTnVxeWQxS1lwekh2VXRtS2l2ZFNSZ0ZWaGRDMlRsenpyNVpHUmhicUw2YmM?oc=5",
+          "title": "Santander Reduces Planned Tech Unit Job Cuts to Below 2,000 in Spain",
+          "date": "2026-12-16"
+        }
+      ],
+      "date": "2026-12-16"
+    }
+  ]
+}
