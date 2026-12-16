@@ -1,8 +1,629 @@
 {
  "meta": {
-  "updated": "2026-12-16T01:26+09:00"
+  "updated": "2026-12-17T02:35+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-17",
+   "article_count": 147,
+   "engine": "gemini-3.8-flash",
+   "headline": "AI 도입 확산 속 대량 해고보다 '조용한 채용 동결' 가속",
+   "summary": [
+    "빅테크는 대규모 감원 대신 자연감소와 조용한 채용 동결로 인력을 재편하고 있어요.",
+    "인프라·데이터센터 및 거버넌스 등 실무 적용 중심의 AI 인재 수요는 급증하고 있어요.",
+    "국내외를 막론하고 주니어 및 신입 채용 문이 좁아지며 경력직 위주 시장이 심화돼요."
+   ],
+   "numbers": [
+    {
+     "value": "16%",
+     "label": "Vanta 감원 비율",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "The American Bazaar",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjBhbHVXWEptY0h1UHNUX09UNWxXaXRleTZIYldwNzd2enRtcDY4MS1ON3lXWjZNS05lTWtvLTFfMU00bk1ENTdTZ3N5V2pSN1BLWnNZLWMzYmk5RGtGVzZ1MUs3YkpRcVZlcVJDNlh4NVozMlNmVEoySHFaRVVOczB4VnJhR0RULVhwb04xSmpTZklaMnN3N1MyWG15SlRhTGpabXZSREo0VVFXNGJPT3F4THg3Tkk?oc=5",
+       "title": "Vanta lays off 16% of workforce despite hitting $400 million revenue milestone",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "value": "65%",
+     "label": "데이터센터 일자리 증가율",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "Revelio Labs",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zeUdvNDE0MXZRSVZMTk1STXltYTV3Y0FVc1cwRnRxOFpvRlVQNmhVOEJWZEhsZEtWSW1EVFNaVHk5NGMzTmcxcWtvT3NRQ1FOeHpKa3hJM3NTZ0ZJX2hic3d6azV2Y2ZSYVZBOVVRcUZFRDJBUmo4?oc=5",
+       "title": "Data center jobs up 65%: where the AI skills shortage is",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "value": "$555 million",
+     "label": "Oracle 지난 분기 구조조정 비용",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uaDU1Y0o0VWFSdTNDeHpCRGU5QkhCY203WEFpWGtZUzJCU1Z5eFR5OFpFa0JTSjI2RXJhSkhmQ1NOWjh1MEVUWnp3STYxamFUdVZCSlJZWkNXQmtiaS1pUjFJQzRyeVk?oc=5",
+       "title": "Oracle's restructuring costs hit $555 million last quarter, largely due to employee severance, as cuts continue",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "value": "230명",
+     "label": "IBM 2개 사업부 감원 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdUtOci13QUNMQTdQMTdUNDNCUS03RGwxMFhkdHR1NVFUeS1MTDNvSGRteldRNGdmOXZjSG1TeVNnRGhHVnU0cUpDTEpfUGhNLVVzLTBQUHU2YzBYbENZdTJra0NielNYSDUzNDVsaG9nQlpJenU4T1ljWUgzbV9oTEdrcXlaS24zRnVGYXhOOUNGT3pnd1Z1bTkzM29vazk1LVlCWEd1dUl6SnFSRG1TYjEwbXpBQ0l6SVAwbVZ3ck81OUlEbTZzeTBsVEsya3VLU3JFWjNnRFRxZlVHNGJid2RoZ0MwVHk5Y3lJc0NoekNMal9obV9KLW9zV0ZYMmtVX0tpa0NUdklFU2lVWmRlZk9NMjNWN05IaW5ZV1dYaDhnam1MdWlVNtIBrgJBVV95cUxQdThRWHNNaWVhenpyNURyQWNmNnNDUzBrbVJNV3BDX2FMUkJBUTZDR05CUUF5dlpSY1NaM3pFdkpJNEkzTjRpOG9GNkJlYzZtUkRMLUJqUm5JX2FZREMtNEFpSUUwZThBV0dVWkZEcThCdWtzeHlrM1o1SmtTMFZXTkV5ZkZhdUhWdjZkNGlpQ3ZxU0V6M2hpMjZKZWRRNHctMVhnZm5XUnVoTm5TVTR4Rzg3cG40U1AxSVRLYXF6RnVIRmllQUtXVEZTV0VjbmRVQmQ4b2ZReExVLURWa0ZlZzBqTUlNQzJJSm9rUnlObDZtMDltRHpCN3dTLXdxYy12c1FIbnBEUDBOMTAwdnNvQ3AySU1yekY3NnRoTHpZWGsyM2RrMmRoOHpYR3U4dw?oc=5",
+       "title": "IBM layoffs: Company reportedly cuts 230 jobs across two business units; employees claim notified via 9 A",
+       "date": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Vanta",
+     "kind": "감원",
+     "size": "미공개",
+     "pct": "16%",
+     "note": "연매출 4억 달러를 달성했음에도 인력의 16%를 감원했어요.",
+     "sources": [
+      {
+       "name": "The American Bazaar",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjBhbHVXWEptY0h1UHNUX09UNWxXaXRleTZIYldwNzd2enRtcDY4MS1ON3lXWjZNS05lTWtvLTFfMU00bk1ENTdTZ3N5V2pSN1BLWnNZLWMzYmk5RGtGVzZ1MUs3YkpRcVZlcVJDNlh4NVozMlNmVEoySHFaRVVOczB4VnJhR0RULVhwb04xSmpTZklaMnN3N1MyWG15SlRhTGpabXZSREo0VVFXNGJPT3F4THg3Tkk?oc=5",
+       "title": "Vanta lays off 16% of workforce despite hitting $400 million revenue milestone",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "company": "Oracle",
+     "kind": "조직개편",
+     "size": "미공개",
+     "pct": "5%",
+     "note": "지난 분기 퇴직금 등 구조조정 비용 5.55억 달러 발생 및 연간 5% 인력을 축소했어요.",
+     "sources": [
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uaDU1Y0o0VWFSdTNDeHpCRGU5QkhCY203WEFpWGtZUzJCU1Z5eFR5OFpFa0JTSjI2RXJhSkhmQ1NOWjh1MEVUWnp3STYxamFUdVZCSlJZWkNXQmtiaS1pUjFJQzRyeVk?oc=5",
+       "title": "Oracle's restructuring costs hit $555 million last quarter, largely due to employee severance, as cuts continue",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YMUxpaFpFNzZTbl9welZzWGdpQzdid3pwd2RkMG1KOEhRUnBOOFYtcWpHM0x2Rzl5ZUpVd0FhYzNCbERKa1BWVkt4QVFxb3lOSE4zaUpwQWpKVHd5Tm96OHd4QTV4MVA3UmdlTTk3QjQyeE9ZblE?oc=5",
+       "title": "Oracle Cut Staff 5% in a Year to 109,671; Most Hires Came From Sun Microsystems",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "company": "IBM",
+     "kind": "감원",
+     "size": "230명",
+     "pct": "미공개",
+     "note": "2개 사업 부문에서 230명의 직원을 감원했어요.",
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdUtOci13QUNMQTdQMTdUNDNCUS03RGwxMFhkdHR1NVFUeS1MTDNvSGRteldRNGdmOXZjSG1TeVNnRGhHVnU0cUpDTEpfUGhNLVVzLTBQUHU2YzBYbENZdTJra0NielNYSDUzNDVsaG9nQlpJenU4T1ljWUgzbV9oTEdrcXlaS24zRnVGYXhOOUNGT3pnd1Z1bTkzM29vazk1LVlCWEd1dUl6SnFSRG1TYjEwbXpBQ0l6SVAwbVZ3ck81OUlEbTZzeTBsVEsya3VLU3JFWjNnRFRxZlVHNGJid2RoZ0MwVHk5Y3lJc0NoekNMal9obV9KLW9zV0ZYMmtVX0tpa0NUdklFU2lVWmRlZk9NMjNWN05IaW5ZV1dYaDhnam1MdWlVNtIBrgJBVV95cUxQdThRWHNNaWVhenpyNURyQWNmNnNDUzBrbVJNV3BDX2FMUkJBUTZDR05CUUF5dlpSY1NaM3pFdkpJNEkzTjRpOG9GNkJlYzZtUkRMLUJqUm5JX2FZREMtNEFpSUUwZThBV0dVWkZEcThCdWtzeHlrM1o1SmtTMFZXTkV5ZkZhdUhWdjZkNGlpQ3ZxU0V6M2hpMjZKZWRRNHctMVhnZm5XUnVoTm5TVTR4Rzg3cG40U1AxSVRLYXF6RnVIRmllQUtXVEZTV0VjbmRVQmQ4b2ZReExVLURWa0ZlZzBqTUlNQzJJSm9rUnlObDZtMDltRHpCN3dTLXdxYy12c1FIbnBEUDBOMTAwdnNvQ3AySU1yekY3NnRoTHpZWGsyM2RrMmRoOHpYR3U4dw?oc=5",
+       "title": "IBM layoffs: Company reportedly cuts 230 jobs across two business units; employees claim notified via 9 A",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "company": "Microsoft",
+     "kind": "자발적 퇴직",
+     "size": "미공개",
+     "pct": "미공개",
+     "note": "인도 등에서 직원들이 자발적 퇴직(바이아웃) 제안을 수용하고 있어요.",
+     "sources": [
+      {
+       "name": "India Today",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeDQtTElPX28wdm80V3h1dzRyNGVoeVRoYXBic2d0MV9vMW96SHhVd18xZ2FJVDQzMWh2MkZiM19sRmN5S0o3aUtTbzYxQWREMHZKUTZXbXFTYTBJZGJXOU4xeHhCV1h2aDR0QklrUGRSOVd4QzRJbHBiNEpTc1BPMU5XeFBPV2d5WFZXNWJIUHc1dWstTFpwR1RTZlNSa2VrcFpOYXFlWmJDWjllWFZHWERIaW5KUDNfSy1XWFJyS19UcmYwUUY0UUd0cGVDd2tOZEtIRk5hUEtXZ2tSaVo4NkNYbWpYWVQxZWtxUFMtYkXSAfYBQVVfeXFMTU5yV3F4cVFGOGhsVk83T1N5R2o5YWtoZ1JpLUJpLU12dF9zWUJGMHpCeWkzUlVSMzhaaC1NVS0wZ0pHb05lTHJXdWhScEFfZkYtaUNDZjQ0UlFGS2x5RXkxcS1sbTk3aFIxZno4cVgtd2FWNnBua1c3eUg1M3F1RlotcWE4bUU1eXVEd1hvaDlmYlF0SWFNRjFuVmx2WklUZGhqM1I3TllaWkFtc0EtWXZSdTNXWUtjMTFUVGtlNWN3LTVJeG1FT3gzalNEUGVwQVVKb3Vhd1NrZ0twVV9JRnQzS0F1bHVmN29jV1RuR0JYUlhmdVlR?oc=5",
+       "title": "Indian Microsoft employee says co-workers accepting exit offer, flags rising workload",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Moneycontrol.com",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2FXZlZjM2NucDNhb2gxT3JzU2FsNlljeXdjOWlFMGJ4TklZVFVCTG9ueC16bFBEZFVuVzFYaFRUSnRERlFfQlVtVWtvUm9remdJQm9PRXhPRmprR05yWDB5SnNqWmtmYUpDZjF0aE9ubzdNdTJGdkZrNk1ZU1VySEF2TkhoOVR2TGNNMEg3U2ZScUdVZTJkbHJpTDVtY2NaaGtFbVlNcFlUWlRoOENfM3hUcUFUVnNkdy1UbDJjczIzRS1sV3JIQ0E4QnRWN1pPek1tb0hWWVdLUTc3ZktFTEg3bjZHOU3SAecBQVVfeXFMTTNhV2ZWYzNjbnAzYW9oMU9yc1NhbDZZY3l3YzlpRTBieE5JWVRVQkxvbngtemxQRGRVblcxWGhUVEp0REZRX0JVbVVrb1Jva3pnSUJvT0V4T0Zqa0dOclgweUpzalprZmFKQ2YxdGhPbm83TXUyRnZGazZNWVNVckhBdk5IaDlUdkxjTTBIN1NmUnFHVWUyZGxyaUw1bWNjWmhrRW1ZTXBZVFpUaDhDXzN4VHFBVFZzZHctVGwyY3MyM0UtbFdySENBOEJ0VjdaT3pNbW9IVllXS1E3N2ZLRUxIN242RzlN?oc=5",
+       "title": "'Hoping to take voluntary exit': Microsoft employee with 9 YOE struggles to land interviews...",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "The Economic Times",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPb3NBTm5iYmVLdTd5UnBzM25SeHJaR2pQYzVhU096Wm9OU2hVRU9aYUF3cWRYaFh4Q3BuWlBNRnd6UnFUOURPdktpLVBYYm40WWoxdG9sZVVVU0NLX3VqT3oyNmpTYjZERW9hYzlIeVNqWElqWWJzNWtreEVYWWRqMDFEZkJFWHpFSExQTm1VSVlqa0RGY2E4X0RHLUMxMDZ3ZThOcURWOUFmajVRZG1xRkFoWk9YSlc2MTg3TmtITkN0WnpieWVoeGJ4LVhSQ2JYODZ2bS1oZVBNQ2hudzFpSlc3UFhtSVI4VGtENUhzcjh3RldoTFNySzhQY1dRWU1ESGh4S9IBigJBVV95cUxQZmJLSkZmUnJhSExYOEJ6UDJ6WEg3UHZUb2xhSDJ5TTBKaUFfVkg0OU5WczFLWTFIaXlLbklUOWRrTHNkeElnTmg1VV8wT2JBdjE2dVZycjFSS200bVhDOXlUaHJIa1AxMXpTWkxpaERGWHpLbFQwdVBpbDVaVmpSWC1XOGF2c1JVdEV0R3ZzVkJuVUFGa0psMmg5OExlTlVyOGFTTjlvS2laMUozN19LMVNqU3ozVTVvUTZXYWUyY3VBMENPUnQwNGQyY1Y1MHg3WkxMSzE2bmFUQ01rOHRiMWVybERTMWVKNE0yRkw4VW1vOHJLX2h6MHh6TzNhZ21rRkJuYk8zeS1tUQ?oc=5",
+       "title": "Microsoft expects few employees to take buyouts. Here's what staying means when your boss wants ‘1,000% al",
+       "date": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "Shield AI",
+     "role": "Senior Engineer for AI Governance",
+     "note": "AI 거버넌스 전담 시니어 엔지니어를 채용하고 있어요.",
+     "sources": [
+      {
+       "name": "DroneXL",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVJTWHBxSUxnQWxrN2RRZHpFdmMteTVzMXRJeWtXVlVNRUU4cE1mdG9tZjlndHBfdDJFTDFRTUxmekc4aXhjMXZxUFllQ016ZkVKTkthbWdsVTNSdzA2aXRtUmFMd2Q5cEJ5M2ZUNndTT21XTHRsc2E3YXVVRnFzb1A3bHN6SjBzdzUxMFp1dw?oc=5",
+       "title": "Shield AI Is Hiring a Senior Engineer for AI Governance",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "company": "Microsoft",
+     "role": "Carbon-Free Energy Director",
+     "note": "데이터센터 전력 공급을 위한 무탄소 에너지 디렉터를 채용하고 있어요.",
+     "sources": [
+      {
+       "name": "Data Center Dynamics",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2EybTlkSko5amQtRVFIMXVsUmlqb0doZ3g4T2ZJNjV0WUpqV3B6a2FGVGVwY3VReHhPSmFBbFB1aDg3djFGdlhsZHVfRE9nWUV1VXUxbS1sWjRrQ1Fndnh6elFmaFBJcGI0SWNvYTQ3eTJPU2hqNTJWQVY4c0tVQzRRNGdVWlE3QXBsNnRRVWhmU0dZTFlTenBCWFA?oc=5",
+       "title": "Microsoft recruiting for carbon-free energy director",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "company": "DEPT",
+     "role": "Senior Client Lead",
+     "note": "시니어 클라이언트 리드 포지션을 채용 중이에요.",
+     "sources": [
+      {
+       "name": "https://marketingreport.one/",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamtnOVdJUS1hOWdGRkQydmFPRVpwbVdSUW5tcHM4Rk5HWmJtTGwzRVNYR3Z1YjVrZzNJN29kX3hBTEFRd0h2a0MyaDJYbW9YaGZTQmd6cExBSzMxS3k3dDM0VUFMNmlsdmttdGJZeFBNNXBrMnlhclBpM0h6TW93M0NyR04tN0gxankxZEhlSnRtczNVeTd4Mg?oc=5",
+       "title": "[Vacancy] DEPT has a position for Senior Client Lead",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "데이터센터 관리자 및 엔지니어",
+      "why": "AI 인프라 확장으로 관련 일자리가 65% 급증했어요."
+     },
+     {
+      "name": "Forward Deployed Engineer",
+      "why": "현장 밀착형 AI 구축과 상용화 수요가 급증했어요."
+     },
+     {
+      "name": "AI 거버넌스 및 신뢰성 전문가",
+      "why": "규제 대응과 안전한 AI 배포를 위한 전담 수요가 생겼어요."
+     }
+    ],
+    "down": [
+     {
+      "name": "신입 소프트웨어 엔지니어",
+      "why": "AI 코딩 도구 확산으로 주니어 채용 문이 좁아졌어요."
+     },
+     {
+      "name": "단순 물류 배송직",
+      "why": "도시 규제 법안 추진으로 아마존 5,000개 일자리 축소 위기예요."
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "사람인",
+     "note": "AI로 적합한 인재를 찾아 영입 제안을 보내는 '인재풀 에이전트'를 출시했어요.",
+     "sources": [
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PVzRSNGtHWGI0M0hRRnhxbGgzd0EyRGRyNmJQOFNJUHNzdnBMRjExWmlKVUV3ZDgtYWVFWEFBc1hjeE5iclZUeE9WU0c?oc=5",
+       "title": "“AI로 인재 찾고 영입 제안까지”…사람인, '인재풀 에이전트' 출시",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "company": "국내 게임업계",
+     "note": "전반적인 채용을 닫은 가운데 생성형 AI 기술 인재 위주로만 제한적 채용을 진행해요.",
+     "sources": [
+      {
+       "name": "머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NMTN4cG5ib2F1ay1TSDd4RS05Mzl0MUhVVFV2c0M4TmZla25TX2tDQlBFQzgzZ0N4NmQ2aTVwc1R4R3RROWNQUUh0NFNnVTltZHdDOG9UOUt0RkdNd0Q4SUtpTFlYYnfSAWxBVV95cUxPalZ3MHdyaTFNd1BoWXRqS2dLZ1FRcXlhTFBRVW9Bdm80aWRIWl9pdW90QTE2ODFiNDl4VXUzSkdMSDJncWViMk85RTZ2Q0Z3ZUJnYzVwSUMyZFlJcmt1TDNoWXhMZnVXcVM3a3g?oc=5",
+       "title": "채용 문 걸어 잠근 게임업계, 'AI 인재'에게만 문 열었다",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "company": "국내 대기업 전반",
+     "note": "AI 도입으로 업무 효율을 높이며 응답 기업 절반이 신입 채용 축소를 시사했어요.",
+     "sources": [
+      {
+       "name": "아웃소싱타임스",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EaWZoTVRQQ0Noa3l1aHlkclZEQy1keU0zR1lNaFJCNHMxMGcyVURpX3NlNjBDcXpQMFllNEZHU1FsTGdYT1ZYZ2laTVFNZzJiY3N0UnNzbXBpM1RBc2pnZVhRcDlUTWJRNkZSZGhMb056Zw?oc=5",
+       "title": "[AI포커스] AI로 업무시간 30% 줄였지만…대기업 절반 \"신입 채용 줄인다\"",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "company": "딥엑스",
+     "note": "대학생 대상 온디바이스 NPU 경진대회를 열고 피지컬 AI 개발 인재 확보에 나섰어요.",
+     "sources": [
+      {
+       "name": "녹색경제신문",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DRnF3aElReG1td1pDRV9nbnBnVW04bkZ0ZERMVXFrSlJZekt5UjY2dXJHVTJ2V0EyZE9lX2QtOVlaWFN2Ry0tME9UMWVSbm1XOW5jNWVGMEh3b29xNlhqSzU1ZVRjbnJo?oc=5",
+       "title": "딥엑스, NPU 개발자 생태계 키운다···대학생 경진대회 참가자 모집",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "테크수다",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmNXQ3d2cTdqRTAtVjdCVWw4MEkzcWlyNlFfczNyd0VkNUpjcXRfWDVRcGFLNi1FVFR1ZGF1M1NCdnhXWVgyaXhHRE5neGR5bkNQRDdoWGg4bV9UeGtIMUZhZkNYTDlBS3dKR2VqLWtlZmdXcXl3NjZDVTFuRHJRSWNzM0pLbkxvYkHSAY8BQVVfeXFMTjRxdlBEX0xNc1JFRVJ0WlBGbUJ1TGl1ako5SWgtZnRURlIzMHE2ODhzVk5KR0FUSUJjTVJPSEg4TkZrMTNzaVhKay1FS3NnU3Z3MHl2NU5UY01XM1p3Xzh0RVl4Y2FyU0JvM2hUSTlvbVhSNklZSkpFR3NOTnRXQXg5bGd3ZVhDaGM0QzEwdVU?oc=5",
+       "title": "딥엑스, 머릿속 AI를 현실로 꺼내라…대학생에게 국산 NPU와 개발키트 쥐여준다",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "beSUCCESS",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HNzE0S1dVTktydUc5NnhRMnVjOFlzLWRucGlVUl82aU5aWDNLVzhwZHZRWUs2N1E4YjZRMWVzeXJER3RlV0E?oc=5",
+       "title": "딥엑스, ‘NPU 피지컬 AI 경진대회’ 개최…총상금 4000만 원·본선 50개 팀 개발키트 지원",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "아시아경제",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tLWVKVXJweTZoWmFZRXpSdEV1WkRHM1NoRExiWUJKZDVwcDVaQjNGZHdzMU5YVUJvQy1wMkxSTDZNZTgyRWJURll1Z2o0RUNaQXEzRHRwYU91cTlwaklaYg?oc=5",
+       "title": "딥엑스, 대학생 대상 피지컬AI 경진대회 개최…미래 인재 양성",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "헤럴드경제",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5ZXpKcVQ5ck96a2xkcTdCUmljdTE3cDdMLU4waTNCVUFFeXdUQ083aUZLZFBkdEgtOXZMY05kZTViekM2Q08wcy02V3ZxbGRiWnBXUHBB?oc=5",
+       "title": "국산 AI 반도체로 자율주행 RC카 만든다…딥엑스 ‘피지컬 AI 경진대회’ 개최",
+       "date": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20261217-00",
+     "region": "global",
+     "importance": "high",
+     "company": "빅테크 전반",
+     "title": "대규모 해고 대신 '조용한 채용 동결' 확산",
+     "body": "AI 도입으로 대량 해고가 일어나는 대신 자연 퇴사 인원을 채우지 않는 사일런트 채용 동결(Silent Hiring Freeze)이 번지고 있어요. 겉보기엔 해고 충격이 적지만 신규 진입 일자리가 빠르게 사라지고 있어요.",
+     "insight": "경력직 대상의 수시·타깃 소싱으로 인력 퀄리티를 높이고, 신규 TO 증원 없이 AI 도구로 내부 생산성을 높이는 채용 전략이 필요해요.",
+     "tags": [
+      "채용동결",
+      "인력재편",
+      "AI생산성"
+     ],
+     "sources": [
+      {
+       "name": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91RFlHM3RjNXFPVmVBYm02Y24teFNpbVdwd1kzTFZvbUZFSmZJTXF5NW1WLWlTd0d4N25NeTRwOXNhSDAzNUFQT3NPLVpGUGs0RlFFWTNjZFlfM3VkWTdr?oc=5",
+       "title": "The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Magzter",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTRiNUxFQkh5TVQ1MVo5TW5XS2dzMFR6akpvaXdtUkNnZnVVS0pkMDZMelJLcVVkMVl1SkxHekdkYnk2V0taOHNET3cxUzlzVWtqbWVmVGVnOXJ5bW8yUG91MW1mR2tvaDQ0U21YOGFGc01BV3V2LXVyVHVmeUtpaUtvQjNNX2pZUnY4c0tIX3FmOG1OQV9tZncyUGg4UQ?oc=5",
+       "title": "AI Spurs A Silent Hiring Freeze | The Wall Street Journal - newspaper",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "www.techtimes.co.uk",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2JQeXVGNERaOVlWZXNvTTE0bHphZERwRjhMbmh3QzdBdms2Z0N2UDVWb1pqblpKOXVyLU8yN2lmWmxESldwR1J0U05NSXg2MkRoeG1hUnRKc2NCQzFKR1JlV1FlbTJfc2xlUGFfaC1DcTd6LWlqSmNmZ0YwLVJxQ051WDVxR2M0ZGNiRw?oc=5",
+       "title": "Companies Are Using AI to Cut Jobs Without Firing Workers in a Silent Hiring Freeze as Jobseekers Lose Options",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VZDc1Z0djTXU5N1dLSjBUVm9JdDRJSTk0OUs3U2ZzM1NiSF96WFBzTE9DTy1oQnk2TGZLOU5KVUk4cEhtV2ZtS2M2UjV4b3ZwX1lNc0ZVSVpnUXRDOGxkTFQ5NF9vRnVlcXhqcFJhdUVuN3BQUVE?oc=5",
+       "title": "AI Rewrites the Layoff Playbook: Hiring Freezes Replace Firings as Long-Term Unemployed Nearly Double in Three Years",
+       "date": "2026-12-16"
+      }
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "t20261217-01",
+     "region": "global",
+     "importance": "high",
+     "company": "글로벌 IT 업계",
+     "title": "주니어 개발자 축소와 FDE 직무의 급부상",
+     "body": "소프트웨어 엔지니어링 전체 공고는 유지되나 주니어 포지션은 급감했어요. 반면 AI 솔루션을 실제 비즈니스 환경에 적용하는 Forward Deployed Engineer(FDE)와 실무 적용 전문가 수요는 폭발하고 있어요.",
+     "insight": "이커머스 가격비교나 플랫폼 개발 시 단순 코딩 인력보다는 내부 비즈니스 로직에 AI를 직접 연결할 줄 아는 FDE 성향 인재를 검증해야 해요.",
+     "tags": [
+      "FDE",
+      "개발자채용",
+      "주니어감소"
+     ],
+     "sources": [
+      {
+       "name": "The Times",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmU3allwNS1CSmdybnJoVlJGWmU0cVZQQS1lcVl0NDNsUDZ2UGRtREwxdXplNVVGdXZUMUZDOERRSjN5NFlOaVlpWVdmZF9kUnZveXI2WU5VN3BrT3FNMG5aOE9VZXNkSlVvOVpGUjBXRWdqNEtxdHEyZFM1cmdyYnluekhJUVR2dHQtUTBPWGtmc3lYWENJ?oc=5",
+       "title": "Why making AI actually work could be 2027’s hottest job",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "IT Brief UK",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEJqZVV1U3VGTWdyOWR0b1ZCMXJvcmVDdU1vRm5YcEVRWm0tWlZ0Z0wzQmVfSG5iN3lXZmc1Q3h5elIwYUN4TU9xNEV1emlUd1BhdEE3QWV0UTVqSWx4LVdoOVhLbUREeVlxSERUajhtNS1QX1hLUTNrWkxZeXBZakI0c05LRVpZ?oc=5",
+       "title": "Open software engineering roles steady, juniors scarce",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Analytics India Magazine",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOC01OXRwTzlGdEtyb3NtY180SXdfejdHZ0ZXNXRBaTc5SkJWXzhRSEdCbk5JeUpENFN5Mkt4YVhzYmhfd2lGMml4WC02NlIxS2hmd3lTTXNvUVFTSUVWUWlpZmVZdG8wVXhlZjVVUGY4a2M2N1dzV3FpVm9KMG51QmVCM01KZ3VaeU01YUd2bGduQzd6M1paVjY3V281eC1fWUVZ?oc=5",
+       "title": "The Year the Forward Deployed Engineer Went Mainstream",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "LiveChennai",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kY1RPSHV4SS0tSTlsZUEtOFlPRkFfYUt1c3hfRmd1QWdmY3JGYnpINEczYm9UVjluRGFUek9fRk8zM2VIMWwxcWM3SUUwUFZpMFQ0TE93RXlKZ1Q2N3JlQ05jRkVlcHhNWmRlNS1PallRUQ?oc=5",
+       "title": "Vibe Coding Jobs in Chennai: Companies Hiring AI-Assisted Developers Using ChatGPT, Claude, Gemini and Cursor",
+       "date": "2026-12-16"
+      }
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "t20261217-03",
+     "region": "global",
+     "importance": "high",
+     "company": "Shield AI 및 테크 업계",
+     "title": "AI 규제 대응과 거버넌스 엔지니어 채용 신설",
+     "body": "Shield AI가 AI 거버넌스 전담 시니어 엔지니어를 채용하는 등 AI 안전성, 규제 준수, 윤리적 리스크를 관리하는 엔지니어링 직무가 새롭게 떠오르고 있어요. 정부와 빅테크의 일자리 추적 협력도 강화되고 있어요.",
+     "insight": "커머스 데이터 분석 및 AI 모델 적용 과정에서 발생할 수 있는 데이터 신뢰성과 보안 문제를 다룰 수 있는 AI 거버넌스 역량을 평가 기준에 포함해야 해요.",
+     "tags": [
+      "AI거버넌스",
+      "규제대응",
+      "테크채용"
+     ],
+     "sources": [
+      {
+       "name": "DroneXL",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVJTWHBxSUxnQWxrN2RRZHpFdmMteTVzMXRJeWtXVlVNRUU4cE1mdG9tZjlndHBfdDJFTDFRTUxmekc4aXhjMXZxUFllQ016ZkVKTkthbWdsVTNSdzA2aXRtUmFMd2Q5cEJ5M2ZUNndTT21XTHRsc2E3YXVVRnFzb1A3bHN6SjBzdzUxMFp1dw?oc=5",
+       "title": "Shield AI Is Hiring a Senior Engineer for AI Governance",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "WTOP News",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVmhiM2dlTjBMb3lpd2ZtVkRFRE9qdGtYSzE3bFJDdTJBeXhnWUQ4ZURmMExwRVJuaXU5Vk5PQUhZejV1TWdwOHFrbUtXcTBtY2dOUTZhRXk2Z0lYU19JSTdRM0lOSXM4amNxNmNObzlDWE1uZUNBYnl3UWpoMXpCMDFQd1VJUkZQWUM2ZXlyeEZwakRMWlhEVmZicTBjQ3dqeE1qdTBnSzJ5aVdraDg1YlVZSVFjczhwX1gzS1dXdnhRWGZTZnhFT1RaZnh1aFhVOXFRZDdra0NDSVBzZ3c?oc=5",
+       "title": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Milwaukee Journal Sentinel",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPck5GUkRpbUFYMFcyOUFQTXUwS3Q2bWF4U2NCVU9TNEhmN0lPUTZCWGhxRmtoT2I2NXBmTDNkV3loYmxIRjY4UjN6UlhRVzgtSWdiMDlVZm1ZdmgydUNRN0h3bHR5VExZSV9vRW4zMDJLTVV5UlNHdk01X2ZiUXJBU0FnYkJya0pGSkhkYW43cFVQbmVGNmtYdVJoZkVCUl9wdElpem9iLXh4Y1h2OEtVMnFXbGgzM28?oc=5",
+       "title": "Brilliant brings AI hiring Fraud Council Summit to Capitol Hill",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15azBJMEtvcllXRjVIV081cnBQd1dUeWJsM1JJWV9vWXl6NW1TRTJPSDFuVDZvOTF5NzBJQklVSnlmOHdDT0R4aXczd3o3bnpVMDZCcXIteTFJUUUtaEtrT0dfX3hmMkpYanNGSWVxbENBZE5QdW5mLQ?oc=5",
+       "title": "Labor Department to work with Anthropic, Nvidia and other AI firms on jobs data",
+       "date": "2026-12-17"
+      }
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "t20261217-07",
+     "region": "korea",
+     "importance": "high",
+     "company": "국내 대기업 및 게임업계",
+     "title": "국내 테크업계 신입 축소와 AI 인재 쏠림",
+     "body": "국내 대기업 절반이 AI 도입으로 신입 채용 축소를 검토하고 있으며, 게임업계 등 주요 테크 기업들도 일반 채용 문을 닫고 생성형 AI 전문 인재에게만 티오를 열어두는 극단적 양극화가 나타나고 있어요.",
+     "insight": "경쟁사들이 채용을 축소할 때 우수 주니어-미들급 개발 인재를 선제적으로 확보하되, 생성형 AI 도구를 능숙하게 쓰는 실무형 인재 위주로 스크리닝해야 해요.",
+     "tags": [
+      "국내채용",
+      "신입축소",
+      "AI인재쏠림"
+     ],
+     "sources": [
+      {
+       "name": "머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NMTN4cG5ib2F1ay1TSDd4RS05Mzl0MUhVVFV2c0M4TmZla25TX2tDQlBFQzgzZ0N4NmQ2aTVwc1R4R3RROWNQUUh0NFNnVTltZHdDOG9UOUt0RkdNd0Q4SUtpTFlYYnfSAWxBVV95cUxPalZ3MHdyaTFNd1BoWXRqS2dLZ1FRcXlhTFBRVW9Bdm80aWRIWl9pdW90QTE2ODFiNDl4VXUzSkdMSDJncWViMk85RTZ2Q0Z3ZUJnYzVwSUMyZFlJcmt1TDNoWXhMZnVXcVM3a3g?oc=5",
+       "title": "채용 문 걸어 잠근 게임업계, 'AI 인재'에게만 문 열었다",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "아웃소싱타임스",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EaWZoTVRQQ0Noa3l1aHlkclZEQy1keU0zR1lNaFJCNHMxMGcyVURpX3NlNjBDcXpQMFllNEZHU1FsTGdYT1ZYZ2laTVFNZzJiY3N0UnNzbXBpM1RBc2pnZVhRcDlUTWJRNkZSZGhMb056Zw?oc=5",
+       "title": "[AI포커스] AI로 업무시간 30% 줄였지만…대기업 절반 \"신입 채용 줄인다\"",
+       "date": "2026-12-16"
+      }
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "t20261217-02",
+     "region": "global",
+     "importance": "mid",
+     "company": "빅테크 및 인프라 기업",
+     "title": "데이터센터 인력 부족과 65% 수요 급증",
+     "body": "AI 인프라 확충에 따라 데이터센터 관리 인력 일자리가 65% 증가하며 극심한 인력난을 겪고 있어요. 이에 따라 마이크로소프트 등 주요 기업은 데이터센터 전력 공급을 위한 전담 디렉터 영입에 나섰어요.",
+     "insight": "대규모 트래픽을 처리하는 커넥트웨이브 인프라 환경에서도 데이터센터·클라우드·서버 아키텍트 확보 경쟁이 치열해질 수 있음을 대비해야 해요.",
+     "tags": [
+      "데이터센터",
+      "인프라",
+      "전문인력"
+     ],
+     "sources": [
+      {
+       "name": "Business Insider",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHJLN3VUVnRQbW5obHVyOHIwaWF6c0g1MXB3WkliRnpXdllDN2x5cVczT3VITjIyVkRyLVlPSjMwOVFPeTBiMTVlR2dDUXJLc0lCdTBHU2NNalQ5ZGtZekV4d3d2T3BybTh1WnlqVUtjU2JsTWo5djhwNE5RYU9PQk1nMWotZEt3RjI1UVJlUnp1aW1iQ3NSdE80aFg?oc=5",
+       "title": "Inside the race to recruit and train the next generation of data center managers",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Revelio Labs",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zeUdvNDE0MXZRSVZMTk1STXltYTV3Y0FVc1cwRnRxOFpvRlVQNmhVOEJWZEhsZEtWSW1EVFNaVHk5NGMzTmcxcWtvT3NRQ1FOeHpKa3hJM3NTZ0ZJX2hic3d6azV2Y2ZSYVZBOVVRcUZFRDJBUmo4?oc=5",
+       "title": "Data center jobs up 65%: where the AI skills shortage is",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Staffing Industry Analysts",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOU9xMlhxZ3dWWDZXaUNNcDBiZUtJRS1xTG5KbW1vQXpmWU0yVFlnRHZYTXFIcVFjRkpJd1JrMm9McHBwc2FpSWNZUjlIek1HNWF0bkpyemllblhFUU80ZmZrcGp4UVJHX2tRY2p6RTVWZjBLWFNaY2JUY0FTUUNNUkJQeFdqT00ybGhCaVVJb2dBRmxtZVFEOXBfY21ScXVlTWNQazU0MV9EUlVuN3Nr?oc=5",
+       "title": "Data center boom powers up staffing demand",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Data Center Dynamics",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2EybTlkSko5amQtRVFIMXVsUmlqb0doZ3g4T2ZJNjV0WUpqV3B6a2FGVGVwY3VReHhPSmFBbFB1aDg3djFGdlhsZHVfRE9nWUV1VXUxbS1sWjRrQ1Fndnh6elFmaFBJcGI0SWNvYTQ3eTJPU2hqNTJWQVY4c0tVQzRRNGdVWlE3QXBsNnRRVWhmU0dZTFlTenBCWFA?oc=5",
+       "title": "Microsoft recruiting for carbon-free energy director",
+       "date": "2026-12-16"
+      }
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "t20261217-04",
+     "region": "global",
+     "importance": "mid",
+     "company": "Amazon",
+     "title": "뉴욕시 법안 갈등으로 물류·배송직 5,000명 위기",
+     "body": "아마존은 뉴욕시의 배송 기사 관련 규제 법안이 통과될 경우 시내 물류 운영을 철수하거나 이전할 수 있으며, 5,000명의 지역 일자리가 위험해지고 건당 최대 5달러의 수수료가 붙을 수 있다고 경고했어요.",
+     "insight": "배송·물류 솔루션(몰테일, 스윗트래커) 운영 시 플랫폼 규제 및 배송 인력 리스크 관리가 향후 인력 수급과 비용 통제에 핵심 요소가 될 수 있어요.",
+     "tags": [
+      "아마존",
+      "물류채용",
+      "배송인력"
+     ],
+     "sources": [
+      {
+       "name": "MoneyWise.com",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZTdYQnFIVkY5TExWZ04xek1DU2NZZGZDOFZBZjVMZ2N3OHZGWkNwM1R6RkI0VnlPTjZ3U1lBRl9CU0x5blhRMzY4amc3T19MNkt1eUtzN2gtbV9lZjRDNlBSVjhvSnp1TWdDMk1lM21BYWJNY2V3OVEyWm55Mlg5emhvRWw0dGM?oc=5",
+       "title": "Amazon warns NYC’s driver bill could push deliveries out of town, risk 5,000 local jobs and add fees up to $5 per order",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "TipRanks",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2Z2UlBWVkpNUnRSR0YyOG5BNmlsWjdEazZjS0xDaGV4VkJ6bWQ1bUd6Z29BU3NmUkw1N2Z5aXFGcWRPZVhKRVlMWlVFekNjRGJTVUJXTDlUREV6eTliQ2lqeVVlbENTcTlfV3pWN0RwSnZyMDljcl9kRzZMc2NxLXR2Sy1LUWNmVHppLTN2TEJPdkZTYk1UcGdzUzA5UlhkRXBuNXVB?oc=5",
+       "title": "Amazon Escalates Its Fight With New York City, Warns 5,000 Jobs Are at Risk",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Business Insider",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWphNEYydUZkQTZSRk5uS1VEb3dSa2VtVjFWSEpzeDFFRjJpVS1nbngzcVNBdnhJZWlTSFJiZlo3TFl6LURIVm9HTkQ0MDlBVjFka3hNZnh3cy15VXZQUVhEcWNCelF3ZWxfYk80SjRLcTFuYU1JOGlDaURPc3pXcXJIcjlnVkRiTU5fYmRGd0RGQWdsOVZKQWNsbU8?oc=5",
+       "title": "Amazon tells New Yorkers that 5,000 people 'will lose their jobs' if Mamdani-backed delivery bill passes",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZEU3VzdjWUY1R09yb2lqcGltenBNenpxY01CT3dXT0FRTnVDZWZHU2MzNVplb1dhZ1VzUVNNQXFpalVKbzdKbmZiRll2NnpSb3BxNndDbnJ0WXNkY0xMV3hXQlhUSXVYTExLYWJZVlcxS1BWMG8wNjdBeTFJQ3pybTBhQkloUnZrWmh6cThlV3d5RldzN3hwVHd3?oc=5",
+       "title": "Amazon says NYC delivery bill would cost 5,000 jobs ahead of Thursday vote",
+       "date": "2026-12-16"
+      }
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "t20261217-05",
+     "region": "global",
+     "importance": "mid",
+     "company": "Oracle, Vanta, IBM",
+     "title": "실적 호조에도 이어지는 수익성 방어형 감원",
+     "body": "Vanta는 연매출 4억 달러 달성에도 16%를 감원했고, 오라클은 5.55억 달러의 구조조정 비용을 쓰며 연간 5% 인력을 줄였어요. IBM 역시 2개 사업부에서 230명을 감원하는 등 기술 기업의 비용 최적화가 이어져요.",
+     "insight": "글로벌 테크 기업 감원으로 시장에 풀린 해외 B2B SaaS 및 클라우드 경력 엔지니어들을 메이크샵, 플레이오토 솔루션 고도화 인력으로 타깃 소싱하기 좋아요.",
+     "tags": [
+      "테크감원",
+      "인재소싱",
+      "구조조정"
+     ],
+     "sources": [
+      {
+       "name": "The American Bazaar",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjBhbHVXWEptY0h1UHNUX09UNWxXaXRleTZIYldwNzd2enRtcDY4MS1ON3lXWjZNS05lTWtvLTFfMU00bk1ENTdTZ3N5V2pSN1BLWnNZLWMzYmk5RGtGVzZ1MUs3YkpRcVZlcVJDNlh4NVozMlNmVEoySHFaRVVOczB4VnJhR0RULVhwb04xSmpTZklaMnN3N1MyWG15SlRhTGpabXZSREo0VVFXNGJPT3F4THg3Tkk?oc=5",
+       "title": "Vanta lays off 16% of workforce despite hitting $400 million revenue milestone",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uaDU1Y0o0VWFSdTNDeHpCRGU5QkhCY203WEFpWGtZUzJCU1Z5eFR5OFpFa0JTSjI2RXJhSkhmQ1NOWjh1MEVUWnp3STYxamFUdVZCSlJZWkNXQmtiaS1pUjFJQzRyeVk?oc=5",
+       "title": "Oracle's restructuring costs hit $555 million last quarter, largely due to employee severance, as cuts continue",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdUtOci13QUNMQTdQMTdUNDNCUS03RGwxMFhkdHR1NVFUeS1MTDNvSGRteldRNGdmOXZjSG1TeVNnRGhHVnU0cUpDTEpfUGhNLVVzLTBQUHU2YzBYbENZdTJra0NielNYSDUzNDVsaG9nQlpJenU4T1ljWUgzbV9oTEdrcXlaS24zRnVGYXhOOUNGT3pnd1Z1bTkzM29vazk1LVlCWEd1dUl6SnFSRG1TYjEwbXpBQ0l6SVAwbVZ3ck81OUlEbTZzeTBsVEsya3VLU3JFWjNnRFRxZlVHNGJid2RoZ0MwVHk5Y3lJc0NoekNMal9obV9KLW9zV0ZYMmtVX0tpa0NUdklFU2lVWmRlZk9NMjNWN05IaW5ZV1dYaDhnam1MdWlVNtIBrgJBVV95cUxQdThRWHNNaWVhenpyNURyQWNmNnNDUzBrbVJNV3BDX2FMUkJBUTZDR05CUUF5dlpSY1NaM3pFdkpJNEkzTjRpOG9GNkJlYzZtUkRMLUJqUm5JX2FZREMtNEFpSUUwZThBV0dVWkZEcThCdWtzeHlrM1o1SmtTMFZXTkV5ZkZhdUhWdjZkNGlpQ3ZxU0V6M2hpMjZKZWRRNHctMVhnZm5XUnVoTm5TVTR4Rzg3cG40U1AxSVRLYXF6RnVIRmllQUtXVEZTV0VjbmRVQmQ4b2ZReExVLURWa0ZlZzBqTUlNQzJJSm9rUnlObDZtMDltRHpCN3dTLXdxYy12c1FIbnBEUDBOMTAwdnNvQ3AySU1yekY3NnRoTHpZWGsyM2RrMmRoOHpYR3U4dw?oc=5",
+       "title": "IBM layoffs: Company reportedly cuts 230 jobs across two business units; employees claim notified via 9 A",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YMUxpaFpFNzZTbl9welZzWGdpQzdid3pwd2RkMG1KOEhRUnBOOFYtcWpHM0x2Rzl5ZUpVd0FhYzNCbERKa1BWVkt4QVFxb3lOSE4zaUpwQWpKVHd5Tm96OHd4QTV4MVA3UmdlTTk3QjQyeE9ZblE?oc=5",
+       "title": "Oracle Cut Staff 5% in a Year to 109,671; Most Hires Came From Sun Microsystems",
+       "date": "2026-12-16"
+      }
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "t20261217-08",
+     "region": "korea",
+     "importance": "mid",
+     "company": "사람인",
+     "title": "생성형 AI 에이전트 기반 인재 발굴 자동화",
+     "body": "사람인이 기업 인재상에 맞춰 AI가 후보자를 자동으로 찾고 맞춤형 영입 제안서까지 작성해 발송하는 '인재풀 에이전트' 서비스를 선보였어요. 채용 프로세스 전반에 AI 에이전트 도입이 본격화되고 있어요.",
+     "insight": "다나와·에누리·메이크샵 등 부문별 전문 개발자 및 기획자 소싱 시 AI 다이렉트 소싱 도구를 도입해 채용 리드타임을 획기적으로 줄여야 해요.",
+     "tags": [
+      "AI채용솔루션",
+      "다이렉트소싱",
+      "채용효율화"
+     ],
+     "sources": [
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PVzRSNGtHWGI0M0hRRnhxbGgzd0EyRGRyNmJQOFNJUHNzdnBMRjExWmlKVUV3ZDgtYWVFWEFBc1hjeE5iclZUeE9WU0c?oc=5",
+       "title": "“AI로 인재 찾고 영입 제안까지”…사람인, '인재풀 에이전트' 출시",
+       "date": "2026-12-16"
+      }
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "t20261217-06",
+     "region": "global",
+     "importance": "low",
+     "company": "Microsoft",
+     "title": "빅테크 내부 바이아웃과 인력 이탈 현상",
+     "body": "마이크로소프트 인도 지사 등에서 9년 차 이상 고연차 직원들이 업무 가중과 사내 압박으로 자발적 퇴직 제안(바이아웃)을 수용하고 있으며, 외부 이직에 어려움을 겪는 사례가 늘고 있어요.",
+     "insight": "빅테크 출신 시니어 인재들이 시장에 공급되고 있으므로, 글로벌 커머스 플랫폼 확장을 위해 합리적 처우 조건으로 이들을 선점할 기회예요.",
+     "tags": [
+      "바이아웃",
+      "시니어이탈",
+      "인재영입"
+     ],
+     "sources": [
+      {
+       "name": "India Today",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeDQtTElPX28wdm80V3h1dzRyNGVoeVRoYXBic2d0MV9vMW96SHhVd18xZ2FJVDQzMWh2MkZiM19sRmN5S0o3aUtTbzYxQWREMHZKUTZXbXFTYTBJZGJXOU4xeHhCV1h2aDR0QklrUGRSOVd4QzRJbHBiNEpTc1BPMU5XeFBPV2d5WFZXNWJIUHc1dWstTFpwR1RTZlNSa2VrcFpOYXFlWmJDWjllWFZHWERIaW5KUDNfSy1XWFJyS19UcmYwUUY0UUd0cGVDd2tOZEtIRk5hUEtXZ2tSaVo4NkNYbWpYWVQxZWtxUFMtYkXSAfYBQVVfeXFMTU5yV3F4cVFGOGhsVk83T1N5R2o5YWtoZ1JpLUJpLU12dF9zWUJGMHpCeWkzUlVSMzhaaC1NVS0wZ0pHb05lTHJXdWhScEFfZkYtaUNDZjQ0UlFGS2x5RXkxcS1sbTk3aFIxZno4cVgtd2FWNnBua1c3eUg1M3F1RlotcWE4bUU1eXVEd1hvaDlmYlF0SWFNRjFuVmx2WklUZGhqM1I3TllaWkFtc0EtWXZSdTNXWUtjMTFUVGtlNWN3LTVJeG1FT3gzalNEUGVwQVVKb3Vhd1NrZ0twVV9JRnQzS0F1bHVmN29jV1RuR0JYUlhmdVlR?oc=5",
+       "title": "Indian Microsoft employee says co-workers accepting exit offer, flags rising workload",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "Moneycontrol.com",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2FXZlZjM2NucDNhb2gxT3JzU2FsNlljeXdjOWlFMGJ4TklZVFVCTG9ueC16bFBEZFVuVzFYaFRUSnRERlFfQlVtVWtvUm9remdJQm9PRXhPRmprR05yWDB5SnNqWmtmYUpDZjF0aE9ubzdNdTJGdkZrNk1ZU1VySEF2TkhoOVR2TGNNMEg3U2ZScUdVZTJkbHJpTDVtY2NaaGtFbVlNcFlUWlRoOENfM3hUcUFUVnNkdy1UbDJjczIzRS1sV3JIQ0E4QnRWN1pPek1tb0hWWVdLUTc3ZktFTEg3bjZHOU3SAecBQVVfeXFMTTNhV2ZWYzNjbnAzYW9oMU9yc1NhbDZZY3l3YzlpRTBieE5JWVRVQkxvbngtemxQRGRVblcxWGhUVEp0REZRX0JVbVVrb1Jva3pnSUJvT0V4T0Zqa0dOclgweUpzalprZmFKQ2YxdGhPbm83TXUyRnZGazZNWVNVckhBdk5IaDlUdkxjTTBIN1NmUnFHVWUyZGxyaUw1bWNjWmhrRW1ZTXBZVFpUaDhDXzN4VHFBVFZzZHctVGwyY3MyM0UtbFdySENBOEJ0VjdaT3pNbW9IVllXS1E3N2ZLRUxIN242RzlN?oc=5",
+       "title": "'Hoping to take voluntary exit': Microsoft employee with 9 YOE struggles to land interviews...",
+       "date": "2026-12-16"
+      },
+      {
+       "name": "The Economic Times",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPb3NBTm5iYmVLdTd5UnBzM25SeHJaR2pQYzVhU096Wm9OU2hVRU9aYUF3cWRYaFh4Q3BuWlBNRnd6UnFUOURPdktpLVBYYm40WWoxdG9sZVVVU0NLX3VqT3oyNmpTYjZERW9hYzlIeVNqWElqWWJzNWtreEVYWWRqMDFEZkJFWHpFSExQTm1VSVlqa0RGY2E4X0RHLUMxMDZ3ZThOcURWOUFmajVRZG1xRkFoWk9YSlc2MTg3TmtITkN0WnpieWVoeGJ4LVhSQ2JYODZ2bS1oZVBNQ2hudzFpSlc3UFhtSVI4VGtENUhzcjh3RldoTFNySzhQY1dRWU1ESGh4S9IBigJBVV95cUxQZmJLSkZmUnJhSExYOEJ6UDJ6WEg3UHZUb2xhSDJ5TTBKaUFfVkg0OU5WczFLWTFIaXlLbklUOWRrTHNkeElnTmg1VV8wT2JBdjE2dVZycjFSS200bVhDOXlUaHJIa1AxMXpTWkxpaERGWHpLbFQwdVBpbDVaVmpSWC1XOGF2c1JVdEV0R3ZzVkJuVUFGa0psMmg5OExlTlVyOGFTTjlvS2laMUozN19LMVNqU3ozVTVvUTZXYWUyY3VBMENPUnQwNGQyY1Y1MHg3WkxMSzE2bmFUQ01rOHRiMWVybERTMWVKNE0yRkw4VW1vOHJLX2h6MHh6TzNhZ21rRkJuYk8zeS1tUQ?oc=5",
+       "title": "Microsoft expects few employees to take buyouts. Here's what staying means when your boss wants ‘1,000% al",
+       "date": "2026-12-16"
+      }
+     ],
+     "date": "2026-12-16"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "article_count": 143,
