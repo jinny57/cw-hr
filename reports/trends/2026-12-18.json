@@ -1,0 +1,585 @@
+{
+  "date": "2026-12-18",
+  "article_count": 144,
+  "engine": "gemini-3.8-flash",
+  "headline": "AI 도입 속 '조용한 채용 동결'과 경력직 양극화",
+  "summary": [
+    "글로벌 테크는 대규모 해고 대신 신입 채용 축소와 조용한 동결 기조예요.",
+    "국내외 모두 AI 개발자 몸값은 치솟고 단순 엔지니어 수요는 위축돼요.",
+    "서류 단계의 AI 악용 심화로 실무형 과제와 대면 검증의 중요성이 커져요."
+  ],
+  "numbers": [
+    {
+      "value": "400명",
+      "label": "Spotify 감원 규모(전체의 5%)",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KMzhoOGdvQkNGY2lhVkJxWTV4NWJuOGRvQ0tJMjk4anB2SUxHQ1huWVZrUGpPQ1pDTlUwVGdVeWlmWmJ4bkM2d3lubUpVd2JpSTluT3VvU0JqRmlSZHJBNkF3?oc=5",
+          "title": "Spotify to lay off 5 percent of its workforce, at least 400 people",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "value": "20%",
+      "label": "AI 노출 직군 신입 공고 감소율",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "PPC Land",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVkpZZmd6T3JSV2hwWmJmaWpqbDNWaGFfVlZsTmNkSlJna3NUUFJFRThySHdOc1dUY2N2NWYzQ1NUNmVHU1gxR3JOa0lLMy1IOTNKOUZjRERHOWc3dk5ibmRQdXhKRVA3R1JQaE5rWWVuNDNhblllUE0tVTk2bnNROUNNUmhuZndWOU03SzNDcXpvdw?oc=5",
+          "title": "Hochul's AI panel finds entry-level postings in AI-exposed jobs fell 20%",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "value": "1.6배",
+      "label": "일반 대비 국내 AI 개발자 몸값 격차",
+      "dir": "up",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWd4LXEzcEtna1hFN0lzcUhuNjVDQnRpQTdCZlI2OHRGQklwdFhwdHpVVV95QkJPYTJ4UzNxWWo1dWMyNk9jc25ORHBtX0Nkc0ZLMGI2OF85aVExeHdmaTlydWU4QkdOYVB5d3JvQWpIRFRab3FiTlJ1b3VBWHY0ekNYTQ?oc=5",
+          "title": "잘나가던 개발자도 양극화… AI 개발자 몸값 1.6배",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "value": "3,100개",
+      "label": "Apple-Micron 버지니아 파트너십 관련 일자리",
+      "dir": "up",
+      "sources": [
+        {
+          "name": "WJLA",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQM3VKeUpqWEFnRTlXdmF3UnRxZ3JOMEYtLVBwRW1zdEd5U0stYVlzQW1pbmNQVlY0X1lma1l0aVBRaWtwZGRnOWtfZGJiVmNzcHJCYWFyYkdjQm9fTUx6ZUFRWnJrbTFyYzZ2WlkyQ3FtcE5PSGIwMm9vSTFheGVSeHJEUldOUDFWY2duWGhjNFZ5VmVkS0tNYjI5QWxvdldjSmhjTWFmZjROelc1UWhUZ2hhR2h5cUIwVm1sRGRjdWVLYlBuVXRoMkZBTW5TMGpqaUhOTmt6OFBtNDg1YkVtOHBCLVczYi1FUkNuZnBXdFIxbDk0d2p5cXR1Nm42UFc0YkxBR2ZpMA?oc=5",
+          "title": "More than 3,100 jobs tied to new Apple-Micron partnership in Manassas",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "layoffs": [
+    {
+      "company": "Spotify",
+      "kind": "감원",
+      "size": "400명",
+      "pct": "5%",
+      "note": "전체 인력의 5% 수준인 최소 400명 대상 감원 발표",
+      "sources": [
+        {
+          "name": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KMzhoOGdvQkNGY2lhVkJxWTV4NWJuOGRvQ0tJMjk4anB2SUxHQ1huWVZrUGpPQ1pDTlUwVGdVeWlmWmJ4bkM2d3lubUpVd2JpSTluT3VvU0JqRmlSZHJBNkF3?oc=5",
+          "title": "Spotify to lay off 5 percent of its workforce, at least 400 people",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "company": "IBM",
+      "kind": "감원",
+      "size": "230명",
+      "pct": "",
+      "note": "코스타리카 인력 감원 후 AI 집중 및 인도 이전 추진",
+      "sources": [
+        {
+          "name": "https://internationalfinance.com/",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONlFzNTZ0MUk1MmNpaWJ1NjNoUDdSMDJEc1VBbmlLTGJ0dXlvRGZ2OF8tZlEyd20zbTZnbnpaOVU0RUFLb1RIVGl2WlA3em5XdGtjRE5kclNxOThSQnVNZms1cmhKNmlRTHpibW5CbTdWaENHUDVZNVhWUGhXSkJCZ05JUlRRTjlCZS1RTTZvZVYxSGR6Y2lCZzhqWXJYaXhUVGdxZy1QTmk3QlFSd1FPZ01PVVJicW82ak5Z?oc=5",
+          "title": "IBM layoffs: 230 jobs cut in Costa Rica amid global workforce restructuring",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Statesman",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYjVUZWE3TUZfRklMOUl6TVFQbVhDVGU3cy1RQWY0MnlibnlLeFItS3hfamVIWkprRS14RkFPbzQ5a3o3Z2xiODdyX1Jid2pDTWc3ZU9rblNna3FDYm1yUEZWdXNVUGhLM0hGdDNqeERPMDZ1dTRmMl9vWnZQTkRFUi1zSWRjRzc3S2MtZmlhMkhndXZadEEwMGFZU2pZOFBMVWJodjlMQmNacjVnZjRTalJ2VWl5WDd3V1dvZ0w2M09HOXBR0gHKAUFVX3lxTFBNM0ZlaFp4S1liV0V5V0kyOEJmNDBZOEVJNXJ1dlVXZDNCb21UMDZJTDJXSk0xa0wzSFY5OVlMeU1YTk5ERXp3OG9BQ0J4c0FqMGNGdTF0STlYcC01Q2xZY0dJenQ5d2k2TVVQZUxGUEZDY19XMmhObXBIY0plVS0teHE5MmRzUnRyS0FuOUVqWTc5ZlpybWhBMmQ1cEI5X3AxQ1BnekJSWE1VOXN3Z0Nab19vRWxSaTdfSkpRbDNjclpMQkk1clRGU0E?oc=5",
+          "title": "IBM layoffs: 230 employees lose jobs in Costa Rica, work may move to India",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Jagran Josh",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY2hEdjFndXk2MU02WTl2a2xheUItMGpUTmRjZUF5M2R6cVgxWkZUVVRITWpxRllNQnNqdjNsQ3V1NDNVNHk2UWVLZHg4Q2JDZWpmbWdlQzhRbHZ6ek9RekFtb2R0c1E5dGF5dGxrWGFJcWUxMjhWZ2Y4QkVnY0xYWk83cE5lOWZzSmFkR3JIMnpvclVHeUZ4amxnanZWZmxqZlo4OFdHc2Y4MWJMN2RMNExualFvUF95dWI5VzZqT293S19BZ3NPNTVhdHVvQ21XRGtVb2JFWnR5ankyYmh3aWJlenB4UFhhYTFRakd6RjZkOXZya0J6ekg1NE9kQUZZOW91c0hGMkx1XzTSAZICQVVfeXFMUGJHdjduSUtqS0lDbTJNb001QWQyeGZ3eDlpWDMyN25EMG9ocjlhNHo1blpxZnlJMGJaTmx3akNwODRBRU9OSk9yTzIxX0VLN2Q3LW52YXo2a0VMaWlDVWl3ZTF6ZlJIaVR0ZmxrMWhMb001NkxrX0FLeU5CX21fU093aF9FeFNsZTNKNnI1SS10SEhIYk5KT0FyM2xibEFMUTV2bDBnaXV1eFVJTkJZZlNYcXZ3QktzYmVsbEpsZWUxZEJwc1R0eVFhU0NWUVRwNzZJQXF6a1ZiSDNrTEQwMkJkSE1GcWMzWkpBUTM4QWRxM3R2eHNvbXhhdC1nVHBvNFBlTERpUVJxeWNwLU90eFBQZw?oc=5",
+          "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2N0ZlM2enU2VkQybEZ2NklhRDluV1RyNmhMQTd5QXJvZ2VIZFRVdE9UdC1XVzRZaGxVYjgwcUk1UWJpNmdueWNZSXZJd3I1dTUzS3plczd4Q19DNE91dlNsWElPaDhoOWRXUWhVMGZRLTg4TGRzR0hHU1dNY0xla2NsQ3FoM0pIUjdjQ3NZdVpQalMtYm5HajhQZ0FXTlB2bGdXTTFiYTlZTXIyeVZzUzRHTGt1VFdhYmfSAb8BQVVfeXFMTnVtSjdhZmR4Z0Jpc0RhRlRKTVVpM1VmSURKbEVfYTJrUGpiWVE5QjRCNnk0aGhsN25YcHVaRnpMRV9lMENpZ0JrNjZwdzdreDBjaTVGSkpoc1R0TE1jdlF3WWw1cU5yaU5Lck91c2c1VWxnZEE4R093S29URm5SQ0hURDNXdklwbHhlNUhYakdMSDZBSDhZQy00N0tNNWJvLWdYLWw4bFJIQ2MzX0xpU05zcWFiS1BoTGdSNEFJUjQ?oc=5",
+          "title": "230 jobs gone in 10 minutes: What happened at IBM's Costa Rica office?",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "SME Futures",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGZWeDFRNC16SE00Y1hiTFdiU1FCdjE1bUVEaG1wbDRWQmY0Q0RNWnhPTmlGd0F1bURiM1VIdTMtSllJNS1SSU9mU19KX3c5TzBvSnVpcFFfNFdPUDdhTDdfaEtmWndlTXRVRjV0RlRXakRLZXVzcWlZSl9tWV9UNmp1THRMYk1zOExXLUg5NUVUQjNxd3dXbVNWRzU0WGstbEFRbFhmcnMxdjQ?oc=5",
+          "title": "IBM lays off 230 employees in Costa Rica, informs staff through 10-minute Teams call",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Federal",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGRMcGhBZlNHZjJ4SWRFX0ZjUUQxQXg5Zmt1czZqWE9NME5ib2ZzVFlXNGt3MG00WEJTOG1xUFVVd0VfeXNJYzl3ZlpaUlZENExoblQ1eFF1bDc1dVB2OUpBOEdwOW5ZNTlDMjdmYnpKTWczVVkyMVJiTlNNVUhyWEtpa3JNWDRiQjVMM3Zvcw?oc=5",
+          "title": "After 10-minute meeting, IBM cuts 230 jobs in Costa Rica, roles moving to India: Report",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "company": "Amazon",
+      "kind": "감원",
+      "size": "5,000명",
+      "pct": "",
+      "note": "NYC 배송 규제 통과 시 일자리 감축 가능성 경고",
+      "sources": [
+        {
+          "name": "KATU",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZ252ckZWUFY2WnNMQVl4bmZkZmFVeW0zV1JQZkZCRUV0RGI1U2VaT21yWDlfZDdLdG1VNXdNR1lFUlBIYlp6UEVwMVdiTHJJdnlKN2hZcEZUWGloZlE2VmJlZG5uRE94RFhrdUx1cFlhSWYxSGpIaHd1eUJVSzk1V2liODBydFJTUUZkQmFYM3VSUzJPYTBEdTE3cHpEYlR5M0hqMnFHUHVWR0R2eHNfcEloX08yTlJNRHlvclZ1dzVKbDNsOV9rSFBYR0s3M2lSZjN4Xy1UMERVMUpxcWhlNXJuOWVjdE1EVGFlRXZoRVpQcVpxU2dCTUtIM3d3UGFXTDJEQlc0SHlzMVJUcElmLWtBa2VWSDdfRTk0?oc=5",
+          "title": "Amazon warns of 5,000 lost jobs, higher delivery costs under Mamdani-backed bill",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGFndWpSUkJCQVRmOHFKX1pQZldoRS1UcDI3aHlMVTljdkdpV195TU0yZTBaMEk1TmM1SU83VWJ5SE9ySXVadkg4OUZHRDEtQ3E0bFlfY3JUSGJ0aUY2QzJRUXB6Rkg0SUJKZWJSaW1CU0xGeG94RmpfUDc4SFBNZlNjcUNnSWNQampsLVI1YWd3bW9KYXVoalBuX25DYmtkVDZ4MkJfejFKSTYxNXFxSnRiTDdmOXZiTTA0VllnRFdsX1nSAcgBQVVfeXFMT2Q1UUVqbVBfVWZRNHM5N1Jrbkc5dlp2QmkzWVQxekd6b1Q5RzA0MHdRQlpXWWhidS16UU02cFhqMW5PR09UcWxPTkdKRDBGRUlMRWZKckIwU3h4QWd1dU5OcGtyWE1hTDFKMkxXRXZfeldyeEtUbXNqVy1iV2xmUDgzVndyZjhNWGZuTEM1UUxtRVU4Tjd2MHdQMXNkT3BvY2cwNVB0dEktUUQ0WlFJVUo3aDdnYlBienI3WVdYUXJXMXpiZFFubzk?oc=5",
+          "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "hiring": [
+    {
+      "company": "OpenAI",
+      "role": "개인투자자 IR 리드",
+      "note": "예상되는 IPO를 앞두고 리테일 투자자 전담 IR 채용",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVA5aHltMVEzMV96M19oY2RDUm9fU0RtcDZrODRzRGJUWEU5SUhKNnc4aVJIOU1ZNE9xYTNCTlpKbHlYd3o1NTQ1bGVpY0dWRGFqY2xQVXYyYmxDdDVDQWJXWU1tSDNLZHl0NEJxQnlyWmhKVDgwR0hGMWdTU1cxdGtUa9IBiAFBVV95cUxPU0NRZnZ6NDhiR1BmS1FpV1E2WmJxbEtXUUxwQS1YcXRMdkQ4MEo3TVVXU0ZhOHotNF82NFVzWVk4WExkSlQ3VmpERG43a3ozT0xZWVduNnQ5a2Juc1N4QjNlRWd1bUlqVFV5V0lZN2lsLWpTMW5jejVxWVRhZU5GOUdCYWVfVUFP?oc=5",
+          "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "The Tech Buzz",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzFEdGJwbWxHVjh6d2ZCWVpoQjl2QmZoN0R0Q2Z2UG9VcGZLcGNXSkVIN3dnalJldFJCVEh5UElRYXhFT3JWLWc4ZHVkTWw4QjlwUzl3a2I4VlBTR1hQcS1SQjV3ME90MUI1Q21MTGRQT0E2cGFmSDU5dlh1V3lyVllMMkJaODRUZWlFdEptV1JwVVJZYmc?oc=5",
+          "title": "OpenAI Hiring Retail Investor Relations Staff Ahead of IPO",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lbHptczQzNTBHX0V0Smd6Skl2YkVHMTJuLXRmQ3FVbDlSQS15THZLcEJrNWtZQi1hRzc4aW5OaUZaeHFkVWJMa0lHTEVmMnZaNnliREdNYzY0RXJaMDZnMkg4emdnUWNZc3gyT1ZjeDNOUHY3RmhsZg?oc=5",
+          "title": "OpenAI is hiring a retail investor relations lead ahead of its expected IPO",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMTNBem5lWFZDcXh2SkVfQ19sRmtQblVMc3QxVWVDSllJa1V1QzFWaU50Q0hOd3QzcGFiUDdPdEp1dUdoenZUTW9aZVlZOFdFV3dqWUoteTliSWtmV0Z0TXllMjBlaGVfa1N5Wk8xcXg5NThfLUFRclBvNDRPb1dfWVJvN281M2ppYUJpOFFDMDZmR0FFZ19YR0pQZkdkZjlWdXlZT0hkS0tSYTJxOUVNdnNaMUxMMFJ0aThudjVseU0yX0pUNWgyVjJGN1UtSTJTNHZUcWNfVWJ1bGVLa3hF?oc=5",
+          "title": "OpenAI Creates Investor Relations Role Focused on Retail Shareholders Ahead of IPO",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0NmdEb0lKRElkOURPMlFhXzZUSVhBcGZUNy1DdFVmWVRrYUsxZC11X3oydTBrSF9BQVFiS3BIcTlXRkFwWUF0emxFWW8yUlJNc1o2ZGtPdWcydmllNWFwN2w2MjByTktldGRTem9pTjlpOFpVTHc?oc=5",
+          "title": "OpenAI Recruits Retail-Focused IR Chief as IPO Prep Intensifies",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pZ3EtQVJ6bElDNzI2Wjd6WVpYUms0OW1Zei16MGN6Z1BPb1lsaGFpMzdybUdkTkM0YTZaZTZaMXRyaFVpZk5SYTV1U2N6dDFldkdaU2psMHR0cGdKcDhiaHpOcS1SOVdqVDBwRUpVRXByQUxwZkNyTkdR0gGOAUFVX3lxTE9jTEdoVnhHN2U4aEhtcUk4SUlWdHI5UWhHU0pseVNwSDBVMVY1cm9uTWhDcklzYm5uWk16ZmNKWHJCVWcxcmszbDJtODN0RkMycWV6NWdWdVB6MHV0UWZPTXZjRGtPeWhPXzB2YmZQRjRhYkZHZm5jN3JEWmlpcld0SXBBd3B5MEFqYURQZnc?oc=5",
+          "title": "OpenAI courts retail investors ahead of potential IPO",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "company": "Apple·Micron",
+      "role": "반도체 모뎀 메모리 엔지니어링",
+      "note": "버지니아 공장 협력으로 3,100개 이상 일자리 창출",
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEFsdlkwSkZCRGozVWZDVERmWXZRQUZmdDF6MEhreGE1MW1hTFBFY1VHdkluRG9kMGJGQ3RjUVFLTktCZVBmdmkxNzhoLUFhbUhNUUVBMkM5LS15YnpvSFMtTEhoUEF4Yktra1plY1ltcGY3YzZxV0xtTUNVeFU2Q0F6WHpkRnA4?oc=5",
+          "title": "Apple, Micron Commit $8.5B for Virginia-Made Modem Memory",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "WJLA",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQM3VKeUpqWEFnRTlXdmF3UnRxZ3JOMEYtLVBwRW1zdEd5U0stYVlzQW1pbmNQVlY0X1lma1l0aVBRaWtwZGRnOWtfZGJiVmNzcHJCYWFyYkdjQm9fTUx6ZUFRWnJrbTFyYzZ2WlkyQ3FtcE5PSGIwMm9vSTFheGVSeHJEUldOUDFWY2duWGhjNFZ5VmVkS0tNYjI5QWxvdldjSmhjTWFmZjROelc1UWhUZ2hhR2h5cUIwVm1sRGRjdWVLYlBuVXRoMkZBTW5TMGpqaUhOTmt6OFBtNDg1YkVtOHBCLVczYi1FUkNuZnBXdFIxbDk0d2p5cXR1Nm42UFc0YkxBR2ZpMA?oc=5",
+          "title": "More than 3,100 jobs tied to new Apple-Micron partnership in Manassas",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "company": "국내 테크 및 금융권",
+      "role": "고객사 파견 AI 개발자(FDE)",
+      "note": "면접비 50만원 지원 및 금융권 현장 밀착형 개발자 확보 경쟁",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSnMxcWFhWVU1SUJHWndaRnl0b1NUVmYtQXRJbjRxbW1KV3JOM0xDUzBlZzctaVJKNmxVa21JVlpOMF9mZ1NCYUxQRm5kNUFsNWkxV29ZT29fSHoweGV2UlBZeHZfQ2xMYVB0RlVzUVVsSlpjdXV5Y1c3ZlRrcFdXQ3A2NA?oc=5",
+          "title": "“면접만 보고 가도 50만원 드립니다” 기업 ‘고객사 파견 AI 개발자’ 모시기",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01eTkxZU40RFZJNVVxLUVwLW14MnZES0VvMWpKRUpWU1NNOU9Ua09KOWpMWXFmUVpDbGY2RnVoXzRzTGFZTkZrMnlTRGd3NlR0ODZWaEFqQWVvX3BjcE1pdV8wcFB3RFpzWTczRTRET1ZmTlk?oc=5",
+          "title": "은행원 옆자리로 온 AI 개발자…금융권이 주목하는 'FDE'",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "up": [
+      {
+        "name": "현장 파견 AI 엔지니어(FDE)",
+        "why": "현업 워크플로우에 AI를 즉각 이식하려는 수요 급증"
+      },
+      {
+        "name": "숙련 경력직 엔지니어",
+        "why": "생산성 검증된 시니어 중심 채용 집중"
+      }
+    ],
+    "down": [
+      {
+        "name": "주니어 및 신입 엔지니어",
+        "why": "AI 생산성 도구 확산으로 주니어 티오 우선 축소"
+      },
+      {
+        "name": "일반 사무 및 단순 직무",
+        "why": "AI 노출도가 높은 직군의 채용 공고 급감"
+      }
+    ]
+  },
+  "korea": [
+    {
+      "company": "국내 파견/솔루션 기업",
+      "note": "고객사 밀착형 파견 AI 개발자 확보 위해 50만원 면접비까지 지급",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSnMxcWFhWVU1SUJHWndaRnl0b1NUVmYtQXRJbjRxbW1KV3JOM0xDUzBlZzctaVJKNmxVa21JVlpOMF9mZ1NCYUxQRm5kNUFsNWkxV29ZT29fSHoweGV2UlBZeHZfQ2xMYVB0RlVzUVVsSlpjdXV5Y1c3ZlRrcFdXQ3A2NA?oc=5",
+          "title": "“면접만 보고 가도 50만원 드립니다” 기업 ‘고객사 파견 AI 개발자’ 모시기",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "company": "국내 IT 개발자 시장",
+      "note": "일반 개발자와 AI 개발자 간 처우 격차가 1.6배 수준으로 양극화",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWd4LXEzcEtna1hFN0lzcUhuNjVDQnRpQTdCZlI2OHRGQklwdFhwdHpVVV95QkJPYTJ4UzNxWWo1dWMyNk9jc25ORHBtX0Nkc0ZLMGI2OF85aVExeHdmaTlydWU4QkdOYVB5d3JvQWpIRFRab3FiTlJ1b3VBWHY0ekNYTQ?oc=5",
+          "title": "잘나가던 개발자도 양극화… AI 개발자 몸값 1.6배",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "company": "국내 금융권",
+      "note": "현업 실무 부서로 배치되는 현장형 AI 개발자(FDE) 적극 도입",
+      "sources": [
+        {
+          "name": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01eTkxZU40RFZJNVVxLUVwLW14MnZES0VvMWpKRUpWU1NNOU9Ua09KOWpMWXFmUVpDbGY2RnVoXzRzTGFZTkZrMnlTRGd3NlR0ODZWaEFqQWVvX3BjcE1pdV8wcFB3RFpzWTczRTRET1ZmTlk?oc=5",
+          "title": "은행원 옆자리로 온 AI 개발자…금융권이 주목하는 'FDE'",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "t20261218-00",
+      "region": "global",
+      "importance": "high",
+      "company": "글로벌 테크 전반",
+      "title": "대규모 해고 대신 번지는 '조용한 채용 동결'과 신입 축소",
+      "body": "미국 기업들이 요란한 해고 대신 조직 성장을 유지하면서도 인력을 늘리지 않는 '침묵의 동결'을 택하고 있어요. 뉴욕주 조사에 따르면 AI 노출 직군의 신입 공고는 20%나 감소했고, 시니어 중심 고용 구조가 굳어지고 있어요.",
+      "insight": "다나와·메이크샵 등 그룹사 전반에서 신입 대규모 정기 채용보다는 AI 도구를 능숙하게 다루는 소수정예 경력직 수시 채용으로 TO를 재편할 필요가 있어요.",
+      "tags": [
+        "채용동결",
+        "주니어채용감소",
+        "AI생산성"
+      ],
+      "sources": [
+        {
+          "name": "PPC Land",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVkpZZmd6T3JSV2hwWmJmaWpqbDNWaGFfVlZsTmNkSlJna3NUUFJFRThySHdOc1dUY2N2NWYzQ1NUNmVHU1gxR3JOa0lLMy1IOTNKOUZjRERHOWc3dk5ibmRQdXhKRVA3R1JQaE5rWWVuNDNhblllUE0tVTk2bnNROUNNUmhuZndWOU03SzNDcXpvdw?oc=5",
+          "title": "Hochul's AI panel finds entry-level postings in AI-exposed jobs fell 20%",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOVJWTlFVYmVBVkZCbTgyVWxKRzZoX09yWXc2bG9XZGlQV2xLcHFXWDBOVkQxTEJod1FDWFN2eDFMWU51WVJScWhnRmlSZzZiRjZDV0dGUXpya3U4YmZhdjU4bGc3LUVPdXZlMFhsT0VPRFlQU3VuVzRzenpQYnVMV2NCMXpkSksxNjUzb0VxdVRqVldMWExFaEN4YzY3RXlkRUpn?oc=5",
+          "title": "Experienced Workers Are Winning in America’s AI Economy",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "tovima.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHlmdlIwcjF2REJVejd0ekNpemNldWpreGZBcnMtVVVENThpdzd5ZU1xU3lDUl9iMkFIR2ljN2gxcjZ5VzRfTXRzdWZjc0RxNkJyRXYyTi0yX01LUkpHUWtTQ0lQVXY5NERrTV9WVTZ6aGREQXBuLXVWLUV6MTN2R21RbFg5amlxbDZvZGM5Sm0yeFZwSlNUVWpza3dMQ1k?oc=5",
+          "title": "The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3V2LWdpS3NQRGpVOHdreWlXbHh0WHZYbktQUFJFV1pxVzdka21ZaElsX0YtSFVqa2RjUHZ6T0l3TDd0OW5nTmZQWEJLYXdBT1dUWm5lSFRNZzJIRndad0hPV1BSUGhhRDY1UGtZcG5vZjEtdS1qSkhXOC0tTXlwM3VDbVNlRFFv?oc=5",
+          "title": "美 기업, AI 도입에 신규 채용 둔화…사업 키워도 인력은 그대로",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "디지틀조선TV",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LR2lNWVgtRm1Yd0E4dGZla1R6N2x5NmF2UndublFpVVFpazhuUXI2OFRSZW56OG1zVXF5SFN5NGpjbElCWXFPUHRRS0hKNElYUDFZSnBtdVFNUTh4WHpUVUt6MjluTUlpek9ZRFhEMXZjZzRFc0g4MjZVUlk?oc=5",
+          "title": "앤트로픽 \"AI, 실업률은 그대로..신입 채용부터 감소\"",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "YTN 사이언스",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0J0VnVFWDgyQm1ZRnkzaWZFVXlKOEVjQUowaUxrU1pvdVFOV2dqRHJGbnVsSFRGNUFqdWUxcDZnZDFDZFgzNEJHeUhvWkc3aTRtM2R3OURmaXN1UUl2SGlfODRNVU96RC1ITVN5U1BDRTVlV0JCaDdNRE54b2psVFk2NWd0S3QwZWZMa1ZqT3k5TnBmOFE?oc=5",
+          "title": "AI 발 '조용한' 고용 충격...미국 기업들, 해고 대신 채용 억제",
+          "date": "2026-12-17"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "id": "t20261218-02",
+      "region": "global",
+      "importance": "high",
+      "company": "채용 및 HR 전반",
+      "title": "AI 작성 이력서 범람과 채용 평가 방식의 회귀",
+      "body": "생성형 AI로 작성한 자소서와 과제 제출물이 급증하면서 기존 서류 전형의 변별력이 완전히 무너지고 있어요. 일부 기업은 과거 방식의 대면 면접과 현장 실시간 코딩 테스트로 검증 절차를 전환하고 있어요.",
+      "insight": "서류 중심 필터링을 줄이고, 커넥트웨이브 실제 이커머스 도메인 데이터를 활용한 현장 라이브 코딩 및 구두 기술 인터뷰 비중을 대폭 높여야 해요.",
+      "tags": [
+        "AI지원서",
+        "채용평가",
+        "기술면접"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUpLZW1LODZZMy0ybXBvYmJ5QjlycFdVZmtHSG9zZUs5RG9ZTGlIZnF2N2RXNE1DclR2eFZDTjFhckhaRjJiX01ha2RkQngtNEdYT3VrX1U1ZDRtYmM2TDc5bUVJdjRpYmJ4dllHeHFoSlNoX0VROG9mZWZlTHNjZjJha19Menpx?oc=5",
+          "title": "AI-Written Resumes, Cover Letters Send Hiring Back to Pre-Internet Age",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rcVNLTWFGT1Vma1kxRGUtT3pSRGZ6aTRQdXd1RFJZUDdKaC02MWp0ZHVQTmtMSnJaYW9TODFKRy1GUUZ0M1VxWWRWTkxqemdxelJfYjRFUkE4aEstVXR0ZmZtb2Y2LXF1ZVN2V1Q1eDFIZ0U?oc=5",
+          "title": "구직자도 기업도 AI 활용…진짜 실력은 어떻게 평가하나",
+          "date": "2026-12-17"
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "t20261218-01",
+      "region": "korea",
+      "importance": "high",
+      "company": "국내 IT 및 플랫폼 업계",
+      "title": "개발자 처우 양극화, AI 특화 개발자 몸값 1.6배 상승",
+      "body": "국내 IT 채용 시장에서 AI 전문 개발자의 연봉이 일반 개발자 대비 약 1.6배 높게 형성되며 극단적인 양극화가 나타나고 있어요. 플랫폼 기업과 솔루션 업체들의 전문 인력 확보 경쟁이 치열해요.",
+      "insight": "가격비교 엔진 및 셀러 툴에 AI를 접목해야 하는 커넥트웨이브는 일반 백엔드 인력의 내부 AI 리스킬링을 병행해야 채용 비용 부담을 줄일 수 있어요.",
+      "tags": [
+        "처우격차",
+        "AI개발자",
+        "연봉인상"
+      ],
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWd4LXEzcEtna1hFN0lzcUhuNjVDQnRpQTdCZlI2OHRGQklwdFhwdHpVVV95QkJPYTJ4UzNxWWo1dWMyNk9jc25ORHBtX0Nkc0ZLMGI2OF85aVExeHdmaTlydWU4QkdOYVB5d3JvQWpIRFRab3FiTlJ1b3VBWHY0ekNYTQ?oc=5",
+          "title": "잘나가던 개발자도 양극화… AI 개발자 몸값 1.6배",
+          "date": "2026-12-17"
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "t20261218-04",
+      "region": "global",
+      "importance": "mid",
+      "company": "IBM",
+      "title": "IBM, 코스타리카 인력 230명 감원 및 AI·인도 이전",
+      "body": "IBM이 코스타리카 지사 직원 230명을 10분짜리 회의를 통해 감원했어요. 해당 업무는 인도 허브로 이전되거나 사내 AI 시스템으로 대체될 예정이에요.",
+      "insight": "글로벌 기업들의 업무 재배치로 테크 지원·운영 직무가 급변하고 있어, 그룹사 물류·배송 인프라(스윗트래커·몰테일) 운영 업무의 AI 전환 속도도 점검해야 해요.",
+      "tags": [
+        "IBM",
+        "인력재배치",
+        "업무자동화"
+      ],
+      "sources": [
+        {
+          "name": "https://internationalfinance.com/",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONlFzNTZ0MUk1MmNpaWJ1NjNoUDdSMDJEc1VBbmlLTGJ0dXlvRGZ2OF8tZlEyd20zbTZnbnpaOVU0RUFLb1RIVGl2WlA3em5XdGtjRE5kclNxOThSQnVNZms1cmhKNmlRTHpibW5CbTdWaENHUDVZNVhWUGhXSkJCZ05JUlRRTjlCZS1RTTZvZVYxSGR6Y2lCZzhqWXJYaXhUVGdxZy1QTmk3QlFSd1FPZ01PVVJicW82ak5Z?oc=5",
+          "title": "IBM layoffs: 230 jobs cut in Costa Rica amid global workforce restructuring",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Statesman",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYjVUZWE3TUZfRklMOUl6TVFQbVhDVGU3cy1RQWY0MnlibnlLeFItS3hfamVIWkprRS14RkFPbzQ5a3o3Z2xiODdyX1Jid2pDTWc3ZU9rblNna3FDYm1yUEZWdXNVUGhLM0hGdDNqeERPMDZ1dTRmMl9vWnZQTkRFUi1zSWRjRzc3S2MtZmlhMkhndXZadEEwMGFZU2pZOFBMVWJodjlMQmNacjVnZjRTalJ2VWl5WDd3V1dvZ0w2M09HOXBR0gHKAUFVX3lxTFBNM0ZlaFp4S1liV0V5V0kyOEJmNDBZOEVJNXJ1dlVXZDNCb21UMDZJTDJXSk0xa0wzSFY5OVlMeU1YTk5ERXp3OG9BQ0J4c0FqMGNGdTF0STlYcC01Q2xZY0dJenQ5d2k2TVVQZUxGUEZDY19XMmhObXBIY0plVS0teHE5MmRzUnRyS0FuOUVqWTc5ZlpybWhBMmQ1cEI5X3AxQ1BnekJSWE1VOXN3Z0Nab19vRWxSaTdfSkpRbDNjclpMQkk1clRGU0E?oc=5",
+          "title": "IBM layoffs: 230 employees lose jobs in Costa Rica, work may move to India",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Jagran Josh",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY2hEdjFndXk2MU02WTl2a2xheUItMGpUTmRjZUF5M2R6cVgxWkZUVVRITWpxRllNQnNqdjNsQ3V1NDNVNHk2UWVLZHg4Q2JDZWpmbWdlQzhRbHZ6ek9RekFtb2R0c1E5dGF5dGxrWGFJcWUxMjhWZ2Y4QkVnY0xYWk83cE5lOWZzSmFkR3JIMnpvclVHeUZ4amxnanZWZmxqZlo4OFdHc2Y4MWJMN2RMNExualFvUF95dWI5VzZqT293S19BZ3NPNTVhdHVvQ21XRGtVb2JFWnR5ankyYmh3aWJlenB4UFhhYTFRakd6RjZkOXZya0J6ekg1NE9kQUZZOW91c0hGMkx1XzTSAZICQVVfeXFMUGJHdjduSUtqS0lDbTJNb001QWQyeGZ3eDlpWDMyN25EMG9ocjlhNHo1blpxZnlJMGJaTmx3akNwODRBRU9OSk9yTzIxX0VLN2Q3LW52YXo2a0VMaWlDVWl3ZTF6ZlJIaVR0ZmxrMWhMb001NkxrX0FLeU5CX21fU093aF9FeFNsZTNKNnI1SS10SEhIYk5KT0FyM2xibEFMUTV2bDBnaXV1eFVJTkJZZlNYcXZ3QktzYmVsbEpsZWUxZEJwc1R0eVFhU0NWUVRwNzZJQXF6a1ZiSDNrTEQwMkJkSE1GcWMzWkpBUTM4QWRxM3R2eHNvbXhhdC1nVHBvNFBlTERpUVJxeWNwLU90eFBQZw?oc=5",
+          "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2N0ZlM2enU2VkQybEZ2NklhRDluV1RyNmhMQTd5QXJvZ2VIZFRVdE9UdC1XVzRZaGxVYjgwcUk1UWJpNmdueWNZSXZJd3I1dTUzS3plczd4Q19DNE91dlNsWElPaDhoOWRXUWhVMGZRLTg4TGRzR0hHU1dNY0xla2NsQ3FoM0pIUjdjQ3NZdVpQalMtYm5HajhQZ0FXTlB2bGdXTTFiYTlZTXIyeVZzUzRHTGt1VFdhYmfSAb8BQVVfeXFMTnVtSjdhZmR4Z0Jpc0RhRlRKTVVpM1VmSURKbEVfYTJrUGpiWVE5QjRCNnk0aGhsN25YcHVaRnpMRV9lMENpZ0JrNjZwdzdreDBjaTVGSkpoc1R0TE1jdlF3WWw1cU5yaU5Lck91c2c1VWxnZEE4R093S29URm5SQ0hURDNXdklwbHhlNUhYakdMSDZBSDhZQy00N0tNNWJvLWdYLWw4bFJIQ2MzX0xpU05zcWFiS1BoTGdSNEFJUjQ?oc=5",
+          "title": "230 jobs gone in 10 minutes: What happened at IBM's Costa Rica office?",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "SME Futures",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGZWeDFRNC16SE00Y1hiTFdiU1FCdjE1bUVEaG1wbDRWQmY0Q0RNWnhPTmlGd0F1bURiM1VIdTMtSllJNS1SSU9mU19KX3c5TzBvSnVpcFFfNFdPUDdhTDdfaEtmWndlTXRVRjV0RlRXakRLZXVzcWlZSl9tWV9UNmp1THRMYk1zOExXLUg5NUVUQjNxd3dXbVNWRzU0WGstbEFRbFhmcnMxdjQ?oc=5",
+          "title": "IBM lays off 230 employees in Costa Rica, informs staff through 10-minute Teams call",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Federal",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGRMcGhBZlNHZjJ4SWRFX0ZjUUQxQXg5Zmt1czZqWE9NME5ib2ZzVFlXNGt3MG00WEJTOG1xUFVVd0VfeXNJYzl3ZlpaUlZENExoblQ1eFF1bDc1dVB2OUpBOEdwOW5ZNTlDMjdmYnpKTWczVVkyMVJiTlNNVUhyWEtpa3JNWDRiQjVMM3Zvcw?oc=5",
+          "title": "After 10-minute meeting, IBM cuts 230 jobs in Costa Rica, roles moving to India: Report",
+          "date": "2026-12-17"
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "t20261218-06",
+      "region": "global",
+      "importance": "mid",
+      "company": "OpenAI",
+      "title": "OpenAI, 기업공개(IPO) 앞두고 개인투자자 IR 리드 영입",
+      "body": "OpenAI가 상장(IPO) 준비를 본격화하며 일반 개인 투자자를 전담할 IR 리드 포지션을 열었어요. 기업 성숙 단계에 맞춘 비즈니스 조직 확장이 관측돼요.",
+      "insight": "빅테크 및 AI 유니콘의 조직 스케일업에 따라 테크 직무 외에도 재무·IR·컴플라이언스 전문 인력의 영입 경쟁이 나타나고 있음을 주시해야 해요.",
+      "tags": [
+        "OpenAI",
+        "IPO",
+        "IR채용"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVA5aHltMVEzMV96M19oY2RDUm9fU0RtcDZrODRzRGJUWEU5SUhKNnc4aVJIOU1ZNE9xYTNCTlpKbHlYd3o1NTQ1bGVpY0dWRGFqY2xQVXYyYmxDdDVDQWJXWU1tSDNLZHl0NEJxQnlyWmhKVDgwR0hGMWdTU1cxdGtUa9IBiAFBVV95cUxPU0NRZnZ6NDhiR1BmS1FpV1E2WmJxbEtXUUxwQS1YcXRMdkQ4MEo3TVVXU0ZhOHotNF82NFVzWVk4WExkSlQ3VmpERG43a3ozT0xZWVduNnQ5a2Juc1N4QjNlRWd1bUlqVFV5V0lZN2lsLWpTMW5jejVxWVRhZU5GOUdCYWVfVUFP?oc=5",
+          "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "The Tech Buzz",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzFEdGJwbWxHVjh6d2ZCWVpoQjl2QmZoN0R0Q2Z2UG9VcGZLcGNXSkVIN3dnalJldFJCVEh5UElRYXhFT3JWLWc4ZHVkTWw4QjlwUzl3a2I4VlBTR1hQcS1SQjV3ME90MUI1Q21MTGRQT0E2cGFmSDU5dlh1V3lyVllMMkJaODRUZWlFdEptV1JwVVJZYmc?oc=5",
+          "title": "OpenAI Hiring Retail Investor Relations Staff Ahead of IPO",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lbHptczQzNTBHX0V0Smd6Skl2YkVHMTJuLXRmQ3FVbDlSQS15THZLcEJrNWtZQi1hRzc4aW5OaUZaeHFkVWJMa0lHTEVmMnZaNnliREdNYzY0RXJaMDZnMkg4emdnUWNZc3gyT1ZjeDNOUHY3RmhsZg?oc=5",
+          "title": "OpenAI is hiring a retail investor relations lead ahead of its expected IPO",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMTNBem5lWFZDcXh2SkVfQ19sRmtQblVMc3QxVWVDSllJa1V1QzFWaU50Q0hOd3QzcGFiUDdPdEp1dUdoenZUTW9aZVlZOFdFV3dqWUoteTliSWtmV0Z0TXllMjBlaGVfa1N5Wk8xcXg5NThfLUFRclBvNDRPb1dfWVJvN281M2ppYUJpOFFDMDZmR0FFZ19YR0pQZkdkZjlWdXlZT0hkS0tSYTJxOUVNdnNaMUxMMFJ0aThudjVseU0yX0pUNWgyVjJGN1UtSTJTNHZUcWNfVWJ1bGVLa3hF?oc=5",
+          "title": "OpenAI Creates Investor Relations Role Focused on Retail Shareholders Ahead of IPO",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0NmdEb0lKRElkOURPMlFhXzZUSVhBcGZUNy1DdFVmWVRrYUsxZC11X3oydTBrSF9BQVFiS3BIcTlXRkFwWUF0emxFWW8yUlJNc1o2ZGtPdWcydmllNWFwN2w2MjByTktldGRTem9pTjlpOFpVTHc?oc=5",
+          "title": "OpenAI Recruits Retail-Focused IR Chief as IPO Prep Intensifies",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pZ3EtQVJ6bElDNzI2Wjd6WVpYUms0OW1Zei16MGN6Z1BPb1lsaGFpMzdybUdkTkM0YTZaZTZaMXRyaFVpZk5SYTV1U2N6dDFldkdaU2psMHR0cGdKcDhiaHpOcS1SOVdqVDBwRUpVRXByQUxwZkNyTkdR0gGOAUFVX3lxTE9jTEdoVnhHN2U4aEhtcUk4SUlWdHI5UWhHU0pseVNwSDBVMVY1cm9uTWhDcklzYm5uWk16ZmNKWHJCVWcxcmszbDJtODN0RkMycWV6NWdWdVB6MHV0UWZPTXZjRGtPeWhPXzB2YmZQRjRhYkZHZm5jN3JEWmlpcld0SXBBd3B5MEFqYURQZnc?oc=5",
+          "title": "OpenAI courts retail investors ahead of potential IPO",
+          "date": "2026-12-18"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "id": "t20261218-05",
+      "region": "korea",
+      "importance": "mid",
+      "company": "국내 기업 및 금융권",
+      "title": "현장 밀착형 '고객사 파견 AI 개발자(FDE)' 확보 전쟁",
+      "body": "현업 실무진과 바로 협업할 수 있는 파견형 AI 엔지니어 확보를 위해 면접비 50만원을 내거는 등 기업 간 유치전이 뜨거워요. 금융권에서도 현장형 개발자 모시기가 확산 중이에요.",
+      "insight": "메이크샵·플레이오토의 커머스 셀러 솔루션 고도화를 위해 기획자 옆에서 실시간으로 프롬프트와 모델을 파인튜닝할 수 있는 실무 밀착형 개발자 JD를 신설해야 해요.",
+      "tags": [
+        "FDE",
+        "파견개발자",
+        "면접비"
+      ],
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSnMxcWFhWVU1SUJHWndaRnl0b1NUVmYtQXRJbjRxbW1KV3JOM0xDUzBlZzctaVJKNmxVa21JVlpOMF9mZ1NCYUxQRm5kNUFsNWkxV29ZT29fSHoweGV2UlBZeHZfQ2xMYVB0RlVzUVVsSlpjdXV5Y1c3ZlRrcFdXQ3A2NA?oc=5",
+          "title": "“면접만 보고 가도 50만원 드립니다” 기업 ‘고객사 파견 AI 개발자’ 모시기",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01eTkxZU40RFZJNVVxLUVwLW14MnZES0VvMWpKRUpWU1NNOU9Ua09KOWpMWXFmUVpDbGY2RnVoXzRzTGFZTkZrMnlTRGd3NlR0ODZWaEFqQWVvX3BjcE1pdV8wcFB3RFpzWTczRTRET1ZmTlk?oc=5",
+          "title": "은행원 옆자리로 온 AI 개발자…금융권이 주목하는 'FDE'",
+          "date": "2026-12-17"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "id": "t20261218-03",
+      "region": "global",
+      "importance": "mid",
+      "company": "Spotify",
+      "title": "Spotify, 연말 전체 인력의 5% 감원 단행",
+      "body": "Spotify가 전체 직원의 5% 규모인 최소 400명을 감원하기로 결정했어요. 경기 불확실성과 운영 효율화 압박 속에서 연말 테크 업계 인력 재조정이 이어지고 있어요.",
+      "insight": "글로벌 테크 인력 풀에서 이탈하는 플랫폼·데이터 백엔드 엔지니어 중 국내 복귀 희망 인재나 리모트 경험자를 타깃 소싱할 기회예요.",
+      "tags": [
+        "Spotify",
+        "감원",
+        "해외인재소싱"
+      ],
+      "sources": [
+        {
+          "name": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KMzhoOGdvQkNGY2lhVkJxWTV4NWJuOGRvQ0tJMjk4anB2SUxHQ1huWVZrUGpPQ1pDTlUwVGdVeWlmWmJ4bkM2d3lubUpVd2JpSTluT3VvU0JqRmlSZHJBNkF3?oc=5",
+          "title": "Spotify to lay off 5 percent of its workforce, at least 400 people",
+          "date": "2026-12-18"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "id": "t20261218-07",
+      "region": "global",
+      "importance": "low",
+      "company": "Apple · Micron",
+      "title": "Apple과 Micron 파트너십으로 버지니아에 3,100개 일자리 창출",
+      "body": "Apple과 Micron이 85억 달러 규모의 반도체 통신 모뎀 메모리 협력을 약속하며 버지니아 매너서스 지역에 3,100개 이상의 신규 일자리가 형성될 예정이에요.",
+      "insight": "하드웨어 및 제조 반도체 중심 대규모 채용은 견조하지만, 소프트웨어 플랫폼 채용 시장과는 뚜렷한 온도 차를 보여요.",
+      "tags": [
+        "Apple",
+        "Micron",
+        "하드웨어채용"
+      ],
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEFsdlkwSkZCRGozVWZDVERmWXZRQUZmdDF6MEhreGE1MW1hTFBFY1VHdkluRG9kMGJGQ3RjUVFLTktCZVBmdmkxNzhoLUFhbUhNUUVBMkM5LS15YnpvSFMtTEhoUEF4Yktra1plY1ltcGY3YzZxV0xtTUNVeFU2Q0F6WHpkRnA4?oc=5",
+          "title": "Apple, Micron Commit $8.5B for Virginia-Made Modem Memory",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "WJLA",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQM3VKeUpqWEFnRTlXdmF3UnRxZ3JOMEYtLVBwRW1zdEd5U0stYVlzQW1pbmNQVlY0X1lma1l0aVBRaWtwZGRnOWtfZGJiVmNzcHJCYWFyYkdjQm9fTUx6ZUFRWnJrbTFyYzZ2WlkyQ3FtcE5PSGIwMm9vSTFheGVSeHJEUldOUDFWY2duWGhjNFZ5VmVkS0tNYjI5QWxvdldjSmhjTWFmZjROelc1UWhUZ2hhR2h5cUIwVm1sRGRjdWVLYlBuVXRoMkZBTW5TMGpqaUhOTmt6OFBtNDg1YkVtOHBCLVczYi1FUkNuZnBXdFIxbDk0d2p5cXR1Nm42UFc0YkxBR2ZpMA?oc=5",
+          "title": "More than 3,100 jobs tied to new Apple-Micron partnership in Manassas",
+          "date": "2026-12-17"
+        }
+      ],
+      "date": "2026-12-18"
+    }
+  ]
+}

@@ -65,9 +65,629 @@
     ]
    }
   ],
-  "updated": "2026-12-17T02:23+09:00"
+  "updated": "2026-12-18T10:31+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-18",
+   "window_days": 1,
+   "article_count": 352,
+   "engine": "gemini-3.8-flash",
+   "headline": "대기업 희망퇴직 확산 속 AI 기반 HR 전환 가속화",
+   "points": [
+    "SK텔레콤·시중은행 등 대기업 중심 희망퇴직 확대로 IT·기획 경력직 인재 유입 가시화",
+    "아마존 하청 규제 '배송보호법' 뉴욕 통과로 국내 물류 및 플랫폼 고용 모델 긴장",
+    "AI 도구의 업무 접목 및 AI 채용 확산에 따라 인재 검증과 내부 협업 도구 안정성 관리 중요"
+   ],
+   "items": [
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "우리은행",
+     "title": "우리은행 등 은행권, 30·40대까지 희망퇴직 대상 확대",
+     "body": "우리은행이 1967~1981년생 직원을 대상으로 기본급 최대 31개월치 특별퇴직금을 지급하는 희망퇴직을 실시해요. 은행권 전반에 AI 전환 맞물린 감원 기조가 확산 중이에요.",
+     "insight": "조기 퇴직하는 30~40대 금융권 인력은 재무·경영관리뿐 아니라 핀테크·이커머스 결제 기획 직무로 전환 채용하기에 매력적이에요.",
+     "action": "핀테크 및 이커머스 결제·정산 기획 포지션에 금융권 조기 퇴직자 타깃 소싱을 검토해 보세요.",
+     "teams": [
+      "채용",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "우리은행",
+      "은행권",
+      "희망퇴직",
+      "금융인재"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "희망퇴직 접수 — 금융·핀테크 및 경영지원 인력 유입"
+     },
+     "sources": [
+      {
+       "name": "뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WVkhXQzVUMldHaVVoVkwxT0poMFBmOHNVNzI0bEJwdEVpRTdDOXVUS3FLQXYzMFhuUkZsYlhIRWQ1bXQ0R3VsdjlSX255VnQwX19ORm5aVkNrTF8zdmM3UtIBeEFVX3lxTE5KQTJ2OXVlZGZIRVc3Zk9hQXNrZC1xazBBYV9pTkJ6a2xhWlo5ZW9JN3hvWE5rRVFKcVc4TUxoVnJ1bUtrWlFRTGEtaG9YVGEyTG1nMXd0V2dvQUQzVHRUYjM2Y3NTQ1RvazBaVjRoV2YtclBXaWYwNg?oc=5",
+       "title": "매년 2000명씩 짐 싸는 은행원들…30대까지 연말 희망퇴직 '칼바람'",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "SBS Biz",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTXJiQUNiZUloMVRYZUNVR1lMcjVBU0hKLURGSFFWXzBzcjNWcmpuS3VnMnpPa2gwVU9ScEk3eG9qUTVCSE5PZmxzT01UeHc2c0dR0gFYQVVfeXFMTW1UNnF1X2NqTnhTVTc4YllCWWFzSkhvcElmaElQUVhUcTVhaVVqYm9hMm9oX0JMbFVxRGxvUTFwNUloUUpiOHlhUDVsZTFwR1J6a3FyVzVVTA?oc=5",
+       "title": "우리은행, 희망퇴직 실시…기본급 최대 31개월치 특별퇴직금",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "생생비즈플러스",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtaVlXZEliUHVMTUxQdmRHX2ZCeVMtZld0MlhRdmxwYWNySkUzbzZNYjd0LUdKMDZ3LXlhYjVWYU5wZHZ1SU1hUUJBZXQzTzRzTXJya01xaTZocXlqa3NYSEpuektNeDBYN1BCSg?oc=5",
+       "title": "우리은행, 1967∼1981년생 직원 대상 희망퇴직…특별퇴직금으로 기본급 최대 31개월치",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "알파경제",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Qc3VmMmhlQndqcFpMaXl0dXUzelZRdmNpUjJBX1BEWHZPOVA2TG44cGhMZTlDV0V6Qm9RUV9zdk1xNXk0U2ZsdzNybW5UWWQ1YkQta2xIYTdOU1FKZFBKUWpNbTFiVVFDSFZBQ2NB?oc=5",
+       "title": "우리은행, 45세 이상 희망퇴직…특별퇴직금 최대 31개월분",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "쿠키뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzMVZiZ3RoQkxPOWZtY1ZGVTRibUk2RTVsTGY0eUJqWVVETkJIa1UtSmsxVndYNDRVUGVLR2NRMGRxUHF6ZlI1dGxEQ1VOTjM4SVVxVmZSdDZxVzBaWDM5WlAxcw?oc=5",
+       "title": "80년대생도 짐싼다...AI發 은행권 희망퇴직 러시",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "뉴스스페이스",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56SU9kLUdxLS1CU0FEQnBvaDV1TUpsTldDc3NIaFhXOXhFY1JOdE92b25SU0REQUl2RG1HbjcxWGRjT3ljU3loWnBDZ1duMG9pTzRJMjl4Nnk2aTRHTmd4Zg?oc=5",
+       "title": "[이슈&논란] 순이익 19조6000억원 벌고도 30대 직원까지 희망퇴직 \"신한 39세·농협 40개월분\"…AI 핑계로 빨라지는 은행권 인력 감축",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "시사 앤 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPQzJ0WFZ0SFZSYjIwMW1ReVM4WnA2ZDNPV3hjTkRLNWxvanFROHFSdC04YTVsbHVFWnZBRWNpWkRNc1NYNW9keXkzNkY?oc=5",
+       "title": "우리은행, 28일까지 희망퇴직 신청 접수",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzQyeFFpdVdjd0FxbnNOT0huRVVFYjFLZzRpZm9DU0o2TTlOeWw3eXlPdWNTVnJfM20xTTRiQl9BZXlVTVpiREMyalM2QjV6bWhGbWVxNG83S1dCbWZJTndaSm5yT0dqbHlwbTJmUUJVSUFxNnpQWjRZdWgxb1NOVdIBlAFBVV95cUxPVXNmX19kWGJqdXUzUDJSUVRmSWt0cE1fNXlyelVrNlFodTJEUjgzQ09xOG5ia3pmalk0Q2I4MGZiMG52M0tVbXdET3NyaEtNaExPTDRWRHNwZC15bHpHemZ1WE95YWVJeThpNzVpTTFORGVLbXFRbXI4SzEzVlM4djRadE56YnZmTVB0c3pSdThSS3pu?oc=5",
+       "title": "우리은행, 희망퇴직 접수… 최대 31개월치 기본급 지급",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "이코노미스트",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kS08xazVWYUp6aWJrSnBtRmNrTnVhZnowOWE0UFVHaWRfd0Nrby1wY0M3OXltLXBjdEdnS3JxbVVhTC1JdUlJaG9kalNLRnFWbS1NOGFMSFFlSGk4b0lVOHBB?oc=5",
+       "title": "‘점포 감축’ 넘어 ‘AI 세대교체’로…은행권 희망퇴직, 달라진 풍경은",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "연합인포맥스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdWZWX0J4MXcxSkhPd3FUZS1QS1llLTg4NHZIV1kwWGRsTGdrWVhCeW5rTWVkUEY2ZkwzN2l1Mm9RVnFHN3J0ZHI3N0FUbWRyZjVFOGh1UzJsUkpwWUtJNGpVbnRqWU9DcVZteGstTHY?oc=5",
+       "title": "우리은행, 희망퇴직 접수…최대 31개월치 특별퇴직금 지급",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "연합뉴스TV",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jQzFVNXVOR1hoNFVJSTZyMlI3cm52ajF0NDRoeHI2U2ZmYTJ0akdnQVRweWxvQlNvYnZaVlNsekJPSjMzUnIybUJxeWRXMTR0NnNQZktlTkJleWdsWEV0QnVjVXdMMEk?oc=5",
+       "title": "우리은행, 희망퇴직 실시…최대 기본급 31개월치 특별퇴직금 지급",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84YVNsWmk0NUhzNWtHX1VTUTRHeHkxQ0tMQmlSenBKVDlkZzc0RlV0bFVzMnBtZHJOZVFjMVdGdWpabnlSZHh1LWVjcEgzRXVrbjE3am1vOGpmalNOUHhsX2ZR?oc=5",
+       "title": "우리은행, 희망퇴직 신청 접수…최대 31개월치 특별퇴직금 지급",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "파이낸셜뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDRnFJeGdYQmY3Z2dwQzFuUkpQM2dSZnUzX3pPS092Ni12bmZTeHpzUmtaYjMtSk0xQ1hWUFhyRllvZG9OemZNMFJ2dlVkVEVCVUlWcEo0ZjJvQQ?oc=5",
+       "title": "우리은행, 희망퇴직 실시...\"1967~1981년생 직원 대상'",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3BDR2YwS20wU2lzS3VhTVRoYUJrT0RMTEV5ZHFsSmQwSW9NemMzMzl6UWNvY05tczZ6dkZ6eEU0UUlMTkNZYnNjYWh0Nk5WVW44SktNdFFORDhEVTNyQzcxeXdBRUpVYzFXaWFJMWtXQ00zckUzcWdwbkZpdmtINw?oc=5",
+       "title": "30대까지 희망퇴직 대상에…수억원 들여 몸집 줄이는 은행들",
+       "date": "2026-12-17"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-01"
+    },
+    {
+     "cat": "ecom",
+     "importance": "high",
+     "company": "아마존",
+     "title": "뉴욕시, 아마존 겨냥 '배송보호법' 가결…물류업계 초긴장",
+     "body": "뉴욕시의회가 아마존의 하청 배송 방식을 직접 규제하는 배송보호법을 통과시켰어요. 쿠팡, 배민 등 국내 물류 및 이커머스 업계도 규제 영향권에 대비해 긴장하고 있어요.",
+     "insight": "몰테일·스윗트래커 등 배송 및 물류 계열사를 운영하는 커넥트웨이브 역시 물류 위탁 기사 처우 및 법적 리스크를 선제적으로 살펴봐야 해요.",
+     "action": "물류 및 배송 파트너 계약 구조와 외주 인력 운영 가이드라인을 사전 점검해 보세요.",
+     "teams": [
+      "노무·ER",
+      "인사기획"
+     ],
+     "tags": [
+      "배송보호법",
+      "아마존",
+      "물류규제",
+      "하청리스크"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16UVRCMkRBXzVBWXczWDBJOXUxaEJtZHlKMmgxNDk2eXdnVnNBRDN1V3o3eHV4d1phQnFBdmU1OVplMFZDcThWX19hWUFsVjVrSlFqUE5VUWg5ZUXSAWBBVV95cUxQN2d2ZnBOdWd6ekVOcHVwV1lkZzRTMHExX2RqNTlsZ0hDVlh2UGVLcnBpT3NQa3AxOWwtWWlLYktISnRDVWtKcm1hbHp3NU1xb1FUUHo2elEzQ2JUVWs3OTc?oc=5",
+       "title": "뉴욕시, 배송보호법 통과…아마존 \"배송비 5달러 늘수도\" 반발",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVR3VFUtV1duNXpFMEhVUW1kNTFZWUQ4Ty1hNU9Wb1VhR0dXSlpUWmpnMTJlcTI2VXlJdjByb01mN1hJN2tuTDM3V0RRakVac2RBQ2czN1pMVkVQUHpCNjQwZ1ZIdjI2LUgtbk5yeU4zWVpuZUNEaXplN21aSjl3UA?oc=5",
+       "title": "뉴욕시, 아마존 배송 방식에 제동…맘다니표 법안 가결",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "뉴스핌",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FNHBlTjA3cnUydERhdHVFYXYtanpBQVZGT1dFUEFmVnRkUkhGYzJTLXdPWGpMcUVRcWFlaUpoWEN4NHdNeFdkaTF4UW1MWkhmd3VXZ0RuMXJKY1hD?oc=5",
+       "title": "[미국 특징주] 뉴욕시 의회, 아마존 '하청 배송' 규제 법안 통과",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "공정뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsb3k1OEN5dTZyX0hPYkdhNlRVOEdBZkQ0STgtcmRaZVU2RmpEUVVRUHd1V1M5QWJVTVVwVEJ1VkhhQU1uX0xjZEtmeXVSblFXTFh2b002U3lVQ1MyazJEVFRGb0xiMEpp?oc=5",
+       "title": "美 뉴욕시 ‘배송보호법’ 통과 임박… 쿠팡·배민·CJ대한통운 韓 물류·유통업계 ‘초긴장’",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "한국일보",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqS3cyUFVQOEhuQzFLckwyQWc2N1FNUk1qZW9LUVNwTDRzbU1oSWNSZDhJcEJBQnN1M0pWMzZKOEJYTTZEOGpWQ1BnT1dVSXpXOXdkbE1GQlNyVnhTdFZVb3FNbm5GcjQyRy1FdkRla1FGMEnSAXNBVV95cUxQakt3MlBVUDhIbkMxS3JMMkFnNjdRTVJNamVvS1FTcEw0c21NaEljUmQ4SXBCQUJzdTNKVjM2SjhCWE02RDhqVkNQZ09XVUl6Vzl3ZGxNRkJTclZ4U3RWVW9xTW5uRnI0MkctRXZEZWtRRjBJ?oc=5",
+       "title": "뉴욕시, 아마존 겨냥 '배송보호법' 통과 임박...미 대도시로 확산되나",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "헤럴드경제",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LLTU3X0tFOGxjYjhidWlrWGhsMHRTdFNoVHdaNTFQWm5HN0poVnVLZ05LSmpZOFpLYm5jTjQ5XzNKazNaR084LU5jcVhoX1JzQXdzOFpR?oc=5",
+       "title": "하루 택배만 2000만개…아마존 하청 기사들에게도 ‘우산’이 필요합니다 [나우,어스]",
+       "date": "2026-12-17"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-03"
+    },
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "SK텔레콤",
+     "title": "SK텔레콤, 대규모 희망퇴직 여파로 4분기 적자 전환 전망",
+     "body": "SK텔레콤이 대규모 희망퇴직 실시에 따른 일회성 비용 반영으로 4분기 적자 전환이 예상돼요. 회사는 인력 효율화를 통해 내년부터 큰 폭의 이익 개선을 노리고 있어요.",
+     "insight": "통신·IT 대기업 인력 재편에 따라 대규모 전문 인력이 시장으로 유입될 가능성이 높아요. 플랫폼 기획 및 데이터 관련 우수 인재 영입 타이밍이에요.",
+     "action": "SK텔레콤 출신 인력의 시장 유입 현황을 모니터링하고 인재풀 소싱 파이프라인을 점검해 보세요.",
+     "teams": [
+      "채용",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "SK텔레콤",
+      "희망퇴직",
+      "인력감축",
+      "IT인재"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "희망퇴직 단행 — IT·통신 전문 인력 대거 시장 유입 예상"
+     },
+     "sources": [
+      {
+       "name": "한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pMXV4MXFLYVY4NkN3Y0tvQmdncHdOYkJyemx0TU9Id3RDRGV5LW9jeG1vQVdHRnVNZXhMWTU3QmFleUprUFRSTGdSNkJmVzZEZmYzREV0OEhxQQ?oc=5",
+       "title": "\"SKT, 대규모 희망퇴직에 4분기 적자전환…내년 이익 반등\"-IBK",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "매일일보",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETEdrN3VRY0NsWTBfZk9Qalk5ZDdzQnU3YVpUT0dmckFSc3NtWnBZQUNzN2xNdXZienp5cnV6RWRJdG5VaGMtV1F2anVWWmtvUjcwYmVONWZ3NEx6Szg4cWhCUEI?oc=5",
+       "title": "IBK證 \"SK텔레콤, 4분기 대규모 희망퇴직 비용에 적자 전망…내년 영업익 48%↑\"",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "매일경제 마켓",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xaWZfa1lWN1dMREFZSTRHbzRwQUhLNVBxLWVmU2E4Tk80VGhKN0hLVTVMTDI1anB4cTRLdU4wb3QtekowNnNMRlZkejRKdDNLY0E?oc=5",
+       "title": "IBK증권 \"SK텔레콤 4분기 적자전환 전망…희망퇴직 비용탓\"",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaklXOWlBZ1l2Z0E2NjMzU2ZqUldINFpRMzk5VmV5YVl5NVdJZmlMUkhPT3JQXzdmRnpxeFVuVnpISDI5R2hqbGx0bTdMWXdoa3lLZXZ0cXZDLWxkbGU2VnNFSW5TOUYwSl9hdW84c0tLbGNJVEw1bXBYY2prMUp2OA?oc=5",
+       "title": "SK텔레콤, 대규모 희망퇴직에 4분기 적자…내년 이익 반등 기대-IBK",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "이투데이",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ycmhBMUI1X2JoeFpLZ3UzS3lFaUduUDluQUpyejdKdzFEUFNmOXhlcGVBX1FDT2ZDRUJNMXg5ZkUyTzE0MGRUajF3SVhsTlZmcGNnTA?oc=5",
+       "title": "IBK투자證 \"SK텔레콤, 희망퇴직 비용 털고 내년 큰 폭 이익 개선\"",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-00"
+    },
+    {
+     "cat": "work",
+     "importance": "high",
+     "company": "마이크로소프트",
+     "title": "MS 아웃룩·애저 장애 지속 및 클래식 아웃룩 2035년 연장",
+     "body": "마이크로소프트가 최근 한 달간 애저와 아웃룩 먹통 사태를 겪은 가운데 클래식 아웃룩 지원을 최소 2035년까지 연장하기로 발표했어요. Copilot 사용자 수는 급증세예요.",
+     "insight": "전사 업무 플랫폼인 MS 365 서비스 연속성 리스크를 상시 관리하고 대체 협업 수단 및 인프라 가이드를 정립할 필요가 있어요.",
+     "action": "사내 M365 협업 도구 사용 가이드와 통신 장애 시 비상 연락망 체계를 업데이트해 보세요.",
+     "teams": [
+      "인사기획",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "마이크로소프트",
+      "Outlook",
+      "M365",
+      "시스템장애"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "TIKR.com",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMU1NRG1nb2ZDWW80R0JVUlhxMjkwVHpOR09VT251Ti0weHB1R2VvczIydGd5SldpTmFXdWFhOTlPZTFnZHd0a2ZZeDRXSDU2V05rWEwtVml6dVRHZVBQNmI4d1dDVklMd3dDdlY4YTEzQ244V0VEbVpZYV9tb09JTWlBM0hVS3JFQUUzNkpEQ3AySmtxZWhNb2FUWGtSSjc2ZGp6VHdBdV8tT3IyNlZmWklPWUNuZ2dhbnFNRmZWbmp4UTViYVdiVmkxaEVnWlZsTDNIQVRZRU4wZXFt?oc=5",
+       "title": "Microsoft의 Copilot, 상업용 주간 사용자 8천만 명 돌파…1년 전의 두 배. AI 구축 비용을 충당할 수 있을까?",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "디지털포커스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYmx0ZE1QVmRMWVBwakwxN0s5QndsTlBfbDZyWENPUlU5ZDN0allKM3Z5YXhnZk0yZ1dpdU9na3Nla09BNFdFUFFBbGpuNFdrWGtKNU81MFhlYUFMOFlwQkp3bDBVYmZwUXBIelkwUE4?oc=5",
+       "title": "클래식 Outlook 지원, 최소 2035년까지 연장",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZNTWRhQWpGekpjeEFlaUxjcDVpVlA0VzVvYncwc1NLMjB4ZmdKcl9jdE15ckZtcXh0blNJYVZYMWJ3UEluYndGSGx3THM2SzdMMlBMYnNNM2tXLUMxQ0lSeGkySzJYTUZTWW9GWU1jV3VGS28wYmdadEtKcmxCNEtn0gGWAUFVX3lxTFA5clpfUDItS3RQU0xWc2VlLWE0TzhXNUZkUklFd2FEY2lPOEV5TUpWSEltN1hKeEZ5Q1VqcGZ0VEI0YzFUcVA2NGtNWkh1UG1FaFV5YzdtZEpDN1g2UXFuLXA1Nl9iRmdoaEIzLUx2T2tQM3RqRmNvODNwTW82U3NyOENwNW1KWjBNbTdYMDFDS2xlZW9QUQ?oc=5",
+       "title": "애저·아웃룩 먹통, 웹서버 해킹… 한 달 내내 진땀 뺀 마이크로소프트",
+       "date": "2026-12-17"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-04"
+    },
+    {
+     "cat": "work",
+     "importance": "high",
+     "company": "업계 전반",
+     "title": "AI 기반 채용 시장 확산과 '진짜 인재 검증' 과제 부각",
+     "body": "AI 도구를 활용한 서류 작성과 면접 준비가 보편화되면서 지원자의 실제 실무 역량을 검증하는 것이 기업 채용의 최대 화두로 떠올랐어요. 과거 AI 면접 성차별 사례도 재조명돼요.",
+     "insight": "형식적인 자소서나 과제 평가는 변별력이 낮아지고 있어요. 다나와·에누리 등 각 계열사에 적합한 실무 중심 대면 검증 및 코딩 테스트 고도화가 요구돼요.",
+     "action": "채용 프로세스 내 실무 과제 검증 방식과 AI 활용 가이드라인을 재정비해 보세요.",
+     "teams": [
+      "채용",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "AI채용",
+      "역량검증",
+      "채용트렌드",
+      "면접"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EbTZ2dXYzZk02NzE3T21GcFdXOFZaQmJlcVBpZXNFdmp2Y1JnN2RQa2tkSnRIMERKS3kxZzg3eDZHUGpHWDFPNlkzREVlbGEzV1ZDTWF3?oc=5",
+       "title": "AI 확산 속 내년 채용 화두는 ‘진짜 인재 검증’",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWd4LXEzcEtna1hFN0lzcUhuNjVDQnRpQTdCZlI2OHRGQklwdFhwdHpVVV95QkJPYTJ4UzNxWWo1dWMyNk9jc25ORHBtX0Nkc0ZLMGI2OF85aVExeHdmaTlydWU4QkdOYVB5d3JvQWpIRFRab3FiTlJ1b3VBWHY0ekNYTQ?oc=5",
+       "title": "잘나가던 개발자도 양극화… AI 개발자 몸값 1.6배",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "JTBC",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13ZTdsMzkxczYwV0M0c3RsbjlaNUFFYWFRM0ZvV2c1UFpJQWVSMHlncXZuSU51N0Yzc0gzOVNISDIyOWJ6YmE1ZWw2dy11dVpObXpsQQ?oc=5",
+       "title": "‘AI 채용’은 남성을 선호해?…성차별 논란에 ‘자체 폐기’",
+       "date": "2026-12-17"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-05"
+    },
+    {
+     "cat": "trend",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "연말 근태 마감 및 PC-OFF 시스템 연동 체크포인트",
+     "body": "유연근무제 확대에 따라 연말 근태 마감, PC-OFF와 급여 시스템 연동, 연말정산 사전 점검 체크리스트에 대한 HR 실무 관심이 집중되고 있어요.",
+     "insight": "하이브리드 근무를 유지하는 그룹 내 IT·기획 인력의 근태 이상 유무를 사전 파악하고 휴가 촉진 및 야근 한도 준수를 점검해야 해요.",
+     "action": "전사 부서별 잔여 연차 사용 독려 현황과 12월 연장근로 한도를 체크해 보세요.",
+     "teams": [
+      "보상·복리후생",
+      "인사기획"
+     ],
+     "tags": [
+      "근태관리",
+      "PCOFF",
+      "연말마감",
+      "유연근무"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/efficient-time-and-attendance-management-automation-2026",
+       "title": "2026년, 근태관리를 효율적으로 하는 방법과 자동화 도입 절차 2026년 기업의 HR 환경은 빠르게 변화하고 있습니다. 혼합 근무제가 일상화되면서 사무직, 외근직, 교대근무 인력이 한 조직... 2026-04-27",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/pc-off-attendance-payroll-integration",
+       "title": "PC-OFF 프로그램과 근태관리·급여 시스템 연동 방법 및 구축 가이드 사무직 근태관리에서 PC-OFF 프로그램은 계획된 근무일정을 기준으로 PC 사용을 관리하고, 출퇴근기록, 휴가, 연장·단축근무... 2026-0",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/year-end-tax-settlement-attendance-payroll-checklist-2026",
+       "title": "2026년 귀속 연말정산 준비, 근태관리 및 급여 데이터 체크리스트 2026년 귀속 연말정산 시즌을 앞두고 기업의 HR 담당자는 개정세법부터 임직원 인사정보, 연간 급여 지급 내역 등 다양한 데... 2026-12-",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/monthly-year-end-attendance-closing-checklist",
+       "title": "월별·연말 근태 마감 절차와 실무 체크리스트 매월 급여 지급일이 다가오면 인사담당자는 한 달 동안 쌓인 출퇴근기록과 휴가, 연장근로 내역을 확인하며 근태 마감을 준비합니다... 2026-12-04",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/attendance-app-tardiness-early-leave-absence",
+       "title": "근태관리 앱을 활용한 근태기록 관리 방법 및 실무 체크리스트 직원별 근무일정이 다르거나 유연근무제를 운영하는 기업에서는 동일한 출근 시각만으로 지각 여부를 판단하기 어렵습니다. 특히 시차... 2026-12-03",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-09"
+    },
+    {
+     "cat": "labor",
+     "importance": "mid",
+     "company": "국회",
+     "title": "고객·입주민 갑질로부터 근로자 보호하는 법안 발의",
+     "body": "입주민이나 고객 등 제3자의 괴롭힘과 폭언으로부터 감정노동자와 현장 근로자를 회사가 직접 보호하도록 의무화하는 근로기준법 개정안이 국회에 발의됐어요.",
+     "insight": "CS 센터와 물류 현장을 운영하는 그룹 계열사의 경우 고객 폭언 대응 매뉴얼 및 피해 직원 심리 상담 지원 체계를 정비할 필요가 있어요.",
+     "action": "CS 및 고객 접점 부서의 감정노동자 보호 규정과 분쟁 매뉴얼을 사전 점검해 보세요.",
+     "teams": [
+      "노무·ER",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "근로기준법",
+      "직장내괴롭힘",
+      "감정노동",
+      "제3자갑질"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "월요신문",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mZlByRVZzbUVPU0tTU0FfVzhOM1JmaTFhdUZIVEh6Y3F1b19MaHFVZ3Yzdm9CT1dhY1I5S2w5eEt6eEIxOXVFWGpBVUZpUUhEQVRfZ2h0X3UyZjQwVU5yZnlscXVDOHJFY2c?oc=5",
+       "title": "입주민·고객 괴롭힘, 앞으론 회사가 보호해야…이광희, 법 개정안 발의",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "청주일보",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByWlAyQnFDTFo4RkVxMHlqbWtickI5QkppeDN3elZBX2pCQVZoeUZQSlRfSkZieXR0UWJBWndMb0kwREJqSzBxdGhGMjFXSWVod1dCUF90aFN4cE51VERDTkhIN3NJWHhLT2c?oc=5",
+       "title": "“ 경비원 · 미화원도 보호받는다 ” 이광희 국회의원, ‘제 3 자 갑질 방지법’ 대표발의",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "뉴스워커",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OE04eVFmV3ZpTzZhNVdSc3R0UVVFUXFYZDQ0TVVmRC1xaExrZUljQm85VDBsZVhRU3ROUXZqem9ZSi1uTmRMaFRrMFFDdkZhT3hpb1dUcmxsSkxGYlJDWlNGdTctcHQ1NzN4bUFwWmnSAXRBVV95cUxOaHUxaHZ1WEZKZDZ4Y0g4QU1pT2tnb1B3Y3BiR3VZQVktLXR5YTJRT2VoNmdfRmdkUTNNcGZITUZrMzc3YlpuSnVKaGlYUEM3amFEc290dGg5X19vUHNZWEtDczN3dUViQV9Ec1ZtM20xY0JWVw?oc=5",
+       "title": "[뉴스워커_이광희 의원] 입주민·고객 갑질에도 노동자 보호…‘제3자 갑질 방지법’ 발의",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "파이낸셜뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yLTRIS0NrRzhtNHlxaUI4X2txaGZ0SXJvZDd4Wm82VjE1d1pBbmxSVkZHbzNXWEFLc0FDdUpVZWtBMFN4WXQtc2JSTUhqR3FDdVNmMWVSRDJ1Zw?oc=5",
+       "title": "경비·미화 노동자 향한 갑질 잇따르자..與이광희 '제3자 갑질 방지법' 추진",
+       "date": "2026-12-17"
+      }
+     ],
+     "date": "2026-12-17",
+     "id": "20261218-08"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "앤트로픽",
+     "title": "앤트로픽, 클로드 음성 입력·업무 자동화 기능 확장 발표",
+     "body": "앤트로픽이 클로드(Claude)에 빠른 쓰기, 실시간 번역, PC 전반 음성 입력 도구를 도입했어요. AI 도구가 단순 질문 응답을 넘어 실행형 에이전트로 진화하고 있어요.",
+     "insight": "직원들의 업무 생산성을 끌어올리기 위한 생성형 AI 툴킷 활용 교육을 확대하고 사내 정보 유출 방지 기준을 병행 수립해야 해요.",
+     "action": "직원 대상 생성형 AI 도구 활용 교육 프로그램 및 데이터 보안 준수 서약을 기획해 보세요.",
+     "teams": [
+      "조직문화·HRD",
+      "인사기획"
+     ],
+     "tags": [
+      "클로드",
+      "앤트로픽",
+      "생성형AI",
+      "업무생산성"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "AI타임스",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nZHV0ODhzRVV1SHdtaEJuTEFjS2tNRnhCMVJKcDZiMDFCLWhlSjh2YzZxQW9wTnY5ZXJSeExQc0ZuVHdDRFgwaUw1ejg0UnU3dmlybjh2SlViRkdBb2pBQTJzSVplaW9GY2c?oc=5",
+       "title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "데이터넷",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85Mzl4RmNEYjd5bnJsckNlZHh2TDFfR2FLWVJOSmJwY0IwcWVCeTVhRkZqTVJnRlVYTzJPMGVPN214S0ZJRzI1Tldtb3RmRzhCclZDV2sySWZyV1U1bU9sSlNHYi1zSG1ZOGJlQg?oc=5",
+       "title": "앤트로픽, 클로드 음성 인터페이스 확장 ··· 업무 자동화 강화",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNHE5b2NfTlpRcVBpeWNvejYwd3JNZmJZWjAydTFaNDcwSDlKYkVIdVliMEJOUVBydzJaV1RfVTVzTlZLZ3o0UUpyUWczNXk5dnVTcUZBb3hBVm1LSUN1WnVad0JTQzNGdzhJS2VSNF8za21OOEt3SVNRTTdZRG5lSzdPT3c5c1JybFg0cnNSR2NPV3lnX1E?oc=5",
+       "title": "Anthropic, Claude 빠른 쓰기와 실시간 번역 베타 출시",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-06"
+    },
+    {
+     "cat": "ecom",
+     "importance": "mid",
+     "company": "G마켓",
+     "title": "G마켓, 티메프법 대응 '직접 정산' 전환 및 AI 협력 강화",
+     "body": "G마켓이 티메프법 이슈 속 위탁 정산을 떼어내고 직접 정산 체제로 전환하며 오픈AI·메타와 파트너십을 맺었어요. 반면 롯데온 등은 결제 수수료 부담을 안고 있어요.",
+     "insight": "이커머스 플랫폼의 정산 체계 변화와 AI 커머스 전환은 관련 개발·정산 기획 인력 수요를 자극하고 있어 경쟁사 동향 주시가 필요해요.",
+     "action": "셀러 정산 및 결제 시스템 관련 내부 인력 역량과 보상 경쟁력을 확인해 보세요.",
+     "teams": [
+      "채용",
+      "인사기획"
+     ],
+     "tags": [
+      "G마켓",
+      "이커머스",
+      "티메프법",
+      "정산시스템"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "딜사이트",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZVU1jZGlxWTdsTDd0VFBCeks2dUQtMldTS25ZbzBaR2UxYjl5VC03LWFVWElMbFJHaDNpOFp0SlU0dWdMcHBPZG4xNmI1SDQ?oc=5",
+       "title": "[티메프법 마주한 이커머스] [G마켓] 위탁 떼고 직접 정산, 적자 터널 속 수수료 절감 '기대'",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "딜사이트",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRbVZTMEdOVDIxMUdDNVpHQ0ZrYWJrTG1uRjVtT1dMNUNkbmc0S3kwYlpBbXo1V2FMTGRQT25uUzlkbi1SNm9sTm5RUEZ5d1k?oc=5",
+       "title": "[티메프법 마주한 이커머스] [롯데온] 판매대금 지급도 토스에 위탁, 흑자전환 문턱서 결제비 변수",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "메트로신문",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUekY1dUJLRDNid1pYN3pqZjNNLWxObHM3WWdzYkhMUHdWSjJyUWw3NWFRa1kzZ29LcVZNMlY5eEVsSFctblZYbWJhekV5WWNqSTVTZU9Da0hYd3lBb1J6Wg?oc=5",
+       "title": "G마켓, 오픈AI·메타와 잇단 협력…AI커머스 고객 접점 확대",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-07"
+    },
+    {
+     "cat": "market",
+     "importance": "mid",
+     "company": "대신증권",
+     "title": "대신증권, 사전협의 없는 희망퇴직 대상 확대로 노사 갈등",
+     "body": "대신증권이 노조와의 사전 협의 없이 희망퇴직 대상을 넓히면서 노사 갈등이 고조되고 있어요. 증권업계 전반에서 실적 및 AI 도입에 따른 인력 재편이 이어지고 있어요.",
+     "insight": "증권·금융권의 자발적·비자발적 이탈 인력이 증가하고 있어 데이터 및 파이낸스 인재 채용 풀이 확대되는 기회예요.",
+     "action": "증권사 출신 데이터 분석 및 사업기획 경력직 인재풀을 검색해 보세요.",
+     "teams": [
+      "채용",
+      "노무·ER"
+     ],
+     "tags": [
+      "대신증권",
+      "희망퇴직",
+      "노사갈등",
+      "금융권"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "mid",
+      "signal": "희망퇴직 확대 — 파이낸스·데이터 전문 인력 이탈 가능성"
+     },
+     "sources": [
+      {
+       "name": "FETV",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSjFRT1J4Rld6RzkxRDRHa2JKcndRT1A3S3JWajRzN0F1VGdpSmlDclNFVHpneTZPS3JpZnh4SVZpSTEtRXlBRTdza2JSM0ZhOE5KRmFlUTduSm0xQ2h4NC0xc1RibDI4?oc=5",
+       "title": "대신증권, 희망퇴직 대상 확대 \"배려 차원\"…노조와 '사전협의 부재'",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "디지털데일리",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jYzVJNC1TaGhyelNnenJ2WkxPeS16M05zR2FQUVVuM3UzXzBaYmxFQV9pTkFyR3Z1Sk5sVW05MWEwVW11cE5lTHRXdjJURHNzOVdST2JxX0lYNVROeU5IRk5iUW0?oc=5",
+       "title": "“대신증권 희망퇴직 확대, 미래에셋은 퇴직급여 소송”…증권가 노사 갈등 고조",
+       "date": "2026-12-17"
+      }
+     ],
+     "date": "2026-12-17",
+     "id": "20261218-02"
+    },
+    {
+     "cat": "labor",
+     "importance": "mid",
+     "company": "고용노동부",
+     "title": "단시간 근로자 휴게시간 선택권 등 근로기준법 개정 동향",
+     "body": "4시간 근로자의 휴게시간 선택권을 보장하는 개정안과 난임치료휴가 유급 확대 등 모성보호 및 단시간 근로 개선 정책이 추진되고 있어요.",
+     "insight": "물류센터 알바 및 단시간 계약직 인력이 다수 포진된 계열사의 휴게시간 설계와 취업규칙 반영 여부를 확인할 시점이에요.",
+     "action": "단시간 근로자 계약서와 휴게시간 운영 실태가 최신 기준에 부합하는지 검토해 보세요.",
+     "teams": [
+      "노무·ER",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "근로기준법",
+      "휴게시간",
+      "단시간근로",
+      "노무정책"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/weekly-hr-news-2026-december-week-1",
+       "title": "2026년 12월 1주차 HR 소식 | 근로기준법·근로감독·노동시간 단축·청년고용 시프티 주간 HR 소식 - 12월 1주차 2026년 12월 1주차에는 4시간 근로자의 휴게시간 선택권을 보장하는 개정 근로기준... ",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/weekly-hr-news-2026-november-week-4",
+       "title": "2026년 11월 4주차 HR 소식 | 남녀고용평등법·야간노동·임금체불 시프티 주간 HR 소식 - 11월 4주차 2026년 11월 4주차에는 직장 내 성희롱 제재 대상 확대와 난임치료휴가 유급기간 ... 2026-1",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-10"
+    },
+    {
+     "cat": "trend",
+     "importance": "low",
+     "company": "업계 전반",
+     "title": "연말 평가서 최종 마감 전 점검해야 할 핵심 5가지",
+     "body": "연말 인사평가 시즌을 맞아 평가 오류를 줄이고 객관적 데이터를 기반으로 피드백을 완성하기 위한 연말 평가서 작성 가이드가 HR 실무에 공유됐어요.",
+     "insight": "그룹 내 연말 성과평가의 공정성을 확보하고 평가 편향을 예방하기 위해 평가자 사전 안내가 필수적이에요.",
+     "action": "팀장급 평가자를 대상으로 객관적 평가 기준과 피드백 가이드 리마인드 공지를 발송해 보세요.",
+     "teams": [
+      "인사기획",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "인사평가",
+      "연말평가",
+      "성과관리",
+      "평가오류"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "오프피스트",
+       "url": "https://www.offpiste.ai/articles/연말-평가서-작성-완료-버튼-누르기-전-확인해야-할-5가지-2879",
+       "title": "연말 평가서 작성 완료 버튼 누르기 전 확인해야 할 5가지",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-18",
+     "id": "20261218-11"
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "window_days": 1,
