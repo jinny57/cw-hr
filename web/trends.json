@@ -1,8 +1,452 @@
 {
  "meta": {
-  "updated": "2026-12-18T10:43+09:00"
+  "updated": "2026-12-19T10:22+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-19",
+   "article_count": 138,
+   "engine": "gemini-3.8-flash",
+   "headline": "글로벌 테크 구조조정 속 AI 인재 프리미엄 지속",
+   "summary": [
+    "Spotify와 Qualcomm 등 글로벌 테크 기업의 감원과 나이키의 채용 동결이 이어지고 있어요.",
+    "일반 개발 수요 축소와 달리 미국 AI 엔지니어 중위 연봉은 20만 달러를 돌파했어요.",
+    "Anthropic 영국 법인은 1인당 평균 급여가 120만 파운드에 달하며 AI 프리미엄이 심화돼요."
+   ],
+   "numbers": [
+    {
+     "value": "5%",
+     "label": "Spotify 감원 비율",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "Mashable",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KMzhoOGdvQkNGY2lhVkJxWTV4NWJuOGRvQ0tJMjk4anB2SUxHQ1huWVZrUGpPQ1pDTlUwVGdVeWlmWmJ4bkM2d3lubUpVd2JpSTluT3VvU0JqRmlSZHJBNkF3?oc=5",
+       "title": "Spotify to lay off 5 percent of its workforce, at least 400 people",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "value": "20만달러",
+     "label": "미국 AI 엔지니어 중위 연봉",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "AI타임스",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14SVhNM2VuMWotUDFSRzJXQ1ZnOGp2QUxra0ZUZGhjMHNMMEdfQjNJcnJib2dPZFVheW0wMjI0R0lZeEpnOTh4SU1jSXVCckZWZ1RzWTR0S2I3dklPenlSbHhkM1dScWNQX1E?oc=5",
+       "title": "채용 한파에도 AI 엔지니어 몸값 상승...미국 중위 연봉 20만달러 돌파",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "AI 매터스",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fRmlISTZ1NFUxaXJ5OXFhYWJWZnFpVlM0Z1BYN1NKZkswZWRPMFhNRk50U09aRTZueHllV1BRNE95TEwzdGhRczJjblMxTC1QN3g2Vg?oc=5",
+       "title": "美 AI 엔지니어 중위 급여 20만 달러…신규 채용 포함 14.3% 상승",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "value": "£1.2M",
+     "label": "Anthropic UK 2025년 1인당 평균 보수",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdTU2enc5YkJWalFZaFRqMkJlc3FYSUZsTWY5ZW9uZGtqblFubGN5WVZxTnF5aklITHpJbnJkWU50TXZUM2prOENSZFd1RGxpS3JjM2JUMW5TQ1hkRndYZDVhOThJMzN2eXBUYkhBTTE3LWlfX3pGZ0NBajJaUjAteDg4Wl9NT01Wc0ZKLWtITWREcE5ZU0pzRGdZbVlsYkVuYjN5OGVB?oc=5",
+       "title": "Anthropic UK Filing Shows Workers Averaged £1.2M in 2025, More Than Double 2024",
+       "date": "2026-12-19"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Spotify",
+     "kind": "감원",
+     "size": "400명",
+     "pct": "5%",
+     "note": "전체 인력의 5%인 최소 400명 감원을 단행해요.",
+     "sources": [
+      {
+       "name": "Mashable",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KMzhoOGdvQkNGY2lhVkJxWTV4NWJuOGRvQ0tJMjk4anB2SUxHQ1huWVZrUGpPQ1pDTlUwVGdVeWlmWmJ4bkM2d3lubUpVd2JpSTluT3VvU0JqRmlSZHJBNkF3?oc=5",
+       "title": "Spotify to lay off 5 percent of its workforce, at least 400 people",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "company": "Nike",
+     "kind": "채용 동결",
+     "size": "",
+     "pct": "",
+     "note": "매출 감소세가 지속되며 채용 동결 및 출장비 삭감을 결정했어요.",
+     "sources": [
+      {
+       "name": "WWD",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVQwMGpIQjZuR0hoSHdyMzlZQnd4cjNrUTJORTRxRE5OOWYxZjJhZE1tYlZqcXJoNkJyeXAtYW1TUmttblF5el9RaGhfUVA5aUNobkJBaWJMa19KdkY4bkpFWVg2ODhwTUhTa3A3emhFTk5Tb1A1a3pmSHhEY1JYVkg2YTRTcmxHdXVHeEg3OFlXT2M5RTdNWEtwcEJhb2VtTUduTQ?oc=5",
+       "title": "Nike Issues Hiring Freeze, Further Costs Cuts for Fiscal 2027",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "Los Angeles Times",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2ZmWkZMbjk1VnM5WmNZY0thaVkxQ3FlWFNfUDY0MXFScDBsSGdnWVFEZ2NJOEgwTWRmVkJPcUliTzV3cG9jamFacTlDREdTQVhuaVVCRTJHNjBVb2QzbkFOeWJYSmR4Qy00a1BMT0pTT3JWZGFLNVBlWWRqd0VuX0RVUUFmRk9pbWM3dUZnVmw2OHlUdkJJc1BKRGFIV1pXT0tnQk9VSlA3SVRoYzVQaFcwZWJqT00?oc=5",
+       "title": "Nike braces for more sales declines with hiring freeze and travel cuts",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "company": "IBM",
+     "kind": "감원",
+     "size": "230명",
+     "pct": "",
+     "note": "코스타리카에서 컨설팅 비자 변경 여파로 230명을 감원해요.",
+     "sources": [
+      {
+       "name": "TechGig",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbGUyQzEwQUtmQ2NKUHRQRWRjQTFjUGVCNnlvQnZBaGtQTUJkVENHZU13MFZMY25yM0ZTZldVWHRxY3BfYi15XzhLR1BFVGktWVlySktIdlVDOG9NMGhaOXNvdWRYQWZ1ekp3VUFnSHFnbnBsdGV0MUpvV0xCMXFjMGpMNkoxVDlKNGswTUtRM3NyX3pmSC0xNGwybEpvYkRvQVBMclhtQTRhbW9ZTkZoSFNLYmRhNDhYZE9RcEw3Z0pJbDNNalFoYkdka0RoUDg2ZU9XcmE1X0llbmxHMnFjR00tRFpXWHpm0gGyAUFVX3lxTE9zdXFPRTR5eVpWU0tQWTJxNWNndzVtQzBmSWpKc2pDQjRJOGhjcnJRVGVqV3Z2a2xLUjRoc083Ujl4WWVONTRxUkxIbE1JYmZJRXh2dW5tOFBmQlZ2UWlWWUpDclljNlNfTUZCUnVXSVFfVkh0d0lOUlFZbEVEa2xHMmoxcDJxdmhrcE1IZVBSMVpWaDF5VzBvRFNKOWFXOFlfd3JBV182VDRvcGV5em4wOEE?oc=5",
+       "title": "IBM cuts 230 jobs in Costa Rica amid consulting visa changes",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "company": "Qualcomm",
+     "kind": "감원",
+     "size": "",
+     "pct": "5%",
+     "note": "인수한 Alphawave 인력의 5% 감원을 포함한 구조조정을 추진해요.",
+     "sources": [
+      {
+       "name": "Fast Company",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUc0czVDOXJqdFQ4eWFyQVh0YXoxVnlDV2NzSVVqWEJCTHpkRkpMTnZtQTgtOXRhUjNjUGNHVTBBR3BMOTV2RVZmUVRtNVdjcXg3d0JYOVRZbk9PQmNTcWhzQ01lM1piMmc4ZHVjdlZ5TFVEWXRKcWFiSS1KNk5Fc19abkZJMGZ1cndYMloxMkdmU29zTEN5UGZlaklkUU1nT3NOV3VwVFFSZWpFNnJXcUdjYVQyRjREOFpuaWFRRzE2cWl6OUpuclc0X0ltMXRqelJQUEQwYko?oc=5",
+       "title": "Qualcomm layoffs: Chip giant plans to slash Alphawave jobs after saying it wouldn't reduce headcount there",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83VEU5SEVVNk9xc1M4eGJjbFdKa1NfazUwTXFvN1hGM1hqalkwaHd0UGtZYkYzbmttR1NUTXZsRE8welBuNVhuVVdXU212VXFLYmg3Um5EbEhneV84SjBRSmpEVzdGU28?oc=5",
+       "title": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of acquired workforce",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "Amazon",
+     "role": "물류센터 인력",
+     "note": "가을 개장을 앞두고 물류센터에서 1,000명 이상을 채용해요.",
+     "sources": [
+      {
+       "name": "KKTV",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjhZM2tIQXZ4TE0xZkg2djZUSUwtVENUNGRRUmQyaHBhQ194Q2dLbWlmdE1XTWRfeHFCX0JDNUxET1lzZEtpa0VJZVNTTGpCS05NZFRHRWNZWWlKZExXV2IxLWFsZGpwT19qVHNBejh3VkRjTXpxUk41MjhnYUo0LVJad19heUZMSnFoT0tfSmx5SjZrOEdIN0Jrb3lweDdLXzh6TndSNE5la1RfNE9OYmFVRG5fSHpJN29ieA?oc=5",
+       "title": "Amazon fulfillment center hiring more than 1,000 workers ahead of fall opening",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "company": "OpenAI",
+     "role": "리테일 IR 리드",
+     "note": "예상되는 IPO를 앞두고 개인투자자 IR 담당자를 채용해요.",
+     "sources": [
+      {
+       "name": "Quartz",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GUlRVZlM5VVVNUEk4NkJlTXkzZWFQMUhkQ0tKR2F6R0oyN2xuQ0JqSmRvQl9SWVlWc0p5VDlWeE52MG10elJjdFVDdFh0cXFwM01NM3VhTkstY2xSU01vcUVYT0F1a2JxTkJMSnk5Q2NDWkp2blRIenR3?oc=5",
+       "title": "OpenAI is hiring a retail investor relations lead ahead of its expected IPO",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "AI 엔지니어",
+      "why": "미국 중위 연봉 20만 달러 돌파 및 채용 수요 급증"
+     },
+     {
+      "name": "검색 스페셜리스트",
+      "why": "AI 도입에 따라 마케팅 분야 신규 수요 창출"
+     }
+    ],
+    "down": [
+     {
+      "name": "일반 코딩·엔트리 개발자",
+      "why": "AI 코딩 에이전트 확산으로 주니어 진입 기회 축소"
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "CJ올리브영",
+     "note": "미국 델아모와 블룸온서드 점장 채용에 돌입하며 현지 출점을 본격화해요.",
+     "sources": [
+      {
+       "name": "한스경제",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BV095SWZkekFLZ2Y5NTUwekNWcXNHVXMweG1hNksxd1FvbWdiREoydXNLeU04azVVa2wtOVVQeTJXNmhOR2ZVcERFNWpGNXBTdGF5VjlZdDR2RHZwQ0VRZFFSM1VvTzM3WkZR0gFvQVVfeXFMTkoyRUhTMjVPcC1JeEFTUURCTnI3VlVlOHZnXzZEWkZVN3VuSUNBZ2Q2eUNIQUNQZ3NxS3I1aE1QWFo0eFlabXh3Tm5DQ2t6a2ZHX19QSnVUVUdPN0hYaUJ6dWhyTl9qaEFQX2R4SHRJ?oc=5",
+       "title": "CJ올리브영, 美 델아모·블룸온서드 점장 채용 돌입…출점 준비 '착착'",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "company": "한국콘텐츠진흥원",
+     "note": "AI 및 실무 역량을 갖춘 게임 전문 인재 100명 양성에 착수해요.",
+     "sources": [
+      {
+       "name": "머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpRjJvb1M3dnNWbFpfdVBmZlRESTFTSzJqR1ZxQUNmMlphVzNleDBHS1doR3lBb2pscGZma1BLdDk3el9SYjcyeEg3Q1ZFeEtVS2xFZ3hORjNxREQ1VTdUWnBaRXBOYnNaODFB0gFwQVVfeXFMT3gzNFAwcHdrR19RNkxpRlR6YTk2YmVLNVdncnMzRjBBR25Sc2RpN044MVN5cnN1bmVuUnlxZVkxdGFBX0o3X3AzMWVkdEltUXdGeVJGYlNMSnZYc3NOaTF6ZnRsOGVJZmtJNEcyblVwWA?oc=5",
+       "title": "콘진원, 게임 인재 100명 키운다…\"AI · 실무 역량 양성\"",
+       "date": "2026-12-19"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20261219-00",
+     "region": "global",
+     "importance": "high",
+     "company": "업계 전반",
+     "title": "미국 AI 엔지니어 중위 연봉 20만 달러 돌파",
+     "body": "채용 한파 속에서도 미국 AI 엔지니어의 중위 급여가 20만 달러(약 2억 6천만 원)를 넘어섰으며 신규 채용을 포함해 14.3% 상승했어요.",
+     "insight": "다나와·에누리 가격비교 엔진 고도화를 위한 AI 인재 확보 시 파격적인 처우 설계와 차별화된 R&D 환경 어필이 필수적이에요.",
+     "tags": [
+      "AI엔지니어",
+      "연봉인상",
+      "보상전략"
+     ],
+     "sources": [
+      {
+       "name": "AI타임스",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14SVhNM2VuMWotUDFSRzJXQ1ZnOGp2QUxra0ZUZGhjMHNMMEdfQjNJcnJib2dPZFVheW0wMjI0R0lZeEpnOTh4SU1jSXVCckZWZ1RzWTR0S2I3dklPenlSbHhkM1dScWNQX1E?oc=5",
+       "title": "채용 한파에도 AI 엔지니어 몸값 상승...미국 중위 연봉 20만달러 돌파",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "AI 매터스",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fRmlISTZ1NFUxaXJ5OXFhYWJWZnFpVlM0Z1BYN1NKZkswZWRPMFhNRk50U09aRTZueHllV1BRNE95TEwzdGhRczJjblMxTC1QN3g2Vg?oc=5",
+       "title": "美 AI 엔지니어 중위 급여 20만 달러…신규 채용 포함 14.3% 상승",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHJmUkdnMngxYUZjQ3lYM01LMEhPUVhzcTNzVEg5dW83aGx4MWJ2ckpONzJpOFI4TGJUQmtzMXdsMnYxd29Udy1PX0pjc1dDQy1LTU1ndzdIT29MRjl5aHpHUVZLNFJyZzNFbVlpcXMxSVVtLWVuRXlZWDFXQ2lSTkJ30gGWAUFVX3lxTE9KZS0yWkhNdWtGcTN6UGV1UWM5VE5vSnlRd08xM1M4U2NhdXh3dDhIZmJGX1dVZEpVWUdZM2JSdk9oM0ctbXYxT21oTXRVTjRPMTZSbGtwNVg3RDNmZUJrNG5EbGVSbnNPaEg4aWtGNWF3UzFISWRXVEJxYWk2blJYVGhXUXFNTVp2TVBYSjFSblhTd3kwdw?oc=5",
+       "title": "채용 한파에도 AI 개발자 몸값 상승… 美선 연봉 2억6000만원 돌파",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "t20261219-02",
+     "region": "global",
+     "importance": "high",
+     "company": "Nike",
+     "title": "Nike, 실적 부진에 따라 전사 채용 동결 발표",
+     "body": "Nike가 지속되는 매출 부진에 대응하기 위해 2027 회계연도를 앞두고 신규 채용 동결 및 출장비 삭감 등 강력한 비용 감축에 들어갔어요.",
+     "insight": "이커머스·리테일 대기업의 보수적 기조를 모니터링하며, 커넥트웨이브는 필수 핵심 포지션 중심의 정밀 채용 전략을 유지해야 해요.",
+     "tags": [
+      "Nike",
+      "채용동결",
+      "비용절감"
+     ],
+     "sources": [
+      {
+       "name": "WWD",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVQwMGpIQjZuR0hoSHdyMzlZQnd4cjNrUTJORTRxRE5OOWYxZjJhZE1tYlZqcXJoNkJyeXAtYW1TUmttblF5el9RaGhfUVA5aUNobkJBaWJMa19KdkY4bkpFWVg2ODhwTUhTa3A3emhFTk5Tb1A1a3pmSHhEY1JYVkg2YTRTcmxHdXVHeEg3OFlXT2M5RTdNWEtwcEJhb2VtTUduTQ?oc=5",
+       "title": "Nike Issues Hiring Freeze, Further Costs Cuts for Fiscal 2027",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "Los Angeles Times",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2ZmWkZMbjk1VnM5WmNZY0thaVkxQ3FlWFNfUDY0MXFScDBsSGdnWVFEZ2NJOEgwTWRmVkJPcUliTzV3cG9jamFacTlDREdTQVhuaVVCRTJHNjBVb2QzbkFOeWJYSmR4Qy00a1BMT0pTT3JWZGFLNVBlWWRqd0VuX0RVUUFmRk9pbWM3dUZnVmw2OHlUdkJJc1BKRGFIV1pXT0tnQk9VSlA3SVRoYzVQaFcwZWJqT00?oc=5",
+       "title": "Nike braces for more sales declines with hiring freeze and travel cuts",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "Nasdaq",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamlQejdwSk13ZzdmUDBWRlVITi1WNmFQTEVWcF9QRDRFZ0YwYXJuV3BOMDl2UnBMQlFxSXZOSHpGOFhNZGhTZFh6YXB1SjNnUGtGQXQxWHV4cTItU3RJNzRMcTRSb1phUlRvOTJ6YXVTRkd6dHg3SndoSVB1OHlfcm5GTzJZdUVJR21aWDl1T1N4SlNKRlJhSktFXzU?oc=5",
+       "title": "Nike Plans Hiring Freeze, Travel Cuts Amid Weak Sales; Shares Down",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "t20261219-01",
+     "region": "global",
+     "importance": "high",
+     "company": "Spotify",
+     "title": "Spotify, 전체 직원의 5% 최소 400명 감원 단행",
+     "body": "음원 스트리밍 플랫폼 Spotify가 비용 효율화를 위해 인력의 5%에 해당하는 최소 400명 규모의 추가 구조조정을 진행해요.",
+     "insight": "글로벌 플랫폼 감원으로 시장에 유입되는 데이터 분석 및 플랫폼 엔지니어 경력 인재 대상의 다이렉트 소싱 기회로 삼을 수 있어요.",
+     "tags": [
+      "Spotify",
+      "감원",
+      "플랫폼인재"
+     ],
+     "sources": [
+      {
+       "name": "Mashable",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KMzhoOGdvQkNGY2lhVkJxWTV4NWJuOGRvQ0tJMjk4anB2SUxHQ1huWVZrUGpPQ1pDTlUwVGdVeWlmWmJ4bkM2d3lubUpVd2JpSTluT3VvU0JqRmlSZHJBNkF3?oc=5",
+       "title": "Spotify to lay off 5 percent of its workforce, at least 400 people",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "t20261219-04",
+     "region": "global",
+     "importance": "mid",
+     "company": "Qualcomm",
+     "title": "Qualcomm, AI 칩 확장 속 Alphawave 인력 5% 감원",
+     "body": "Qualcomm이 AI 칩 비즈니스를 재편하는 과정에서 최근 인수한 Alphawave의 인력 5%를 포함한 글로벌 구조조정을 확인했어요.",
+     "insight": "M&A 후 조직 통폐합으로 이탈하는 반도체·하드웨어 및 시스템 소프트웨어 엔지니어 풀을 탐색할 만해요.",
+     "tags": [
+      "Qualcomm",
+      "구조조정",
+      "M&A"
+     ],
+     "sources": [
+      {
+       "name": "Fast Company",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUc0czVDOXJqdFQ4eWFyQVh0YXoxVnlDV2NzSVVqWEJCTHpkRkpMTnZtQTgtOXRhUjNjUGNHVTBBR3BMOTV2RVZmUVRtNVdjcXg3d0JYOVRZbk9PQmNTcWhzQ01lM1piMmc4ZHVjdlZ5TFVEWXRKcWFiSS1KNk5Fc19abkZJMGZ1cndYMloxMkdmU29zTEN5UGZlaklkUU1nT3NOV3VwVFFSZWpFNnJXcUdjYVQyRjREOFpuaWFRRzE2cWl6OUpuclc0X0ltMXRqelJQUEQwYko?oc=5",
+       "title": "Qualcomm layoffs: Chip giant plans to slash Alphawave jobs after saying it wouldn't reduce headcount there",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "CTech",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83VEU5SEVVNk9xc1M4eGJjbFdKa1NfazUwTXFvN1hGM1hqalkwaHd0UGtZYkYzbmttR1NUTXZsRE8welBuNVhuVVdXU212VXFLYmg3Um5EbEhneV84SjBRSmpEVzdGU28?oc=5",
+       "title": "Qualcomm's global layoffs reach Alphawave, with cuts expected to affect 5% of acquired workforce",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "https://internationalfinance.com/",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFNjX20yMFJCSjhsdjE4R3JneUFMVHVSdzY2ei05elhNTTRxcExuVUp1aENrLXBjOU92Sk80Qkt3TnJQRktUaWl1VEZQTGItVVhFN1dmajNzQmVkYk9qN3FvUVdrZ2lkZHlqMVctSUdRSXlTTHM2ZDZhY2hNaUozRXdFU25JN1V0N005R3FwUUpOZEpfaU5IdzJoMmhHeGVQQWtz?oc=5",
+       "title": "Qualcomm confirms global job cuts amid AI chip expansion",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "t20261219-05",
+     "region": "global",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "AI 코딩 도구 확산으로 주니어 개발 채용 문턱 상승",
+     "body": "AI 에이전트와 자동화 코딩 툴 도입이 늘면서 엔트리 레벨 개발자 채용이 급감하고 전공 학위의 영향력이 낮아지고 있다는 분석이 나왔어요.",
+     "insight": "신입·주니어 개발자 채용 시 단순 코딩 구현력보다는 아키텍처 설계와 문제 정의, AI 툴 활용 능력을 검증해야 해요.",
+     "tags": [
+      "주니어개발자",
+      "AI코딩",
+      "채용기준변화"
+     ],
+     "sources": [
+      {
+       "name": "AfroTech",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEdmZGtzcFU1WUdjYWxwNGUxeUNZOERDbU44anRGUjc3ZXlJbk9JcVZVLWZDLU03NkVUTWpuZWJYSWhKLTJPZmFORmd6ZmQwNG5HTkVrVmxSY19PSGppbVA5cDZnNzdqMG1wYWljQU54VXFueEpOdlNaYVJ5enZEd25EUkNtejEwdU9CMHpqTl96R0RxM01qejZEcXR2dGFadkJR?oc=5",
+       "title": "Thousands Of Entry-Level Hiring Opportunities Have Declined As AI Adoption Continues To Grow, Research Finds",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "The Telegraph",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzU5V092VGg1NW1CczBKWEJEYVdpOHJiMlA1a1hoTzFKdlYySnhjU1A3SWU1ZElCZ3FqZlNGLVFSZmpqanN3Z1ZvZWo0cnZyQkViQzloa0h3OGVEZ1ZnWUJYMUdIZUVTUHBQenozNmpWMkJuQ1p2dkhsTUxVb01pY2ExbTFNMzVIcVpoZEFCZTJuaHlEaDh1SjJudXF4Y1JDM0JtXzctN0lLVldl?oc=5",
+       "title": "Computer science degrees become ‘useless’ as AI kills off coding jobs",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "t20261219-03",
+     "region": "global",
+     "importance": "mid",
+     "company": "Anthropic",
+     "title": "Anthropic UK 직원 평균 보수 120만 파운드 기록",
+     "body": "생성형 AI 스타트업 Anthropic의 영국 법인 공시에 따르면 2025년 직원 1인당 평균 보수가 120만 파운드로 전년 대비 2배 이상 뛰었어요.",
+     "insight": "초일류 AI 연구원과의 직접적인 처우 경쟁 대신 커머스 실무 데이터 적용 기회와 실질적 비즈니스 임팩트를 강조해야 해요.",
+     "tags": [
+      "Anthropic",
+      "초고연봉",
+      "AI인재"
+     ],
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdTU2enc5YkJWalFZaFRqMkJlc3FYSUZsTWY5ZW9uZGtqblFubGN5WVZxTnF5aklITHpJbnJkWU50TXZUM2prOENSZFd1RGxpS3JjM2JUMW5TQ1hkRndYZDVhOThJMzN2eXBUYkhBTTE3LWlfX3pGZ0NBajJaUjAteDg4Wl9NT01Wc0ZKLWtITWREcE5ZU0pzRGdZbVlsYkVuYjN5OGVB?oc=5",
+       "title": "Anthropic UK Filing Shows Workers Averaged £1.2M in 2025, More Than Double 2024",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "t20261219-06",
+     "region": "korea",
+     "importance": "mid",
+     "company": "CJ올리브영",
+     "title": "CJ올리브영, 미국 현지 점장 채용하며 출점 가속",
+     "body": "CJ올리브영이 미국 델아모와 블룸온서드 지점 오픈을 앞두고 현지 점장 채용 절차에 본격 돌입했어요.",
+     "insight": "몰테일 등 글로벌 크로스보더 커머스 사업부의 현지 물류·운영 인력 채용 시 국내 리테일의 해외 확장 방식을 벤치마킹할 수 있어요.",
+     "tags": [
+      "CJ올리브영",
+      "글로벌채용",
+      "리테일"
+     ],
+     "sources": [
+      {
+       "name": "한스경제",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BV095SWZkekFLZ2Y5NTUwekNWcXNHVXMweG1hNksxd1FvbWdiREoydXNLeU04azVVa2wtOVVQeTJXNmhOR2ZVcERFNWpGNXBTdGF5VjlZdDR2RHZwQ0VRZFFSM1VvTzM3WkZR0gFvQVVfeXFMTkoyRUhTMjVPcC1JeEFTUURCTnI3VlVlOHZnXzZEWkZVN3VuSUNBZ2Q2eUNIQUNQZ3NxS3I1aE1QWFo0eFlabXh3Tm5DQ2t6a2ZHX19QSnVUVUdPN0hYaUJ6dWhyTl9qaEFQX2R4SHRJ?oc=5",
+       "title": "CJ올리브영, 美 델아모·블룸온서드 점장 채용 돌입…출점 준비 '착착'",
+       "date": "2026-12-18"
+      }
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "t20261219-07",
+     "region": "korea",
+     "importance": "low",
+     "company": "보안 업계 전반",
+     "title": "가짜 채용 위장한 CITA Lab 악성코드 공격 경고",
+     "body": "FBI는 북한 해킹 조직이 CITA Lab이라는 가짜 회사를 설립해 암호화폐 엔지니어 채용을 위장하고 악성코드를 유포했다고 경고했어요.",
+     "insight": "채용팀 대외 소통 채널 보안을 점검하고 입사 지원자 포트폴리오나 과제 파일 검증 시 보안 프로토콜을 강화해야 해요.",
+     "tags": [
+      "채용보안",
+      "사칭공격",
+      "HR보안"
+     ],
+     "sources": [
+      {
+       "name": "SecNews.gr",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aOU9XUHBfclVyaDBidWRkX21wYXlGSmdMZVhmU0dZWDQySmNXVHAtSjgwcFN2UmtLeGVFNUhhbjRXUmptZjJnSTcwSDNaOEhwb3YtVTVvNlBKdWRVVGV1WmZocFhtSEpxcTNCUg?oc=5",
+       "title": "CITA Lab: TraderTraitor's fake company that trapped crypto engineers – FBI",
+       "date": "2026-12-18"
+      },
+      {
+       "name": "디지털포커스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UVXdPLXo2VzdLdXFMUTJuckJVczBhOTFTWVROdk10WGFySE8xcXYtdmdnZ2lhLXFOcXFqNWNqV1U5VTBIZlZKZ1Z2MTdvbV9KU20yTm5COWtHMmZyOW5nVWVzLUg2ZXZvNllobmN5ZkI?oc=5",
+       "title": "FBI, 가짜 회사 'CITA Lab' 북한 해킹 위장 기업 발표",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "제민일보",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UMmlHcnc4UnFaQ0pYUDNuZnZwZzA2bnpPYzdjdmQzNkxWS1hhMk5lRmtCQm9NV3ZHeEdXS2xOVDNRdEV3U1JKcGxQeVdranBuWmRCVldrNS1MNU5mMEpUUkRPS0pwTlk?oc=5",
+       "title": "바이낸스 63억달러 해킹에 北 위장회사 '시타랩'…FBI \"가짜 채용에 악성코드\"",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-19"
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "article_count": 144,
