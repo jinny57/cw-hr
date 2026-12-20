@@ -1,8 +1,468 @@
 {
  "meta": {
-  "updated": "2026-12-19T10:22+09:00"
+  "updated": "2026-12-20T09:53+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-20",
+   "article_count": 120,
+   "engine": "gemini-3.8-flash",
+   "headline": "빅테크 대규모 감원 지속과 AI 에이전트 중심 채용 재편",
+   "summary": [
+    "Meta, Amazon 등 빅테크의 감원과 MS의 6만 명 명퇴 등 구조조정이 이어져요.",
+    "SW 채용 공고의 12.5%가 Agentic AI를 요구하며 신입 수요는 위축돼요.",
+    "국내 노동계는 AI 대항 움직임을 보이며, 위장 면접 보안 리스크도 확산돼요."
+   ],
+   "numbers": [
+    {
+     "value": "60,000명",
+     "label": "Microsoft 희망퇴직 제안 대상 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "scanx.trade",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmJYTEc1VHBoV250dUFMdnZ3Sm9YU24wRzFDX1NyUHF4SWU1cXllVGpwRVd4V3NXMHhsbXhjTHRvbGtGcFlTSmNVQTZnTTgxM3Y5MTE0bVl1ZXpGajZIR2xNc1RvZFM2ZDdqNmQwUjBUYWEybkdiOFFRd2FPcV9ydXRuRW51eEZZSUNxbmNMUjAyUzZtR2tUQUViY29yMkJ1LTVPUWpDYWI1Vk0?oc=5",
+       "title": "Microsoft offers buyouts to 60,000 employees amid AI shift",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "value": "8,000명",
+     "label": "Meta 감원 대상 인원 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "shattered.io",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUhsc0x5bEh3QlFjS2pGdWVyRGdnbTZld0hEWnFteHJrekNmV0wwb1pmc0ZFWTBCeXViTGluLUlSenhPMFRiVVNLRFhRdWZydlJ0SDVlRzZPbE9PZW1PR29vUUY5WGgzYTVUb2p2WTVqRGVkbjlWaXYwaFl3ZzJaMTRSbTRabU5wZ0JVa1lqMlFVbk54dUo2NlA5cXk4UQ?oc=5",
+       "title": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZC1uR01udFhJTVowTG1LaVBaQWpmdGxyN0ppRGp6RjAyT20yVWhjSVNaUG1LVnNOcnpxRm1GUWdoLTNIbHZaTDR0QVlyNTdhMVRsYVhvdlRORlVPVjhoOEdXQkt5NmwzMFJGd1YwbXdGOVdNSjRHQkljYTdDaENHaTdIQVBtUzlyWWt5Vg?oc=5",
+       "title": "Meta Filed for 4,665 West Coast Layoffs, Over Half of 8,000",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "value": "12.5%",
+     "label": "US·UK SW 공고 내 Agentic AI 비중",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORjQ5cFVKYm16UWtNRWh0SDhLWkhudmJmOU9Uamc1bDlncUFfSjRVemZMRXlGbXR6RjF0WmltbzFuSTkxYkpqajZRZkc4Y1lfbnBQVGQwRVY4SjA4UFJyZmotU1R6M240U2NKMGYwdF9qX1FXQi1FelZaeERpdVU4QlNCRVRwQW1mM25r?oc=5",
+       "title": "Indeed: Agentic-AI Mentions in US/UK Software Jobs Hit 12.5%",
+       "date": "2026-12-19"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Microsoft",
+     "kind": "자발적 퇴직",
+     "size": "60,000명",
+     "pct": "-",
+     "note": "AI 중심 사업 전환 속에서 대규모 자발적 퇴직 제안",
+     "sources": [
+      {
+       "name": "scanx.trade",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmJYTEc1VHBoV250dUFMdnZ3Sm9YU24wRzFDX1NyUHF4SWU1cXllVGpwRVd4V3NXMHhsbXhjTHRvbGtGcFlTSmNVQTZnTTgxM3Y5MTE0bVl1ZXpGajZIR2xNc1RvZFM2ZDdqNmQwUjBUYWEybkdiOFFRd2FPcV9ydXRuRW51eEZZSUNxbmNMUjAyUzZtR2tUQUViY29yMkJ1LTVPUWpDYWI1Vk0?oc=5",
+       "title": "Microsoft offers buyouts to 60,000 employees amid AI shift",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "company": "Meta",
+     "kind": "감원",
+     "size": "8,000명",
+     "pct": "-",
+     "note": "서부 해안 4,665명 포함 총 8천 명 감원 신고",
+     "sources": [
+      {
+       "name": "shattered.io",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUhsc0x5bEh3QlFjS2pGdWVyRGdnbTZld0hEWnFteHJrekNmV0wwb1pmc0ZFWTBCeXViTGluLUlSenhPMFRiVVNLRFhRdWZydlJ0SDVlRzZPbE9PZW1PR29vUUY5WGgzYTVUb2p2WTVqRGVkbjlWaXYwaFl3ZzJaMTRSbTRabU5wZ0JVa1lqMlFVbk54dUo2NlA5cXk4UQ?oc=5",
+       "title": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZC1uR01udFhJTVowTG1LaVBaQWpmdGxyN0ppRGp6RjAyT20yVWhjSVNaUG1LVnNOcnpxRm1GUWdoLTNIbHZaTDR0QVlyNTdhMVRsYVhvdlRORlVPVjhoOEdXQkt5NmwzMFJGd1YwbXdGOVdNSjRHQkljYTdDaENHaTdIQVBtUzlyWWt5Vg?oc=5",
+       "title": "Meta Filed for 4,665 West Coast Layoffs, Over Half of 8,000",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "company": "Amazon",
+     "kind": "감원",
+     "size": "3,223명",
+     "pct": "20%",
+     "note": "16,000명 중 서부 해안 대상 감원 공식 제출",
+     "sources": [
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2J3d3RsZ3ZlZXNFb2FFTlVuTzR5eWo2Ujl4aUVZQjdwRWhoeW13OVVqNzh4RWhpVVVuS3JaeVBVOTFsX3Z3RldUZWo4bUN2NThjRWh5QkVncW14cFdiQlBrN2J6VW1TM3dwemFlN2taRWxMbTJncUpfZURwZk9qRE55Zkd4QjQ?oc=5",
+       "title": "Amazon Filed for 3,223 West Coast Layoffs, 20% of 16,000",
+       "date": "2026-12-20"
+      }
+     ]
+    },
+    {
+     "company": "Intuit",
+     "kind": "감원",
+     "size": "910명",
+     "pct": "30%",
+     "note": "3,000명 인력 중 캘리포니아 지역 인원 감원 신청",
+     "sources": [
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTmJKX21vUFl6V1U0X1EzQlFwY2FJYVV4Q1B4S2ZmbGpXSm9JWjdGZ08tVGR4eUhNNnF1akZsdG1sNmdaOEd1MUVCQnZIenpiV0pFMkR6ZEdTUVpKOElUejl1TlYwTGtUNlJkdURYMTVZMWZIbGF1SDhXTXE0UnBGZDd3RFdFcTBqd2c?oc=5",
+       "title": "Intuit Filed for 910 California Layoffs, 30% of Its 3,000",
+       "date": "2026-12-20"
+      }
+     ]
+    },
+    {
+     "company": "Nike",
+     "kind": "채용 동결",
+     "size": "-",
+     "pct": "-",
+     "note": "매출 감소 및 실적 악화에 대응해 글로벌 채용 동결",
+     "sources": [
+      {
+       "name": "ETHRWorld",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZUhsLW80ZUhPcVdIZ1BDWlhwTU9oMC1KdHdTNkh6dHhFcktmd1hXUjJPYXYtd1B4NzBVVjlJd2p3NUllaXJmYk50dTVMZ0pROHF3ZzFiNW1oWUxTMjJlekwwZnNReXVLc1lGNVI3YklEMmNUdzBLbVQ4RmxndVp0eDVrQXJNNl9QbldIX2pXaVduYzFWOHlfVi1WbXl6RG9pbTNISS1iTl9HUHZwOVRzZjdLUUtlamw4cF9kajZVc28xN2cxUDM2VzRuckJ5Vl9scUpoclB3cmhLSnRBbWRaaDg4Q3JLajhYd3fSAe8BQVVfeXFMTloyMDVhWTFNSWNURDZlSUlWXzY2UGRuTEhXVGFaazhDa0psM3E0c2d0d1UzLUtvbURkc28xZ2pPeVVqQXhaMjBKWG5rbkMxeUZ2MVRDZld2Vjc1S1hhWEN5WUpLSFRBekhibjNDbXpzekVhYjRUdUVOVG5keVdsbG9rbm9WdEhKWldaYUU2T3o5SWdEZVB5NXJMTENEY3pfQUlVLWpZUEVhdm5wZE5nT0NuSDEwOUI2em10bzctQ1NERjB0VjVtSFlHdFJ0ZWZIWlE0T1d6ajJEMm1FaW03U1RHbWRXSlRJU1NXZDRQc1U?oc=5",
+       "title": "Nike plans to freeze hiring, cut back on travel",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "The Economic Times",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQX2ZiQmFfTGkzZTFfbUtpZmNLd1ZVNmYzQXFGdGl5UHBwWkw4ajIwOUtWRHExMGJfX1FJTUh4cVNOVjByNVRHc29Dc2ptRkJPaG1UVDV1TWlIRXJDX01TQm9YMlp1V0dEOXpFdEs2N1RqaHk4aFY2aUQ2RDlwV01Ca0wtZHp4WmxfTjZVdWtwdVJKcXNCMm1ZX3daWU1ubmg5bVhWcDZzZHhOR1dOS1ZoU1VmY0dCYVRlOEdLdTNRMmR2T2Z5RTBNalNmLVRFYXFteVRxeFFrMmRzdmd2RzRaMzdvd2xKamQ0TXQtTXlvdmJPUGd3TUl4djE4MERVSXJC0gGGAkFVX3lxTFBwdVdUNHdMSlg0enpITXB2UFhNczduS3BjZGFSLVJSSjRFN3huM2d0WVJwWS11NjJuZjViQlRWM0Fxc0IyNTl0ekxVTENsZXJia1REeDdPZ3k5TWhESGJBOFp1UDJjekhxTlVjbVpVSmp0S0xaVkxqVGRfMHVmLWttbUtvRDN0UTFCX216eXVnR3RMbk5TbEw4M3hzS3RmemJWNmJWbWlGM2RHYWRCa1d4NGs0M09wS05MNzBkUzIzdEZ0LTR6UElCLU5sUWVhUWQtVmdtZTR1LWNyalhQamU2Rms3TEQ0OG5XY0M3b3I4b1pqTTM0LUx1N09maXBvSUlselRMWlE?oc=5",
+       "title": "Nike hits pause on hiring as sales slump deepens, shares tumble",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "Hypebeast",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlhjWU80OEIzNEdoTzhtQWxrLWEzWmF5eE1feXlxOHlSRW9PekVjVEVqVlk3TUdMdDlhS2Nta3B3UlBhMUo3TzlDUHo4dk0yNmRmMHdaSGhPSnZjMlhkTFYybncxS1Zrak50RGFmUnIyS2pGdFRDakl2cjVmcXlKQy0xTFVKdHc5ZDJsT2Vn?oc=5",
+       "title": "Nike Reportedly Plans Hiring Freeze as Sales Fall 11%",
+       "date": "2026-12-19"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "Oracle",
+     "role": "데이터센터 직무",
+     "note": "퇴역 군인 타깃 데이터센터 인력 적극 확충 중",
+     "sources": [
+      {
+       "name": "Small Business Trends",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNck5vTlFfQTNlcFRwUklDT1dMMjJwQTRzTjB2Q1pKM3d5Q0E1Z3FwS21XVEFOQVFELVptRXg4QjZQVXBBcnprQWlNY203M1Q5NDdJX2lmVHZoWGVJUjlNQUtmQWZyaFRvMFhzdEtXZUdJWEhLdnp4NXV4SFpWNmE5eWUwcWJ4YlJGWm85eXlTOVk3Y3Bo?oc=5",
+       "title": "Oracle Expands Workforce, Targets Veterans for Data Center Jobs",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "company": "Apple",
+     "role": "맵핑 백팩 수집원",
+     "note": "시간당 최대 31달러 지급 조건으로 매핑 인력 채용",
+     "sources": [
+      {
+       "name": "https://latination.com/",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PNHR1RjFqalg0eFpRdWkxLTE4Y1NtVVRzSnVRMkpCMFV4Wk1HN2REZUZQa0xSRG4xV2IwNDc5WURCVXNNMzViZkpEcjNKUXV3YTlvQzh4MmhxU3dRNmdKbkY1MXFiQzN3a1VGNGt1SDMwY1NhQkl6Z3QxamZzUQ?oc=5",
+       "title": "Apple Maps jobs offer up to $31 an hour to walk with a special mapping backpack",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "lehighvalleylive",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGNpRlU2NFZfal8xVzcyUE5qQjEyNGEyWThsVFpQR3VsV0g1UHdXQzNqaGhLTEFNVDlFZlNoc3A4RXNTZ3BTTzBxQXhyR2dZREZNSkdCMmQwWVcxbzJOYUdiMTF0NUxiMUxTS2xFOW41aFJUWm1GM0c3elNwVWVJWmZTNFByY3hkcGx5SXc4YTJ2a01MUmdKUEFBejdlWFBGQTFnSXlvcEtzS2N6RUxrX3lFdjBqOFJNVDJEZg?oc=5",
+       "title": "Apple has a job that pays people to walk around for up to $31 an hour",
+       "date": "2026-12-19"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "AI Safety",
+      "why": "업계 전반에서 가장 빠르고 높은 보상 경로로 급부상"
+     },
+     {
+      "name": "Platform/DevOps",
+      "why": "AI 일상 업무 자동화 후 플랫폼 직무 보상 상승"
+     }
+    ],
+    "down": [
+     {
+      "name": "Entry-level IT/SW",
+      "why": "코딩 AI 에이전트 도입으로 신입 일자리 급감"
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "한국 노동계",
+     "note": "인공지능 도입 확산에 맞서 일자리 수호 투쟁 공식화",
+     "sources": [
+      {
+       "name": "Seoul Economic Daily",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWpiX3lWeEsySU5UTWFlZ2Y4WWlIc3YxX2xCNGU3b1lnUW5iVVh5aXZLWVNJRUVoNDNvOWdCNk1RSTdCeHdBVjRDQm5BV0Q3TGRhdFItMkdVeHRYSmZNVUdpeDRRV0Faa09kdWdGNFZNX3hacl9aLUR6XzRPSE1BRHc4YnhkTnNYRERJMjNYYXA0UkFr?oc=5",
+       "title": "Korean Labor Group Says Next Fight Is Against AI",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "company": "1Password 보안 사고 관련",
+     "note": "가짜 채용 면접을 이용한 악성코드 배포 공격 국내 주의 환기",
+     "sources": [
+      {
+       "name": "GeekNews",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BNFJMcVBQYlpDejNNN2VEcGVvQ3loaGRXZFNZc0xrUFBHZG93WjVlclp6MWhaUHQ0VWNMX2k3NUFhT01LT212My1nbw?oc=5",
+       "title": "1Password 보안 사고 분석 - 가짜 채용 면접에서 악성 코드 배포까지",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "토큰포스트",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xU2w2Zmp4QzREc2RXbXAyNkhBbFJCMW5nTjFOZWhxVHVTRDhYME5kYW5ManJiVTBNTzhna0YyUlNpVlNrUjd2LS15a0dpczNkemFSWndWanrSAV5BVV95cUxQQjRRYVkzaE40dnZVb0F6SWJMTEZ1ZGx6X180YXRPRFBLcnFvRnRTU0J0aERIeGFJaFFxaTE4NU84ejg0VVM4VFRCNlhiY0ZhbVBjTkVUaFRyZEVyb01n?oc=5",
+       "title": "원패스워드, 허위 면접으로 美 일부 계정 기록 유출",
+       "date": "2026-12-19"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20261220-02",
+     "region": "global",
+     "importance": "high",
+     "company": "Meta·Amazon·Intuit",
+     "title": "미국 테크 기업 연말 감원 신청 지속 보고",
+     "body": "Meta가 8,000명 감원을 제출하고 Amazon이 서부 해안 3,223명, Intuit이 910명의 대규모 감원을 신고했어요.",
+     "insight": "글로벌 및 대기업 구조조정 시점에 맞춰 플랫폼·이커머스 경험이 풍부한 시니어 인력을 선제적으로 영입할 기회예요.",
+     "tags": [
+      "감원",
+      "Meta",
+      "Amazon"
+     ],
+     "sources": [
+      {
+       "name": "shattered.io",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUhsc0x5bEh3QlFjS2pGdWVyRGdnbTZld0hEWnFteHJrekNmV0wwb1pmc0ZFWTBCeXViTGluLUlSenhPMFRiVVNLRFhRdWZydlJ0SDVlRzZPbE9PZW1PR29vUUY5WGgzYTVUb2p2WTVqRGVkbjlWaXYwaFl3ZzJaMTRSbTRabU5wZ0JVa1lqMlFVbk54dUo2NlA5cXk4UQ?oc=5",
+       "title": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2J3d3RsZ3ZlZXNFb2FFTlVuTzR5eWo2Ujl4aUVZQjdwRWhoeW13OVVqNzh4RWhpVVVuS3JaeVBVOTFsX3Z3RldUZWo4bUN2NThjRWh5QkVncW14cFdiQlBrN2J6VW1TM3dwemFlN2taRWxMbTJncUpfZURwZk9qRE55Zkd4QjQ?oc=5",
+       "title": "Amazon Filed for 3,223 West Coast Layoffs, 20% of 16,000",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTmJKX21vUFl6V1U0X1EzQlFwY2FJYVV4Q1B4S2ZmbGpXSm9JWjdGZ08tVGR4eUhNNnF1akZsdG1sNmdaOEd1MUVCQnZIenpiV0pFMkR6ZEdTUVpKOElUejl1TlYwTGtUNlJkdURYMTVZMWZIbGF1SDhXTXE0UnBGZDd3RFdFcTBqd2c?oc=5",
+       "title": "Intuit Filed for 910 California Layoffs, 30% of Its 3,000",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "FourWeekMBA",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZC1uR01udFhJTVowTG1LaVBaQWpmdGxyN0ppRGp6RjAyT20yVWhjSVNaUG1LVnNOcnpxRm1GUWdoLTNIbHZaTDR0QVlyNTdhMVRsYVhvdlRORlVPVjhoOEdXQkt5NmwzMFJGd1YwbXdGOVdNSjRHQkljYTdDaENHaTdIQVBtUzlyWWt5Vg?oc=5",
+       "title": "Meta Filed for 4,665 West Coast Layoffs, Over Half of 8,000",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "t20261220-01",
+     "region": "global",
+     "importance": "high",
+     "company": "Indeed / 업계 전반",
+     "title": "SW 채용 공고 8건 중 1건 Agentic AI 역량 요구",
+     "body": "미국과 영국 소프트웨어 엔지니어 채용 공고 중 12.5%가 에이전틱 AI 관련 경험이나 기술을 명시하기 시작했어요.",
+     "insight": "다나와·메이크샵 등 그룹사 개발자 JD에 AI 에이전트 협업 및 오케스트레이션 역량을 필수 또는 우대 사항으로 명시해야 해요.",
+     "tags": [
+      "채용트렌드",
+      "개발자JD",
+      "에이전틱AI"
+     ],
+     "sources": [
+      {
+       "name": "Dealroom",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWZJeF9YYlBWME1IbjFrNWtRYWdkVmx6ODV2UU1KNVJiWGZ2YUthZHNTV05sNWNrQnFQbFZkdjgwdnZZQ21TYXdra1F1b0JheFNXdm9rN1RMYmdJZDhILV9EWWpTMWZqSnZVSmNRbGlRS3gxNWFrSlM4c3J6ZHZVV1BhamVQM0p6UDUzMWpoNFFjUllpUGtOYjlB?oc=5",
+       "title": "Agentic AI now in one in eight US, UK software job ads: Indeed",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "AI Weekly",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORjQ5cFVKYm16UWtNRWh0SDhLWkhudmJmOU9Uamc1bDlncUFfSjRVemZMRXlGbXR6RjF0WmltbzFuSTkxYkpqajZRZkc4Y1lfbnBQVGQwRVY4SjA4UFJyZmotU1R6M240U2NKMGYwdF9qX1FXQi1FelZaeERpdVU4QlNCRVRwQW1mM25r?oc=5",
+       "title": "Indeed: Agentic-AI Mentions in US/UK Software Jobs Hit 12.5%",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "t20261220-00",
+     "region": "global",
+     "importance": "high",
+     "company": "Microsoft",
+     "title": "MS, AI 전환 속 6만 명 규모 자발적 퇴직 단행",
+     "body": "Microsoft가 대규모 AI 체제 전환에 대응하기 위해 직원 60,000명을 대상으로 바이아웃(희망퇴직)을 제안했어요.",
+     "insight": "글로벌 빅테크 경력 보유 우수 엔지니어들의 이직 시장 유입이 기대되므로 시니어 테크 인재 다이렉트 소싱을 적극 검토해야 해요.",
+     "tags": [
+      "Microsoft",
+      "희망퇴직",
+      "글로벌인재"
+     ],
+     "sources": [
+      {
+       "name": "scanx.trade",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmJYTEc1VHBoV250dUFMdnZ3Sm9YU24wRzFDX1NyUHF4SWU1cXllVGpwRVd4V3NXMHhsbXhjTHRvbGtGcFlTSmNVQTZnTTgxM3Y5MTE0bVl1ZXpGajZIR2xNc1RvZFM2ZDdqNmQwUjBUYWEybkdiOFFRd2FPcV9ydXRuRW51eEZZSUNxbmNMUjAyUzZtR2tUQUViY29yMkJ1LTVPUWpDYWI1Vk0?oc=5",
+       "title": "Microsoft offers buyouts to 60,000 employees amid AI shift",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "t20261220-03",
+     "region": "global",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "신입 IT 채용 급감 및 캠퍼스 리크루팅 위축",
+     "body": "AI 코딩 도구 확산으로 인더스트리 전반에서 신입 캠퍼스 채용이 최대 50%까지 감소하며 주니어 진입 장벽이 높아졌어요.",
+     "insight": "단순 코딩 테스트 위주의 신입 평가 방식을 지양하고 문제 해결 역량과 AI 도구 활용 능력을 검증하는 평가로 개편해야 해요.",
+     "tags": [
+      "신입채용",
+      "채용프로세스",
+      "코딩테스트"
+     ],
+     "sources": [
+      {
+       "name": "The Express Tribune",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0Wm1zZ01pQzBnZWRISmJyT3dOTDRtb3lHTHk2eG5DVlc4a2F2bWVRcy02QXo0MjVKR25lbWptY0VyMS1nb1l4TDVSVTFEQTFXWXRBZ3BfZEhSeFluZlpCSFZGZTB1d0tTOGdiLWlzRDJseUhE0gF8QVVfeXFMTzQ5T21sWWdZUG9ZazA0a3BjUnZMY1lBQTJmWkNtU3V6Rmpvd2hKOGtkamRXRk13TXhCaHozalJlTnpsY1pEVGp3MGhIbGZFMkh5X2I3ZHF3dmlkcU5XanhVZU43XzZvbXRJbklSSXAzTVJVcWVrVDRlaXFlLQ?oc=5",
+       "title": "AI erodes entry-level IT jobs",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "The 420.in",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DX1RxUERwd1Rld1hPcUI1QUNOMlF5aFd2azROdXdSTUVkSlg1WW85c3pLZzdyakYySV9fY0RKMHIzTG1sQ2RZSVRmMk1MUF9kSkp2X0RBUkRMa0pxY2FkTkV3?oc=5",
+       "title": "AI-Era Hiring Slowdown Leaves Indian Graduates Facing Fewer Jobs and Longer Contracts",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "NDTV Profit",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5",
+       "title": "Up To 50% Fewer Campus Jobs: How AI Is Quietly Closing IT's Entry-Level Door",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "t20261220-04",
+     "region": "global",
+     "importance": "mid",
+     "company": "Nike",
+     "title": "나이키, 매출 부진 여파로 글로벌 채용 동결",
+     "body": "나이키가 11% 수준의 매출 감소 및 실적 악화에 대응해 신규 채용 동결과 출장 경비 삭감을 결정했어요.",
+     "insight": "패션·리테일 e커머스 도메인의 마케팅 및 플랫폼 운영 인력의 이직 수요를 포착해 플레이오토와 몰테일에 배치할 수 있어요.",
+     "tags": [
+      "채용동결",
+      "Nike",
+      "이커머스인재"
+     ],
+     "sources": [
+      {
+       "name": "ETHRWorld",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZUhsLW80ZUhPcVdIZ1BDWlhwTU9oMC1KdHdTNkh6dHhFcktmd1hXUjJPYXYtd1B4NzBVVjlJd2p3NUllaXJmYk50dTVMZ0pROHF3ZzFiNW1oWUxTMjJlekwwZnNReXVLc1lGNVI3YklEMmNUdzBLbVQ4RmxndVp0eDVrQXJNNl9QbldIX2pXaVduYzFWOHlfVi1WbXl6RG9pbTNISS1iTl9HUHZwOVRzZjdLUUtlamw4cF9kajZVc28xN2cxUDM2VzRuckJ5Vl9scUpoclB3cmhLSnRBbWRaaDg4Q3JLajhYd3fSAe8BQVVfeXFMTloyMDVhWTFNSWNURDZlSUlWXzY2UGRuTEhXVGFaazhDa0psM3E0c2d0d1UzLUtvbURkc28xZ2pPeVVqQXhaMjBKWG5rbkMxeUZ2MVRDZld2Vjc1S1hhWEN5WUpLSFRBekhibjNDbXpzekVhYjRUdUVOVG5keVdsbG9rbm9WdEhKWldaYUU2T3o5SWdEZVB5NXJMTENEY3pfQUlVLWpZUEVhdm5wZE5nT0NuSDEwOUI2em10bzctQ1NERjB0VjVtSFlHdFJ0ZWZIWlE0T1d6ajJEMm1FaW03U1RHbWRXSlRJU1NXZDRQc1U?oc=5",
+       "title": "Nike plans to freeze hiring, cut back on travel",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "The Economic Times",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQX2ZiQmFfTGkzZTFfbUtpZmNLd1ZVNmYzQXFGdGl5UHBwWkw4ajIwOUtWRHExMGJfX1FJTUh4cVNOVjByNVRHc29Dc2ptRkJPaG1UVDV1TWlIRXJDX01TQm9YMlp1V0dEOXpFdEs2N1RqaHk4aFY2aUQ2RDlwV01Ca0wtZHp4WmxfTjZVdWtwdVJKcXNCMm1ZX3daWU1ubmg5bVhWcDZzZHhOR1dOS1ZoU1VmY0dCYVRlOEdLdTNRMmR2T2Z5RTBNalNmLVRFYXFteVRxeFFrMmRzdmd2RzRaMzdvd2xKamQ0TXQtTXlvdmJPUGd3TUl4djE4MERVSXJC0gGGAkFVX3lxTFBwdVdUNHdMSlg0enpITXB2UFhNczduS3BjZGFSLVJSSjRFN3huM2d0WVJwWS11NjJuZjViQlRWM0Fxc0IyNTl0ekxVTENsZXJia1REeDdPZ3k5TWhESGJBOFp1UDJjekhxTlVjbVpVSmp0S0xaVkxqVGRfMHVmLWttbUtvRDN0UTFCX216eXVnR3RMbk5TbEw4M3hzS3RmemJWNmJWbWlGM2RHYWRCa1d4NGs0M09wS05MNzBkUzIzdEZ0LTR6UElCLU5sUWVhUWQtVmdtZTR1LWNyalhQamU2Rms3TEQ0OG5XY0M3b3I4b1pqTTM0LUx1N09maXBvSUlselRMWlE?oc=5",
+       "title": "Nike hits pause on hiring as sales slump deepens, shares tumble",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "Hypebeast",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlhjWU80OEIzNEdoTzhtQWxrLWEzWmF5eE1feXlxOHlSRW9PekVjVEVqVlk3TUdMdDlhS2Nta3B3UlBhMUo3TzlDUHo4dk0yNmRmMHdaSGhPSnZjMlhkTFYybncxS1Zrak50RGFmUnIyS2pGdFRDakl2cjVmcXlKQy0xTFVKdHc5ZDJsT2Vn?oc=5",
+       "title": "Nike Reportedly Plans Hiring Freeze as Sales Fall 11%",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "t20261220-05",
+     "region": "korea",
+     "importance": "mid",
+     "company": "국내 노동계",
+     "title": "국내 노동단체, AI 도입 확산에 맞서 투쟁 선언",
+     "body": "국내 노동계가 사내 AI 시스템 도입으로 인한 구조조정 및 고용 불안정에 대응해 대대적인 투쟁을 예고했어요.",
+     "insight": "사내 AI 자동화 툴 적용 시 기존 구성원과의 마찰을 줄이기 위한 재교육 및 직무 재배치 소통 프로그램 수립이 필요해요.",
+     "tags": [
+      "국내노동",
+      "AI대체",
+      "노사관계"
+     ],
+     "sources": [
+      {
+       "name": "Seoul Economic Daily",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWpiX3lWeEsySU5UTWFlZ2Y4WWlIc3YxX2xCNGU3b1lnUW5iVVh5aXZLWVNJRUVoNDNvOWdCNk1RSTdCeHdBVjRDQm5BV0Q3TGRhdFItMkdVeHRYSmZNVUdpeDRRV0Faa09kdWdGNFZNX3hacl9aLUR6XzRPSE1BRHc4YnhkTnNYRERJMjNYYXA0UkFr?oc=5",
+       "title": "Korean Labor Group Says Next Fight Is Against AI",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "t20261220-06",
+     "region": "korea",
+     "importance": "low",
+     "company": "채용 보안 전반",
+     "title": "가짜 채용 면접을 악용한 악성코드 공격 주의",
+     "body": "1Password 보안 사례 및 FBI 경고처럼 채용 면접 절차를 위장해 악성코드를 심는 보안 침해 사고가 발생했어요.",
+     "insight": "기술 과제나 화상 면접 시 비인가 링크나 실행 파일 공유를 철저히 차단하는 안전한 채용 플랫폼 절차를 확립해야 해요.",
+     "tags": [
+      "채용보안",
+      "위장면접",
+      "인재영입"
+     ],
+     "sources": [
+      {
+       "name": "GeekNews",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BNFJMcVBQYlpDejNNN2VEcGVvQ3loaGRXZFNZc0xrUFBHZG93WjVlclp6MWhaUHQ0VWNMX2k3NUFhT01LT212My1nbw?oc=5",
+       "title": "1Password 보안 사고 분석 - 가짜 채용 면접에서 악성 코드 배포까지",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "토큰포스트",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xU2w2Zmp4QzREc2RXbXAyNkhBbFJCMW5nTjFOZWhxVHVTRDhYME5kYW5ManJiVTBNTzhna0YyUlNpVlNrUjd2LS15a0dpczNkemFSWndWanrSAV5BVV95cUxQQjRRYVkzaE40dnZVb0F6SWJMTEZ1ZGx6X180YXRPRFBLcnFvRnRTU0J0aERIeGFJaFFxaTE4NU84ejg0VVM4VFRCNlhiY0ZhbVBjTkVUaFRyZEVyb01n?oc=5",
+       "title": "원패스워드, 허위 면접으로 美 일부 계정 기록 유출",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "CBC뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvQkl6Qy12SGp4akNZbnVyWWpGOWJhZnJSV0tBdl85dXdZbFZ1bnd3OFlENy1LSXZVR0tWY2JmdjV1ckUxWE9nN2VZbHRuTDNDR2hkdWpaX2xMcUlZQXl3UWlWcXhLT0hv?oc=5",
+       "title": "FBI, 북한 연계 해킹 조직 위장 채용 경고…가상자산 기업 노렸다",
+       "date": "2026-12-19"
+      }
+     ],
+     "date": "2026-12-20"
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "article_count": 138,
