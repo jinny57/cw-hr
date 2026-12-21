@@ -1,8 +1,584 @@
 {
  "meta": {
-  "updated": "2026-12-21T10:21+09:00"
+  "updated": "2026-12-22T00:58+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-22",
+   "article_count": 132,
+   "engine": "gemini-3.8-flash",
+   "headline": "빅테크발 '채용 실종' 확산과 AI 인력 재편",
+   "summary": [
+    "2026년 글로벌 테크 감원이 16만 5천 명을 넘어서며 신입 '채용 실종'이 가속화하고 있어요.",
+    "빅테크는 인력 축소 속에서도 AI 전력난 대응을 위해 에너지 전문가 영입에 집중하고 있어요.",
+    "국내 기업 66.2%가 AI 확산에 따라 신입 평가 기준을 변경하며 실무 적응력을 중시해요."
+   ],
+   "numbers": [
+    {
+     "value": "165,000명",
+     "label": "2026년 글로벌 테크 업계 누적 감원 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "Wocult",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YZTh2TE5MYTltUEdiOUpSMHB5cFhVenlINmo0cE9BT0gtZkFXYjlJQ1ZzYkVrREkyWjFuYXc5NWRlRVJQX05zeTJoWVN5aEZmeHZlbUVzUXVJRVMtaEl4Z2tvdHZhRDJ1N3JybjdB?oc=5",
+       "title": "Tech sector cuts more than 165,000 jobs in 2026, surpassing last year's total",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Gulte",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzhDS3ZhX2I1MzNfVmtsdmxDSDh6UDZ2R2tCc3Z6Q2pWdHpKNHFXVWdsVWdaLXZWRURzeC1rY0hhS01DYTlUQ2dQNUV0YXlXVnFLYmcxUWtmWHJTSlMzMzdKdy1WSG5uSFExWTU0aVNobE5mMThsNEdOVFBldE9sa1RFWGpBZVFVaG0xbmd5ZzNpZ9IBlwFBVV95cUxOLU51MVBYOEpzMmszcHgwS1dNbm1sLVgtMjcwLXcxZFJDRV83bDFFc04wbzNhTmRMbzRMRkRfMkJQMGc0NUZwWERadlhIdWtxSDZ5RnN2YWhvVjhJanVuV0FmMERwYVZzS3dKam9mX0N4ZWJYcmFhT1pZYXUyQTNUazNuX1gwR3ZjU1hGVzNnTzZnRGsxdF9z?oc=5",
+       "title": "2026 – The Year of Tech Layoffs With 1,65,000 Job Cuts!",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Sakshi Post",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmlHa0ZCaTUtdk1aNVYyX2tCWHBTZ05uVFNBM1B0dm9RdG1FWF9qLTVWUnNRR25ETUdfQW9rMTdGWm9SVHFld1RZcV9rc1ptNDlmTnRLUS1NaXcxYWJydkNGaFVXVVQzbFU4Tl9BQ2RJd3BaSWYxRmVtSzczQ1BDMFF6ei0wNkpoVWVOUy1kVFpnWXprQkNaVzhhS1BiOFpkTjhGSHd4d3A2NWs?oc=5",
+       "title": "2026 Tech Layoffs: Over 1.65 Lakh Employees Lose Their Jobs",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "솔루션뉴스",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IcWI2dmhzT0FEZXJyZ0FVWmtUbVdPLUZLaEp2X0RsYnNMcVZLVmdTYWdxQzJvekNMbkNzaFNqTVVHa2lIVkhybTN1YnJmQnBtOXoycEVaQTViNU9QU25OcWprTTJEYlYxSzVv?oc=5",
+       "title": "매출 늘어도 직원 줄인다…글로벌 기술업계 감원 16만명 넘어",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "value": "60,000명",
+     "label": "Microsoft 희망퇴직(Buyout) 대상 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPWlFCN0NUekdSYTVyN0RiRkNnMzZycm5zX19IRzhfSVlvVVNLeURtNmVPemZqRnNrTU4ydEtENG1rSkQ1NmlqX2JMSkdlV08tLVhfSFFWSkpBX2RLOTY4eEtTUnMtd0tla0VDUUlCenlQc2szUFdGWlk0dHZROVFxQnNBRndtR1dzMl85Q2VIMWJoU1Nhal9CaVR3RjVrUTB2QUxrb3ZxV0d2YjdCRy16VVY2Sjl3R0puOVNVdzhramZDakNTbVB4TGVweEdLVEVuZV9iR2swZFpiRHNKRkdmdF92Qk5GdnVYbGJWdFNTLUV1Tm5pV09Fb0VKcmNVRXFlU3F5dWI4dVg4eVhXZmNSR2tYclY0bFdpcTVaSnM5SEpOMjZUX2VmR2VqRFlLeTJhR2xKbVJGMFBTYXcxU3ZaUDhZRmZvYk4zUzdhbWNYbGlRenN1dlZOSWs1WlByZnVpZUFFVlBnQm1ZUdIB7wJBVV95cUxPVDUzWEhESUhmWE9hNjV5dkNVdzFnUGdNajlmZTJpdnFyRnJOd1NyTFdBd2I1a3EyTlNsQzJha1ZqV3RnNzUwYUhOYnB0VzZfVmxlVDE0UFBkM016ZzFSRVRkNWk3OVBrdTlUaEp1dS1IU1VacWc0OTc3RFY1MUFudUxiMzZPdndjMWMzS1MyUWdVaC1vWWNwT2ZHWVBrTW42SUdvVFpTSGl0T2E4WTRjQjkxMmpySWc0MzlQOUxLaHhhdXc1TmhFMnQ5VjVtYmRPZlhDVVBMRXk1aGhzaGdGSlVIYnhPbWZ2XzdaQmE0OXFlSy1XSkNJb1ZSM3M5MmkxdkhNVU1BYXVDekMxeGg5WWxGdWdKWk1Nc3ZXQVdKLU1wSmI3MDRxTzBqVE1MYjJ5N2tGc0JXeXZsWUJyWGhpVE9SMjNMc1ExNndVc2tNckU1WUtqUm02NXFENHo4c1JUYnRSMTBVdDI5ZTdWTEtj?oc=5",
+       "title": "Microsoft's buyout deadline has passed for 60,000 employees; HR head Amy Coleman's October memo had told",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "value": "66.2%",
+     "label": "AI 확산으로 신입 평가 기준을 바꾼 국내 기업 비율",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "머스트 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1la2QyM1gwM1ZBbGFZNmk0NEpUUFBNRjJ5QjlBVURBaFZzbFhCeDI0am9ZNHFDRUF3aU9vNW5fckIteDZmWDFFc2dkUmpuSUhjQjFPaHJB?oc=5",
+       "title": "사람인 조사 “기업 66.2%, AI 확산에 따라 신입사원 채용 평가 기준 바뀌었다”",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "value": "14,000명",
+     "label": "비자 불안과 감원으로 미국을 떠난 인도 테크 인력",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "Firstpost",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYld5V1lleWFOS0pLVmE5bkNFOTZpeFhwRnFTNVJibkIwUU9WMXA2ZkhoSVVnNjUwekVlMEtZSGZzOHRvSkNCMFVjMlVxd3hWWExoT0dNZlFXQ2lKUnJtNlpQeTB2bEFOTlA0WjFtRFVEcGMxdzZhRzlJa3ZBV2JzZERULS12bm95dy15a0lYQXY5X3N5SUFKWlBfMkFkY0twc3k1QlNhcnc3cTNsZWpIXzJ5ZkdLYWtMeHN5aEZJRTZZYXhBakx6cU1MVHlXT2VfV1lV0gHYAUFVX3lxTE1LWTJGODZCcmNQUk1aY3lJdXpqOUljRzhaQy1YOEdkdTJ4Vlc0Q3hOT0xnb0c4QWRvWW9ROW5OWHcwTk1vSFhSMENFT1lPbGdaRWNWVjNVVE1fUFBTMDRtcWM2clNrOUVEOVFyZnVIZmt6VmNzbEJ6cFE3SUN3M3Y0Tkg4TWltMlFTTzllM1NDVW9pcnNTMlFXS1lyQzl0WHdBSXIwY3NPdk9MVVVmSGhyMFpGWFdRMldJb3VWQmlOeVg0N0dYVWtSUjBWc2xRQWNMb29lblJ5Uw?oc=5",
+       "title": "H-1B visa jitters, layoffs, and more: Why nearly 14,000 Indian techies left the US in 2026",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "The Star",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmxEREZPZmVSeTVuMk43SUpsU3dnZlZUd3hES0Jla0FjZnhfc19SY0RKU0RmZ3lNb0VSQVVWb2dyV3VBM0pVYWtNLTZrVU9Ndm1tbDBJbXhPRGQzU2haUWNOTFktNnNWd1JrT2hRRjhTWXdwcklRZHRySHhDd1V0bEs2MVYxdkZYelR5S1NEdlNTTHZfUUlEZTdmdnlIZzFBdjNYQ01HZWZsc0o3Skxrbndka2Y4aWxqUk5FX0ktSks2YzZEaTQyWFBpZnpDemJUZ2xnVjM0SzRGTm11cllpQVV3?oc=5",
+       "title": "H-1B visa uncertainty, US layoffs push 13,000-14,000 Indian tech professionals back home",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Hindustan Times",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUmhSNFY5bXZTekNXUUUwSkRJODUyXzdjR2JUWU5LRDJBNWZhZTZVeGlxQlRIanlhRlJjSFdFS19iNGIwOHRHd2MxRDFPMVRoamlUWlBwRWVDcGFDY1dJSVI5VVphaEVMNXRMVkpwOVZJU0k3UjduenhpcGdRbnJFNkVxRWtRbDJ3VW1GVFhEeU1zTFlXMXJMXy1kdWxLT3RxTlplcFZ3ZF9lTV9uc1I0aHBTNW1vZFRnM2o5R0ExNXBNUGpvSWVvblNUTnF0TDZTVVg3Q0NRWmbSAd4BQVVfeXFMTUNjM19MbHlsb2RkUUtJOFVVTThtZjQtR2hTMzBRSW5wTnljT3NkMXZCbk1lTV9QODBBTm5jc1p5TjR6aHNpd2xKcm5YSHpMZkZVTVVBdXJYekcyLTFCbml2UFgyd21hcFcwUG1DYjJldmFBUTFreHY2cG5BckVjLVVtYmlrNDZuR3Q5Z0RDd2x0Sl9wcGVXbHp1N01kdDFwcDFCS2xJUHNCZXJZb0F4R3Q5dlp0SG9va3pjSHN4d1hpMkJXdHhhUmNqUXgtRVljcDliMGY2YmtvTWtWWGJn?oc=5",
+       "title": "Nearly 14,000 Indian tech workers return from US amid H-1B uncertainty, layoffs: Report | Hindustan Times",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Business Standard",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTFM3UFE1QXVVT1B4dnFiX0hfN3FlUE9wX3JQUGw2TmZyeXc5S3gtVTV5eWVvakx4WDJVaFJISV9IZWNKM3MyMm5ER1dBaUxFQmRFLWFnajVMdTdZbWxaM2R0Y2cxRWZZYmgzbEgyYzhGR0hpWVhESEFFcEg1cXZ6Zmw2dVJ5VUtuV05vNjNzS3dNN0JPbFFWX2w3TmFMNjV5NDMwQlROUW9XeVZiZjVURnAyblVRS1NSVGNadFo2YlNOOVRqbHhhN0pncTRfbUnSAdQBQVVfeXFMTUMyb2czQV95RWozRGRIMGo0eHNxSDYySUJEQklnVTZ3QWtaTi1Ed2o0YUxEVlRJZXlGcVVsdXp4S2QzNzVLbmpZZVQ0c25EUW5tbEIwQktQcGcxQS1fekJMektRRE9DQm0wbHlnTGZEUXBxakUycHB5eEZhb2ZlMFUtZGxrZEJ2dHRsZEVzUWJMU1RsdFctalVocmlKYThPUlZxLUdTNzE2MnRYVGh1ekh0dVdyU3dLejZaTThRRVVFaHVHazVnTFdvZGhnd0tRSFRKV0U?oc=5",
+       "title": "American Dream fades: 14,000 Indian tech professionals return from US",
+       "date": "2026-12-21"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Microsoft",
+     "kind": "자발적 퇴직",
+     "size": "60,000명",
+     "pct": "",
+     "note": "6만 명 규모 대상 희망퇴직(Buyout) 신청 기한이 경과했어요.",
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPWlFCN0NUekdSYTVyN0RiRkNnMzZycm5zX19IRzhfSVlvVVNLeURtNmVPemZqRnNrTU4ydEtENG1rSkQ1NmlqX2JMSkdlV08tLVhfSFFWSkpBX2RLOTY4eEtTUnMtd0tla0VDUUlCenlQc2szUFdGWlk0dHZROVFxQnNBRndtR1dzMl85Q2VIMWJoU1Nhal9CaVR3RjVrUTB2QUxrb3ZxV0d2YjdCRy16VVY2Sjl3R0puOVNVdzhramZDakNTbVB4TGVweEdLVEVuZV9iR2swZFpiRHNKRkdmdF92Qk5GdnVYbGJWdFNTLUV1Tm5pV09Fb0VKcmNVRXFlU3F5dWI4dVg4eVhXZmNSR2tYclY0bFdpcTVaSnM5SEpOMjZUX2VmR2VqRFlLeTJhR2xKbVJGMFBTYXcxU3ZaUDhZRmZvYk4zUzdhbWNYbGlRenN1dlZOSWs1WlByZnVpZUFFVlBnQm1ZUdIB7wJBVV95cUxPVDUzWEhESUhmWE9hNjV5dkNVdzFnUGdNajlmZTJpdnFyRnJOd1NyTFdBd2I1a3EyTlNsQzJha1ZqV3RnNzUwYUhOYnB0VzZfVmxlVDE0UFBkM016ZzFSRVRkNWk3OVBrdTlUaEp1dS1IU1VacWc0OTc3RFY1MUFudUxiMzZPdndjMWMzS1MyUWdVaC1vWWNwT2ZHWVBrTW42SUdvVFpTSGl0T2E4WTRjQjkxMmpySWc0MzlQOUxLaHhhdXc1TmhFMnQ5VjVtYmRPZlhDVVBMRXk1aGhzaGdGSlVIYnhPbWZ2XzdaQmE0OXFlSy1XSkNJb1ZSM3M5MmkxdkhNVU1BYXVDekMxeGg5WWxGdWdKWk1Nc3ZXQVdKLU1wSmI3MDRxTzBqVE1MYjJ5N2tGc0JXeXZsWUJyWGhpVE9SMjNMc1ExNndVc2tNckU1WUtqUm02NXFENHo4c1JUYnRSMTBVdDI5ZTdWTEtj?oc=5",
+       "title": "Microsoft's buyout deadline has passed for 60,000 employees; HR head Amy Coleman's October memo had told",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "LevelUp",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3M4VU1YblVCdVpIVzJMM2g5T0JCSTJfMGl2VUhwZHprcXBuS2VHSTRjS1IwS3hVd1cyQ1liUVkyajg4ZlplZUFvbUMzY3ZZZTBYa3Zrcm9tZzhfcUg0M2ZkV0NBcXAweHI4VTZGVFF1S1NNc1UtR1lVRnM1STlOLVZmcW5vMlVfNVU2OGlXTU9ES2pteHM2WWh6aUhsT2FuZ0loQlhsYmVMWHBvWDV0ZA?oc=5",
+       "title": "Halo Studios Loses Another Key Veteran as Graphics Lead Takes Microsoft Buyout",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "company": "Dentsu",
+     "kind": "감원",
+     "size": "200명",
+     "pct": "",
+     "note": "미주 지역에서 200명 이상의 직원을 감원했어요.",
+     "sources": [
+      {
+       "name": "Ad Age",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EZDZ6Qm5OdmJ0UUpzRXdjWjhNZ1V5Ry1jM21KYUNBazVkSkhmeHJrWXlpSnBHcjl4RFBTODRPenktRjA1XzdXdzUzV0I1cjJYZ01ZdkxiblNCSjRDa0VMVW9iOXZoNnJubzM0aWZ5dHlRMFBvOHkw?oc=5",
+       "title": "Dentsu cuts more than 200 jobs in the Americas",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "company": "Nike",
+     "kind": "채용 동결",
+     "size": "",
+     "pct": "",
+     "note": "매출 부진 속에서 채용 동결 및 출장 축소 계획을 발표했어요.",
+     "sources": [
+      {
+       "name": "BW People",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTU9YVUp4VzlfTFYxRkJrRGFsLUdxdTBvS1V2YjFpZXVqT0laTGJhVUowTHlWMm95Yy1jY0dSVzdsVGlFV0M1cGlHN1VrZkJWN1pfTEpaZG5sSFRtcGg0VjEwbW5WREdBNS1ldENRVl9HMEI5WThXWXF1WEZVMExIenJkUXE2eEhpX3VDQTVlTzRLeHUtTjVqdjRndlJySTEzREpn?oc=5",
+       "title": "Nike Plans Hiring Freeze, Cuts Employee Travel Amid Sales Slump",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "company": "Oracle",
+     "kind": "조직개편",
+     "size": "",
+     "pct": "",
+     "note": "일부 경영진이 총 인력을 10만 명 미만으로 축소하길 원하고 있어요.",
+     "sources": [
+      {
+       "name": "explainx.ai",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjNTU0t6VUdvX3huTDZ1aWZ4U3BiV3hIUy1FTVRnblJWT21HVDVuOTIwXzJ4MFRmemJCVmVUSEhIYjJXUExiUjdhc1doa2toTkwxNmRoWGlDVDBuMDF5aDhNR3pMNXJKcUc0Z19zRlN2QTdZS2hCUFdwTmNIZzBQalFSencwRGJINjRaTGJRWjVuWm5CdmUweGhmY0dNVjFaM0RNS2xNejk4a2xwM3kwYVZZdW9NYlZzc3Y1ODNrOEVCS1dSd0xSQzNpWTVSN2tJbUFuMXpuYm1Halk?oc=5",
+       "title": "Oracle Headcount Below 100,000? Reported vs Confirmed",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Benzinga",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2htc0lEUEQzS2xPcnBnRmRTREZaOTQxM3dnOS1iMXF4S1FkWnhnOGtLT3N1aEpYNGZlY0dzdnFjUjk1aXcxemd1Y0FxSW9xUW5UaGFueFViSGJwUS1fYndxaktkc1hEZzNFUFc0bVo0eGYtQVlNMmVrOWF0R2swUFl3S3Q2V2VtUDlheUhxX1FiUVY5Y2hzOA?oc=5",
+       "title": "Oracle Co-CEO Says 500 People Could Run Its Cloud Business, 93% Fewer Than Oracle Listed in One Unit: Report",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80eXpYSnRtLWRoSVVGRTA5OW11OFYyZl9YQkl6X21pTUp5cTBEQlpENU5hTVl4UjBHcUNFTjhlYXhuc2h6X084bFFWSWVmYzNkdFl4WUp3SFhoQW14MnVVQ3VKZ2tTT2ZHdHg3T0djcFNTeTBOTnNR?oc=5",
+       "title": "Some Oracle executives want workforce below 100,000, Business Insider reports",
+       "date": "2026-12-21"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "Cognition",
+     "role": "엔지니어링 등",
+     "note": "AI 코딩 수요 대응 위해 아시아태평양 인력을 3배 확대해요.",
+     "sources": [
+      {
+       "name": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFzQWJXVnYxdXpWMkFxMGhuRUNNVnpDVWc2QlV0RnB3aDNlMFRzY0FUWlkxTTJPeE83ZkJySTFNZlJOa0NkYkpVS2RaejdIaE5XaHdqN01yVnVkSzhuWlpzRUVvdUpnTFBnRS1LeUcyT0gxa1FqSjBxbTdKR19RWC1iZVgwaGZHQTBYYWxpQkYzRm5OUXYyRlZUbEc0Y2xpT3gyS0o0QnAwSGZl?oc=5",
+       "title": "Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "company": "Revolut",
+     "role": "전 직무",
+     "note": "마드리드 본사를 개소하며 500개 일자리를 창출해요.",
+     "sources": [
+      {
+       "name": "La Voz de Madrid",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZW9OdjhoWExYSG53NEJFOG9VMUxlTXVfQkc1aVBaSnhjSzVhU0duZXF1Rm5SdDRndzNVWmVzbXo4eVVBMURMWUVLRl9XZ0I0clQxUTE4VFdMaV9OalpqdUpYa29ZdW1OYVk2cnhTbEFZbUFyOUxVMmVyQmhWZTdrMTFqVmRfQ1NwY0VRUzRMbmx4MHBNSVZ1ZzJFODVyNV9GQnhzcFFVeFY0dnZVdzFkbWgxaHpiQQ?oc=5",
+       "title": "Revolut opens Madrid HQ and creates 500 jobs",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "company": "Anthropic",
+     "role": "에너지 트레이더",
+     "note": "데이터센터 전력 확보를 위해 최대 48.5만 달러 연봉을 제시해요.",
+     "sources": [
+      {
+       "name": "explainx.ai",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdE1xLUFhanRuNy11a1hCMl90T0k3WFpwRk9XeUNydC1PWHNmcTVhR2EtVUExZERraGlXNDYtSUxSNEgybWFBTExmanpGSXRPRkdzTFZVc2VtUUJmTG8zeEZncTJCTDM2TmlsXzMweFJtUFVwOWtnd1JfUG9ma09iM0dJMHozWEhSTU80WHNLdXZqekJmQjNfVEhkOUxqT2VrQnZELXhwdlJzb0dLYkxCdVhySEtaeWtWRjhN?oc=5",
+       "title": "AI Labs Hiring Energy Traders: Anthropic Pays Up to $485K",
+       "date": "2026-12-21"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "에너지 트레이더 및 전력망 엔지니어",
+      "why": "AI 데이터센터 전력 수요 급증으로 빅테크 영입 경쟁 심화"
+     },
+     {
+      "name": "AI 신뢰성/안전 전문가",
+      "why": "AI 모델 검증 및 안전 연구 관련 포지션 수요 확대"
+     }
+    ],
+    "down": [
+     {
+      "name": "엔트리 레벨 개발자",
+      "why": "AI 코딩 툴 대체로 신입 채용문이 급격히 닫히는 추세"
+     },
+     {
+      "name": "PMET 및 일반 사무직",
+      "why": "AI 기반 자동화 확산으로 전통적 관리 및 기술직 공고 감소"
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "국내 기업 전반",
+     "note": "사람인 조사 결과 66.2% 기업이 AI 확산으로 신입 채용 평가 기준을 변경했어요.",
+     "sources": [
+      {
+       "name": "머스트 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1la2QyM1gwM1ZBbGFZNmk0NEpUUFBNRjJ5QjlBVURBaFZzbFhCeDI0am9ZNHFDRUF3aU9vNW5fckIteDZmWDFFc2dkUmpuSUhjQjFPaHJB?oc=5",
+       "title": "사람인 조사 “기업 66.2%, AI 확산에 따라 신입사원 채용 평가 기준 바뀌었다”",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "company": "국내 10대 게임사",
+     "note": "전반적인 인력 효율화 기조 속에서도 AI 전문 인력 채용은 지속 확대하고 있어요.",
+     "sources": [
+      {
+       "name": "소비자가 만드는 신문",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tWUtGaWhjQUd5Y0JRYlR1MGUwdEc2WHJ3RmxtdFB2UGNZRGw1dy12dTdQeDJqRXBubW1SX3RWOENhZHRNWWRiRGxucHFyS0dzNnFZNVRHUHQtVTVWTHJPZzZ4LTVreFpOUUltSTFnNl8tWjg?oc=5",
+       "title": "10대 게임사, 인력 효율화 칼바람에도 ‘AI 인재’ 늘린다...R&D부터 아트까지 인력 수혈 박차",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "company": "현대모비스",
+     "note": "우수 인재 선점을 위해 인턴과 협력사 인력까지 입사 기회를 넓혔어요.",
+     "sources": [
+      {
+       "name": "뉴스웍스",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYSDB2eXhjc1NtZDVLeERBMU9uOEZMOHduSDQ4XzdVWnpYTlktUl9lUm9hTHN6V2dRdk5YcXRmdnVtTmpEX3g3TXN0ZnFnblU1RXpvbWtFTEtDMExUZWtIUFg5TlB4ckUxbWZVU1JxRdIBc0FVX3lxTE93YWc2SkIySTFRZGtMb0VVTUd1VUxhcTk2S3BlemZ5anpVQzZweko0YzNJTnU4WTB2MldUTmZOakx3QzVkSkJ0UUhvM2U3R1pxbWNNc3lCdjFEVXBWQjNISGpWNWVlU2owUXJ2LWNEdXVTMnc?oc=5",
+       "title": "현대모비스, 인턴·협력사까지 입사 문 넓혔다…인재 선점 총력",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "company": "LG생활건강",
+     "note": "글로벌 인재 확보를 위해 로레알 출신 인사 전문가를 영입했어요.",
+     "sources": [
+      {
+       "name": "더구루",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByT3BiZE1YLXZDOXBDQXoyQTV0UUMyUWhvMElockZrMGw2V2otdEFCRnpDM0RoR0ZpUEFYdjY4QWN5MFp4VU9zWi1ZQURfT3lxT1VYYnBCVi0wX1oza2hvTlNtQQ?oc=5",
+       "title": "LG생활건강, '로레알 인사통' 영입…글로벌 인재 확보 속도",
+       "date": "2026-12-21"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20261222-00",
+     "region": "global",
+     "importance": "high",
+     "company": "테크 업계 전반",
+     "title": "2026년 글로벌 테크 감원 16만 5천 명 돌파와 '채용 실종'",
+     "body": "2026년 글로벌 테크 부문 감원 규모가 16만 5천 명을 넘어서며 전년치를 초과했어요. 대규모 해고뿐 아니라 AI 확산에 따른 신규 채용 중단(Hiring Drought) 현상이 동반되고 있어요.",
+     "insight": "글로벌 테크의 채용 축소 기조 속에서 풀려나온 경력직 인재 유입 풀을 확인하고, 커넥트웨이브 이커머스 솔루션 고도화에 필요한 즉시 전력감 시니어 소싱 기회로 삼아야 해요.",
+     "tags": [
+      "글로벌감원",
+      "채용동결",
+      "고용시장"
+     ],
+     "sources": [
+      {
+       "name": "Wocult",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YZTh2TE5MYTltUEdiOUpSMHB5cFhVenlINmo0cE9BT0gtZkFXYjlJQ1ZzYkVrREkyWjFuYXc5NWRlRVJQX05zeTJoWVN5aEZmeHZlbUVzUXVJRVMtaEl4Z2tvdHZhRDJ1N3JybjdB?oc=5",
+       "title": "Tech sector cuts more than 165,000 jobs in 2026, surpassing last year's total",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Seoul Economic Daily",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWxQaGw3dDR3d1hOdTBlc2ZzMUFoNHh5TUgwZHJyR0ZFakRJaGRObUQwckZZU1FfSjRETXhMVWlZMzJ0ZXhLUWZleVFpcTVUbU9MaXd6VFVJZFlxcWJUVkN6Sm9jMDF4bzFCNEdFYlAxMzVhckZrdXFYa3NwakFhdWpmSDViVGNQZ2plT2lldFlKZUdHZmNGSWkxS3FObUlTNjl3?oc=5",
+       "title": "\"A 'Hiring Drought' Scarier Than Layoffs Is Coming\": AI Reshapes the Job Market",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Gulte",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzhDS3ZhX2I1MzNfVmtsdmxDSDh6UDZ2R2tCc3Z6Q2pWdHpKNHFXVWdsVWdaLXZWRURzeC1rY0hhS01DYTlUQ2dQNUV0YXlXVnFLYmcxUWtmWHJTSlMzMzdKdy1WSG5uSFExWTU0aVNobE5mMThsNEdOVFBldE9sa1RFWGpBZVFVaG0xbmd5ZzNpZ9IBlwFBVV95cUxOLU51MVBYOEpzMmszcHgwS1dNbm1sLVgtMjcwLXcxZFJDRV83bDFFc04wbzNhTmRMbzRMRkRfMkJQMGc0NUZwWERadlhIdWtxSDZ5RnN2YWhvVjhJanVuV0FmMERwYVZzS3dKam9mX0N4ZWJYcmFhT1pZYXUyQTNUazNuX1gwR3ZjU1hGVzNnTzZnRGsxdF9z?oc=5",
+       "title": "2026 – The Year of Tech Layoffs With 1,65,000 Job Cuts!",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Sakshi Post",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmlHa0ZCaTUtdk1aNVYyX2tCWHBTZ05uVFNBM1B0dm9RdG1FWF9qLTVWUnNRR25ETUdfQW9rMTdGWm9SVHFld1RZcV9rc1ptNDlmTnRLUS1NaXcxYWJydkNGaFVXVVQzbFU4Tl9BQ2RJd3BaSWYxRmVtSzczQ1BDMFF6ei0wNkpoVWVOUy1kVFpnWXprQkNaVzhhS1BiOFpkTjhGSHd4d3A2NWs?oc=5",
+       "title": "2026 Tech Layoffs: Over 1.65 Lakh Employees Lose Their Jobs",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "솔루션뉴스",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IcWI2dmhzT0FEZXJyZ0FVWmtUbVdPLUZLaEp2X0RsYnNMcVZLVmdTYWdxQzJvekNMbkNzaFNqTVVHa2lIVkhybTN1YnJmQnBtOXoycEVaQTViNU9QU25OcWprTTJEYlYxSzVv?oc=5",
+       "title": "매출 늘어도 직원 줄인다…글로벌 기술업계 감원 16만명 넘어",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "서울경제",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XZE9mMkZMOGsyVUtiN1dLLVc0SWR6VTZqSHhhcE1jQTd0N09HV3VhSGFNbXY2dGczNDdzVG9jYnlIYkFNNVdFaGdrWlhUMF9IY2fSAVNBVV95cUxNS1JfMnNNN0M2TnBvMEVrZXIyTUh1WUFNdUVaMWxJYWh6SEVDUGQ0MjBseUFOOWJKRy0xWGp6Sy00WEVfYnJpdkNoa25kbjRvOVZmRQ?oc=5",
+       "title": "“해고보다 더 무서운 ‘채용 실종’ 시대가 온다”…AI가 바꾸는 고용시장",
+       "date": "2026-12-21"
+      }
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "t20261222-01",
+     "region": "global",
+     "importance": "high",
+     "company": "글로벌 IT 업계",
+     "title": "AI 확산에 따른 엔트리 레벨 신입 채용 위축 심화",
+     "body": "AI 도구가 주니어의 기초 코딩 업무를 대체하면서 신입 졸업생 대상 채용문이 급격히 닫히고 있어요. 인도 등 주요 시장 캠퍼스 리크루팅 오퍼가 최대 50%까지 감소했어요.",
+     "insight": "다나와·메이크샵 등 개발 신입 채용 시 단순 코딩 역량 테스트 대신 'AI 툴을 활용한 생산성'과 '비즈니스 로직 해석력' 중심의 새로운 평가 기준 설계가 필요해요.",
+     "tags": [
+      "신입채용",
+      "주니어",
+      "AI대체"
+     ],
+     "sources": [
+      {
+       "name": "NST Online",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjJPTEgtYWFoS05VR2ZTR1FHWTNtejFJR0pRcDVxV1A4RktvNVdzck9tbE16a1VfblBKV0sxZkJ5NG41WUZZbTloQlFtdU1sQnk0QlpQb0xDZFdiUGplWXhGeWtWODZKXzRWRHFDX1JzU1Z2UDRQcmR5ZFhoWFI4OEdtWFZCRmpLMy0wX3ZLSnlCb3d5dTVTZUt6ejhmdkVIcm1pV0hpUXNTUW55eVHSAbMBQVVfeXFMUHE4SThkcWtGdmxnM3pjMFVoVWpXT09Vdk4yZF85SVN4RjAxQ0ZueXFWelh2N25pQVpCRWlYbTU2SGVLOTdGNmN1MlVneUlYUlA5OXlHci1HTlVfQk9kdzVFTWtzdUlhbWE3MDFDdGJUX1h3X0wwTGEwSllYUmZrLVcyTDI1dDZFbmNDdjVhMkR1LWo5S0w2SnoxTG5RVndfeXNRbmhZcWRqWGxpQ2xyVTFqeEk?oc=5",
+       "title": "AI quietly shutting young graduates out of entry-level",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "Quartz India",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iYjU1OGM5LV8yS0h2RWZYSUtkX1ZUaW9iWVNjbW9Oc0lWdlVWOU9aMXNvU1p2SEUwRUlUNTlHS2Vra0NCNlIwWkRlWktNTklyVmdmS3Mxb2V2bzFRa1htcW9ReGkyTk5KRXEwS2NrYVdwQTQ?oc=5",
+       "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "TechCentral",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJT0dPNXhwOGx0UDJFRldxZnlZS0hhVzNNdFp0X0h2U3g4MFZpanF6bUJVY1NfTTBhYlJDS0ZFZ3RYSnRYcTFVXzdZWHpoay1XcFc2QTBRdUFaTmo1Wm9tdXRYZTVmT25jNWl5TEc0NlJacHNTbHZDcEhR?oc=5",
+       "title": "AI hits young workers first as entry-level hiring dries up",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "TechGig",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXh0YXNrS1Uzemw5c2VKQ290OVJ4WmdvRHRfWml2WThWUFJSMHpqcXJNTG53MHowTW9KZWc0ZUxvMC1OV0hHOXhCTHl1bmRfNnlicWw4Qm9LSUhXTEY5ajJQN1ZwQkhIN0NodUJKWDAxZW50UnJWUHpYUTNSWl9iSDQwU2hCODVtSXAzamlXZ2JDczd5TWczSnZ5MEVXS1VvUGI4YTNDaXkwSzhXQWgxZzhKcjJpd9IBuwFBVV95cUxOenkwZ2ZvZENmVEN4U3lJYkx5UVFTVEJvTFNqWUN0MHhsMFhFbnBMeUp1WTZMQkNiM2pwVEVBaXlmalp2aGVPRXdTcUstaVBLdlhsSFFkbmZfcXJxWnczYl9qaWlEMjM2SlhJTWlRWndQT1hoMVJoUld0ZWlQWlV0T3NybW1DX0pOTFNDUGVSVzQ5SzVqRDRoS2p1UGQ5UHh4YXVUaGhwTjhoVk81cmlEUFhfTjhsNEEwX2t3?oc=5",
+       "title": "Junior IT hiring slows down as AI replaces entry-level coding tasks",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Livemint",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSEQtdGRqejJQQ0l5ZGJ6T09yblFWRDNZY1VqUDJuUmFfTW5DOFBUYkFGUFIteUp3UTFrWVhvNkZWcDFqc0NhTURSVy1YQTFWVHJOMUtYX25lU1g5U2gxeTVUanY1dF8zYTM1aDNzV25RMXhZLTV3b3VyUVFLRW81Rl9fdUMtRGg2NU03cFBwVnRrY3d4c0s4TXQtZzRjTUV1RVpjSDRMMlVXNXA5U09RT0NTRl9hSTJXUEZvOXllZTN2NS1fS25OY2xTTTdTaE9aOGlsY2lfRmdmNFFjbGNybEI0WGpxZkVBcHhhSFF30gHzAUFVX3lxTE1sSk1zNUVyY0JUeTdmRG1IZEFQbG5MdVpDQlAxRGJCODRFNXc3WXp4YUZRTmN1RGtyQ2ZCUWhfd25uZDVwbjZyODlaMTlLeE1tY2c4LXJ5SUJqSDRzdG11RzlHenJlLXNBZ2NqV0hLdGVtUDBmVHAwZ3Q4Q2IxLUtPbkFQakxxaGs2eEdKREM2S1NCLXlCRkhmUi1ZenJja19FTDhsNE4zcUt0aUxkQjdRX1ItMlhSSFc4TlhJWktob2Y2QzhFRXJWTnNXUEQ4XzAtcnZ0Zk9sSGRDdGRYN0xrUUtDUWQzaTZsaloxQWJOYlJPOA?oc=5",
+       "title": "Fewer offers, lower pay, longer bonds: Tech campus hiring falls up to 50% at Indian colleges amid AI shift",
+       "date": "2026-12-21"
+      }
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "t20261222-02",
+     "region": "korea",
+     "importance": "high",
+     "company": "사람인 / 국내 기업",
+     "title": "국내 기업 66.2%, AI 확산 따라 신입 평가 기준 변경",
+     "body": "국내 기업 66.2%가 AI 기술 확산에 맞춰 신입사원 채용 평가 기준을 변경했다고 답했어요. 단순 지식 보유자보다 실무 적응 및 문제 해결 역량을 중요하게 평가하고 있어요.",
+     "insight": "그룹 차원의 신입·주니어 채용 프로세스를 점검하고, 지원자가 AI 도구를 실무에 어떻게 접목해 성과를 낼 수 있는지를 검증하는 구조화 면접 문항을 신설해야 해요.",
+     "tags": [
+      "신입평가",
+      "국내채용",
+      "채용프로세스"
+     ],
+     "sources": [
+      {
+       "name": "머스트 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1la2QyM1gwM1ZBbGFZNmk0NEpUUFBNRjJ5QjlBVURBaFZzbFhCeDI0am9ZNHFDRUF3aU9vNW5fckIteDZmWDFFc2dkUmpuSUhjQjFPaHJB?oc=5",
+       "title": "사람인 조사 “기업 66.2%, AI 확산에 따라 신입사원 채용 평가 기준 바뀌었다”",
+       "date": "2026-12-21"
+      }
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "t20261222-04",
+     "region": "global",
+     "importance": "mid",
+     "company": "Anthropic / Nvidia 등",
+     "title": "빅테크 AI 전력난, 에너지 트레이더·엔지니어 영입 경쟁 격화",
+     "body": "Nvidia, Anthropic 등 빅테크와 AI 랩들이 데이터센터 전력 수급을 위해 에너지 트레이더와 전력망 엔지니어 채용에 나서고 있으며, Anthropic은 최대 48.5만 달러 연봉을 제시했어요.",
+     "insight": "AI 인프라 경쟁이 인프라/하드웨어 및 에너지 분야로 확장 중이에요. 그룹 내 물류(스윗트래커·몰테일) 및 IDC 인프라 운영 최적화 관련 테크 인력 확보 경쟁력도 점검해야 해요.",
+     "tags": [
+      "AI전력",
+      "인프라",
+      "처우경쟁"
+     ],
+     "sources": [
+      {
+       "name": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2hPbGNoWVJFRXpmUjJabzlhYjZ2dlFqNncxdGtId0tJTmpZY0JOeDM5eGVJb0pMYlFZUVM5aVFNWEh4akRlSS1pazdRSTR1Qm4xNWF3VElQRG5kaGF1QVNuOGpUSW45Wm93bGNPZW8zWnAzQ1JtcHd5SzEtMHRpTS1ydlRFQy1sdDZ6b3ExMExGcS01LW1zYzhnRUExakpodk1QRF9BakZTdjcxajdBVjA0cG1rLXZQZ0N4a1Z2ejUwUVQ1?oc=5",
+       "title": "AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Emergent",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrZnZWeGFIcHNOcFZkWGFJVEgyeXNYN1VNOVdEY0MtZ0lRUlhSa0ZuNHRmdlo5TlpPM3Z2aEFlYjRWV0FIMlBWUlVoYW1XY2xOMFRRS3RHUzhuVnA2QWtScjZyWTA2MFRveHVaaVVLTl9HdUxyU3F5Z253?oc=5",
+       "title": "Big Tech Hires Energy Traders and Engineers for AI Data Centers",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "The Next Web",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ0M1VW9rXzh6RmRYTW1tdDBwN1VBYkY5TzU0b1JPU0QwbF8zamZKeWh0SThkcEVvSmlKckRsQVlqcHhydnhZdFhwOWhyOEJxWk5PRkM1M2M5X3VQOS0zZDd5TExHdWZTUGU2ME5xd1FhQW9OU1N0WjVIY0h3OVlNUWdBdGpKcV9Sdld3aQ?oc=5",
+       "title": "AI labs ‘need to have in-house traders’, says energy recruiter",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "AI Weekly",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVzRmVU9MV3FkdU40TEVOYTVwU3cybjRlUlRYLXQ2RFVsTTdwT3pIRDJBZl9iVU5vMnlLN3JscGtHTmRUc1Q5WFdpZUdyOEl4TU1lVjVJTi1yWVFqY0JhLW9FWjNnU3VhZG1NbWdndVNDSFhxLWgtNVRmVGo3RTJXb2FKdUFQbEZCcWZrVWdFQWh5VjdmRVlWVzJEamZfOThPUmM1eVlTSGo?oc=5",
+       "title": "Nvidia, Anthropic and Six Hyperscalers Bid Up Energy Traders and Grid Engineers as AI Power Crunch Hits Hiring",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "explainx.ai",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdE1xLUFhanRuNy11a1hCMl90T0k3WFpwRk9XeUNydC1PWHNmcTVhR2EtVUExZERraGlXNDYtSUxSNEgybWFBTExmanpGSXRPRkdzTFZVc2VtUUJmTG8zeEZncTJCTDM2TmlsXzMweFJtUFVwOWtnd1JfUG9ma09iM0dJMHozWEhSTU80WHNLdXZqekJmQjNfVEhkOUxqT2VrQnZELXhwdlJzb0dLYkxCdVhySEtaeWtWRjhN?oc=5",
+       "title": "AI Labs Hiring Energy Traders: Anthropic Pays Up to $485K",
+       "date": "2026-12-21"
+      }
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "t20261222-05",
+     "region": "global",
+     "importance": "mid",
+     "company": "Oracle",
+     "title": "Oracle 인력 10만 명 미만 축소 검토 및 고강도 효율화",
+     "body": "Oracle 경영진 사이에서 인력을 10만 명 미만으로 줄이려는 움직임이 보고되었으며, 공동 CEO는 500명 수준으로도 특정 클라우드 부문 운영이 가능하다고 언급했어요.",
+     "insight": "대형 엔터프라이즈의 극단적인 인력 슬림화 기조는 B2B SaaS 및 클라우드 엔지니어링 시장의 유동 인력을 늘리므로, 메이크샵·플레이오토 B2B 솔루션 엔지니어 풀 확보에 유리해요.",
+     "tags": [
+      "Oracle",
+      "조직효율화",
+      "SaaS인력"
+     ],
+     "sources": [
+      {
+       "name": "explainx.ai",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjNTU0t6VUdvX3huTDZ1aWZ4U3BiV3hIUy1FTVRnblJWT21HVDVuOTIwXzJ4MFRmemJCVmVUSEhIYjJXUExiUjdhc1doa2toTkwxNmRoWGlDVDBuMDF5aDhNR3pMNXJKcUc0Z19zRlN2QTdZS2hCUFdwTmNIZzBQalFSencwRGJINjRaTGJRWjVuWm5CdmUweGhmY0dNVjFaM0RNS2xNejk4a2xwM3kwYVZZdW9NYlZzc3Y1ODNrOEVCS1dSd0xSQzNpWTVSN2tJbUFuMXpuYm1Halk?oc=5",
+       "title": "Oracle Headcount Below 100,000? Reported vs Confirmed",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Benzinga",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2htc0lEUEQzS2xPcnBnRmRTREZaOTQxM3dnOS1iMXF4S1FkWnhnOGtLT3N1aEpYNGZlY0dzdnFjUjk1aXcxemd1Y0FxSW9xUW5UaGFueFViSGJwUS1fYndxaktkc1hEZzNFUFc0bVo0eGYtQVlNMmVrOWF0R2swUFl3S3Q2V2VtUDlheUhxX1FiUVY5Y2hzOA?oc=5",
+       "title": "Oracle Co-CEO Says 500 People Could Run Its Cloud Business, 93% Fewer Than Oracle Listed in One Unit: Report",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80eXpYSnRtLWRoSVVGRTA5OW11OFYyZl9YQkl6X21pTUp5cTBEQlpENU5hTVl4UjBHcUNFTjhlYXhuc2h6X084bFFWSWVmYzNkdFl4WUp3SFhoQW14MnVVQ3VKZ2tTT2ZHdHg3T0djcFNTeTBOTnNR?oc=5",
+       "title": "Some Oracle executives want workforce below 100,000, Business Insider reports",
+       "date": "2026-12-21"
+      }
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "t20261222-03",
+     "region": "global",
+     "importance": "mid",
+     "company": "Microsoft",
+     "title": "Microsoft, 6만 명 규모 바이아웃 기한 마감 및 핵심 인력 이탈",
+     "body": "Microsoft가 6만 명을 대상으로 제시했던 희망퇴직(Buyout) 신청 기한이 지났으며, 게임 스튜디오 핵심 리더를 포함한 베테랑 인력들의 이탈이 나타나고 있어요.",
+     "insight": "빅테크 조직 슬림화 과정에서 이탈하는 테크 리더 및 프로덕트 시니어 인력을 커넥트웨이브 플랫폼 아키텍처 개선 및 글로벌 프로젝트 담당자로 타깃 소싱할 수 있어요.",
+     "tags": [
+      "Microsoft",
+      "희망퇴직",
+      "인재유출"
+     ],
+     "sources": [
+      {
+       "name": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPWlFCN0NUekdSYTVyN0RiRkNnMzZycm5zX19IRzhfSVlvVVNLeURtNmVPemZqRnNrTU4ydEtENG1rSkQ1NmlqX2JMSkdlV08tLVhfSFFWSkpBX2RLOTY4eEtTUnMtd0tla0VDUUlCenlQc2szUFdGWlk0dHZROVFxQnNBRndtR1dzMl85Q2VIMWJoU1Nhal9CaVR3RjVrUTB2QUxrb3ZxV0d2YjdCRy16VVY2Sjl3R0puOVNVdzhramZDakNTbVB4TGVweEdLVEVuZV9iR2swZFpiRHNKRkdmdF92Qk5GdnVYbGJWdFNTLUV1Tm5pV09Fb0VKcmNVRXFlU3F5dWI4dVg4eVhXZmNSR2tYclY0bFdpcTVaSnM5SEpOMjZUX2VmR2VqRFlLeTJhR2xKbVJGMFBTYXcxU3ZaUDhZRmZvYk4zUzdhbWNYbGlRenN1dlZOSWs1WlByZnVpZUFFVlBnQm1ZUdIB7wJBVV95cUxPVDUzWEhESUhmWE9hNjV5dkNVdzFnUGdNajlmZTJpdnFyRnJOd1NyTFdBd2I1a3EyTlNsQzJha1ZqV3RnNzUwYUhOYnB0VzZfVmxlVDE0UFBkM016ZzFSRVRkNWk3OVBrdTlUaEp1dS1IU1VacWc0OTc3RFY1MUFudUxiMzZPdndjMWMzS1MyUWdVaC1vWWNwT2ZHWVBrTW42SUdvVFpTSGl0T2E4WTRjQjkxMmpySWc0MzlQOUxLaHhhdXc1TmhFMnQ5VjVtYmRPZlhDVVBMRXk1aGhzaGdGSlVIYnhPbWZ2XzdaQmE0OXFlSy1XSkNJb1ZSM3M5MmkxdkhNVU1BYXVDekMxeGg5WWxGdWdKWk1Nc3ZXQVdKLU1wSmI3MDRxTzBqVE1MYjJ5N2tGc0JXeXZsWUJyWGhpVE9SMjNMc1ExNndVc2tNckU1WUtqUm02NXFENHo4c1JUYnRSMTBVdDI5ZTdWTEtj?oc=5",
+       "title": "Microsoft's buyout deadline has passed for 60,000 employees; HR head Amy Coleman's October memo had told",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "LevelUp",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3M4VU1YblVCdVpIVzJMM2g5T0JCSTJfMGl2VUhwZHprcXBuS2VHSTRjS1IwS3hVd1cyQ1liUVkyajg4ZlplZUFvbUMzY3ZZZTBYa3Zrcm9tZzhfcUg0M2ZkV0NBcXAweHI4VTZGVFF1S1NNc1UtR1lVRnM1STlOLVZmcW5vMlVfNVU2OGlXTU9ES2pteHM2WWh6aUhsT2FuZ0loQlhsYmVMWHBvWDV0ZA?oc=5",
+       "title": "Halo Studios Loses Another Key Veteran as Graphics Lead Takes Microsoft Buyout",
+       "date": "2026-12-21"
+      }
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "t20261222-06",
+     "region": "korea",
+     "importance": "mid",
+     "company": "국내 게임사 전반",
+     "title": "국내 테크업계, 전반적 효율화 속 'AI 전문 인재' 집중 수혈",
+     "body": "국내 주요 10대 게임사들이 비용 효율화 및 칼바람 속에서도 R&D부터 그래픽 아트에 이르기까지 AI 관련 전문 인력 채용은 지속적으로 확대하고 있어요.",
+     "insight": "도메인별 AI 전환(AX)을 이끌 AI 연구원·엔지니어는 여전히 품귀 상태예요. 다나와 가격비교 AI 검색, 셀러 자동화 툴 개발에 필요한 AI 인력 처우와 유치 제안을 점검해야 해요.",
+     "tags": [
+      "AI채용",
+      "국내테크",
+      "인재확보"
+     ],
+     "sources": [
+      {
+       "name": "소비자가 만드는 신문",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tWUtGaWhjQUd5Y0JRYlR1MGUwdEc2WHJ3RmxtdFB2UGNZRGw1dy12dTdQeDJqRXBubW1SX3RWOENhZHRNWWRiRGxucHFyS0dzNnFZNVRHUHQtVTVWTHJPZzZ4LTVreFpOUUltSTFnNl8tWjg?oc=5",
+       "title": "10대 게임사, 인력 효율화 칼바람에도 ‘AI 인재’ 늘린다...R&D부터 아트까지 인력 수혈 박차",
+       "date": "2026-12-21"
+      }
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "t20261222-07",
+     "region": "global",
+     "importance": "low",
+     "company": "Cognition",
+     "title": "Cognition, AI 코딩 수요 대응 위해 아태지역 인력 3배 증원",
+     "body": "AI 소프트웨어 엔지니어 '데빈' 개발사인 Cognition이 아시아태평양 지역의 AI 코딩 수요 급증에 맞춰 해당 지역 인력을 3배 확대할 계획이에요.",
+     "insight": "글로벌 AI 개발 솔루션 기업들이 아태지역으로 거점을 넓히고 있어 국내 개발자 시장에서도 AI 기반 개발 환경 적응 인재가 빠르게 늘어날 것으로 보여요.",
+     "tags": [
+      "Cognition",
+      "APAC확장",
+      "AI코딩"
+     ],
+     "sources": [
+      {
+       "name": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFzQWJXVnYxdXpWMkFxMGhuRUNNVnpDVWc2QlV0RnB3aDNlMFRzY0FUWlkxTTJPeE83ZkJySTFNZlJOa0NkYkpVS2RaejdIaE5XaHdqN01yVnVkSzhuWlpzRUVvdUpnTFBnRS1LeUcyT0gxa1FqSjBxbTdKR19RWC1iZVgwaGZHQTBYYWxpQkYzRm5OUXYyRlZUbEc0Y2xpT3gyS0o0QnAwSGZl?oc=5",
+       "title": "Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand",
+       "date": "2026-12-21"
+      }
+     ],
+     "date": "2026-12-21"
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "article_count": 130,
