@@ -65,9 +65,497 @@
     ]
    }
   ],
-  "updated": "2026-12-22T00:44+09:00"
+  "updated": "2026-12-23T11:14+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-23",
+   "window_days": 1,
+   "article_count": 377,
+   "engine": "gemini-3-flash-preview",
+   "headline": "이마트 권고사직 및 AI 도입에 따른 기술직 채용 감소세 뚜렷",
+   "points": [
+    "이마트, 실적 개선에도 불구하고 사원·대리급 대상 권고사직 추진",
+    "AI 코딩 도구 확산으로 글로벌 기업 기술직 신규 채용 29% 급감",
+    "퇴직급여법 전부개정 추진 및 임금체불 법정형 상향 등 노무 규제 강화"
+   ],
+   "items": [
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "이마트",
+     "title": "이마트, 실적 회복세에도 사원·대리급 권고사직 단행",
+     "body": "이마트가 최근 실적 개선 흐름에도 불구하고 장기근속 사원 및 대리급을 대상으로 권고사직을 추진하고 있습니다. 사측은 강제가 아닌 개인의 선택이라고 주장하나, 노조는 경영진의 책임 회피라며 강하게 반발하고 있습니다.",
+     "insight": "유통 대기업의 인력 효율화가 실적과 무관하게 상시화되고 있습니다. 이커머스 업계 전반으로 인력 유입 가능성이 높아지는 신호입니다.",
+     "action": "이마트 출신 우수 실무 인력(MD, 기획 등)의 시장 유입을 모니터링하고 핵심 인재 확보 기회로 활용해 보세요.",
+     "teams": [
+      "채용",
+      "노무·ER"
+     ],
+     "tags": [
+      "권고사직",
+      "구조조정",
+      "유통업계"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "사원·대리급 권고사직 — 실무진급 인력 시장 유입 예상"
+     },
+     "sources": [
+      {
+       "name": "시사저널",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qUWxqcjh2QVVUaWgyVU5hX3VVSFpSc2YwMGRFWGoxLWQwalRHeS1xT0VRUlpSN1JSaWdCSVE0XzJyQWJhU3RBLUFkNEE4RUdoWl9DRHJLdmR6UzV4ZkpNbHVmckJpV2hYU2w4NHZ5NNIBc0FVX3lxTE5UVVMtQ3hrWkxqbkx4c3NYM3JtaDhhdmgwTlpnZUxvOGppUnNzWEg2Wkp4dXhuR3drYmdzS3A1QkJDQmtlaHo3YlhOWlkxZ0tYNHJ1ei1ZeXM2UlVvYk5tclZoSFJ5V1AyTzZyc3hWX2hMYkE?oc=5",
+       "title": "실적 회복한 이마트, 사원·대리급에 권고사직…노조 반발",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SQkFCbzZkTjg3emVTRWNEWER1cWtJeFVVQzViT2JUY0p4dVp0ZGljS0tZa2EyX1FRV3RiSTY2VzRFclZQR19fa0tQZXhkMU00QjdwcmRnUHhUUQ?oc=5",
+       "title": "이마트, 권고사직 노조 반발에…\"강제 아냐, 개인 선택\"",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "스트레이트뉴스",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfOHNUdVJVWExJR1g1cjIzc2tVZEZvS0dWTmdNVXJweFdYa09MSnRWbFNPOWEwYldoRDNxQ1B0d0hCM2JTelc4VzZEVmN0MWdPUWdZRDRKQnFtb1F6dk5qZ0JzNzZBM24tMEtCY3NqVjREdW_SAXdBVV95cUxPakZtM1NlYnhmSk83WFJVM3dEc0NkVVVOMzFHQ2dXUUphR1ZkWHhaVDU1TnpKd2N4RXZFSllLY3NvVmVJWlRCNHRnQ3piMWFxYXRqS2lzSjM1ZmxtbTYtWnU2M0M1alVVU3lneHNHa3g3R3JOM1BGOA?oc=5",
+       "title": "이마트, 장기근속 사원·대리급 대상 권고사직 추진",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "한국금융신문",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lNWtRdXRjNEw0NTdydVBvRWU0blVqSXplUDRFNy0zUm5nOUxTQUpKbWd2aXZ1bE9SYnRDQWwwLUUwMDRnYUhnSGJzZnRzWElOUllGU0M0R285elhxMGxVUDBhTmVTbTd0SGlJOWFIc3BNbUthQ2FQQTZ1bGU?oc=5",
+       "title": "‘실적 개선’ 이마트, 권고사직 논란…노조 “경영진부터 책임져야”",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "KBS 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hUWhSRlZmNmIxbTA0X0pnRG9HdG9RZE4zZ1ltc0E4bXltZkJ4TGpnMC1qaVlEaEhpeC1kTjlDUEtaNmxkeEhpQTVaWERIYU1KSlZLN0FuYjF4VVU4QVB1S3piaF9ibmljRUU3el9R?oc=5",
+       "title": "‘실적 개선’ 이마트 권고사직 추진…노조 “오너 보상만 과감”",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LWTR6cTNYSGMtM3FNVXhzdVpQc2JJZENHcUFVb2UwMmJFR1c3bklMTURhWHQtUUI3bE9Ec1dmSzFONVlmUEpwU2x3N2VPUmF0MzJPalpmemk3d2PSAWBBVV95cUxOQU8ySEdxYmI5RnVFa2ZobFk4dWJYclI5TXNQUkZnd1hMbTFwdVlVYVY5RkhyQVlTQzhOZFVYVm9mUjFvNTJYMjJ4eW44WS1JRGh3d2VhblFLMHVURHFCYUI?oc=5",
+       "title": "이마트, 사원·대리급 대상 권고사직…노조 \"사원에는 인색\" 반발",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "뉴스핌",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ZzNZUzdUYzZ3Y0t4c2tUWlhJb2hpdGd6RGhOZ3RRRm1vRzFSTkFicXhsbmRIVVk1dUZnbzNZMFU5WTM5cVRxRjdxUGZQYXVnVlRSWVpJeWRXNVk3?oc=5",
+       "title": "이마트, 희망퇴직 2년 만에 권고사직…노조 \"경영진 먼저 책임져야\"",
+       "date": "2026-12-22"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-00"
+    },
+    {
+     "cat": "work",
+     "importance": "high",
+     "company": "업계 전반",
+     "title": "AI 코딩 도구 도입으로 기술직 신규 채용 29% 감소",
+     "body": "글로벌 기업들이 AI 코딩 도구를 도입하면서 초급 개발자 채용은 40%, 전체 기술직 채용은 29% 감소했다는 분석이 나왔습니다. AI가 신입의 업무를 대체하면서 미래 전문 인력 양성에 대한 우려가 커지고 있습니다.",
+     "insight": "단순 코딩 역량보다 AI를 활용한 문제 해결 및 협업 능력이 채용의 핵심 지표로 변화하고 있습니다. 신입 채용 전략의 전면 수정이 필요합니다.",
+     "action": "개발 직군 채용 시 AI 도구 활용 능력을 평가 항목에 포함하고, 주니어 육성 체계를 재설계해 보세요.",
+     "teams": [
+      "채용",
+      "인사기획"
+     ],
+     "tags": [
+      "AI채용",
+      "개발자채용",
+      "고용충격"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "동아일보",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EcTBJTXlYWWl1VmdoUEtJazd3UXU5OTYzVlZpZ0FuVXp0ak53RnNNb0h2a2pFUnU4Q1NGcHRPWG9IXzRtWlJlVmRoLThnQlNCOWNKXzZ1c3hFZ0t6NW1nUFoxWEJFSnoxZmhza2dZTnA1ei1CWFHSAWZBVV95cUxQQXRGYWJDcE1iaUtQMVhMNHpSN0ZCYTlkQ1MzaDUtQWc3OXBBMUlicmZERnB0Rzh0ZjNDd2FNa1FwYU1yRnN5OUlQS0pCaTA3bWI4NTAxa1pXQ2tvdmVfdWpYTXUzVFE?oc=5",
+       "title": "AI 코딩 도구 도입했더니… 글로벌기업 초급 개발자 채용 40% 줄었다",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "라디오코리아",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xcjQ0YXFBUlhsdWs0aFA4LWxfTWRnelF5ZVdOS0pnVDdXVnowbmJ0YWVjM2VsWFYzZmJuajBoY2RvOGhZeXY5enN3YWNMZ3RZMUJteWo1N0tISWpyQnI0?oc=5",
+       "title": "AI코딩도구 도입했더니…글로벌기업 기술직 신규채용 29% 감소",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZbkZJdm42ekR0bXZMYUxleVVKeU9oeVpCQnpocE5hZDdOS19MbTVWYVlMQXdQM3lkNmFPNkprNUtkdEN5U29LUk1YTHU5RjlBMTRoekhQeTRwMjlkSk1zZNIBeEFVX3lxTE9YSjgwTS1jMnFUUnJUVW9yTHlMamV5V3Z0UE5UcTlXakdhR1kyNng0SjBscFFCTEZ2ZHRkci1xM09Gd01uT2h5dDQ0dktHZ29YdFdrSWJXcFU5YWdEc0NoZnRINXZLd01UZ19vRTVjcmZNOFNBVm9wOQ?oc=5",
+       "title": "AI 도입 기업의 역설…\"신입 업무 사라지면 미래 전문 인력도 마른다\"",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYV9fSzZMODNKeGRaS19TRUJ0RjEzM1RuYTFKN3FPTGRvV3JLNnhQMHhMeWFPbTUxbURPTGhadFBjMEd1Yko4dVVjbTBuTmliSm9PMmlHUlVTMERIVXE3NmQ5eEduNkxrYU5SeGlnQUFXQWRQOWh3cEZBUW4wR2ZGTWg0TQ?oc=5",
+       "title": "AI 코딩 도입에 좁아진 ‘첫 취업’ 문… 기술직 채용 29% 줄고 초급 개발자는 40% 감소",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "KB Think",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DYTR3YkVoSlRRYTV2d3BMRHM1Q1BaVEc0dVJFRVVHN2JvaEpvMTVRdkF0VC1ZcUxKUVF4X0RsaUtnWjZYdGZaUlZuZDFjZERxb1I4dkZjWUFOcmhva2ZSd21PT0hkTWdQcHk3YzhwLUNxUQ?oc=5",
+       "title": "美 AI發 고용 충격 '이제는 현실'…\"AI 영향, 유무보다 크기 논할 시점\"",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0QzbnJvUWd2OVI5Q2p2QTZPd0FsUS0wZEJhaFFoMW1HOEVOazQ1NzNXUnlKY1BBVFpBQ3NPeU9jQ2tJZHZjcmRiN0hlVG9kN25HN1pTM0lWLUxOTXdHb1hrWnVTSmVjX1dtVW1CNV9vTFBBLV81N012VWgwS01LRg?oc=5",
+       "title": "\"AI가 신입 일자리 줄인다\" 쌓이는 증거…의심하던 경제학자들도 돌아서",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "엠에스투데이",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYdWhWMExWcnRhdnNsM0E3SGdfZDhaTEVTc214VHAtRkFZUGJUY18yTmV5amlHMVB4SlpNM3hodF9kY0hyRFpMOExQdmhHNVFkSmFPVXNOQkNqbWlIUHlYQ3JBQkNmdlhhVWIyWdIBcEFVX3lxTE5Ibmp1NlY3a205UW9RVWFENGlLSHBKNUxKdGs3ZFVuVG9qb2o0T1NybkxQdkthSERGZ0tmOC00M0lBYkEwWVM4Q05CS0M0NXppT3NVR2RrMXA2Z3JoNkxZeU54aGY5T1lZS2dqazdJSlI?oc=5",
+       "title": "AI 에이전트 코딩 확산에 기술직 채용 29% 감소",
+       "date": "2026-12-22"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-01"
+    },
+    {
+     "cat": "labor",
+     "importance": "high",
+     "company": "고용노동부",
+     "title": "퇴직급여법 15년 만의 전부개정 및 체불 처벌 강화",
+     "body": "정부가 퇴직금 체불 방지를 위해 2030년까지 모든 사업장의 퇴직금 사외적립을 추진하고, 임금·퇴직금 체불 시 법정형 상한을 5년 이하 징역 또는 5천만 원 이하 벌금으로 상향합니다.",
+     "insight": "퇴직연금 도입 의무화 및 체불에 대한 형사 처벌 수위가 대폭 강화됨에 따라 정산 프로세스의 무결성 확보가 더욱 중요해졌습니다.",
+     "action": "그룹사 전반의 퇴직금 적립 현황을 점검하고, 2027년 시행될 강화된 규제에 맞춰 급여 시스템을 보완해 보세요.",
+     "teams": [
+      "노무·ER",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "퇴직급여법",
+      "임금체불",
+      "노동법개정"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/wage-severance-arrears-2026",
+       "title": "2026년 임금·퇴직금 체불 법정형 상향, 사업주가 점검할 지급기일과 정산 기준 임금·금품과 퇴직급여 체불의 법정형 상한이 3년 이하 징역 또는 3천만 원 이하 벌금에서 5년 이하 징역 또는 5천만 원 이하... 2",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "고용노동부 보도자료",
+       "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20462",
+       "title": "15년만의 퇴직급여법 전부개정 추진적립은 든든하게, 노동자의 선택은 더 넓게",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMd0E3MUhZcUpybjVQT2d4Mmhaa3NvdlVnOEgwR1JfVDFMZDdrVWllTFFLZVk5NklpQ3RUc01PVl8weDZJWHlIZms5NXZmZk9Ud1I0RmpaZllmdUnSAWBBVV95cUxNY3pUcmIwbmg2OE1rQUZtSDFhZ1VWZlFnRGE1c3EwOW8tUVpfZzgxOUNsS1FtenJsMEtReWdpQ1VSU2JSMWZqaGg5Q1BHUEZydmI2em5uWHNZSy1saGFONDk?oc=5",
+       "title": "퇴직금 체불 막는다…2030년까지 모든 사업장 사외적립 추진",
+       "date": "2026-12-23"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-02"
+    },
+    {
+     "cat": "trend",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "2027년 HR 트렌드: AI 에이전트와 맥락 중심 관리",
+     "body": "2027년에는 AI가 단순 답변을 넘어 대출·민원 등 실무를 수행하는 'AI 에이전트'로 진화할 전망입니다. 노션과 오픈AI는 미래 업무의 성공이 '맥락'과 '성과 관리'에 있다고 강조했습니다.",
+     "insight": "AI가 KPI 설정 및 연봉 결정에까지 영향을 미치는 시대가 도래하고 있습니다. '일 잘하는 직원'의 정의가 기술 활용 능력 중심으로 재편될 것입니다.",
+     "action": "AI 도입에 따른 새로운 성과 지표(KPI) 모델을 검토하고, 임직원 대상 AI 리터러시 교육을 강화해 보세요.",
+     "teams": [
+      "인사기획",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "HR트렌드",
+      "AI에이전트",
+      "성과관리"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/2027-hr-trends",
+       "title": "2027년 HR 트렌드 TOP 5, 주요 변화와 인사관리 전략 2027년에는 AI 기술의 확산과 노동시장의 변화에 따라 기업의 인사관리와 조직 운영 방식에도 새로운 변화가 예상됩니다. 특히... 2026-11-26",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "IT조선",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DUXlBWGhzNFM0ZEd2OWd6Y25VeUwzajM5cHFYYllVTFJ0N3JVVllTSXR4WmJkMGsxLUNUVTg4QTdqZ09sU043TGJzV0FhdFY3bXpYdkJIQi0yZndVeWRjVnZiU19rUkdXN1B5OWk5bHrSAXRBVV95cUxOeUozNmJNakNzQlBBX19ndXNBUDFQWTFjdDVFRWVNVWlxeXEwUnFZb1VXMHozUVlQQnkyS09JZHpHdTl6dGl0N25wdGhUOUJDRVZtQXlMZmpKOGpxTFZRNk00OURVNlNBSTdudXp1NUdOaUYxSg?oc=5",
+       "title": "[아듀 2026] 30분 걸리던 일 10초만에… 업무환경 바꾼 AI에이전트",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "디지털 인사이트 DIGITAL iNSIGHT",
+       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQQ3FidzlHZzNxbFRMaG4ybzE4c3lLMzlyLXpKTVVXV2dnLS1TdWpPU05QZ1l6QkZ5WUE4Q3IxSmhpdWRWOGh3QXhOQldmQVM4SzdJYnFqZWxuSldFTGNvekp2NnRsZ3V5dVRTeFZyTTdIUEQwdUtRenhlNTNXUUJRUTN5S1lPN1QwS2czN1pRNTNNYXlibnZQSjZjd0ZsLVRWNVRrS1dJSEdMQTlmNktDVkwyVVpuMThJa3h1Q2Y3cmM4VTExUFJrd3dtSmE2NGd3X1ROUjJrcFhrNkQySExSd0dLd3QyWkxNMUxBYWFVVjA2Z0hvOXZad09FZDdnQlczbTRTRGpBS1F5WDNOMVVhTGk5WnF1VkpiMXk0Tk1rSHlIOVJhWUMycGNNRk5ON2l0VlFN?oc=5",
+       "title": "노션·오픈AI, \"2027년 AI 성공은 맥락과 성과·관리에 있다\"",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "뉴스탭",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mRU5HQk9VWFUyY09uVEEyWkhvQnZUbXFQSUhjQWlQYmxGUTVkdzFlYzZCcVFJRWEyV05Nb1AxYU44Nmd6WkhYakVFS2Zvd0dLZU1ualhYZmRwV3FoZHhGeng2eTRSMGdNNmhqbw?oc=5",
+       "title": "똑똑한 AI보다 ‘우리 회사를 아는 AI’…노션·오픈AI, 2027 업무 전망 공개",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "뉴스스페이스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qRGJFM1paeEpjZnpNNVdvbFlPX0JkM0ZEdFZBRmphY0x2S1lVTFNRQ1dYRmFRVDlkYmowR20xR0VUcVZaSGk3WFRHcDJZZERJVjdJNm5ZUlllNmc?oc=5",
+       "title": "[내궁내정] 당신의 인사고과표(KPI)에 AI가 들어왔다 \"AI가 연봉까지 결정\"…‘일 잘하는 직원’의 기준이 바뀐다",
+       "date": "2026-12-23"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-03"
+    },
+    {
+     "cat": "ecom",
+     "importance": "mid",
+     "company": "카페24",
+     "title": "카페24, 연 거래액 10억 이상 자사몰 10.6% 증가",
+     "body": "카페24를 통한 자사몰 중 연 거래액 10억 원을 넘긴 쇼핑몰이 전년 대비 10.6% 증가했습니다. 특히 이 중 4곳 중 1곳은 창업 3년 이내의 신생 쇼핑몰로 나타났습니다.",
+     "insight": "D2C 시장의 성장세가 지속되고 있으며, 신생 이커머스 기업들의 인재 수요가 급증할 것으로 예상됩니다.",
+     "action": "성장하는 D2C 브랜드의 핵심 인력 이동 경로를 파악하여 우리 그룹 솔루션(메이크샵 등) 경쟁력 강화에 참고해 보세요.",
+     "teams": [
+      "인사기획",
+      "채용"
+     ],
+     "tags": [
+      "이커머스",
+      "D2C",
+      "자사몰"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "디지털투데이",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rZl9LZGpQZHVpRGU0Njl6WURsVTV4OHdfa0xUdTYwVTVwY01nR2g4RUNYOXd5QzQ5Zml3VWgxbWJXcEc1YXlESFBBTmdTbVc2WmxyNW14TzFDLXgyMXRYby1JbjhJSS1IR2NlZmtBZFBjOFk?oc=5",
+       "title": "카페24 \"거래액 10억 넘긴 쇼핑몰 전년비 10.6% 늘어\"",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "아주경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sVXRGZGlESTBoWHczQ0xQTXowbUtEWDlaRV9NV0lNX0FHS0JYMUJNMWUwSFA3UTdlci1mVU1VbURxY21ja25UT0tLMnc2ZnViRnBjVlk0TlpOUQ?oc=5",
+       "title": "\"연 거래액 10억원 이상 자사몰 늘었다\"…카페24, 전년 대비 10.6% 증가",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "스마트비즈",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pR1dTSVgyU0I4VTUyMTJCNUdnVG1DSDNFaEw2eVJPU2xoUzZmSXEwUTZEdTVqU1psZ29ja0h2dkxKbGdfLUhBRjNJdEo0NmpVOFg5QTZvMlNyNDVjY1dORmRhV0dzRnVkYnB5cA?oc=5",
+       "title": "카페24, 연 거래액 10억원 쇼핑몰 10.6% 증가···4곳 중 1곳은 3년 미만",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "디지털데일리",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82eGFZMkdlN3BOU2FycXBSaEZDX1V2NW1ycDRMOFZVVmdUQmgtUndGNU5pNFI3TUJEX2JvVWg1WXRPSm5LMkpxdk0wSHctd3l4bTdtVkFmVWRYdVNOU3JoOEd0QXc?oc=5",
+       "title": "거래액 10억원 넘는 자사몰 10.6%↑…4곳 중 1곳은 ‘개설 3년 이내’",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcENSLWtNWFNrbVFSVGozeEM2Z2llSkZZbkNXV3JtNzFmUG9rb1VlbkFhUm1jOXpLYUJVTExva3pRR0ZOdEt0Ni04TVl4VTJzOEdlNElmMkF0WlBCRWthaEJiU0RrRDh2bkpoQkE2UDJfaGdiT21KNlFjcXRRR2hWeg?oc=5",
+       "title": "연 10억 버는 온라인 쇼핑몰…4곳 중 1곳은 창업 3년 이내",
+       "date": "2026-12-23"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-04"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "앤트로픽",
+     "title": "클로드(Claude) 5.6 공개 및 법률 데이터 연동 강화",
+     "body": "앤트로픽이 코딩과 시각 추론 성능이 강화된 '클로드 5.6'을 공개했습니다. 또한 로앤컴퍼니와의 협업으로 한국 판례 552만 건을 클로드에서 직접 리서치할 수 있게 되었습니다.",
+     "insight": "HR 실무에서 법령 해석이나 판례 검토 시 AI 활용도가 비약적으로 높아질 수 있는 환경이 조성되었습니다.",
+     "action": "노무·ER 팀에서 법률 리서치 도구로 클로드 활용 가능성을 테스트해 보세요.",
+     "teams": [
+      "인사기획",
+      "채용"
+     ],
+     "tags": [
+      "Claude",
+      "앤트로픽",
+      "법률AI"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYTN4LTIzSkt6QWVJcjI2ckpDeEo2RjltcUtPQWM3SVB2OGFja0xuRFlxQ0VHbmV6Mm91aU1DZ2VTUEFuc1UtQl9IY01qdjcweEs4bnJUMWN5dW85WFlUUEc4aDJyYU1DM0dvc0xGcHJMZnd0WExkOVY5LTNHcG9nTzN3d9IBlwFBVV95cUxPdmlCeXpFWGxMeVR3YkFSS0wtemRIZkJTdHhYM3VJNTFOaWFtWWx1c0VNaW5wWUUyRHpjYUdrUkpsZEREYi1Cb3A3NE90SFg5elBiTElUd0Rlc3Vib1FfMUdSRm56bHd2RmR3S0xnbzdKUFZrS01ERWZkeGpOaGF3akhZUDUtdGJFV3dONTFEV1BMckc4eGNZ?oc=5",
+       "title": "로앤컴퍼니 법률 AI ‘슈퍼로이어’, 챗봇 클로드에서도 쓴다… 연동 기능 출시",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "테크월드",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LTmdSN0hsZmpNc1Y1NldLUTJzVHZzRGI3d3J3UFRTZVVDbFltTVNvUG9lcEFJWmphY0tjcms2VTFuNFk5cWJEbW1RM1huRk1zbHJHU1FITXJfNGMwUTZLSmJ0RVozakg0?oc=5",
+       "title": "앤트로픽, ‘클로드 오퍼스·소넷 5.6’ 공개…코딩·시각 추론 성능 강화",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "뉴스탭",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IUGhiazdOQzlQWXl2dVNJOEgza3FZenVqeVRTVlFNTExYVVdVTmN4RXFaYWhOR3VzaUZBN1RKOHB4WEpGcnBiYVg4TC1xc3lNcEtrbVhqaWVBNE9kbGRhV3plM2dSRi1QMEN2Tg?oc=5",
+       "title": "클로드에서 한국 판례 552만 건 기반 법률 리서치…로앤컴퍼니, 슈퍼로이어 MCP 출시",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "ER 이코노믹리뷰",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qcjRDSVdoRW9YOGdRbW8wLS01QUgxWS1pNXExLVRDY01aa1R6RXBUS0IwSlUyRGtIX2hRQ01ja0JuRVA5VW8waWpWbDVGdTBUc3lmMjE0WGZDbjBTVkNyU29uWHktNTdwSlV1aA?oc=5",
+       "title": "로앤컴퍼니 클로드 대화창에 한국 법률 데이터 연결했다",
+       "date": "2026-12-23"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-05"
+    },
+    {
+     "cat": "labor",
+     "importance": "mid",
+     "company": "고용노동부",
+     "title": "공공부문 노동법 위반 무더기 적발 및 직권조사 강화",
+     "body": "고용노동부가 공공부문 200곳을 감독한 결과 162곳에서 노동법 위반을 적발했습니다. 또한 육아휴직 불이익 의혹이 제기된 녹십자MS에 대해 직권조사에 착수했습니다.",
+     "insight": "일·가정 양립 및 모성보호 위반에 대한 정부의 감시가 민간 기업으로 확대되고 있습니다.",
+     "action": "사내 육아휴직자 복직 후 처우 및 불이익 여부를 선제적으로 점검해 보세요.",
+     "teams": [
+      "노무·ER",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "근로감독",
+      "모성보호",
+      "육아휴직"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "고용노동부 보도자료",
+       "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20458",
+       "title": "(참고) 고용노동부, ㈜녹십자MS 육아휴직 불이익 의혹 직권조사 착수",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "뉴스N연합",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zb05ydlNzRGNKbm9FSm81djV4dS1MczRNZlk3LXVoNzlYOGtFNDRmbk1ITVlPNF80NDNvTUQ4WFNKbmxNUjdkd2Jn?oc=5",
+       "title": "고용노동부, 공공부문 200곳 집중감독…162곳서 노동관계법 위반",
+       "date": "2026-12-23"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-07"
+    },
+    {
+     "cat": "market",
+     "importance": "mid",
+     "company": "증권업계",
+     "title": "증권가, 실적 개선에도 연말 희망퇴직 찬바람",
+     "body": "상반기 영업이익이 급증했던 증권사들이 증시 급락과 금리 인상 등 불확실한 내년 전망에 대비해 연말 희망퇴직을 실시하고 있습니다.",
+     "insight": "금융권의 고연봉 전문 인력(데이터, 보안, 경영지원)이 시장에 나올 가능성이 큽니다.",
+     "action": "핀테크 및 데이터 분석 역량이 필요한 부서의 채용 시 금융권 이탈 인력을 검토해 보세요.",
+     "teams": [
+      "채용"
+     ],
+     "tags": [
+      "희망퇴직",
+      "금융권",
+      "인재유입"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "mid",
+      "signal": "증권사 연말 희망퇴직 — 데이터·보안·지원 인력 유입 가능성"
+     },
+     "sources": [
+      {
+       "name": "위키리크스한국",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rRTFYeWxJLTg2ZUVWRmljUGZsLXE4ZWZIS0NnMEVyWVV5a1hpR1Y4TmhxcU94SUdEQ3ZtQjJsVktablF3U0F1c2d6NUIxVWt4R2VSazlVdFp2LVdvbHd2NnFhclpnbWlvT3M1UFF6UlY?oc=5",
+       "title": "상반기 영업익 43% 뛰던 증권가, 연말엔 희망퇴직…증시 급락·금리 인상에 '냉기'",
+       "date": "2026-12-23"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-06"
+    },
+    {
+     "cat": "work",
+     "importance": "low",
+     "company": "마이크로소프트",
+     "title": "Xbox Live 장애 발생 및 MS 오피스 유지 전략",
+     "body": "크리스마스를 앞두고 Xbox Live에서 6시간 동안 로그인 장애가 발생했습니다. 한편 MS는 AI 시대에도 기존 오피스 환경을 유지하며 AI를 통합하는 전략을 고수할 방침입니다.",
+     "insight": "협업 도구의 안정성은 업무 연속성에 직결됩니다. MS의 오피스 유지 전략은 기존 워크플로우의 급격한 변화보다는 점진적 AI 도입을 시사합니다.",
+     "action": "사내 MS 365 사용 환경의 안정성을 점검하고, 향후 업데이트될 AI 기능의 호환성을 확인해 보세요.",
+     "teams": [
+      "인사기획"
+     ],
+     "tags": [
+      "MS365",
+      "장애",
+      "오피스전략"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "Investing.com 한국어",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZNE02SlVWQ1hSRlVDZXpMa2xDSjVhTHo3VkdUTzJBM1ZzRDM5Y0xIUXZNUXhyWGowZ1BpdlVBOWZoUUxITWZTaUtLWGJOS0FtUjZ4VEk4aENGOWQ2cHlLQmowdTdMb1N6bGlDc3VBMXQ?oc=5",
+       "title": "크리스마스 사흘 앞두고 Xbox Live 장애…게임 접속 차질",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "디지털포커스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9faGl3M2dZZnlpNG14VFJvM0hXLXgxNUlCRlBJbXZNMkN3OEY0QVZNMjlGUHVoSWhkdF9JR1pUVVI0NjRsVmRreTFDVl9KRlFsVWh1dWFOTW5CSGpFVmVITGo1d1k3ZFhrREZHVFoxd0k?oc=5",
+       "title": "엑스박스 로그인 장애 6시간 만에 복구, MS \"동기화 오류\" 원인",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "디지털포커스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NU1RVM29UQkR2OENZeFpoRHlhcmNZTGd6Q09nS1hEQVVjMVNiWWVFelYySGVqZFl1emxUeUNHZDhqNk9kVlV0WTlEUmVIZ1ZER2g0YVVGcU1maDA3amJRWEJ2SVhoVzlRbGxEZGJFT24?oc=5",
+       "title": "마이크로소프트 오피스, AI 시대 전략은 '오피스 유지'",
+       "date": "2026-12-23"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-08"
+    },
+    {
+     "cat": "market",
+     "importance": "low",
+     "company": "삼성전자",
+     "title": "삼성전자 하반기 성과급 차등 지급 및 글로벌 전략 회의",
+     "body": "삼성전자가 하반기 성과급(TAI)을 발표했습니다. 메모리 사업부는 100%를 받는 반면, 모바일과 TV 부문은 25%에 그쳐 부서별 격차가 뚜렷해졌습니다.",
+     "insight": "성과에 따른 보상 차등이 심화되면서 상대적으로 낮은 보상을 받는 부문의 핵심 인재 이탈 가능성이 존재합니다.",
+     "action": "삼성전자 내 이커머스 관련 조직(삼성닷컴 등) 인력의 동향을 살피고 채용 브랜딩에 참고해 보세요.",
+     "teams": [
+      "채용",
+      "인사기획"
+     ],
+     "tags": [
+      "성과급",
+      "보상격차",
+      "삼성전자"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "mid",
+      "signal": "사업부별 성과급 격차 심화 — 일부 부문 인력 이탈 가능성"
+     },
+     "sources": [
+      {
+       "name": "뉴스핌",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PS2dOQTFFOGh5ejI4TS1yZm1DWUpITGNDc1VmclNLZGhJemp4U19IaFE5T2s0V0pGbzRZOFpUd2c0RU9zLTlicjNCbF9OalR3bXBKV1dfT1RNZTdk?oc=5",
+       "title": "삼성전자 글로벌전략 회의, \"메모리 고객사와 파운드리 확대 추진\"",
+       "date": "2026-12-23"
+      },
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoaXJMTEoyOXZRZlg2U3FHWWtBVXZkcHdwSThUQ2lvZU93UG9jQ0M2SU02eEdBaTB1ZzV0OWpNWUY0Z0pXX3FXQ2w3LWwtWXdPQUxwendXdWhXclHSAWBBVV95cUxOdFh5ZnNSZW42OFJxaUFvTVF4bnN1eGUzc3FaMWVacDYyUU1NcVk2SDYzQ1U3Q25OQi1uekIxT0ZrVUlFSGVSWGVjYzh2VG5uX3NZNUV2RnVXMEV0WWFQbzg?oc=5",
+       "title": "삼성전자 하반기 성과급, 메모리 100%…모바일·TV는 25%(종합)",
+       "date": "2026-12-22"
+      }
+     ],
+     "date": "2026-12-23",
+     "id": "20261223-09"
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "window_days": 1,
