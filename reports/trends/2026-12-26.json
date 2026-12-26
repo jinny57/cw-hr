@@ -1,0 +1,627 @@
+{
+  "date": "2026-12-26",
+  "article_count": 119,
+  "engine": "gemini-3.8-flash",
+  "headline": "AI 도입 여파로 주니어 축소·핵심 인재 쟁탈 심화",
+  "summary": [
+    "코파일럿 도입 등으로 글로벌 테크 주니어 개발자 채용이 40% 감소했어요.",
+    "OpenAI는 첫 AI 기기 출시를 앞두고 서울 등에서 마케팅 인력을 채용해요.",
+    "오라클 등 대규모 감원설 속에 AI 안전·연구 전문 인력 처우는 급등하고 있어요."
+  ],
+  "numbers": [
+    {
+      "value": "40%",
+      "label": "코파일럿 도입 후 주니어 엔지니어 채용 감소율",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "TechGig",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQWdRQndIdENVY0p2amlMZVJrUmRSQzduVXhLWWthdzU1YlNvLXZUeWZzVHpiT1llQXV2N19JdEduNC1kczl1LUNVLVA5ZWpKT3p3djZNTzR3SW11czI0V1BTNUM3NnE3UU9Hb2trRmRfUDNNZmRVVmFrQ1VKRS1fTm9MZ202WjhOeF9qZjU5ZnNycDhRMWpkZ29aV0FQVzl3OGxqTnBxazlmUXBLTXdGUUV2cDZjZXQtWHo5ckVUZGJFSGJNeVpRVnVUYTFMbVdkUnY2Snh2N0VGaGduMzFPTi1RYWdBNk9SVEFHamlsZGh4VnZSaU1vd2VLdFBUeVJnRjMyU0s4OTJ2N3pMTFN5c2lMVzTSAeQBQVVfeXFMT3FYV1ExT0JsQVBic1JDYkc4SHRtcl9CVG1LQVE1WF82c3FjYTRJZ1paRXJTeHlqLV9iTm5JeG9URU5jSmpNTnZyMzhaQ3JCRy0zYXZMRG9Ob2JoNTNHOTBSZ2ROZDFxaUJvMld5cDRNRW1ZTHJZeVVjVjE5OTBqMTk4RDBVaVNCNGhETGJEUV9KZHgxb1htSl9VbmtsOWxHaElQaFpuY3FIZmM4bi1mNVNSZU95aC01Nm5BRDVHa3E5RzZBNk5qY1hwWkw4NEJmLWZrUFkybGlEQ2JRd2pYc0NlV2Nq?oc=5",
+          "title": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcHpnRTlnazdDNS1CcUxjM1RYRF91cldwTXdxakVVSHg0clctRHJPaW1Eb0tNZDlPempRcjBEcm04Y3hKQmRKZVliTTFJYVJwV3cxcW5WMnhuYy1UOXBYcUdpeGloUlVWR2dyZGQ4SWFKTzdnTVAyd0paVENHalV6WFRzbzN5NndUWXBhWGxnXzJxLUNDOHRRY3dRZDJIQkc1WlAzZXk2dzRRdldGNXpwQ3F4RWNCSm1fZWp2MUhoUnl1elhwZDBnbEVBWFJCTk9veUFJRHhBZk9jbUo5Q05TZ0REM01IQdIB6wFBVV95cUxQNkpKcHEyMXRuTE9wdVVDN1pjN1dzWVpOdUtCQ1R1dWkyRUNtd3pacnc1aXN6UWVaQWhtekhhaWlWdXJLdUlyVkFORUJCRHg4UFBRMTVsb2loQ3VRdVNwVUI0aWhTajVLNXhFRWpRLXlPeU5YSzFvLWxjYzBOV2JNOU02RkUtZnpFdHI4a0pKdFFhcF9IeWpxbE5aSVdkTjB2aFB1Mld2YU9RNXVvMmlWWllnd2FzRF9JY3RoVUhNZk1xWUNxZHk3OHZDMWtWdXJrUzZCVTI5bUxrelFfN0cwdjNZS2lWSW9iTG1r?oc=5",
+          "title": "Tech companies are hiring 40% fewer junior engineers after using GitHub Copilot: Study",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "value": "41,000명",
+      "label": "오라클 잠재적 감원 규모",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "EdexLive",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFVPWXFZZF8tQldrREh6OFJNcGdieFRQSGh6UlJjWjB4aHJ2MnlYazltMlhkd1JVa0JkQzZGNDMtNVV3T3BtTUpJVmszNHBYRW4wYmhXQ1pOR19pamY1anBOTDFnd0ZuUFNjdHN2OHlmVVFzejA0b1V4TDR4c0VnZUJHaXdlZEkwVHkxT3h0SzdXNzhBQk0tdkd0Wng4M03SAawBQVVfeXFMUFZhcjV2eTh2REllNGdRcjgxUmtHdEtJNVM2T0ljeWZSU1Bpd0EwWmhHYWN5dVJLaHlyYmZHdFlfZUtvQlFXX092SEhUd2ZvZjRiY1pMcllWZWlqY28wOHlaY1FDU0I0QzNKdE5SMmNidzQzVlZPUU9BWjlTdndILVBUYmpUTDR4RDFpVVFBcFpZY1JIODBBNTNVZEFUZXhCQmo5YW9mOFF2Si1qeA?oc=5",
+          "title": "Oracle may cut more than 41,000 jobs as AI data centre spending rises",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGN4WVJaS0k0NnpPOVdYTzRJY3ZZMGNnTEhSUmdSNkg5X1BNUHh1a1RWTVZRNGNLUXZQRnFkNExoSndPdlE4bkY4SVVtVVYxd0FzX3dCV0x3aTA4UVZndnVoRjdla0VGTm9CVURhYTRTNnBmcnd5cjdYNy1HNkRrbUpneTNQVkhaWV9zTTN2WHZqRWRvZ2gxTm55YkMxTTNPbml6dldmOTA0TjVnZ29kU0QwWlJhLVFTREl3OHNkNVVvQ2RJTFRsSlRZZVNWQ1RPdE1NMm9EZTBDam04aVdKZ2VFa3p6ZmR0RDVV?oc=5",
+          "title": "Oracle's 41,000 Potential Job Cuts, 2026 Was The Year Of Mass Layoffs. Is 2027 Going To Be Worse As AI Takes Over More Jobs?",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjdNQzR3cHdNd0JNY0YzbDlKaVZWOXZPWWtxVXdMVS1teTVSSzg0TG9TcG51WlU5TklRUXFsWTJhV3hSS1h6OW9UQ2pHWWJHY2t1NTg0VjBJTnhGWWx4SEthaHk4X1haSDJ6Y0QzcUZDMWRSa1ZfaWhVUktCSTVlTlhGZl9JeWtDcjlzSk5wNA?oc=5",
+          "title": "Oracle leaders reportedly want headcount below 100,000, from 141,000",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "value": "$850,000",
+      "label": "Anthropic 사전학습 연구원 최고 연봉",
+      "dir": "up",
+      "sources": [
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8wVEhrb19xV0cwdXFacEFIWUh4SDFlUy1OWUhJOG1fZnFHaXp0Nnpnb1EzX0NweklKdVdPaDRXdzRhZw?oc=5",
+          "title": "Anthropic lists $500K–$850K annual salary for pretraining research role",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "value": "1,730명",
+      "label": "산탄데르 스페인 테크 감원 인력",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "CEO Magazyn",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iTUJ5bWFIT3lyZC1nMjZIcDg0X0JoRVQxNHBaVHZwLTNNaVQ1UVRuOVZxdW9VcUw0MlBrWmNqVksxLW1RWnhJLTdYcUhZZGE2ZzJrOHpwS3VFTzJhcXdJMjhCdTh0TGExWjhsb2JFclA?oc=5",
+          "title": "Santander job cuts: 1,730 tech staff affected in Spain",
+          "date": "2026-12-26"
+        }
+      ]
+    }
+  ],
+  "layoffs": [
+    {
+      "company": "Santander",
+      "kind": "감원",
+      "size": "1,730명",
+      "pct": "",
+      "note": "스페인 내 테크 부문 인력 1,730명 대상 감원을 진행해요.",
+      "sources": [
+        {
+          "name": "CEO Magazyn",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iTUJ5bWFIT3lyZC1nMjZIcDg0X0JoRVQxNHBaVHZwLTNNaVQ1UVRuOVZxdW9VcUw0MlBrWmNqVksxLW1RWnhJLTdYcUhZZGE2ZzJrOHpwS3VFTzJhcXdJMjhCdTh0TGExWjhsb2JFclA?oc=5",
+          "title": "Santander job cuts: 1,730 tech staff affected in Spain",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "company": "Oracle",
+      "kind": "감원",
+      "size": "41,000명",
+      "pct": "",
+      "note": "AI 데이터센터 투자 증가 속에 대규모 감원 가능성이 제기됐어요.",
+      "sources": [
+        {
+          "name": "EdexLive",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFVPWXFZZF8tQldrREh6OFJNcGdieFRQSGh6UlJjWjB4aHJ2MnlYazltMlhkd1JVa0JkQzZGNDMtNVV3T3BtTUpJVmszNHBYRW4wYmhXQ1pOR19pamY1anBOTDFnd0ZuUFNjdHN2OHlmVVFzejA0b1V4TDR4c0VnZUJHaXdlZEkwVHkxT3h0SzdXNzhBQk0tdkd0Wng4M03SAawBQVVfeXFMUFZhcjV2eTh2REllNGdRcjgxUmtHdEtJNVM2T0ljeWZSU1Bpd0EwWmhHYWN5dVJLaHlyYmZHdFlfZUtvQlFXX092SEhUd2ZvZjRiY1pMcllWZWlqY28wOHlaY1FDU0I0QzNKdE5SMmNidzQzVlZPUU9BWjlTdndILVBUYmpUTDR4RDFpVVFBcFpZY1JIODBBNTNVZEFUZXhCQmo5YW9mOFF2Si1qeA?oc=5",
+          "title": "Oracle may cut more than 41,000 jobs as AI data centre spending rises",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGN4WVJaS0k0NnpPOVdYTzRJY3ZZMGNnTEhSUmdSNkg5X1BNUHh1a1RWTVZRNGNLUXZQRnFkNExoSndPdlE4bkY4SVVtVVYxd0FzX3dCV0x3aTA4UVZndnVoRjdla0VGTm9CVURhYTRTNnBmcnd5cjdYNy1HNkRrbUpneTNQVkhaWV9zTTN2WHZqRWRvZ2gxTm55YkMxTTNPbml6dldmOTA0TjVnZ29kU0QwWlJhLVFTREl3OHNkNVVvQ2RJTFRsSlRZZVNWQ1RPdE1NMm9EZTBDam04aVdKZ2VFa3p6ZmR0RDVV?oc=5",
+          "title": "Oracle's 41,000 Potential Job Cuts, 2026 Was The Year Of Mass Layoffs. Is 2027 Going To Be Worse As AI Takes Over More Jobs?",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjdNQzR3cHdNd0JNY0YzbDlKaVZWOXZPWWtxVXdMVS1teTVSSzg0TG9TcG51WlU5TklRUXFsWTJhV3hSS1h6OW9UQ2pHWWJHY2t1NTg0VjBJTnhGWWx4SEthaHk4X1haSDJ6Y0QzcUZDMWRSa1ZfaWhVUktCSTVlTlhGZl9JeWtDcjlzSk5wNA?oc=5",
+          "title": "Oracle leaders reportedly want headcount below 100,000, from 141,000",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "company": "Kroger",
+      "kind": "감원",
+      "size": "3,000명",
+      "pct": "",
+      "note": "오피스 업무 해외 이전을 위해 미국 내 3,000개 일자리를 감축했어요.",
+      "sources": [
+        {
+          "name": "Investor Junkie",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlV1ZWd3ZmxHTlFHSC04Z2JvbURBdlM5NFhTOWcxNXE0by11LWxQNURDbUV2NUxHLWRtcDFpUHJvX2JkVVY2c0JqWUx0RHJUY2szYkRfOE5DOVVEcTBvdkl5aXdXRmFjSlEwRjc3VXYxR3VjdEZxa3Zlc1laQ3VNcDJ3anFHRFdfZGRGdWVSQQ?oc=5",
+          "title": "Trump is cracking down on use of 'cheap foreign labor' after Kroger cuts 3,000 US jobs to shift office work to India",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "company": "TikTok",
+      "kind": "감원",
+      "size": "수백 명",
+      "pct": "",
+      "note": "AI 체제로의 전환 과정에서 수백 명의 직원을 감원했어요.",
+      "sources": [
+        {
+          "name": "Galaxy Television",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2thUjdKUG1jMlhVLTJUWkF6aTZEU21JWkh2bnQ2M0lvZjJYRWtFSFB4a0haUEZwRjljX1Z6LVFPOUhRZ1BHYW43REJTalVkcloteUV6V2oyWDNSdG1vZ0pzYkYwZ280Q203cHkwZGcyZ0NtS0M3UnhncGo3SDJ1STJudVpNOXZFVmowQnRTX0lhdE80NGR3?oc=5",
+          "title": "TikTok slashes hundreds of jobs in AI shift",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  ],
+  "hiring": [
+    {
+      "company": "Anthropic",
+      "role": "AI 연구 및 엔지니어링",
+      "note": "AI 연구·엔지니어링·AI 안전 등 분야에서 667개 포지션을 채용해요.",
+      "sources": [
+        {
+          "name": "Global South Opportunities",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GdUtZZGxmN1FOWERuNnY4MnJKUG1GNFVYQzV6V21tLUNCazU0RTJFN2pWLW9TcWp3Rnd2THJPMVlMMk5Dek9yZWNVWmZKejEzdkdsRERuUFpvMkRlTloyOXNJU3N5aGhzOWJKc2VUZkZCOWc?oc=5",
+          "title": "Anthropic Careers 2026: Explore 667 Job Opportunities in AI Research, Engineering, Machine Learning and AI Safety",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "role": "하드웨어 마케팅 매니저",
+      "note": "첫 AI 기기 출시 준비를 위해 서울 등지에서 마케팅 인력을 채용해요.",
+      "sources": [
+        {
+          "name": "SammyGuru",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1YlBwT2FHb2M5OTY1d2xmZEp3T25GMTVqZGhyQnlId0hUN0RvNXlJSERjb1FCWExuR0xfYjJPMzBXcmMxYVhwcnNBN3RRMFZvY203Sk9JUktHZl9uMFdaX2lXYW1QWHAzOUJSd2JYZEwzNU1iMC04blpTUQ?oc=5",
+          "title": "OpenAI Gears Up for its First AI Device with a Hiring Push in Three Countries",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UEZPVHFqTnV4ZVNrakdOb1lCLVdrRkRGN29hRDFRNUF3SERTSm1YNF9Qdm41czBDUXl2QVhDS1VCbDJQQWNqdW9yM0J4WHJGR3lZUU8yc3ZYSGtrYUJlWlpMNE1yYnZ1ZlE?oc=5",
+          "title": "오픈AI, 서울서 ‘하드웨어 마케팅 매니저’ 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xWmF0b3NBdkRUUDhfRTZ3TDBjRUNvZnI4d2M3aTVrUUFvNkxMUXVxYndBd096c3VIUmNRejV2VGd6YVpITGRtaWloektHdzE0SkhyRlo5WXdFVTBGczEyTmdfRTh1bUVGX203MHJn0gFzQVVfeXFMTUlEcV9QRkFNMXU3aHZySXY1QWppbDd1RkFRR0VoTlBqX0c5NGlnX0s1S1NCTVVJN3ctaWZMcEJYUVRNNS1zS29WMGxZSXNtaUY0UDlyMVVUVk13blpZWWZYM3VFOFBXQlVQdk1NWmZMcktJRQ?oc=5",
+          "title": "오픈AI, 첫 AI 기기 출시 준비 본격화… 한국서도 관련 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUZzaTBhUmluNDFsS1VidVBJX1hfd0Y3VjRzRVpKS2JkZDNydkVIUEppSjdSbmdwekFSLWRGcGM5VVFkM240Y0RGdXZFQU9RZ2hoRHh0WEZrX3hTSGVKXy03TUtCT0I5UWdwOFhTT2lmeG1WS0J6VEpwSEN6ejI4b0JNaw?oc=5",
+          "title": "오픈AI, 첫 AI 기기 출시 앞두고 오프라인 채비...서울·도쿄서도 마케팅 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DTU0wV0dDUWc4NXI5eUVhTWRzNWRWbmJyLU90YjhmRzBiekZ5anN1dEE5ZHI1aVotVHd4SE8tNS1uS01vVDBqTzk3dkJZc3lQX2FYRUpEa2FyeEpDNEsxSFI1SXhXb0o3TEkxaU53dHFuREE?oc=5",
+          "title": "오픈AI 첫 '인공지능 스피커' 한국에도 출시할까, 하드웨어 마케팅 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wMndGX0VEb2VTX3IzN1k3TENzVEtKV0Z4UUZBM0ItMThTLVdKWG1GNzdtbjBuRWhVVU5sNGV5VGlEVFZfTTZTUnVDUmVsdjlLT2tWTEJPYUdNTUh3V21FN9IBeEFVX3lxTFBhSVBBVHZjSTNNUk8zc1dGLXVFSmltZGZyVXBQMS1JSWtpZF9WSFk0MEdUOXZnMy0zSHVHSkI5VDdOaHoyNV9INkVzTzVua3RCRUNFRHpjSWpqZWNqUmNWd1FtREdPT1d2RUpGLVhHZ3Jnd3NrZ1dGZA?oc=5",
+          "title": "오픈AI, 첫 AI 기기 출시 준비 본격화…서울·도쿄서도 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PaFlubXNNa01IczFEY1c2NE4tQkdpVEtYd1BDTlpqdFZHenhjbkV3ckhwTXhfbUJ0UGV1X0R4bklHbVBkRDVydnpMdTczeU9yWHQzNW1NRy1mUExZSU1RY3BFVFRFMTFUTVE?oc=5",
+          "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "company": "Intel·Nvidia·Qualcomm",
+      "role": "반도체 칩 엔지니어",
+      "note": "IIT 및 NIT 캠퍼스에서 칩 설계 인재 채용을 가속화해요.",
+      "sources": [
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWUNDX2Z5dzA3cmh6R3d5b2w4eWhFa29sNW5zekpZWFkydDhhc0xYZGxpcjJFOWlqQWZBY0NjbjN6eXY0UmpzclJIWXh3UTJmam56R09oTDk5MzByUlNsRjk3XzhQcXJfeUxNOUVGenZWSGpLNm5sZTJLYmtlSWthY1ozNWVOSVpWWFUwRTJCWVFweDJXdDFQVlp2SGJadTFEYUhhV1FXX01RRkZWU18zUmh0WTJBZTdkczNSSlJVOWNxSEQtYWtMQk1NYzNIM2I4eWU1RWV3ZmhyX21sb2NHaWtB0gHnAUFVX3lxTE10NVh1ek5QS0UzVk93Q3ZWWEVSUnZta09EMk5HRUdQaHhVTzB6QjZvTGc4MTQ2ejJVd1ZiUk5DdkdldzBYSWVDTkpxWC1obU5aU0pJdW5GcGwyZUFPcEFCS2VGMTNhVWhKZHFnVzBvVzhObnRIc0pSeFhjSkR1QThtZUhPR01kdzhLbjJmUjJwaFpwTHhYa1prUmQ1WWZ2LUZUQ1VCZVpRbU9ZNW0wNzZHUG9EblIxSGZYcE1jV2dQZTZ0UUh1WGlBeDRrZGxCa05XdDQ2VDNJbUZocm84cU5SR2dHZEY3OA?oc=5",
+          "title": "Chip talent shops: Industry giants Intel, Nvidia, Qualcomm accelerate IIT, NIT hiring",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTZwR3ZZZGFrSVd4MXdXWkhBQnNSQmhDNURHMjQwVmNiTTdvMEhzUGNQYkhJNmxJaGxLNS1fV2R5bURuZDlzeGFrRHNBUEdza19DNklUZmprVVZfZkQ5aWF1Mi1yMVBFcXlDX0R3eGRKRFJURkdXXzYwVVlRM0ZNQ2VpNWkyZUlqV1BFNTlMeGQzNkt5QUFXdTY5QXB4MUk?oc=5",
+          "title": "Intel, Nvidia, Qualcomm ramp up hiring from IITs and NITs for chip talent",
+          "date": "2026-12-26"
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "up": [
+      {
+        "name": "AI Safety 및 사전학습 연구원",
+        "why": "초고액 연봉 제시에도 인력 공급이 크게 부족해요."
+      },
+      {
+        "name": "AI 기기 하드웨어 마케팅",
+        "why": "오프라인 AI 기기 상용화 준비에 따라 수요가 생겼어요."
+      }
+    ],
+    "down": [
+      {
+        "name": "주니어 소프트웨어 엔지니어",
+        "why": "코파일럿 등 코딩 툴 도입으로 신규 채용이 40% 줄었어요."
+      }
+    ]
+  },
+  "korea": [
+    {
+      "company": "OpenAI",
+      "note": "첫 AI 기기 오프라인 판매를 위해 서울에서 하드웨어 마케팅 매니저 채용을 진행해요.",
+      "sources": [
+        {
+          "name": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UEZPVHFqTnV4ZVNrakdOb1lCLVdrRkRGN29hRDFRNUF3SERTSm1YNF9Qdm41czBDUXl2QVhDS1VCbDJQQWNqdW9yM0J4WHJGR3lZUU8yc3ZYSGtrYUJlWlpMNE1yYnZ1ZlE?oc=5",
+          "title": "오픈AI, 서울서 ‘하드웨어 마케팅 매니저’ 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xWmF0b3NBdkRUUDhfRTZ3TDBjRUNvZnI4d2M3aTVrUUFvNkxMUXVxYndBd096c3VIUmNRejV2VGd6YVpITGRtaWloektHdzE0SkhyRlo5WXdFVTBGczEyTmdfRTh1bUVGX203MHJn0gFzQVVfeXFMTUlEcV9QRkFNMXU3aHZySXY1QWppbDd1RkFRR0VoTlBqX0c5NGlnX0s1S1NCTVVJN3ctaWZMcEJYUVRNNS1zS29WMGxZSXNtaUY0UDlyMVVUVk13blpZWWZYM3VFOFBXQlVQdk1NWmZMcktJRQ?oc=5",
+          "title": "오픈AI, 첫 AI 기기 출시 준비 본격화… 한국서도 관련 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUZzaTBhUmluNDFsS1VidVBJX1hfd0Y3VjRzRVpKS2JkZDNydkVIUEppSjdSbmdwekFSLWRGcGM5VVFkM240Y0RGdXZFQU9RZ2hoRHh0WEZrX3hTSGVKXy03TUtCT0I5UWdwOFhTT2lmeG1WS0J6VEpwSEN6ejI4b0JNaw?oc=5",
+          "title": "오픈AI, 첫 AI 기기 출시 앞두고 오프라인 채비...서울·도쿄서도 마케팅 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DTU0wV0dDUWc4NXI5eUVhTWRzNWRWbmJyLU90YjhmRzBiekZ5anN1dEE5ZHI1aVotVHd4SE8tNS1uS01vVDBqTzk3dkJZc3lQX2FYRUpEa2FyeEpDNEsxSFI1SXhXb0o3TEkxaU53dHFuREE?oc=5",
+          "title": "오픈AI 첫 '인공지능 스피커' 한국에도 출시할까, 하드웨어 마케팅 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wMndGX0VEb2VTX3IzN1k3TENzVEtKV0Z4UUZBM0ItMThTLVdKWG1GNzdtbjBuRWhVVU5sNGV5VGlEVFZfTTZTUnVDUmVsdjlLT2tWTEJPYUdNTUh3V21FN9IBeEFVX3lxTFBhSVBBVHZjSTNNUk8zc1dGLXVFSmltZGZyVXBQMS1JSWtpZF9WSFk0MEdUOXZnMy0zSHVHSkI5VDdOaHoyNV9INkVzTzVua3RCRUNFRHpjSWpqZWNqUmNWd1FtREdPT1d2RUpGLVhHZ3Jnd3NrZ1dGZA?oc=5",
+          "title": "오픈AI, 첫 AI 기기 출시 준비 본격화…서울·도쿄서도 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PaFlubXNNa01IczFEY1c2NE4tQkdpVEtYd1BDTlpqdFZHenhjbkV3ckhwTXhfbUJ0UGV1X0R4bklHbVBkRDVydnpMdTczeU9yWHQzNW1NRy1mUExZSU1RY3BFVFRFMTFUTVE?oc=5",
+          "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "company": "국내 채용 시장",
+      "note": "자기소개서 대신 실질적인 'AI 역량'을 검증하는 평가 방식이 확산되고 있어요.",
+      "sources": [
+        {
+          "name": "EBS",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVMyTXBCTHVWOVdpX1NnOFZVVERpZzFBeG9CU1NVMzJ0UG52YUhlTzNwU0NvaU5seVBnUzNGM1h1WkRXdXc1UDJEQ01jQ1hVcTJFQ1A3cTFlM1Y2enh6MW1WNzlnRExCN1dXQjc4UHBJbW1rREdDc0lNRkxjdy1EcEFyeVZqR0pxdURtQXZDcXRjWVBmdXlRNVVDdw?oc=5",
+          "title": "자소서 대신 'AI 역량' 평가…달라진 채용 문턱",
+          "date": "2026-12-26"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "t20261226-01",
+      "region": "korea",
+      "importance": "high",
+      "company": "OpenAI",
+      "title": "OpenAI, 첫 AI 기기 출시 앞두고 서울서 마케팅 인력 채용",
+      "body": "오픈AI가 첫 인공지능 하드웨어 디바이스 출시를 공식화하며 한국(서울)과 일본(도쿄) 등 주요 거점에서 하드웨어 마케팅 매니저 채용에 나섰어요. 오프라인 리테일 진출을 병행해요.",
+      "insight": "빅테크발 하드웨어·마케팅 인재 경쟁이 국내에서도 시작되었으므로 커머스 도메인 마케터 처우 점검 및 이직 동향 파악이 필요해요.",
+      "tags": [
+        "OpenAI",
+        "국내채용",
+        "하드웨어마케팅"
+      ],
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSkJMZlh0Nl94NHd6TzlhTWRKbnBPZElSZS1iSlM2NUVpSXYzbnlVdFVVeFRUTEdOczdPOUdnVHhEVWtDeHg3eHBMZkVnM1pzMmNlaTQ5RkR2blFhclZVX0pfcExMeGh1clV1SmxkQVZHbmd3UjA2ODVn?oc=5",
+          "title": "OpenAI will pay up to $423,000 for a lead on its own retail spaces",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0czU2s1Q2xDM1liVGN3TGo3TWExSUI5aThERkd3Z3JWM1pKaU5jcDdNbEpTUUJJb2lmRDhSNFVlU1gwMlpVNW9NMWhLVnZ3U1hFdDU2c05ZbjFTcFFzRlFsZGQ1MjRIM2FFcWZVRks1SG5wbG02aXVucmpSc01maVN5WDYyVXBCVkpMSGVLUFVEMXNraVBNbUNOTGxJbU5mY2diclNuajBBRkx0NFE?oc=5",
+          "title": "Silicon Valley’s newest retail job comes with a jaw-dropping $423K payday",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Brief IA",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU1BqWnFQcFI0QWtySWpwcUI3OTAzYlFPR0pBZnBSYnI1Y2tWaVRkWUJfZVc4cU1jWnZFeENOS2EwQ2E2OEtDSDd5TFpiY0xwWXRDOFRiUEI1ZmNaLV9tS3pMa194Y0JUcEtzTWFaSUU4ZFBBUzh4WWhibnc2UHpXVEtkYjY4UVAtX3FoVlp2eUlsdjFjMWRmSTNB?oc=5",
+          "title": "OpenAI Prepares Its Own Retail Locations for Its Devices",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "SammyGuru",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1YlBwT2FHb2M5OTY1d2xmZEp3T25GMTVqZGhyQnlId0hUN0RvNXlJSERjb1FCWExuR0xfYjJPMzBXcmMxYVhwcnNBN3RRMFZvY203Sk9JUktHZl9uMFdaX2lXYW1QWHAzOUJSd2JYZEwzNU1iMC04blpTUQ?oc=5",
+          "title": "OpenAI Gears Up for its First AI Device with a Hiring Push in Three Countries",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UEZPVHFqTnV4ZVNrakdOb1lCLVdrRkRGN29hRDFRNUF3SERTSm1YNF9Qdm41czBDUXl2QVhDS1VCbDJQQWNqdW9yM0J4WHJGR3lZUU8yc3ZYSGtrYUJlWlpMNE1yYnZ1ZlE?oc=5",
+          "title": "오픈AI, 서울서 ‘하드웨어 마케팅 매니저’ 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xWmF0b3NBdkRUUDhfRTZ3TDBjRUNvZnI4d2M3aTVrUUFvNkxMUXVxYndBd096c3VIUmNRejV2VGd6YVpITGRtaWloektHdzE0SkhyRlo5WXdFVTBGczEyTmdfRTh1bUVGX203MHJn0gFzQVVfeXFMTUlEcV9QRkFNMXU3aHZySXY1QWppbDd1RkFRR0VoTlBqX0c5NGlnX0s1S1NCTVVJN3ctaWZMcEJYUVRNNS1zS29WMGxZSXNtaUY0UDlyMVVUVk13blpZWWZYM3VFOFBXQlVQdk1NWmZMcktJRQ?oc=5",
+          "title": "오픈AI, 첫 AI 기기 출시 준비 본격화… 한국서도 관련 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUZzaTBhUmluNDFsS1VidVBJX1hfd0Y3VjRzRVpKS2JkZDNydkVIUEppSjdSbmdwekFSLWRGcGM5VVFkM240Y0RGdXZFQU9RZ2hoRHh0WEZrX3hTSGVKXy03TUtCT0I5UWdwOFhTT2lmeG1WS0J6VEpwSEN6ejI4b0JNaw?oc=5",
+          "title": "오픈AI, 첫 AI 기기 출시 앞두고 오프라인 채비...서울·도쿄서도 마케팅 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DTU0wV0dDUWc4NXI5eUVhTWRzNWRWbmJyLU90YjhmRzBiekZ5anN1dEE5ZHI1aVotVHd4SE8tNS1uS01vVDBqTzk3dkJZc3lQX2FYRUpEa2FyeEpDNEsxSFI1SXhXb0o3TEkxaU53dHFuREE?oc=5",
+          "title": "오픈AI 첫 '인공지능 스피커' 한국에도 출시할까, 하드웨어 마케팅 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wMndGX0VEb2VTX3IzN1k3TENzVEtKV0Z4UUZBM0ItMThTLVdKWG1GNzdtbjBuRWhVVU5sNGV5VGlEVFZfTTZTUnVDUmVsdjlLT2tWTEJPYUdNTUh3V21FN9IBeEFVX3lxTFBhSVBBVHZjSTNNUk8zc1dGLXVFSmltZGZyVXBQMS1JSWtpZF9WSFk0MEdUOXZnMy0zSHVHSkI5VDdOaHoyNV9INkVzTzVua3RCRUNFRHpjSWpqZWNqUmNWd1FtREdPT1d2RUpGLVhHZ3Jnd3NrZ1dGZA?oc=5",
+          "title": "오픈AI, 첫 AI 기기 출시 준비 본격화…서울·도쿄서도 인력 채용",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PaFlubXNNa01IczFEY1c2NE4tQkdpVEtYd1BDTlpqdFZHenhjbkV3ckhwTXhfbUJ0UGV1X0R4bklHbVBkRDVydnpMdTczeU9yWHQzNW1NRy1mUExZSU1RY3BFVFRFMTFUTVE?oc=5",
+          "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+          "date": "2026-12-25"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "id": "t20261226-02",
+      "region": "global",
+      "importance": "high",
+      "company": "Oracle",
+      "title": "오라클, AI 인프라 투자 속에 최대 41,000명 감원설 부각",
+      "body": "오라클이 AI 데이터센터 인프라 투자 비용 증가에 대응해 전체 인력 141,000명 중 41,000명 이상을 감원해 인원을 10만 명 미만으로 줄일 계획이라는 소식이 전해졌어요.",
+      "insight": "글로벌 클라우드·인프라 인력의 불안감이 커지고 있어 클라우드 엔지니어 및 백엔드 경력자 소싱 타깃으로 삼기 유리해요.",
+      "tags": [
+        "Oracle",
+        "감원",
+        "인프라"
+      ],
+      "sources": [
+        {
+          "name": "EdexLive",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFVPWXFZZF8tQldrREh6OFJNcGdieFRQSGh6UlJjWjB4aHJ2MnlYazltMlhkd1JVa0JkQzZGNDMtNVV3T3BtTUpJVmszNHBYRW4wYmhXQ1pOR19pamY1anBOTDFnd0ZuUFNjdHN2OHlmVVFzejA0b1V4TDR4c0VnZUJHaXdlZEkwVHkxT3h0SzdXNzhBQk0tdkd0Wng4M03SAawBQVVfeXFMUFZhcjV2eTh2REllNGdRcjgxUmtHdEtJNVM2T0ljeWZSU1Bpd0EwWmhHYWN5dVJLaHlyYmZHdFlfZUtvQlFXX092SEhUd2ZvZjRiY1pMcllWZWlqY28wOHlaY1FDU0I0QzNKdE5SMmNidzQzVlZPUU9BWjlTdndILVBUYmpUTDR4RDFpVVFBcFpZY1JIODBBNTNVZEFUZXhCQmo5YW9mOFF2Si1qeA?oc=5",
+          "title": "Oracle may cut more than 41,000 jobs as AI data centre spending rises",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "BW People",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkdKRlJuemhLUThERW45RjRlSGxqSlJuTF9MTk41Q0ZKNVlxVUNNNk1KQXRrQURpYmhJMEZWc2N3SlVLSVV6a25Vd1JtWGwzOUZjX3NRZkhEV1p4N3pzbDZIeE5vVTJXa3Q0NGgzVm8zYjd6Mk1pc2J4N3l3bUtmNFdXVzdVR0FOOF95VEYtRVVuTDE1STVCNENQT1l5QlRZaEZlVEw5WlY?oc=5",
+          "title": "Oracle Co-CEO Signals Potential 93% Workforce Cut In Cloud Division",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGN4WVJaS0k0NnpPOVdYTzRJY3ZZMGNnTEhSUmdSNkg5X1BNUHh1a1RWTVZRNGNLUXZQRnFkNExoSndPdlE4bkY4SVVtVVYxd0FzX3dCV0x3aTA4UVZndnVoRjdla0VGTm9CVURhYTRTNnBmcnd5cjdYNy1HNkRrbUpneTNQVkhaWV9zTTN2WHZqRWRvZ2gxTm55YkMxTTNPbml6dldmOTA0TjVnZ29kU0QwWlJhLVFTREl3OHNkNVVvQ2RJTFRsSlRZZVNWQ1RPdE1NMm9EZTBDam04aVdKZ2VFa3p6ZmR0RDVV?oc=5",
+          "title": "Oracle's 41,000 Potential Job Cuts, 2026 Was The Year Of Mass Layoffs. Is 2027 Going To Be Worse As AI Takes Over More Jobs?",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjdNQzR3cHdNd0JNY0YzbDlKaVZWOXZPWWtxVXdMVS1teTVSSzg0TG9TcG51WlU5TklRUXFsWTJhV3hSS1h6OW9UQ2pHWWJHY2t1NTg0VjBJTnhGWWx4SEthaHk4X1haSDJ6Y0QzcUZDMWRSa1ZfaWhVUktCSTVlTlhGZl9JeWtDcjlzSk5wNA?oc=5",
+          "title": "Oracle leaders reportedly want headcount below 100,000, from 141,000",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "EdexLive",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekprdjlUWFN2b0ttQW96aFBFUjRodzE4MWc4N25ISFpMNW84X0QtMlotbldwZUc2ckVTMm9BV1RldjBBRFJmS0VsbkM0SklhZlA3QjRyZXNSSUdVajE2Ykw0aHpROFpFU3JUTzFyYjFzZ1FNZmkyaE1NVl9XZUpMWUFCTmpxSzZRZUJuQVRybzJ4cXVEakxCc1BUTXd6UmZqRVHSAa8BQVVfeXFMUE4zaGFLTFh4NVNoM0paSFZqWnhXTG5VY2loSDd5a3dUZy1YbUdnOHhDQkU1RVNNVTd0XzNQNnl1VW13M00zTHI1Q1dOZGhWSEZhS0dzaWFRRk9hbGZXN2FWbjVJQlZrLVFZb3lWeHJ5TmJ3Y2tTMjFmbHlKanowUllOR0RYdEpNMUp1RElpRzNyMjlFSW16aVk2bVpkQU1zQkJZdUlST1hBZk53c1l1UQ?oc=5",
+          "title": "Oracle mulls huge job cuts as AI infrastructure spending surges: Report",
+          "date": "2026-12-25"
+        }
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "id": "t20261226-00",
+      "region": "global",
+      "importance": "high",
+      "company": "업계 전반",
+      "title": "GitHub Copilot 도입 후 주니어 엔지니어 채용 40% 급감",
+      "body": "연구 결과에 따르면 AI 코딩 어시스턴트 도입 이후 기업들의 주니어 엔지니어 채용이 40% 감소한 것으로 나타났어요. 베트남 등 글로벌 IT 시장에서도 신입 채용 축소 흐름이 뚜렷해요.",
+      "insight": "이커머스 플랫폼 개발자 채용 시 단순 코딩 역량보다 AI 코딩 도구를 능숙하게 활용해 생산성을 내는 역량을 검증해야 해요.",
+      "tags": [
+        "개발자채용",
+        "AI코딩",
+        "주니어감소"
+      ],
+      "sources": [
+        {
+          "name": "TechGig",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQWdRQndIdENVY0p2amlMZVJrUmRSQzduVXhLWWthdzU1YlNvLXZUeWZzVHpiT1llQXV2N19JdEduNC1kczl1LUNVLVA5ZWpKT3p3djZNTzR3SW11czI0V1BTNUM3NnE3UU9Hb2trRmRfUDNNZmRVVmFrQ1VKRS1fTm9MZ202WjhOeF9qZjU5ZnNycDhRMWpkZ29aV0FQVzl3OGxqTnBxazlmUXBLTXdGUUV2cDZjZXQtWHo5ckVUZGJFSGJNeVpRVnVUYTFMbVdkUnY2Snh2N0VGaGduMzFPTi1RYWdBNk9SVEFHamlsZGh4VnZSaU1vd2VLdFBUeVJnRjMyU0s4OTJ2N3pMTFN5c2lMVzTSAeQBQVVfeXFMT3FYV1ExT0JsQVBic1JDYkc4SHRtcl9CVG1LQVE1WF82c3FjYTRJZ1paRXJTeHlqLV9iTm5JeG9URU5jSmpNTnZyMzhaQ3JCRy0zYXZMRG9Ob2JoNTNHOTBSZ2ROZDFxaUJvMld5cDRNRW1ZTHJZeVVjVjE5OTBqMTk4RDBVaVNCNGhETGJEUV9KZHgxb1htSl9VbmtsOWxHaElQaFpuY3FIZmM4bi1mNVNSZU95aC01Nm5BRDVHa3E5RzZBNk5qY1hwWkw4NEJmLWZrUFkybGlEQ2JRd2pYc0NlV2Nq?oc=5",
+          "title": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcHpnRTlnazdDNS1CcUxjM1RYRF91cldwTXdxakVVSHg0clctRHJPaW1Eb0tNZDlPempRcjBEcm04Y3hKQmRKZVliTTFJYVJwV3cxcW5WMnhuYy1UOXBYcUdpeGloUlVWR2dyZGQ4SWFKTzdnTVAyd0paVENHalV6WFRzbzN5NndUWXBhWGxnXzJxLUNDOHRRY3dRZDJIQkc1WlAzZXk2dzRRdldGNXpwQ3F4RWNCSm1fZWp2MUhoUnl1elhwZDBnbEVBWFJCTk9veUFJRHhBZk9jbUo5Q05TZ0REM01IQdIB6wFBVV95cUxQNkpKcHEyMXRuTE9wdVVDN1pjN1dzWVpOdUtCQ1R1dWkyRUNtd3pacnc1aXN6UWVaQWhtekhhaWlWdXJLdUlyVkFORUJCRHg4UFBRMTVsb2loQ3VRdVNwVUI0aWhTajVLNXhFRWpRLXlPeU5YSzFvLWxjYzBOV2JNOU02RkUtZnpFdHI4a0pKdFFhcF9IeWpxbE5aSVdkTjB2aFB1Mld2YU9RNXVvMmlWWllnd2FzRF9JY3RoVUhNZk1xWUNxZHk3OHZDMWtWdXJrUzZCVTI5bUxrelFfN0cwdjNZS2lWSW9iTG1r?oc=5",
+          "title": "Tech companies are hiring 40% fewer junior engineers after using GitHub Copilot: Study",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Vietnam Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xQTZNWkVtU3JtRzF4TF9RMzF3SklqVENma1dTeXdHUDh2czgzQ1NaU0VoLVQxdGJzb1Z6Y1VwUFJVTmM4bHVUNzdFclhVWlEybWRmNEZ1SHlVWGtvamxfb2dWazAzTGFoNFhrZkk0WUZiNkY0ZXB3d2s2SmRjb28?oc=5",
+          "title": "Vietnam tech firms cut junior IT hiring for AI",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "굿모닝베트남미디어",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BRDdOTnVtREE5WVFhU2EzYVZTQlJFTFFCZG5WMnk5TVA0Mm5CWEpDWXo2M3U2UHdnbGhRdjVpam1oREx0SEhCbWkyaXo0SEtzbnh5QTBCaUpyNE5hVW1RclRiOGlPQUYwd0lPQTNHY0U?oc=5",
+          "title": "[노동] AI가 바꾼 베트남 IT 채용시장…기업 57.9% 신입 채용 줄인다",
+          "date": "2026-12-25"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "id": "t20261226-03",
+      "region": "global",
+      "importance": "mid",
+      "company": "Anthropic",
+      "title": "Anthropic, 최고 85만 달러 연봉 제시하며 대규모 AI 채용",
+      "body": "Anthropic이 AI 연구, 머신러닝, AI 안전 등 분야에서 667개 일자리를 열었어요. 특히 프리트레이닝 연구원에게는 최대 85만 달러(약 11억 원 이상) 수준의 초고액 연봉을 제시했어요.",
+      "insight": "최상위권 AI 핵심 인재 유치전이 과열되고 있어 가격비교 검색 등 사내 AI 도입 시 현실적인 보상 패키지와 직무 범위를 재조정해야 해요.",
+      "tags": [
+        "Anthropic",
+        "초고액연봉",
+        "AI연구원"
+      ],
+      "sources": [
+        {
+          "name": "Global South Opportunities",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GdUtZZGxmN1FOWERuNnY4MnJKUG1GNFVYQzV6V21tLUNCazU0RTJFN2pWLW9TcWp3Rnd2THJPMVlMMk5Dek9yZWNVWmZKejEzdkdsRERuUFpvMkRlTloyOXNJU3N5aGhzOWJKc2VUZkZCOWc?oc=5",
+          "title": "Anthropic Careers 2026: Explore 667 Job Opportunities in AI Research, Engineering, Machine Learning and AI Safety",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8wVEhrb19xV0cwdXFacEFIWUh4SDFlUy1OWUhJOG1fZnFHaXp0Nnpnb1EzX0NweklKdVdPaDRXdzRhZw?oc=5",
+          "title": "Anthropic lists $500K–$850K annual salary for pretraining research role",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUJ0NEo1anZWMVpfZnNhTERrSy1aNWFOdzRmSjdBUlJpWWZaU1oydGFoR2RhVjdtQ1Y1SDJLbUhqbjl4bWNrUTF3X2c5OWF1djFMTHFHT0NRMU9GV2FBLWJ1c25HWVBNcW5lZXdjUTdJcnhXdXZGRmo3clNQTFdzektsU0ZCcHdYeTZDemthcXNiM3dtdFJBaXBn?oc=5",
+          "title": "AI safety groups face a hiring crunch even with $687,000 salaries and an application surge",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeFFVcTNmaGNMMkpDTGg4bkVsQnU5bngzV2J5eVVKWi1IVTF1QVRseTlIX29BaDFCS3NYdUxCcEwzX3A4V0lXeTRoYTA5ZVcwdGVMOUZQMDY4SG51ZmdrUS0xcXZsVkdKYlJKVkdtV3gwYlRtWUNkNkRsNmtZSU82SXF0VjFYNHY5THZJaVFZblJ6RjhocFpv?oc=5",
+          "title": "AI safety jobs pay up to $688K, but demand still far exceeds supply",
+          "date": "2026-12-25"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "id": "t20261226-04",
+      "region": "global",
+      "importance": "mid",
+      "company": "Santander",
+      "title": "산탄데르 은행, 스페인서 테크 인력 1,730명 구조조정",
+      "body": "스페인 대형 은행 산탄데르가 테크 부문 직원 1,730명을 대상으로 인력 감축에 돌입했어요. 금융권 전반에서 AI 도입과 비용 절감에 따른 IT 조직 효율화가 진행 중이에요.",
+      "insight": "전통 금융·기업들의 테크 구조조정은 이커머스 솔루션 및 결제/핀테크 플랫폼 개발 경력직 인재를 영입할 기회가 될 수 있어요.",
+      "tags": [
+        "Santander",
+        "금융테크",
+        "구조조정"
+      ],
+      "sources": [
+        {
+          "name": "ETHRWorld",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1N3QlZVd0VDa0tjNzd2VUF6MElwZEt5dHl1NGk3ZU1vdzNSUDNVZ1pUdkdnN3ZOMzFlbWkxSjBya3U5SjhsS2VROGZqSDRiQ0R0Ql9yUmlPcm5ydVMzZDFHajJsWjNEX2oxTjdoWWx2ZGh4THg3UjJPRjFmdWVHTFRtRUNRMTdUYkFJX1pHcnFpZ2ZlZEc2eE5nMDRxVGVyWEdUd0Nsb281N0x2U2Z4Rk54TEFsWXJIU29pZW9wZXM?oc=5",
+          "title": "Rewind 2026: Why some banks are hiring while others turn to AI",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "CEO Magazyn",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iTUJ5bWFIT3lyZC1nMjZIcDg0X0JoRVQxNHBaVHZwLTNNaVQ1UVRuOVZxdW9VcUw0MlBrWmNqVksxLW1RWnhJLTdYcUhZZGE2ZzJrOHpwS3VFTzJhcXdJMjhCdTh0TGExWjhsb2JFclA?oc=5",
+          "title": "Santander job cuts: 1,730 tech staff affected in Spain",
+          "date": "2026-12-26"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "id": "t20261226-06",
+      "region": "korea",
+      "importance": "mid",
+      "company": "국내 채용 시장",
+      "title": "국내 기업 채용 전형서 자소서 대신 'AI 실무 역량' 평가 대두",
+      "body": "국내 채용 시장에서 정형화된 자기소개서 문항 대신 지원자의 실질적인 AI 툴 활용 역량과 업무 해결력을 직접 테스트하는 평가 방식이 늘어나고 있어요.",
+      "insight": "다나와·메이크샵 채용 시 서류 단계부터 실무 AI 활용 경험을 묻는 질문을 추가하고 면접 평가표에 반영할 필요가 있어요.",
+      "tags": [
+        "채용전형",
+        "AI역량",
+        "자소서대체"
+      ],
+      "sources": [
+        {
+          "name": "EBS",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVMyTXBCTHVWOVdpX1NnOFZVVERpZzFBeG9CU1NVMzJ0UG52YUhlTzNwU0NvaU5seVBnUzNGM1h1WkRXdXc1UDJEQ01jQ1hVcTJFQ1A3cTFlM1Y2enh6MW1WNzlnRExCN1dXQjc4UHBJbW1rREdDc0lNRkxjdy1EcEFyeVZqR0pxdURtQXZDcXRjWVBmdXlRNVVDdw?oc=5",
+          "title": "자소서 대신 'AI 역량' 평가…달라진 채용 문턱",
+          "date": "2026-12-26"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "id": "t20261226-05",
+      "region": "global",
+      "importance": "low",
+      "company": "Amazon·Microsoft·Meta",
+      "title": "빅테크 임직원, 연말 고용 불안으로 휴가 사용 망설여",
+      "body": "아마존, 마이크로소프트, 메타 등 빅테크 직원들이 조직개편 및 감원 우려로 인해 연말 휴가철임에도 휴가 쓰기를 주저하고 있어요. 아마존과 마이크로소프트는 일부 감원 통지를 냈어요.",
+      "insight": "빅테크발 고용 안정성 이슈로 이직 시장에 진입하는 해외파 또는 글로벌 지사 경력 엔지니어의 상시 인재풀 확보에 유용해요.",
+      "tags": [
+        "빅테크",
+        "고용불안",
+        "휴가자제"
+      ],
+      "sources": [
+        {
+          "name": "The American Bazaar",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXVfVDhRQmZUSmNqcWF2dEFYQVZwdkJseUhpRmcydEdEWWxhMGZmR1drd2w3eUpIS2JvWVY3alpUalp4V2RHc1d0OVdRMGdmTjVxa2xwUHJJRFZ1emprUUxhaGd2dlVqR09jQU9GZG51TDJCTnhyQ2phNUxrTklrdUdfOWJTdXVvVU0xOEFOZjZFdmRLd092NTF0UQ?oc=5",
+          "title": "Why Amazon, Microsoft and Meta workers are reluctant to take time off this holiday season",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUpFakM5OEZFUndMM3FFNEkyLXZRbENENUJuX0F0d2dSeGdfQldrbkQxZWZnbDZlT3BUZi04X2tXYmVMNURSOGVpVE1MQktHQkJ4Mmxfc2tDR1UxR0NDZ0tyZkVBeUhhT0NUS3VieVFKRFVEbGttLTNGSW1NaWR4dVJhM0Z3QmkyZy1CbTZDdlptaHM?oc=5",
+          "title": "UPS Layoffs: 94 in a California Notice vs 30,000 Planned",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUg4MjdsVzloeTFjaFIxMG52MW5zalJKS3UyY0otTjJRTEdIazRzSzR3TEtUajEtZ0ZBdXVqdVk5LUlxV3JVRmdyeU0xZzcxZWI2UFNQVE9KdlhsMVFxX3pBRVE2WkZJeDVqNkRBMGs1ZDdSNUNZYW5GNy1QOUI2RURhU3FMNEQ3cHpqY0d1TzNRelBkWUNTM3JMNXhSOHFpZVE?oc=5",
+          "title": "Microsoft Layoffs January 2027: None Confirmed So Far",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb0pQb294T2JnNGI5aFVacHRqMW1saC01UmpCX0Y4TWJ5aXZPUDZnT1BjdklvRjZ5STFEcEpiSllRSVNEZkJtaFpWRHJyeHR0ZmFHc2xGTy1KWUVDUkROaGtLOVF3VUMwNFV4SHlhdDBtNkwwbDN2MjB3N2J4TVM5eklwYWdHbWhqczBDd2hFMXZYZHZFdENxVlJHOTRMQzdUb3FsV084OVpnbEU?oc=5",
+          "title": "Amazon Layoffs January 2027: 189 Jobs in Official Notices",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3owb0w0U2hzTWZnWnc4TGpyQ3VGektVenpvX3N2X2doOFVWOXZnVFlIZzlTQUxORHRrTzBTM2hoNjdxMDc2Mmxrbm9zcl9OUjVvS2FFS1ZFSjVEekw1b09SZXpnajVYb0ZVdHMtT1NyZ21NWlRqd3RaYlRvaUMyUTRiWS1MNnhPUnc?oc=5",
+          "title": "From AI to unlimited PTO, why some tech workers are thinking twice about taking a vacation",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "FlipItMoney",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHBXdWtoT1UzRTRONjJKTzN5RHhvMFN2MEdfYVRRNEJxdEZLS2o4YThnVFJZMGliWDJBRnlpTmt4aXEyb2JHVURPZmVDMGxUeG1xallRX0RzVm9RUDZEQUNTeHNoYWJJWlFjQzV3ZHJIaUZYejV1LVpwR3p2aXo2S2prckgyX0lqVW5tUTlWd0ZGbWc1X0c3WWNCSGtoU0Fp?oc=5",
+          "title": "Big Tech employees hesitate to take vacations amid workplace uncertainty",
+          "date": "2026-12-25"
+        }
+      ],
+      "date": "2026-12-26"
+    }
+  ]
+}
