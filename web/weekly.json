@@ -1,6 +1,352 @@
 {
  "weeks": [
   {
+   "id": "2026-W52",
+   "label": "12월 4주차",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "coverage": [
+    "2026-12-21",
+    "2026-12-27"
+   ],
+   "final": true,
+   "headline": "빅테크 AI 전환 속 채용 재편",
+   "emph": "채용 재편",
+   "lede": "빅테크는 인프라·보안 등 운영 조직 비중을 늘리는 반면 일반 영업과 단순 개발 공고는 줄이고 있어요. AI 도구 확산에 따라 신입 채용문이 좁아지고 실무형 AI 역량 중심 검증이 강화되는 추세예요.",
+   "tags": [
+    "빅테크 공고",
+    "직무 변화",
+    "AI 에이전트",
+    "신입 채용 절벽"
+   ],
+   "numbers": [
+    {
+     "value": "21,357건",
+     "label": "15개 빅테크 총 공고 수",
+     "note": "빅테크 공고 데이터(12/20~12/27)",
+     "dir": "flat"
+    },
+    {
+     "value": "40%",
+     "label": "코파일럿 도입사 주니어 개발 채용 감소율",
+     "note": "글로벌 테크 채용 동향 조사",
+     "dir": "down"
+    },
+    {
+     "value": "66.2%",
+     "label": "AI 확산으로 신입 평가 바꾼 기업 비율",
+     "note": "사람인 국내 기업 조사",
+     "dir": "up"
+    }
+   ],
+   "numbers_note": "단순 코딩 직무 축소와 실무 역량 평가 확산",
+   "layoffs": [
+    {
+     "company": "Oracle",
+     "badge": "4.1만 명",
+     "note": "AI 투자 재원 마련 위한 대규모 감원 검토"
+    },
+    {
+     "company": "Microsoft",
+     "badge": "희망퇴직",
+     "note": "Xbox 포함 최대 4,800명 감원 및 자발적 퇴직"
+    },
+    {
+     "company": "Banco Santander",
+     "badge": "1,730명",
+     "note": "스페인 테크 부문 인력 감축 추진"
+    },
+    {
+     "company": "Spotify",
+     "badge": "-5%",
+     "note": "전체 인력의 5%인 최소 400명 감원"
+    },
+    {
+     "company": "Kroger",
+     "badge": "3,000명",
+     "note": "오피스 업무 해외 이전 따른 감축"
+    },
+    {
+     "company": "Meta",
+     "badge": "-60% 철회",
+     "note": "일부 팀 AI 대체 감원 추진 후 내부 반발로 철회"
+    }
+   ],
+   "layoffs_note": "AI 인프라 투자 비용을 메우기 위한 인력 다이어트",
+   "roles": {
+    "up": [
+     "재무·법무·전략 (+0.3%p)",
+     "보안 (+0.3%p)",
+     "제조·물류·현장 (+0.2%p)",
+     "HR·채용 (+0.1%p)"
+    ],
+    "down": [
+     "영업·마케팅·고객 (-0.6%p)",
+     "Applied AI·AI 제품 개발 (-0.4%p)",
+     "FDE·AI 도입 엔지니어 (-0.1%p)"
+    ]
+   },
+   "roles_note": "빅테크 공고 비중은 규제·인프라 등 운영 중심으로 늘고 단순 영업·적용 개발은 숨고르기에 들어갔어요.",
+   "jobs": {
+    "from": "2026-12-20",
+    "to": "2026-12-27",
+    "compared": true,
+    "total": 21357,
+    "companies": 15,
+    "up": [
+     {
+      "id": "ops_corp",
+      "name": "재무·법무·전략",
+      "n": 1177,
+      "d": -6,
+      "pp": 0.3
+     },
+     {
+      "id": "security",
+      "name": "보안",
+      "n": 585,
+      "d": -20,
+      "pp": 0.3
+     },
+     {
+      "id": "field",
+      "name": "제조·물류·현장",
+      "n": 3947,
+      "d": 68,
+      "pp": 0.2
+     },
+     {
+      "id": "people",
+      "name": "HR·채용",
+      "n": 506,
+      "d": 3,
+      "pp": 0.1
+     }
+    ],
+    "down": [
+     {
+      "id": "gtm",
+      "name": "영업·마케팅·고객",
+      "n": 3595,
+      "d": -215,
+      "pp": -0.6
+     },
+     {
+      "id": "applied_ai",
+      "name": "Applied AI·AI 제품 개발",
+      "n": 267,
+      "d": -22,
+      "pp": -0.4
+     },
+     {
+      "id": "fde",
+      "name": "FDE·AI 도입 엔지니어",
+      "n": 419,
+      "d": -41,
+      "pp": -0.1
+     },
+     {
+      "id": "data",
+      "name": "데이터",
+      "n": 850,
+      "d": -34,
+      "pp": -0.1
+     }
+    ],
+    "new_titles": [
+     {
+      "title": "AI Outcome Customer Engineering Manager, Gemini Agent and Google Workspace, Google Cloud, APAC",
+      "family": "ML 엔지니어·ML 인프라",
+      "companies": [
+       "Google"
+      ]
+     },
+     {
+      "title": "Head of AI Transformation, US West",
+      "family": "ML 엔지니어·ML 인프라",
+      "companies": [
+       "OpenAI"
+      ]
+     },
+     {
+      "title": "Technical Safeguards Enforcement Analyst, Agentic Alignment",
+      "family": "AI 안전·평가",
+      "companies": [
+       "Anthropic"
+      ]
+     },
+     {
+      "title": "Senior AI/ML Sales Specialist, Central Government, Public Sector., AI and Specialist Sales - UK Public Sector",
+      "family": "영업·마케팅·고객",
+      "companies": [
+       "Amazon"
+      ]
+     },
+     {
+      "title": "Senior FDE Manager,  AWS Forward Deployed Engineering",
+      "family": "FDE·AI 도입 엔지니어",
+      "companies": [
+       "Amazon"
+      ]
+     },
+     {
+      "title": "Agentic AI Business Lead, Creator and Consumer",
+      "family": "Applied AI·AI 제품 개발",
+      "companies": [
+       "Google"
+      ]
+     }
+    ],
+    "new_count": 33,
+    "ai_creep": [
+     {
+      "id": "gtm",
+      "name": "영업·마케팅·고객",
+      "rate": 56,
+      "delta": -1
+     },
+     {
+      "id": "security",
+      "name": "보안",
+      "rate": 54,
+      "delta": 1
+     },
+     {
+      "id": "mobile_fe",
+      "name": "프론트엔드·모바일",
+      "rate": 54,
+      "delta": 0
+     },
+     {
+      "id": "product",
+      "name": "PM·TPM",
+      "rate": 52,
+      "delta": -1
+     },
+     {
+      "id": "design",
+      "name": "디자인·UX",
+      "rate": 47,
+      "delta": -1
+     }
+    ],
+    "ai_share": 12.4,
+    "ai_share_delta": -0.2
+   },
+   "new_titles_note": "자율적으로 워크플로우를 처리하는 에이전틱 AI 관련 직책 신설",
+   "ai_note": "영업·보안·프론트엔드 등 전 직무에서 AI 역량 요구가 절반을 돌파",
+   "korea": [
+    {
+     "company": "OpenAI",
+     "note": "첫 AI 하드웨어 기기 출시를 앞두고 서울에서 마케팅 매니저 채용을 진행해요."
+    },
+    {
+     "company": "국내 채용 시장",
+     "note": "정형화된 자소서 대신 AI 툴 활용력과 실무 문제 해결력을 직접 검증하고 있어요."
+    },
+    {
+     "company": "국내 10대 게임사",
+     "note": "전반적인 효율화 기조 속에서도 R&D 및 아트 직군 중심 AI 인재 채용을 확대해요."
+    },
+    {
+     "company": "한진",
+     "note": "비개발 직군이 바이브 코딩으로 정산 업무 시간을 88% 단축한 사례가 보고됐어요."
+    },
+    {
+     "company": "현대차·기아/포티투닷",
+     "note": "부트캠프 및 자율주행 경력 개발자 영입을 통해 실무형 AI 소프트웨어 인재를 확충해요."
+    }
+   ],
+   "korea_note": "단순 스펙보다 현업에서 AI 도구를 다루는 실무 역량 중시",
+   "actions": [
+    {
+     "title": "물류·정산 직무 AI 코딩 교육 검토",
+     "detail": "한진의 바이브 코딩 사례처럼 몰테일·스윗트래커 정산 및 물류 운영 직무에 AI 생산성 도구 도입을 검토해요."
+    },
+    {
+     "title": "채용 전형 내 AI 실무 과제 도입",
+     "detail": "국내 기업의 평가 기준 변화에 맞춰 자소서 비중을 줄이고 다나와·메이크샵 실무 시나리오 기반 AI 활용 과제를 신설해요."
+    },
+    {
+     "title": "이커머스 특화 에이전트 인재 선점",
+     "detail": "빅테크의 에이전틱 AI 수요 확대에 대응해 가격비교·셀러 솔루션 자동화를 이끌 에이전트 엔지니어 파이프라인을 구축해요."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQnRuM25jVmUyN0RUdjRBc3JwX0VvSXNOU2ZETjRmNnZrXzdNNXQ3azdoZjNYZlNUX1NpNHNsZlFLZEp2eVpsZWNnenJORllMb3FtMklIVW1tOElKTUdkQnI3MmZudVE0RE9WTW4tbVhwWTBlMkYxa3hELXp5dVpGUQ?oc=5",
+     "title": "Oracle reportedly weighs 41,000 job cuts amid $95 billion AI bet",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkJYUG1mMHc4LVp0NVVEcUVBZzNiT2xYSWpqbWxFNUdDZWlxR3AxZU14TkxmT05BN1JfQ0N4amdjQTRZS0UwazUza3lGOVp1LWo3NVB2Z3o0TEVCY0ROMGhpYjdkTXNfR3V1a2JiVExhdnJ4NlVtZzJaZDhTWlJjMHhPWHo5Rzg?oc=5",
+     "title": "Copilot Adopters Cut Junior Dev Hiring 40%, Study Finds",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "머스트 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1la2QyM1gwM1ZBbGFZNmk0NEpUUFBNRjJ5QjlBVURBaFZzbFhCeDI0am9ZNHFDRUF3aU9vNW5fckIteDZmWDFFc2dkUmpuSUhjQjFPaHJB?oc=5",
+     "title": "사람인 조사 “기업 66.2%, AI 확산에 따라 신입사원 채용 평가 기준 바뀌었다”",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "천지일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UEZPVHFqTnV4ZVNrakdOb1lCLVdrRkRGN29hRDFRNUF3SERTSm1YNF9Qdm41czBDUXl2QVhDS1VCbDJQQWNqdW9yM0J4WHJGR3lZUU8yc3ZYSGtrYUJlWlpMNE1yYnZ1ZlE?oc=5",
+     "title": "오픈AI, 서울서 ‘하드웨어 마케팅 매니저’ 채용",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "소비자가 만드는 신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tWUtGaWhjQUd5Y0JRYlR1MGUwdEc2WHJ3RmxtdFB2UGNZRGw1dy12dTdQeDJqRXBubW1SX3RWOENhZHRNWWRiRGxucHFyS0dzNnFZNVRHUHQtVTVWTHJPZzZ4LTVreFpOUUltSTFnNl8tWjg?oc=5",
+     "title": "10대 게임사, 인력 효율화 칼바람에도 ‘AI 인재’ 늘린다...R&D부터 아트까지 인력 수혈 박차",
+     "date": "2026-12-21"
+    },
+    {
+     "name": "위런치",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JZkRUTnNYTmNpNWlHU3BVdGdKTXhpZ0ZHaGI4dlBPdk1HM0sxV3FVNHFmNWNPem9OQ0dFeDhwSVBfRWhBYWtsR2I2T3lCTUNoYWMydXNEbkhzU0tFWHlObmFZYjI?oc=5",
+     "title": "한진, 비개발 직원 ‘바이브 코딩’으로 만든 AI…정산 시간 88% 단축",
+     "date": "2026-12-25"
+    },
+    {
+     "name": "jawlah.co",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9sSXRrNjVlMGJLai16ZEc4ajNkODFzbDh5YzN1cy1lRVFTdkFmeHlIbTVDX1pTQXdaR3U4cVJ6QQ?oc=5",
+     "title": "Mark Zuckerberg's plan to replace Meta employees with AI stalls",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUJaWmVXNHljanhUUkJ1Rnk0ZUdjU29qUzZrNDN2LVdCWHVxZnJhTHJnQkdxWFg5T3pGVHR3RXdaQTZSTVlnMngtMTBUcEFHaXRqUmJzZkFLa2x4cVdKeENBVXlEZDVRZmZCMlNjSUIwT3RueU81Y1psckdxR1IybjV2ZlVfZ1lfXzBwTEdGWnZYQQ?oc=5",
+     "title": "Palantir: 1 in 5 Open Jobs Is Forward Deployed; OpenAI, 5%",
+     "date": "2026-12-27"
+    },
+    {
+     "name": "ETHRWorld",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTk5FWTdrNUNFNUNYWDRzYXZSTkR2a0pfUlkxblg2UUdIRXNBc0hMbjlJTmdJR3ZRRDNlN2pkbm9nbWVGcVZhTFY3SFBpeWdKdXhfTW1ES2hmeWt0OU9WUVptbUhtUHl5LWl3NFBVMGZjNDExdWxzcVgwMUw0a0ZkbnFwSnZsSmV1eHlVZ1A1djlab1F6Rmo0Y051THk3REFCNjFxMVRYRkFoSUREbF83VVpyVlVxcjU5T0Fvcng1TFBNUzlNbHZORERfOFlVZDVUeVkwNi1SZmxFZWFIX1hJbVo5c1ZfdFNySlHSAe8BQVVfeXFMUE95SFI5UUhGTUFfWU1MMVZOZVlNTUFJQVlpY1MzVGg1bVdKYkE3YmM3eDQ5UlQ1eUlUMnJBQlJzZU80VHFvRGswN0hjMUM5azBteVRyU3Nmdk9FYWxBeFdwNlk3bjJRMFdmRUNnMnJVOFg0ei1sWnFlMFlENEFFVWNaQ3M1TzVUSEhpcXNJc2hnNjFCbURJU3ZHWjlDaXJJYlNkZlZBLTVFdXNNTkJhWGlDSEd4T1lZQVdMRUw0eklLVzVMXzNhLUJ4MjBOUE90WEtLOGs5azA4ank0NkhNLWNtelNlRjlXOFFubHR3NE0?oc=5",
+     "title": "Nvidia, OpenAI and other tech giants hire energy traders to power expanding AI data centres",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "HR Katha",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGxlNWh6elpBeklBZFE5eFJSOWhieEpFb1hJOUlKbHJJM1dqVjJQdllTeTZUSmxQcy1QUmk1TW9zektmNEJXdzlGdy1abGVfak1HcFhpZ1BxU05LMlJJVVBJSkppVGlHdUxEMlVGclZSel9ac3J3N3ZUaUJiLUNKU2M4b3BwQi1DMU1UOVdmT3UzVlFCUkVpUnZOU1VpTWlvbzAzQnE4M3RBTV91MElSZw?oc=5",
+     "title": "Microsoft’s voluntary buyout deadline passes, up to 3,000 employees expected to exit",
+     "date": "2026-12-22"
+    }
+   ],
+   "engine": "gemini-3.8-flash",
+   "created": "2026-12-28T11:17+09:00"
+  },
+  {
    "id": "2026-W51",
    "label": "12월 3주차",
    "start": "2026-12-14",
