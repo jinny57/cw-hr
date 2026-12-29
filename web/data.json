@@ -65,9 +65,449 @@
     ]
    }
   ],
-  "updated": "2026-12-28T11:04+09:00"
+  "updated": "2026-12-29T13:19+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-29",
+   "window_days": 1,
+   "article_count": 342,
+   "engine": "gemini-3-flash-preview",
+   "headline": "2027년 노동법 개정 대비 및 AI 기반 인재 확보 경쟁 가속화",
+   "points": [
+    "2027년 반차 의무화 및 고용보험 가입 기준 보수액 전환 등 주요 노동법 개정 예정",
+    "이마트·롯데쇼핑 등 유통 대기업 구조조정 지속에 따른 인재 유입 신호 포착",
+    "무신사 등 경쟁사 AI 네이티브 인재 선점 및 AI 직무역량 검사 도입 확산"
+   ],
+   "items": [
+    {
+     "cat": "labor",
+     "importance": "high",
+     "company": "고용노동부",
+     "title": "2027년 노동법 개정: 반차 의무화 및 고용보험 기준 변경",
+     "body": "2027년부터 시간 단위 연차휴가(반차) 사용이 법적으로 의무화되며, 고용보험 가입 기준이 현행 월 60시간에서 월 보수 80만 원 기준으로 전환됩니다. 최저임금 인상과 국민연금 요율 조정도 포함됩니다.",
+     "insight": "단시간 근로자가 많은 물류·CS 조직의 고용보험 관리 부담이 변화될 수 있으며, 반차 의무화에 따른 근태 시스템 선제 대응이 필요합니다.",
+     "action": "2027년 시행 전 취업규칙 개정 필요 사항을 검토하고 시프티 등 근태 솔루션의 업데이트 일정을 확인하세요.",
+     "teams": [
+      "인사기획",
+      "노무·ER"
+     ],
+     "tags": [
+      "노동법개정",
+      "반차의무화",
+      "고용보험"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/2027-labor-law-amendments",
+       "title": "2027년 노동법 개정 및 주요 제도 변경 사항 8가지 2027년에는 최저임금 인상과 국민연금 보험료율 조정 외에도 고용보험 적용 기준 전환, 시간 단위 연차휴가의 법제화, 임금구분... 2026-12-01",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/2027-half-day-leave-and-time-tracking",
+       "title": "2027년 반차 의무화: 근태관리 프로그램 활용과 연차휴가 관리 기준 반차는 근로자가 연차휴가를 반일 단위로 나누어 사용할 수 있도록 사업장별로 운영해 온 제도입니다. 그러나 2027년 6월 10... 2026-11",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PdXVKY0EybUF0VTFyQi1FdE5zOU45Tk0zUGRLNzMxNlZlSzNBeG15ZERRTVliTWZpR0txcjR4cTRnOUt4VHhOUGFqOC16a0NuQVdFMjkyTVNjM0JtQTZ6S3MyMA?oc=5",
+       "title": "고용보험 가입 기준 월 60시간에서 월 80만 원으로…내년 1월 시행",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "아주경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oay00Y1o1S3FfdnlwMndWWnVsYXhKb2tzVDZaWE1LZ3pac3p2dzFOM01GaHp6cG5SeHpsTTQtNmxkSkotOHo1M1hmNzQxd1B6TzN2TkVlaVl6Zw?oc=5",
+       "title": "2027년부터 고용보험 가입 기준 바뀐다…월 보수 80만원으로 전환",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "유스연합",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wYUhvcmwyQzdUVkl6b3JuSDlSRlUtWDRzSjdzMUlvUnhvWDRsdkRMUjlWQnR4R1VzcFFHVUNpc3k4cEpwT2VETkhzZGc1NmxVZk84?oc=5",
+       "title": "반차 쓴 날 휴게시간 30분, 안 쉬고 퇴근 가능…12월 10일 시행",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-00"
+    },
+    {
+     "cat": "work",
+     "importance": "high",
+     "company": "Microsoft",
+     "title": "MS 365 기반 AI 에이전트 업무 툴 통합 가속화",
+     "body": "젠스파크 등 AI 기업들이 MS 365와 연동된 기업용 AI 에이전트를 출시하며 업무 자동화 시장을 공략하고 있습니다. 나델라 CEO는 AI 에이전트의 안전한 사용을 위한 제동장치를 강조했습니다.",
+     "insight": "커넥트웨이브의 협업 도구인 MS 365 내에서 AI 에이전트 활용이 본격화될 전망입니다.",
+     "action": "Teams 및 Outlook 내 AI 에이전트 도입 시 업무 효율 변화를 예측하고 보안 가이드를 수립하세요.",
+     "teams": [
+      "인사기획",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "MS365",
+      "AI에이전트",
+      "업무자동화"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEMkZrUjJtMG1ZZjNnSkl4NHFSblBYZ19VQTVVenR5eUd3dklNRFlESm5DTms4MXFaYTBIMTZsTnhfaGl5YlQ4NU8wVjNybVkycC1vY01B?oc=5",
+       "title": "젠스파크, MS 손잡고 기업용 AI 에이전트 사업 확대",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "데이터넷",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qWkxZWWVWclhncVZkV20zclhaVi14c1R2d1JPaFBkTElvNlV2LVFTcUV5enpaTllHM2h3djJTT0tsSEptcjlCMVk0TGhXQktPaGJFdDc3VkxZbjFEbmFwZFY5WDdXdFE1LXNHaA?oc=5",
+       "title": "젠스파크, 마이크로소프트 협업 기반 기업용 AI 워크스페이스 경쟁력 강화",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "에이빙",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rR2RiaWpWZmhXcWdURF85VjNxc3dUSjFHT2FUdDdzN3RNTGl1aEh4bkRDa21OWXUwZzRoeXg3djRsRUo4WTgxWndzcmZPb3BVREhlYXRuYnZnWG1faG5iYVFRY3lYSlnSAWtBVV95cUxOUzljNEdWUGpadFFuNDc1MkxoR3BvVGl1dE55RVNQV0wwNEtSX09xNEo2cmZBMVgySFZHVlQyS29sbGpyLWctck1VdEdGcXJqV2JWQkg1MnlDTG1xbmdXSWRwcmxCbmpiNnU2NA?oc=5",
+       "title": "업무툴 안으로 들어온 AI 에이전트… 젠스파크, MS 365서 '팀브레인·젠팀' 연계",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "디지털포커스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwaUFUeVNhMVhleFh0bFp5RGlNbk4wLXpsRFM3NU9mQ0oycjJOMGRIODVJQUpLZnR2bldBaGFCWmF0UUdXSmVxSnFvakUyQ1dOd0czTDdiX053VFlDY1NWeU9iTE1aNC04OWpkV2NJRGw?oc=5",
+       "title": "나델라 MS CEO, AI 에이전트에 '비상 제동장치' 필요 주장",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-08"
+    },
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "이마트",
+     "title": "이마트 체질 개선을 위한 권고사직 및 노사 갈등",
+     "body": "이마트가 본업 경쟁력 회복을 위해 권고사직을 포함한 인력 구조조정을 진행하며 노사 간 긴장이 고조되고 있습니다. 정용진 회장 주도의 강도 높은 체질 개선 작업의 일환입니다.",
+     "insight": "국내 최대 유통 기업의 숙련된 기획·마케팅·MD 인력이 시장에 나올 가능성이 매우 높습니다.",
+     "action": "이커머스 및 오프라인 유통 경험이 풍부한 핵심 인재 리스트를 확보하고 헤드헌팅 채널을 가동하세요.",
+     "teams": [
+      "채용"
+     ],
+     "tags": [
+      "구조조정",
+      "권고사직",
+      "유통인재"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "전사적 체질 개선 목적 권고사직 진행 — 유통·기획 인력 유입 예상"
+     },
+     "sources": [
+      {
+       "name": "일요신문",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWXhLd25LeEpwUWt5OWFUcG5BREM2RzVKakhobVduSzlvNDZWVDhoSFBjYlQ3NEZyUGhVYXRZNWp4dnhPeWlsZDlOczIwNFEyVnBidDZQZUE5Vy1KTkRjSVYwMVZFZw?oc=5",
+       "title": "본업 살아났는데 권고사직이라니…정용진식 이마트 체질개선에 노사 갈등",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "PRESS9",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWUEREa2hpM0NYdnNKVy14bDF0MUY4aTZpTl9qa3FDazBrck9hSlFuOFo5dkRsTC1BLUdTcFFUMThCQ1J6X2FWaHF4OWRYaFVlN1YzckxLcHhhNUdSeGtwMTl4cU9PUQ?oc=5",
+       "title": "이마트, 본업 반등...수익성 회복 전망-NH투자證",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-01"
+    },
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "롯데쇼핑",
+     "title": "롯데쇼핑 희망퇴직 실시 및 비용 반영",
+     "body": "롯데쇼핑이 백화점 부진 등을 이유로 희망퇴직을 실시했습니다. 이로 인한 일회성 비용 발생으로 목표 주가가 하향 조정되는 등 경영 효율화 압박이 지속되고 있습니다.",
+     "insight": "롯데 계열 이커머스 및 유통 전문가들의 이직 수요가 집중될 시기입니다.",
+     "action": "희망퇴직 대상자 중 우리 그룹의 셀러 솔루션 및 가격비교 사업에 적합한 인재가 있는지 서칭하세요.",
+     "teams": [
+      "채용",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "희망퇴직",
+      "경영효율화",
+      "유통인재"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "백화점 부진에 따른 희망퇴직 실시 — 대규모 유통 전문가 시장 유입"
+     },
+     "sources": [
+      {
+       "name": "비즈니스포스트",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qSzlydGk3TFNNSS1pWDN6NFV2aWExMmxjVmtkd2NBS1N1TVJuVDhXUlpHakZoV0toT0NSaklGUVF1YW9hOWFrcnVyeXRiQjZUcW91RFJnVWxYQW9QRm40QjFNOGtkZlAxTzNFR0NHN3ZHMkU?oc=5",
+       "title": "한화투자증권 \"롯데쇼핑 목표주가 하향, 백화점 부진과 희망퇴직 비용 영향\"",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "매일일보",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sOEZFaFpwUlFnWGdEZHVZSy1PLWM0a3luZGtyeTQyYzJ5RVpDWmluRXV1RE9xWlFuRzlURUdMbGhvOU5qQ3RtSDJRandYaE10VmN2RWVta3lNYmJvYW93MzFhVWs?oc=5",
+       "title": "한화證, 롯데쇼핑 목표가 29.4%↓에도 \"실적 부진 과도한 우려 경계\"",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-02"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "AI 직무역량검사 도입 확산 및 채용 트렌드 변화",
+     "body": "진학사 캐치의 AI 직무역량검사가 출시 4개월 만에 20개 기업 및 대학에 도입되었습니다. 단순 정답 여부보다 AI를 활용한 문제 해결 과정을 검증하는 방식이 주목받고 있습니다.",
+     "insight": "전통적인 인적성 검사 대신 실무형 AI 활용 능력을 측정하는 도구가 채용 시장의 표준으로 자리 잡고 있습니다.",
+     "action": "현재 운영 중인 채용 전형에 AI 역량 검사 도구 도입 시의 비용 대비 효율성을 검토해 보세요.",
+     "teams": [
+      "채용",
+      "인사기획"
+     ],
+     "tags": [
+      "AI역량검사",
+      "HR테크",
+      "채용트렌드"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "비욘드포스트",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mXzYwdmt6UXBueGtMUDNiLU1lS1lDZGtnaEpRR0Vid2hxdnE2OXJPTkpIelZKd0E4cWNhUEJ0MHJiN0F6eklqZzBZWUgtTlM3WlBhVHBSR0VQVVRqaWpqbVcxRUV1eXp0TU5NdWZaTU0wdENON1RBbklvWQ?oc=5",
+       "title": "진학사 캐치, AI 직무역량검사 출시 4개월 만에 대학·기업 20곳 도입",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "파이낸셜뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SbnFvckM3aHpvb3ZJM0pSQXNoemhseDUyZGdRYXJrcXZTV3lra19GX0ZaaTk5VUtJSGtoWG83bUg5M1lxSkhLYkRERWZOV1p5cVpwVkFCLXJTZw?oc=5",
+       "title": "'AI로 얼마나 일 잘하나'...AI 시대 달라지는 역량검사",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40VDlwb01VZm1lX3hUSi1pRmZiTldQZVBzVTJpaWtvY1I1ZWJUeGpnV1dlekhfQVFYTk9saVJNYzNCOEhsNDhwSGJFOGNxWkdEbURoZHB3?oc=5",
+       "title": "진학사 캐치, 실무형 AI 검사 도입처 확대…대학 교육·기업 채용 활용",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "뉴스탭",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BZWRrcFo5a3hhOVYtVWU4SFQ0MVRnbUtoaE9KeXQ1VVQxdWlvZ2lzZVVOLUN2dURHY2Q3c0cxSFVSZHNEUDVHc3RuZVRyQnhKQXNjWWVmamlrZ0JybFpDd05QZC1LbGZYYjFiRg?oc=5",
+       "title": "정답 같아도 AI 검증 과정 따라 점수 달라진다…캐치 AX 직무역량검사 20곳 도입",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-04"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "무신사",
+     "title": "무신사, 'AI 네이티브' 신입 개발자 공채 실시",
+     "body": "무신사가 내년 1월 신입 개발자 '무키즈' 2기 공채를 시작합니다. 이번 채용에서는 단순 코딩 능력을 넘어 AI 활용 역량을 집중적으로 평가하여 프로덕트 엔지니어를 선발합니다.",
+     "insight": "경쟁사가 AI 역량을 채용의 핵심 기준으로 설정함에 따라, 우리 그룹도 개발 직군 채용 시 AI 도구 활용 능력을 검증할 필요가 있습니다.",
+     "action": "개발 직군 면접 질문에 생성형 AI 활용 사례 및 생산성 개선 경험 항목을 추가해 보세요.",
+     "teams": [
+      "채용",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "AI인재",
+      "개발자채용",
+      "무신사"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "무신사",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EM2dBOGFuaTFTY3NMWEN3MjNOYW9jbWh1dTlIOXJ6aXRWZGU3aFpidEhvMFdFOE5tcDMxWllZT2VYU0tVSFBqblZ1Y3NveVhRdGRRaTNVUk9tMzN5R1hQTA?oc=5",
+       "title": "무신사, 'AI 네이티브' 신입 개발자 '무키즈' 2기 내년 1월 공채 시작··· 프로덕트 엔지니어로 선발",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "한국면세뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmbXc5ZWNmX0JGQ0VHVzlPN1ROTGdEVk5WankwWWdIckNEWXdfM1ZiMG81SGQtTDlxQ0F2QVlXN1h3OEdtTE11MUNXa0FDRTE0NW9BNy1XTm1kYUktbDFUdUdINzZBaEhrUXc?oc=5",
+       "title": "무신사, AI 활용 역량 갖춘 신입 개발자 채용…내년 1월 4일부터",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "주간한국",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QbDFST193MWcxc3Z3WHZGT2hwMElJcFN2VUF3c1Q2b2lnazNmdWc1VmRlMlFWclM1VHJMTktnLW9hcS1LVS05akZyVGdmRS1GNUhqVHZOS1c3cjRSb1FXdENIdDJ1WXFvZXY3eE5OMWLSAXRBVV95cUxNM2t1SVQ1MlRnM1lNTHBxV1Ryc0ZFcWVibE44VW1PZ3dsVHlKdzV3TlNSODBRaGMyZDBqZlA0QzFCUWdtNTdJcmZQcUZOVDhjd0ZVS3QybWhjVDhScGtCdkdsc2sxLTd1TjdLOHljeG4zMUdtcg?oc=5",
+       "title": "무신사, 개발자 공채 ‘무키즈’ 2기 모집…AI 활용 역량 집중 평가",
+       "date": "2026-12-28"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-03"
+    },
+    {
+     "cat": "labor",
+     "importance": "mid",
+     "company": "고용노동부",
+     "title": "직장 내 괴롭힘 조사 및 판단 기준 강화",
+     "body": "노동청이 기업의 직장 내 괴롭힘 자체 조사 과정을 정밀하게 들여다보기 시작했습니다. 특히 인사평가 불만으로 인한 반복 신고나 제3자에 의한 괴롭힘 판단 기준 마련이 논의되고 있습니다.",
+     "insight": "괴롭힘 신고 발생 시 조사 절차의 객관성과 투명성 확보가 더욱 중요해졌습니다.",
+     "action": "사내 괴롭힘 대응 매뉴얼을 최신 판례와 노동부 지침에 맞춰 업데이트하세요.",
+     "teams": [
+      "노무·ER"
+     ],
+     "tags": [
+      "직장내괴롭힘",
+      "노동감독",
+      "인사평가"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "뉴스핌",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xY21fa1FGWGx4ak9jM2xGNmNYd0ZTaWpVcVNpZjRhaG0zUGs0ZmpWRHBqeTVhTEQwU3o3QTNsbFo2WFJxSU5ZeU5OemlVLTNJQ1Q4QmRNNTIyVXN1?oc=5",
+       "title": "[기고] 노동청은 왜 기업의 직장 내 괴롭힘 조사를 들여다보기 시작했나",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHBIcnZTdTRpOVJ2M1c3N1RnMTdNcGxjbEVtWXBjUW5ONlRHZXJZeTkzRzZPUklEMDY0dV9qbm1PX2NzVm9wcU5IWUJ6eXp2NjFrRmhUNHhQdlExbWlBMHJ6eTB6dER1QzNnT3VZTDJXVVhWMTN5MHhLelljMGExYg?oc=5",
+       "title": "괴롭힘 인정될 때까지 반복 신고…인사평가 나쁘면 수년 전 일 들추기도",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "서울신문",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1majgzWWVyeWhsT0RxT2FBMkM5RkFCRjVKX3QyaDFVU3IzQ1ZPaVZsR0xoc1VUQm1fcE9vbHlVZ01weGNzQ0dtWnFFQzd3b2hmbzAzYWticFllTHpjUDZadC1HeFpGUjZQWFZiZ0Z5UQ?oc=5",
+       "title": "DL이앤씨 노조도 이해욱 회장 고소…계열사 ‘직장 내 괴롭힘’ 30건 넘어",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-09"
+    },
+    {
+     "cat": "labor",
+     "importance": "mid",
+     "company": "고용노동부",
+     "title": "청년 AI 일자리 인건비 지원 사업 시행",
+     "body": "정부가 신입 대신 경력직을 선호하는 추세에 대응해 '청년 AI 첫 일자리' 지원 사업을 공모합니다. 채용 기업에 월 최대 225만 원의 인건비를 지원합니다.",
+     "insight": "AI 관련 신규 인력 채용 시 인건비 부담을 줄일 수 있는 기회입니다.",
+     "action": "내년 상반기 AI 관련 인턴 또는 신입 채용 계획이 있는 팀과 협의하여 지원 사업 신청을 준비하세요.",
+     "teams": [
+      "채용",
+      "인사기획"
+     ],
+     "tags": [
+      "정부지원금",
+      "AI채용",
+      "인건비지원"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "동아일보",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CR1ExWVhIYVpPU3NKRTJnSFpzRUhXVWZYVWp4OTF6aDBVTExhTkdkTlVKNUtyNmF5ZlJNZzE5TDYwa1VnWGstVlJTZUtfV0t2VlVUY1dvSWRmVGpBckxFbDYzVlB2Yk1SSjFQNnhPdXJ2aW5Qc2fSAWZBVV95cUxQV3NRYWtObTdoV0trRXRpQXdrTXdYU1Bka1JfZDJwclZGS1ppMjl1OU5ZR1EzdUI2MzBpRTZQaGpDazhhenEtZDBwT0E3RDdfY1lQMjJqY2xYNWtDY1kxQ3I0alNhVkE?oc=5",
+       "title": "신입 대신 경력직 채용 늘자…정부, 청년 AI 첫 경력 인건비 지원",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5icUdNU2NuMGFkcjRfSUJSanA2Sk0wVDdwYXh6NV9zT25aTTdPRVlHVUZZeUJpS1hiRWJrcHVNN0dXWVBhYnY1RU9ZbGJZb2M2MUYtVzQ0eFQyWWvSAWBBVV95cUxPbXhoYU9IM256Y1p2X09GY1d5TWU3Y3NKSE9yM3hJblEzYjg0bkhsNUZLSHFyRERjTWtuU082dTRHOWd0ZFZSSHVHcXRXRUcyLThxTlF0MW1jMm1hUU4wSWw?oc=5",
+       "title": "청년 AI 첫 일자리 채용기업 모집…인건비 월 최대 225만원 지원",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-05"
+    },
+    {
+     "cat": "ecom",
+     "importance": "mid",
+     "company": "11번가",
+     "title": "11번가, 11페이 분리 추진 및 재매각 난항",
+     "body": "11번가가 결제 서비스인 11페이 분리를 추진하며 재매각을 위한 기업가치 제고에 나서고 있으나, 복잡한 이해관계로 인해 과정이 순탄치 않은 상황입니다.",
+     "insight": "매각 지연 및 조직 분리 이슈로 인해 핵심 IT 인력의 이탈 가능성이 상존합니다.",
+     "action": "11번가 출신 개발 및 기획 인력의 시장 유입 여부를 상시 모니터링하세요.",
+     "teams": [
+      "인사기획",
+      "채용"
+     ],
+     "tags": [
+      "11번가",
+      "조직개편",
+      "인재이탈"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "mid",
+      "signal": "서비스 분리 및 매각 장기화에 따른 조직 불안정 — 핵심 인력 이탈 가능성"
+     },
+     "sources": [
+      {
+       "name": "파이낸셜포스트",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pYXZ1QWZjUXo0Q0E5bnVHd2tPaG55cnJuc3ZwdThwamtvd1IyTF9fUzQ0MjZuYUhsLWZmeFh0ZTZRTkdIdFhlUmRGM3RZNzBCNkdiQXdDVV9yc1gzQllIOHplSGNTazZuRWRwR2RieVZyUC1Q?oc=5",
+       "title": "11번가, 11페이 분리 추진에 복잡해진 재매각 셈법",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-07"
+    },
+    {
+     "cat": "trend",
+     "importance": "low",
+     "company": "기아",
+     "title": "대기업 생산직 만족도 1위 기아, 급여보다 '복지'",
+     "body": "잡플래닛 조사 결과, 기아가 SK하이닉스를 제치고 생산직 만족도 1위를 차지했습니다. 급여는 SK하이닉스가 높았으나, 기아는 복지와 근무 환경에서 더 높은 점수를 받았습니다.",
+     "insight": "최고 수준의 급여가 아니더라도 실질적인 복리후생과 조직 문화가 인재 유지(Retention)에 더 큰 영향을 미칠 수 있음을 시사합니다.",
+     "action": "우리 그룹의 복리후생 중 직원 만족도가 높은 항목을 브랜딩에 적극 활용하고, 부족한 부분을 점검해 보세요.",
+     "teams": [
+      "보상·복리후생",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "직무만족도",
+      "복리후생",
+      "기업문화"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "아웃소싱타임스",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jLTd1WTBmTTNYeDNUWlhHeHVRZ24yS3NFaTlha0dGaFEyaVpVQl9kN2lOZXQ4OXRXOGU2RlJOLVQ1eEpqanJuMGdvdFFodlNlZU93ekkwUDBSWl83RWpKc1ZXYWJOb1J3aTRpV3lVNFpVdw?oc=5",
+       "title": "[취업뉴스] ‘킹산직’ 재직자 만족도 분석… 1위는 기아, 급여 1위 SK하이닉스 제쳐",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "플래텀(Platum)",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QRmtVaEFOTXA0VnRKdzNZUjlGWmJValpmenc0VkdBdnYxNHdIaXpFbjQyaUl5dV9rQzJaaTJQd09Od2RPYlh5dw?oc=5",
+       "title": "대기업 생산직 만족도 1위 기아, 급여·복지는 SK하이닉스",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0SXRRTlczLW9POHZsY2VjelRpaEFTZ2I1aHo5S2Zfckp1bk9xOGw1UGpGTTlLNWZISlVoLWU3ZXp4LWF4SFQxLWpMc3RYYWhRX29vSUFvLVprUQ?oc=5",
+       "title": "SK하이닉스도 제쳤다…'킹산직' 만족도 1위 오른 회사",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "파이낸셜뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBveUd5Q2daTlhOd0JjaFAzVTU5cDhKNDNWQ2xFUld6R3RnczNZNDdJLTByRnZwcG1fdTd5VkRFTkZuQmdObUJGTEZVYVEzbzdVRVphLTBFSE83Zw?oc=5",
+       "title": "\"돈 많이 주는 게 전부 아니었네\"...'킹산직' 만족도 1위 어디",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "팍스경제TV",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMcEQ5aDFZenowVDJVRF9xZkwtMTRJbDMwSTF4S0VvaTRGYUtfX213Ymduc1FwTXhRdERXZmRTRENDSTlLczQtN3lZSW5NZFJEZlh5NmZEczlGWFFRZmkzM3h5bXdfS1pE?oc=5",
+       "title": "잡플래닛 \"생산직 재직자 만족도 1위는 기아\"...급여 1위 SK하이닉스 제쳤다",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261229-06"
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "window_days": 1,
