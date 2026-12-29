@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-30",
+  "article_count": 126,
+  "engine": "gemini-3-flash-preview",
+  "headline": "AI가 바꾸는 채용 지도, 신입 개발자 지고 보안·인프라 인재 뜬다",
+  "summary": [
+    "AI 코딩 자동화로 신입 개발자 채용이 40% 감소하고 경력직 중심 시장으로 재편되고 있어요.",
+    "빅테크는 대규모 감원과 자발적 퇴직을 병행하며 AI 및 데이터센터 인프라 인력 확보에 집중해요.",
+    "국내에서도 AI 활용 역량을 갖춘 'AI 네이티브' 인재 선발과 보안 엔지니어 수요가 급증하고 있어요."
+  ],
+  "numbers": [
+    {
+      "value": "40%",
+      "label": "미국 신입 개발자 채용 감소폭",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83RDNKYmNJT1QzQTEzdDN2TERYMWVCLWxYQlFGaDk1TVV1QWpMbnFucTQwb2JxeWpSeEltUFpwUzZPMWlXOVlfdnp3SFlIMlJyWEVBaHR4VEplWHBHX3g2MEYzWnl1bmxp?oc=5",
+          "title": "AI발 美 고용 양극화…데이터센터 늘고 신입 개발자 채용 40%↓",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "value": "268%",
+      "label": "AI 보안 엔지니어 채용 공고 증가율",
+      "dir": "up",
+      "sources": [
+        {
+          "name": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUk1XSWVMWjJrNVpMcUVnRTcwRWRuMW5ENVJJazNFNHJNSm9WcnE2c3JWQVlnUVBEZkVyR3NMYlBOdGI5Vm92TG1VR2hZNzc2Rkt2SnRQd2xlTUpsUllXQThJcFA0LWxOT0VRWDU1Q0RDYzg?oc=5",
+          "title": "AI 보안 엔지니어 채용 공고 268% 급증…美 인재시장 재편",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "value": "60,000명",
+      "label": "Microsoft 자발적 퇴직 제안 규모",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRks2aUV2U3VSUTJXM1RJSGJidXJTRXItaVJWRE1lZU9kWkh6ZUxzaXNLTU4yczg4dHFfTzljRXBlTTlCWEVCYTBsRXBCMFkwWFpFZE1CZ2JsMWo4ZG5WSnlLNUdZSnZKQ0dYYVRXNnZrSmdXOWtmLTRESTE4QUFVX1FXVkNoemczdEYxQlpzS0dtSkVpTjFvYS1PbGV5VmJkM2JtMVFxeTByZFZBMjF5UHJUemxmUTdZYWxSVVJJYWRCN0ZhY3MyNHczRDNuaHNfeWF2LURhbjBTVEXSAeABQVVfeXFMTlFtZlVnYVREaTFHR1dtWkxnenVZbmJOZkVXaF8xN1VvRDd5N29BRzZuUWNzMXZzX0VCSnluTkZVZW5FaDZYdVZ5bEJRR2Z2ekszTnExN3h0R2hTd2U3NGdIMmVGUXlXUVNYUTFBdjVwTVJlbWluNmRrS0ZjV0ZWZnBTZ1g0Q1ZzdXctN0dwbzMyTldxRTBnOGZPMHFZSWh1cDR5cWw2M2IydFhEbHR0eUFGWnd3MDJsWXRUMXN3ZlZ3bXdKSG1MZFotbnQyaTBoUno2aVBRTkdHdXQ5NlB4aHk?oc=5",
+          "title": "IBM gives US employees relocation ultimatum, Microsoft offers voluntary exit to 60,000 workers",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "value": "110,000개",
+      "label": "데이터센터 건설로 창출되는 일자리",
+      "dir": "up",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RbEpmT24yWFgtMFhWQVdqU09EMV9rWWIyM0FhUHpib0RUaFhIWnJ1c0NrUUViSGcxZUVpaThicXVWM2IwNktxMjExcXI3WXVoZ211c3BCNHBrNXptMS0ydHdqaDJrcFVrQTZPdEl1d2lQeUkzN0E?oc=5",
+          "title": "As AI Takes Over Coding, Entry-Level Developer Jobs Get Harder to Land… Data Center Construction Creates 110,000 Jobs",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "layoffs": [
+    {
+      "company": "Microsoft",
+      "kind": "자발적 퇴직",
+      "size": "60,000명",
+      "pct": "N/A",
+      "note": "연말 시한으로 대규모 자발적 퇴직 패키지 제안",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRks2aUV2U3VSUTJXM1RJSGJidXJTRXItaVJWRE1lZU9kWkh6ZUxzaXNLTU4yczg4dHFfTzljRXBlTTlCWEVCYTBsRXBCMFkwWFpFZE1CZ2JsMWo4ZG5WSnlLNUdZSnZKQ0dYYVRXNnZrSmdXOWtmLTRESTE4QUFVX1FXVkNoemczdEYxQlpzS0dtSkVpTjFvYS1PbGV5VmJkM2JtMVFxeTByZFZBMjF5UHJUemxmUTdZYWxSVVJJYWRCN0ZhY3MyNHczRDNuaHNfeWF2LURhbjBTVEXSAeABQVVfeXFMTlFtZlVnYVREaTFHR1dtWkxnenVZbmJOZkVXaF8xN1VvRDd5N29BRzZuUWNzMXZzX0VCSnluTkZVZW5FaDZYdVZ5bEJRR2Z2ekszTnExN3h0R2hTd2U3NGdIMmVGUXlXUVNYUTFBdjVwTVJlbWluNmRrS0ZjV0ZWZnBTZ1g0Q1ZzdXctN0dwbzMyTldxRTBnOGZPMHFZSWh1cDR5cWw2M2IydFhEbHR0eUFGWnd3MDJsWXRUMXN3ZlZ3bXdKSG1MZFotbnQyaTBoUno2aVBRTkdHdXQ5NlB4aHk?oc=5",
+          "title": "IBM gives US employees relocation ultimatum, Microsoft offers voluntary exit to 60,000 workers",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbWxOeFJjTnJIQkV2TURvVzdZcG02djdBMHB1X0RXQTYzSTZfMjFlNUdUZGpxbWlrYUtnQ0M1UjZaX2hLbzRmc1JPQ0NtLWJSZmlWeVFfM0hiYTEwRC1fdnRuSlFjUVQzNHFjSDlXcHJBMXdtRW54b3BaY2dzbFZHRzMxQ2JSc0haRGlNQy12ZTBjWFpidEZIMUc5dTMzQkxKOXF0eGIxTXZnWTliTFpySVFOYmh1SDNtVWZqTGowSm1TalU1V04wRnBn0gHPAUFVX3lxTE1EWkQtNVJRUWZUQ1hMaHBQUWsyRWRTWVRaR2pWZ29HZXQ1bC1rNEpsWXVUZkFNRDZyWkNRbUpXNDNkc096M2JUcGdtc2Z0Y09uQ1lmNFFFai12RzJWS3Q5SkRDOEY2aGdrQ2kyelNMcU5GSFl2MWNRNXlGaWd2WjlWdTY3MkVtRTYySml1cmVaMXgtVm1OZm9sUEN4YU01Zk1PSTJYNXQ0M1hTenlfNWE4R25oelVwMXlXT1NTV0JQc2dFbXZpLWxfMXhJNElLTQ?oc=5",
+          "title": "IBM and Microsoft employees face two tough choices as year-end deadline approaches",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "company": "IBM",
+      "kind": "조직개편",
+      "size": "N/A",
+      "pct": "N/A",
+      "note": "미국 컨설팅 인력 대상 해외 이전 또는 퇴사 압박",
+      "sources": [
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTJienBHc1QybF95NzJGTGl2cFk5WUlBWVQ0YjFDQkR5QUtaVTBwaDBkTkkwOGVxRDFiN3pmTC02Mk5JNjJFZnZPU3RKVUJLSjFiSjcyNW81bnJycVdad3Mwd0NlSDFLc1kwRWJ0cWJXZWI3dXI1SjJpWVpRcWt1djRDbkFBTnhDeTNzNEFjazJRS0t1S0ZNNEY0ZHJPMjQyV1h0WVpFZ0dzX21BV0U4T3NxZV9EcXloS1I2cFppUHo0NDjSAcsBQVVfeXFMTVBzckVyNy1Yb1JJZ3BFSHBTdjlCQ3ZEdTZ5eWZ3My02RS1PYzRTVUlSUVlYOUE4VDV3TFEyN0ZTZFV4YkkyUTRyckQ2a3RpVTlPbHdoWlc2ZVlzLThFVEo0RHFXa1NkcWQwTk1PQ1d0RFdHZFBoWHF2X0xwTUhFb25paEdwcWw3QjhNdHpwQTNRdldmWGgzbEl0ZGdhd3ZFS0dxMzBqNW9kcEhJc01jOUhaVnpCWlQ2X01BbjBobDRyTlI2Qi1XdUVpSFE?oc=5",
+          "title": "IBM Issues 'Relocate Or Resign' Ultimatum, Microsoft Offers Paid Exits",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wNDRsOVpnWkkxYXVTazhCVE9tdlNLazhTUk1EN1ozUTE2S2FLYUhGTDZUdTBET3FobVdkWTNZZnltMmRGLTUydnhHSmR1d0RoRUVEdm1CMjQ4aFg5UDI5cGtuZENNNFVNWk9qTXJldHRYMll5dVE?oc=5",
+          "title": "IBM Tells U.S. Consulting Staff to Move Overseas or Leave by Dec. 31; Microsoft Opens Voluntary Exit",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "company": "Meta",
+      "kind": "감원",
+      "size": "N/A",
+      "pct": "N/A",
+      "note": "새벽 4~6시 이메일을 통한 즉각적인 해고 통보",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTlObDZGUy0yUGoxRU44NjNKbXVrOUhSTG1IdFg2UEcyRzZ5R29xNmNfVlZ5WUZMSUUtWlRNWGI3a0tQNW9vVzlPNEEtMXdjSnZmVThjaGVxNkJqMWNJMlRtbTMzQVBhejdMeVNzWnpsSnZSVEhsOVM4Y3M1REJhNWYzMWhsbW14cDF2Q3BpWkk3SllzVzNDWlRHSGdpODBDOEt6RzFlZEtSbnY3Y2JKeG1tVTB0cFpQOTJBejBQM1BPYnV1N2I4blRucFRjeTV1MkNaVHBidjF3M2tsbFBZ0gHkAUFVX3lxTE5ncVMzQXdZOWdTRWVzN3k3WHJmZzZhVVJGajZrcVd2aFB5UmRBWnI2b3BDMnpEaUFyQ2FZLTJIeGl2ZWhzZzRackJLRkdtVW1mTXB1NmVvOXlMUmpUQmFhZFNtcFBJblQ5RXlFVXNJaURIR2lVaWpsWjMwbEF3X0hwMDJiaTJpeXpQT3Q0UnVYRHRXUTROMGNnbmp0bWZoUXA3QWYyVENlajc5Y0h0VU1xS1U5d2dpNi1TMmRWSUs3clBpSGpLbGVOajJIVW5GVHF4TUx2RTVlak03SjZraDJTSVJoQw?oc=5",
+          "title": "Meta, Oracle layoffs: ‘Today is your last working day’, how employees were fired through 6 AM emails",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSW5iZnJhcERpV1F0dDdfVDVrcXJQZU9lMW9RWThzVF9fekNxYUxTdXE4VEQ0VkxmN21LYWFFSEswVDItTlpKZmIyVzNNNzNhbHZKQ1JpRG5KWGFSNFRtZ3EyRzdUVmFESEhwcjZMSVJybTFuVzI1MlJZRDZrd0tNcFBOMkJwM2dhOXBPYzhQYzZjVTIteTFQOGRXX1NiNmVZcWw0Q1lXN0RFSnhYMXZfVTlyRGRCWkc1a3A4NUZXbEUwX2tlOVE?oc=5",
+          "title": "4 AM Emails And Immediate Exit: How Meta, Oracle Informed Employees Of Job Cuts In 2026",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "company": "Oracle",
+      "kind": "감원",
+      "size": "N/A",
+      "pct": "N/A",
+      "note": "메타와 유사하게 이메일로 당일 해고 통보",
+      "sources": [
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQNlVaMXdEUUh1Q2JZUGlkQmZmNmxZcGhSVGxkdTZVSnlRVjFDVkd1cVV3N2RaelNNc3I2VTFadTk5TDkzYVFJMUdnV2dNcl95VF9vdVU4RHItSjA1Ql9lMVBxYlVxUE56cWRCRjVaWEgzZkZCR0NMLWNraEVBNENyWjZWRUlaM0p4T19uVUlXOFJBNVhQUWZTYjJBSTBkWWcyMjAzM3NFRk5ORkxLTl9jb2pTdU1zWUZRZWRyS1RNQVpISzlPS3ZlRERySmdBbVNoMEVXVEZNWlJKa2JBdy1kVGlrcG5LVnhKV2owZ0RiX04yb1hRcTloamFaa0xXQ2hOcWZfbXhxVWlOdFpranllT191SFJSYmJz0gGeAkFVX3lxTFBsMjZ1SnhDNWFSZjFzMkFLUGlUZ3J1MGticzI3SkdVc29yaFRWblE1eDhMSjc5dzV6enlLUk9oMUJrQldHYU5CVmVfc0gxVWQ3WHMwRm5FQUp6YkdLeUk2QXJxNWhDdHVfcnhTUUNGZ1ZTRzBGV0lqOHgwM3ZxS3NHWjhhcE1Vem5hYm50d1M4eUV4ZFRfdDI3eG0zd2Z2VzJ1eHZBbFRpLXljSHI5YWlBa2hvVmEwRHl5OTdhSl8xZFJIREYya2M1NENJd0w2VGRjNm9pV3RsX1VwM0tRY2RXX1cwcXhsLTdXeUdSRk1hamxsdGF2UERkc2ZMTkZOWWdkRHBzMDU3bmJLSkd4UWNqZDlHM3QxQlA0LUk2ZlE?oc=5",
+          "title": "'Your role has been eliminated': Inside Meta, Oracle's 2026 layoff emails",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcUJZeUprN2RsdFU0YTlmd2FtcVFaWGc5QW5yNjFQUlBRTnhvdGFvdUY2bDI3UXF6QXBNYk4zMnhnOEg4cTBNUGZtZWwtNXZ1dnBGT1J1cXd4ZFRad3FSRm9CR0Y0bDRnWnFRRmNGUm5UUGFLMFJNZW16OXhXVzBBbHZLR1NYb1V5ekkycFNpT1NZUmlHWWdtSWktcHJ1WTRsUmdxZFBENWFFU0NJdmtMVElLLUpDcUVMNFRfTWJYUUp1TU9vakFGdXNUTkJxYnVfbGctMU1OU3JNcl9fb29QNjdKM0g1Q045cXlKNkIyZGtBa3I3SmlMakRRX2s2bldHV3laOEkwRVFvX0JsNk1tR3NEYmhsUdIBmwJBVV95cUxPS2V4U01hX2NJTVMwSFIzX1pTeW9kclpRVl9vM2xFX0F4M196UUplTkxtbk5ZN2UyOXlMUWdaSkxsbG9ycVItemVtcHdtdWx0dkh4T0hodFhkR2FuRkNvcFVtbmJoY3hqV3JFMkx5dVRfYXAwLTQxR2NMNW9DdFdOMnlQYzZWZjBSSmxFUG5JTHVpNERJUDRpSGZvU2J1M2ZrOFFoRTlIZmJqZmpzS1ppajZRazZpc1BPUFVSdmJRUjRCalBuRVVLYS11SlNQek9nTXdDZWVFUE5IcFZha29HTjE2bG81WktQTENUekNuZ0RRN0ZzQnBvNEpuRG9Wd3FVN2pMb0FSR19Bb2RfUmpYUU50TThWeThqdU0w?oc=5",
+          "title": "Two early morning emails from leadership team that employees at Meta and Oracle 'dreaded' in the year 202",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "hiring": [
+    {
+      "company": "Anthropic",
+      "role": "AI 연구 및 엔지니어링",
+      "note": "AI 안전 및 머신러닝 등 667개 직무 채용 진행",
+      "sources": [
+        {
+          "name": "Global South Opportunities",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GdUtZZGxmN1FOWERuNnY4MnJKUG1GNFVYQzV6V21tLUNCazU0RTJFN2pWLW9TcWp3Rnd2THJPMVlMMk5Dek9yZWNVWmZKejEzdkdsRERuUFpvMkRlTloyOXNJU3N5aGhzOWJKc2VUZkZCOWc?oc=5",
+          "title": "Anthropic Careers 2026: Explore 667 Job Opportunities in AI Research, Engineering, Machine Learning and AI Safety",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "company": "Google",
+      "role": "데이터센터 커뮤니티 연락책",
+      "note": "데이터센터 인근 주민 설득 직무에 연봉 최대 48.5만 달러 제시",
+      "sources": [
+        {
+          "name": "Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWw0M2YwRmFleHRaVjhGdUZxMm9nVkNSdVg5Ry1tX3VDWGV4X2dfZHNFN3l1eVdwNHF5Q1Q5aVRoME43LWU5bVpMbkZQTi1ScHU0QnNlTHNBUFhzOW44RkpwNzNrYkx4NlFHc1hIQUJKVjJLbnNwZXBBVHVRendRQlYyeUJ0ckVKRG0zTXNvRU42RXJGWjF3?oc=5",
+          "title": "Big Tech Pays Up to $485,000 for Data Center Community Liaisons",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "뉴스스페이스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83dTlWYmJRU2N3Ykl5d0c1R2dvamtvWmxDa3FyN3M5dXhZRWI5UVV2S0JLVGlhWFhJT1hiM2JrS1d4RWtjNFI2UFljbkYwcWM4eGZwNDI5Q3dsVkJLUTY0Zw?oc=5",
+          "title": "[빅테크칼럼] AI 개발자도 아닌데 '연봉 6억'…빅테크가 데이터센터 주민 설득에 내건 값",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "company": "무신사",
+      "role": "신입 개발자(무키즈)",
+      "note": "AI 활용 역량을 갖춘 'AI 네이티브' 개발자 공채",
+      "sources": [
+        {
+          "name": "한국면세뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmbXc5ZWNmX0JGQ0VHVzlPN1ROTGdEVk5WankwWWdIckNEWXdfM1ZiMG81SGQtTDlxQ0F2QVlXN1h3OEdtTE11MUNXa0FDRTE0NW9BNy1XTm1kYUktbDFUdUdINzZBaEhrUXc?oc=5",
+          "title": "무신사, AI 활용 역량 갖춘 신입 개발자 채용…내년 1월 4일부터",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "무신사",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EM2dBOGFuaTFTY3NMWEN3MjNOYW9jbWh1dTlIOXJ6aXRWZGU3aFpidEhvMFdFOE5tcDMxWllZT2VYU0tVSFBqblZ1Y3NveVhRdGRRaTNVUk9tMzN5R1hQTA?oc=5",
+          "title": "무신사, 'AI 네이티브' 신입 개발자 '무키즈' 2기 내년 1월 공채 시작··· 프로덕트 엔지니어로 선발",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "up": [
+      {
+        "name": "보안 엔지니어",
+        "why": "AI로 인한 보안 취약점 증가로 수요 268% 급증"
+      },
+      {
+        "name": "데이터센터 연락책",
+        "why": "인프라 확장을 위한 지역사회 소통 중요성 증대"
+      },
+      {
+        "name": "포워드 디플로이드 엔지니어",
+        "why": "고객사 현장 맞춤형 AI 솔루션 도입 수요 증가"
+      },
+      {
+        "name": "시니어 매니저",
+        "why": "AI 코딩 시대를 관리할 숙련된 관리자 필요"
+      }
+    ],
+    "down": [
+      {
+        "name": "신입 개발자",
+        "why": "AI가 코드 99%를 작성하며 진입 장벽 상승"
+      },
+      {
+        "name": "주니어 프로그래머",
+        "why": "AI 코딩 에이전트가 단순 업무 대체"
+      },
+      {
+        "name": "화이트칼라 사무직",
+        "why": "기업의 오프쇼어링 및 AI 자동화 영향"
+      }
+    ]
+  },
+  "korea": [
+    {
+      "company": "무신사",
+      "note": "AI 활용 역량을 갖춘 신입 개발자 '무키즈' 2기 공채 진행",
+      "sources": [
+        {
+          "name": "무신사",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EM2dBOGFuaTFTY3NMWEN3MjNOYW9jbWh1dTlIOXJ6aXRWZGU3aFpidEhvMFdFOE5tcDMxWllZT2VYU0tVSFBqblZ1Y3NveVhRdGRRaTNVUk9tMzN5R1hQTA?oc=5",
+          "title": "무신사, 'AI 네이티브' 신입 개발자 '무키즈' 2기 내년 1월 공채 시작··· 프로덕트 엔지니어로 선발",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "company": "삼성전자",
+      "note": "SSAFY 통해 8년간 1만 명의 SW 인재 배출 및 취업 지원",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWdhV01Fb1BqZVh1OEtBLVdhUG9VTFpFdS1PQ3pFa3FyZUI5cmRhNUxmYTFMTDZrSTFmN2JTMldGTGR5RmtKUk42bUJJZkVMOTkwcEUyaFNIdkhfYzVOd1JNTlJlZ3lORTMxNDl1UmFDVEE1bGQ5ZklibjE0bnVKNkhR0gGWAUFVX3lxTE5pSmRtMFcwaWFyVnVRaFRCRmZEX01TbFZuSzMxMl9zbEdCLURKcHZmZEU2ZGk1blRIVlJIVHJESUlfczFWS1R5VHVqOHA1NEpHdUpVX2RROGdMbEkta3lXdnhkMXdIMXF2Mi1IUmI1endlWmlhZEk3TmYzRktBMnI2MzV0UklDLVpfUk5ZcDVSV1Ntd2pTQQ?oc=5",
+          "title": "삼성이 키운 SW·AI 인재, 8년간 1만명 취업… 190여개 기업서 채용 우대",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "시장경제신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PRk5tbm5OVHdXTXdGUVVnYWVLU3FBM3oxaWpuZ1Y3NUpEdzAteldkRTlhRF9CdWtXU3BEa2dCaVhKWlNGNWRFdUtYaVl3SVR2dVpTWXhNTkdnUUdGUFZxZUduTm5WbGhiTmxVSHVBYzU?oc=5",
+          "title": "삼성 SSAFY, 출범 8년 만에 누적 취업자 1만명 돌파... 취업률 85%",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "company": "크래프톤",
+      "note": "정글 프로그램을 통해 AI 협업 능력을 갖춘 개발자 양성",
+      "sources": [
+        {
+          "name": "ER 이코노믹리뷰",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NTnozRHVhZE1yZW95SVprQUVEMFp5TzRyaHppR2R1Z28yTWpUYjNscnhtc3QxcTkwLWpIVkE5ang0US1HQ0JNNXJoLUg3WkZZVlgyTUZTZnNlaUFMTUZNQU5ZczlvYkh5R2VLbQ?oc=5",
+          "title": "크래프톤 정글 AI와 함께 크는 개발자 키운다",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "company": "지리자동차",
+      "note": "한국 시장 진출을 위해 국내 영업 인력 채용 본격화",
+      "sources": [
+        {
+          "name": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XNmpvOEhnOHI0MGFfS0ZENXBhWVJ3cXlrSHZGenliNl8yTElVN0hMeThUTUpXaTZPVFcwNVFTNU4tLTdmWlh1Y3FBZHdzd2N1TmlqeUs5bVFCbEQ4bmhOV2ppX25NalRoU3A2QUYxNUHSAXRBVV95cUxNZldnNnJjMks5OXdlT3dNLTBraFQtXzZXY2s4anBnTjkxWnhIc1VOa0pXNFFmY2NQNFBIRWMzdE5iV1ZXeWw1RXlOVW4zUmRJbFNrOXFrYnVCLXFPWkZ3R2l3TGVDUEZMeFBNRVgzV0o3ZGx0cw?oc=5",
+          "title": "中 지리차, 韓 영업 인력 채용… 국내 진출 움직임 본격화",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "company": "Sh수협은행",
+      "note": "4개 권역 지역인재를 포함한 신입행원 공채 실시",
+      "sources": [
+        {
+          "name": "세이프머니",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JRFdBTmZrdlJYVy1paGRMeGZGZlRXQmlWSnIzX2VSVXNkdFh6dFREaGFPT1kwNHhKaGt6X1dJaDAxZWRaTVBEQ0FSZUR0SzNKaG00RXBRYkVIeEtCNW5mOWZ6b2dIcm9GQ3lGRFln?oc=5",
+          "title": "Sh수협은행, 신입행원 공채 … 4개 권역 지역인재 선발",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "t20261230-00",
+      "region": "global",
+      "importance": "high",
+      "company": "빅테크 전반",
+      "title": "AI 코딩 자동화로 인한 신입 채용 시장의 붕괴",
+      "body": "AI가 코드의 99% 이상을 작성하게 되면서 호주 등 글로벌 개발팀에서 신입 채용 필요성에 의문이 제기되고 있습니다. 미국 내 신입 개발자 채용은 40% 감소했으며, 기업들은 해고 대신 신규 채용을 중단하는 방식으로 조직을 슬림화하고 있습니다.",
+      "insight": "커넥트웨이브도 단순 코딩 역량보다는 AI 도구를 활용해 생산성을 극대화할 수 있는 'AI 네이티브' 중심의 JD 개편이 필요합니다.",
+      "tags": [
+        "AI코딩",
+        "신입채용감소",
+        "채용동결"
+      ],
+      "sources": [
+        {
+          "name": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIUWVFeG9iZEUtdkFxV19RNWRhcnZseWR1SmhLWEtZNW54Q185WEowM3dvYnZsN2tJUkFELXNWZFNEVThvMlR0X1ZfZEF6cVNFeFgzUjc1LUZqZHYyTFRGVTcyUm5Ga0s2Vnc?oc=5",
+          "title": "코드 99.6%를 AI가 짠다… “굳이 신입을 뽑아야 하나”",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83RDNKYmNJT1QzQTEzdDN2TERYMWVCLWxYQlFGaDk1TVV1QWpMbnFucTQwb2JxeWpSeEltUFpwUzZPMWlXOVlfdnp3SFlIMlJyWEVBaHR4VEplWHBHX3g2MEYzWnl1bmxp?oc=5",
+          "title": "AI발 美 고용 양극화…데이터센터 늘고 신입 개발자 채용 40%↓",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc09kMzFYZGFRaVpTLWRWZFdTZFRRTExWSkpmOXF0dUJSWGlES3pyY1FVdmplelFRZXNTR3JRV25CeURFcEVDa2ZBdmxjdzM0X3pWNTJYbXlSRXRBY2x2bmJFN2h0VGQyMGRwbzNnNktHaDZyOERxS3NJZi1YdmtVSTRjQ1B3V0drQkQ0Mg?oc=5",
+          "title": "해고 대신 채용 줄였다…AI 시대 좁아지는 신입 취업문",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91WUJZRTVDYTdLRUhsUVBaendSb2J3R1pBZzRhYzdTNVVHa0hrdjRhMXRLUWJORVdpLXBCQ0E0a1I5QTY2U3p5dnkyYzc5NGFid1lJdzkyMXNraFhoaGRsa9IBeEFVX3lxTFBWelJBWjR4ejFNd0dYM2R2b1o5cDVsbW9rTENqUHFKTUxDeGlzeVJDc2hZVW83TWM4Y1Y0WDJpLUwwRlJRVmN6VE9Qc2F0MFBiSjBjOWZ1N2hUWjVRSG43amhWU3paRmR4VjJORHRzaGZwY2Nhc2hfSQ?oc=5",
+          "title": "\"굳이 신입을 왜 뽑아야 하나\"…AI가 코드 99.6% 짜는 호주 개발팀",
+          "date": "2026-12-29"
+        }
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "id": "t20261230-01",
+      "region": "global",
+      "importance": "high",
+      "company": "Google, Anthropic",
+      "title": "데이터센터 인프라 인력에 '연봉 6억' 파격 대우",
+      "body": "AI 인프라 확장을 위해 데이터센터 건설 및 지역사회 설득을 담당하는 '커뮤니티 연락책' 직무에 최대 48.5만 달러(약 6억 원)의 연봉이 제시되고 있습니다. 기술직이 아님에도 인프라 확보의 시급성 때문에 처우가 급등했습니다.",
+      "insight": "이커머스 물류 거점 확보 시에도 유사한 대관·지역사회 전문가 수요가 발생할 수 있으므로 선제적인 인재 타겟팅이 필요합니다.",
+      "tags": [
+        "데이터센터",
+        "고액연봉",
+        "인프라확보"
+      ],
+      "sources": [
+        {
+          "name": "Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWw0M2YwRmFleHRaVjhGdUZxMm9nVkNSdVg5Ry1tX3VDWGV4X2dfZHNFN3l1eVdwNHF5Q1Q5aVRoME43LWU5bVpMbkZQTi1ScHU0QnNlTHNBUFhzOW44RkpwNzNrYkx4NlFHc1hIQUJKVjJLbnNwZXBBVHVRendRQlYyeUJ0ckVKRG0zTXNvRU42RXJGWjF3?oc=5",
+          "title": "Big Tech Pays Up to $485,000 for Data Center Community Liaisons",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XNVpUdTdESTdyak1pRmJDbi1yMTlRTk0wbEMzUGhfczRnSVU2UmhQYmZ5SzR5bVNkZjZjSXBrRkhSOTlpalJMZUwzTWZjTVRDa1E?oc=5",
+          "title": "[영상] AI 개발자도 아닌데 “연봉 6억 드립니다”…구글·앤트로픽까지 앞다퉈 모시는 ‘뜻밖의 직업’",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "뉴스스페이스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83dTlWYmJRU2N3Ykl5d0c1R2dvamtvWmxDa3FyN3M5dXhZRWI5UVV2S0JLVGlhWFhJT1hiM2JrS1d4RWtjNFI2UFljbkYwcWM4eGZwNDI5Q3dsVkJLUTY0Zw?oc=5",
+          "title": "[빅테크칼럼] AI 개발자도 아닌데 '연봉 6억'…빅테크가 데이터센터 주민 설득에 내건 값",
+          "date": "2026-12-29"
+        }
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "id": "t20261230-03",
+      "region": "korea",
+      "importance": "high",
+      "company": "보안 업계 전반",
+      "title": "AI 보안 엔지니어 채용 수요 268% 폭증",
+      "body": "AI 도입으로 인한 보안 취약점 공격이 늘어나면서 이를 방어할 AI 보안 엔지니어 채용 공고가 전년 대비 268% 급증했습니다. 2027년에는 보안 인력 확보가 테크 기업의 핵심 경쟁력이 될 전망입니다.",
+      "insight": "커넥트웨이브의 가격비교 및 셀러 솔루션 내 고객 데이터 보호를 위해 AI 보안 전문가 채용 경쟁력을 강화해야 합니다.",
+      "tags": [
+        "사이버보안",
+        "AI보안",
+        "인재확보전"
+      ],
+      "sources": [
+        {
+          "name": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUk1XSWVMWjJrNVpMcUVnRTcwRWRuMW5ENVJJazNFNHJNSm9WcnE2c3JWQVlnUVBEZkVyR3NMYlBOdGI5Vm92TG1VR2hZNzc2Rkt2SnRQd2xlTUpsUllXQThJcFA0LWxOT0VRWDU1Q0RDYzg?oc=5",
+          "title": "AI 보안 엔지니어 채용 공고 268% 급증…美 인재시장 재편",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "보안뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vOGJ2YjROQmRyLUNqU09FUGotTU1rX0FCUmlZdDBJWXpYYnpvRzM1aGw1V1paTm9GX3RlTEhlQmlKZnROcTRMT0tqRi1Sa0s1dE5zcVozRjVLenVmRDJlV3ZCQ1pVRWo3bWlN?oc=5",
+          "title": "AI 보안 시대 여는 2027 인재 확보전, 2027년 1월 보안업계 인재채용 정보",
+          "date": "2026-12-29"
+        }
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "id": "t20261230-02",
+      "region": "global",
+      "importance": "mid",
+      "company": "IBM, Microsoft",
+      "title": "연말 '퇴사 혹은 이전' 최후통첩형 구조조정",
+      "body": "IBM은 미국 컨설팅 인력에게 해외 이전을 거부할 경우 퇴사하라는 최후통첩을 보냈으며, MS는 6만 명 규모의 자발적 퇴직을 유도하고 있습니다. 이는 직접 해고의 법적·비용적 부담을 피하면서 AI 중심으로 인력을 재편하려는 전략입니다.",
+      "insight": "글로벌 빅테크 출신의 고숙련 인력이 시장에 쏟아져 나올 시기입니다. 해외 경력직 소싱을 위한 리크루팅 캠페인을 검토할 만합니다.",
+      "tags": [
+        "구조조정",
+        "자발적퇴직",
+        "인력재편"
+      ],
+      "sources": [
+        {
+          "name": "The Statesman",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRks2aUV2U3VSUTJXM1RJSGJidXJTRXItaVJWRE1lZU9kWkh6ZUxzaXNLTU4yczg4dHFfTzljRXBlTTlCWEVCYTBsRXBCMFkwWFpFZE1CZ2JsMWo4ZG5WSnlLNUdZSnZKQ0dYYVRXNnZrSmdXOWtmLTRESTE4QUFVX1FXVkNoemczdEYxQlpzS0dtSkVpTjFvYS1PbGV5VmJkM2JtMVFxeTByZFZBMjF5UHJUemxmUTdZYWxSVVJJYWRCN0ZhY3MyNHczRDNuaHNfeWF2LURhbjBTVEXSAeABQVVfeXFMTlFtZlVnYVREaTFHR1dtWkxnenVZbmJOZkVXaF8xN1VvRDd5N29BRzZuUWNzMXZzX0VCSnluTkZVZW5FaDZYdVZ5bEJRR2Z2ekszTnExN3h0R2hTd2U3NGdIMmVGUXlXUVNYUTFBdjVwTVJlbWluNmRrS0ZjV0ZWZnBTZ1g0Q1ZzdXctN0dwbzMyTldxRTBnOGZPMHFZSWh1cDR5cWw2M2IydFhEbHR0eUFGWnd3MDJsWXRUMXN3ZlZ3bXdKSG1MZFotbnQyaTBoUno2aVBRTkdHdXQ5NlB4aHk?oc=5",
+          "title": "IBM gives US employees relocation ultimatum, Microsoft offers voluntary exit to 60,000 workers",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ3NWNW5JZm0xMUNUVk0tSE8teEZWMmM0QVotZmF4NUw4eEFPakVpYnR5YjVzRGtsNFdQMTRoWEsxa1RtU3JuWE1DVU1nVjlITlFtQXdTcDAzTkZwOEJOaE00MEdyUnNvTFllRk9mN042R0wtaGZqYXF1MDVkSFR6VTBRc3lhb0JNQzZmZEo3RHlJNDZ2anZnTUZ3cDctU1d2UFRpb2JGN0hMZGdfcXFaeVZWWFV6Njk0SVN4TVZCLTNxNE45VzM1VXJKTlk4em4wa2IxSHQ4YlBZZWszU2J0dFBLbHZzdlg0MGxN0gHwAUFVX3lxTE5Ha3hIcDBIVklDSXV3M2NZLThNUFhrNl9sNUZWNk55OThheDJZcndRQ2ZjOGJSNGZOb09uSXlkR0pady00bDhGVEtmOFpPbWg0cHNnQkJ1TS0zdmMwQlhuVlhrVDlLSHpiSXMzQTRpMUNxUGNIWWd3RWk1YlU3TEtDWmY4RVdrRkctRVVQd0E5dW5VT3ZqVnFxa2VTMDhTOUNVTk1DQ050TnRoX2d3ZS1RcmxNa2lGQ2lFUUY3QklWXy1Od3hTOXFWNDlrRXg4enFJcGdPRFd5TmZZcUNvTVNZa3REbng5OWRBTlhWNEU5MQ?oc=5",
+          "title": "IBM’s relocation-or-exit move, Microsoft’s voluntary buyouts: What December 31 means for employees",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTJienBHc1QybF95NzJGTGl2cFk5WUlBWVQ0YjFDQkR5QUtaVTBwaDBkTkkwOGVxRDFiN3pmTC02Mk5JNjJFZnZPU3RKVUJLSjFiSjcyNW81bnJycVdad3Mwd0NlSDFLc1kwRWJ0cWJXZWI3dXI1SjJpWVpRcWt1djRDbkFBTnhDeTNzNEFjazJRS0t1S0ZNNEY0ZHJPMjQyV1h0WVpFZ0dzX21BV0U4T3NxZV9EcXloS1I2cFppUHo0NDjSAcsBQVVfeXFMTVBzckVyNy1Yb1JJZ3BFSHBTdjlCQ3ZEdTZ5eWZ3My02RS1PYzRTVUlSUVlYOUE4VDV3TFEyN0ZTZFV4YkkyUTRyckQ2a3RpVTlPbHdoWlc2ZVlzLThFVEo0RHFXa1NkcWQwTk1PQ1d0RFdHZFBoWHF2X0xwTUhFb25paEdwcWw3QjhNdHpwQTNRdldmWGgzbEl0ZGdhd3ZFS0dxMzBqNW9kcEhJc01jOUhaVnpCWlQ2X01BbjBobDRyTlI2Qi1XdUVpSFE?oc=5",
+          "title": "IBM Issues 'Relocate Or Resign' Ultimatum, Microsoft Offers Paid Exits",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wNDRsOVpnWkkxYXVTazhCVE9tdlNLazhTUk1EN1ozUTE2S2FLYUhGTDZUdTBET3FobVdkWTNZZnltMmRGLTUydnhHSmR1d0RoRUVEdm1CMjQ4aFg5UDI5cGtuZENNNFVNWk9qTXJldHRYMll5dVE?oc=5",
+          "title": "IBM Tells U.S. Consulting Staff to Move Overseas or Leave by Dec. 31; Microsoft Opens Voluntary Exit",
+          "date": "2026-12-29"
+        }
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "id": "t20261230-04",
+      "region": "global",
+      "importance": "mid",
+      "company": "Meta, Oracle",
+      "title": "비인격적 해고 방식 논란과 조직 문화 리스크",
+      "body": "메타와 오라클이 새벽 이메일로 당일 해고를 통보하는 방식이 논란이 되고 있습니다. 이러한 방식은 남은 직원들에게 극심한 불안감을 주며, 업무 과중(동료 업무 대행 50%)으로 이어져 추가적인 인재 이탈을 초래하고 있습니다.",
+      "insight": "채용 브랜딩 관점에서 퇴사 프로세스의 매너가 중요해지고 있습니다. 커넥트웨이브의 안정적인 고용 환경을 강조한 역제안 전략이 유효합니다.",
+      "tags": [
+        "해고방식",
+        "조직문화",
+        "채용브랜딩"
+      ],
+      "sources": [
+        {
+          "name": "TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR3ktdkgwNlQwdWloVktaQk1iZEtjVDJyV1NuQ2dSaVpXMXJxSUt4NTZSaWhKMnRsVFBQakwwSUdlQzdsUnZzNTVud1pWOFdEekV4R2x6NFgzeGtJNEhjaE80TER6dlBOb3VUaHVHUm5nNWhUQld6MFdzRWVHSTZ0QlAxQzB6a2pvR000b1BINmV1MTg1X1Z4OU43eHJHUG5ZRTlHSDEyRm9USHRoRE41c29YaTRMemctQl94bk13eUZyZDR5SlIybw?oc=5",
+          "title": "Nearly half of workers have been forced to take on former colleagues’ duties after AI-linked layoffs",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Statesman",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTlObDZGUy0yUGoxRU44NjNKbXVrOUhSTG1IdFg2UEcyRzZ5R29xNmNfVlZ5WUZMSUUtWlRNWGI3a0tQNW9vVzlPNEEtMXdjSnZmVThjaGVxNkJqMWNJMlRtbTMzQVBhejdMeVNzWnpsSnZSVEhsOVM4Y3M1REJhNWYzMWhsbW14cDF2Q3BpWkk3SllzVzNDWlRHSGdpODBDOEt6RzFlZEtSbnY3Y2JKeG1tVTB0cFpQOTJBejBQM1BPYnV1N2I4blRucFRjeTV1MkNaVHBidjF3M2tsbFBZ0gHkAUFVX3lxTE5ncVMzQXdZOWdTRWVzN3k3WHJmZzZhVVJGajZrcVd2aFB5UmRBWnI2b3BDMnpEaUFyQ2FZLTJIeGl2ZWhzZzRackJLRkdtVW1mTXB1NmVvOXlMUmpUQmFhZFNtcFBJblQ5RXlFVXNJaURIR2lVaWpsWjMwbEF3X0hwMDJiaTJpeXpQT3Q0UnVYRHRXUTROMGNnbmp0bWZoUXA3QWYyVENlajc5Y0h0VU1xS1U5d2dpNi1TMmRWSUs3clBpSGpLbGVOajJIVW5GVHF4TUx2RTVlak03SjZraDJTSVJoQw?oc=5",
+          "title": "Meta, Oracle layoffs: ‘Today is your last working day’, how employees were fired through 6 AM emails",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPenI3aFpfeTd1MlhzTG90TUhxUkFHRFhWNm1rWnM2cDBzRGtiWi15QlNiUWp4QzZjVUhGOWJPa0k2a0ROREJGeXNDbUM1ejlIZlc2RHI0NEpxb05zdU14cllicExrN2h2Q0tfRU5QMm1BaU9scmV1V2plbG51bjJTa1VVVVR1SlRaeTcxWlV0NS1RT1V4bkFuUkVPTWJvcE9MQ1VZZHp4enQ4S0RKeGJYNG8yTWx4MTJURUdmT284T3BPTmJnY0HSAc4BQVVfeXFMUFVKQm85Um9nOWZjZG1NSldPNllaR1k0UlVsTlFxczdmWThkajJ1TVhZU2VtVUo2MnRSb1JJaUhUV3ZMVTAzY2R3UW54WjU3bENIN0QxMURDY25zWkFhY1Rjbk5OdUlsNHFEWUNENkNSMHRLN2tnTEJ0bkpvcFN6cUVnV05vanN3Tm5pSG5MRC1WM0tDbVQxN1p5eVQwcGphZm9QWVR6eFZkdXlNN1Rwa1VKcDVxeDdidEctSVVRZ2hra2hwMmFKZ2c4ckJLTkE?oc=5",
+          "title": "'Today's Your Last Working Day': 4 am Emails That Shook Oracle, Meta Staff",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSW5iZnJhcERpV1F0dDdfVDVrcXJQZU9lMW9RWThzVF9fekNxYUxTdXE4VEQ0VkxmN21LYWFFSEswVDItTlpKZmIyVzNNNzNhbHZKQ1JpRG5KWGFSNFRtZ3EyRzdUVmFESEhwcjZMSVJybTFuVzI1MlJZRDZrd0tNcFBOMkJwM2dhOXBPYzhQYzZjVTIteTFQOGRXX1NiNmVZcWw0Q1lXN0RFSnhYMXZfVTlyRGRCWkc1a3A4NUZXbEUwX2tlOVE?oc=5",
+          "title": "4 AM Emails And Immediate Exit: How Meta, Oracle Informed Employees Of Job Cuts In 2026",
+          "date": "2026-12-29"
+        }
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "id": "t20261230-05",
+      "region": "korea",
+      "importance": "mid",
+      "company": "무신사",
+      "title": "국내 이커머스 업계의 'AI 네이티브' 신입 공채",
+      "body": "무신사는 단순 개발자가 아닌 AI 활용 역량을 필수로 갖춘 '무키즈' 2기 공채를 시작합니다. 신입 단계부터 AI와 협업할 수 있는 프로덕트 엔지니어를 선발하여 실무 투입 속도를 높이려는 전략입니다.",
+      "insight": "이커머스 도메인 지식과 AI 활용 능력을 겸비한 신입 육성 트랙은 우리 그룹사에도 적용 가능한 모델입니다.",
+      "tags": [
+        "무신사",
+        "AI네이티브",
+        "이커머스채용"
+      ],
+      "sources": [
+        {
+          "name": "한국면세뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmbXc5ZWNmX0JGQ0VHVzlPN1ROTGdEVk5WankwWWdIckNEWXdfM1ZiMG81SGQtTDlxQ0F2QVlXN1h3OEdtTE11MUNXa0FDRTE0NW9BNy1XTm1kYUktbDFUdUdINzZBaEhrUXc?oc=5",
+          "title": "무신사, AI 활용 역량 갖춘 신입 개발자 채용…내년 1월 4일부터",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "무신사",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EM2dBOGFuaTFTY3NMWEN3MjNOYW9jbWh1dTlIOXJ6aXRWZGU3aFpidEhvMFdFOE5tcDMxWllZT2VYU0tVSFBqblZ1Y3NveVhRdGRRaTNVUk9tMzN5R1hQTA?oc=5",
+          "title": "무신사, 'AI 네이티브' 신입 개발자 '무키즈' 2기 내년 1월 공채 시작··· 프로덕트 엔지니어로 선발",
+          "date": "2026-12-29"
+        }
+      ],
+      "date": "2026-12-29"
+    }
+  ]
+}

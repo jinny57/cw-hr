@@ -65,9 +65,510 @@
     ]
    }
   ],
-  "updated": "2026-12-29T13:19+09:00"
+  "updated": "2026-12-30T00:15+09:00"
  },
  "reports": [
+  {
+   "date": "2026-12-30",
+   "window_days": 1,
+   "article_count": 331,
+   "engine": "gemini-3-flash-preview",
+   "headline": "2027년 노동법 대변혁 예고 및 유통·금융권 인력 구조조정 가속화",
+   "points": [
+    "2027년 고용보험 기준 변경, 반차 의무화 등 주요 노동법 개정안이 시행될 예정입니다.",
+    "이마트, 시중은행 등 대형 기업들의 권고사직 및 희망퇴직을 통한 인력 재편이 확산 중입니다.",
+    "정부가 AI 분야 신입 채용 활성화를 위해 월 최대 235만 원의 인건비를 지원합니다."
+   ],
+   "items": [
+    {
+     "cat": "labor",
+     "importance": "high",
+     "company": "고용노동부",
+     "title": "2027년 노동법 개정: 고용보험 기준 전환 및 반차 의무화",
+     "body": "2027년부터 고용보험 가입 기준이 월 보수 80만 원으로 전환되며, 6월부터는 근로자가 연차를 반일 단위로 사용하는 '반차'가 법적으로 의무화됩니다. 시간 단위 연차휴가 법제화도 추진됩니다.",
+     "insight": "근태 관리 시스템의 유연성을 확보하고, 바뀐 고용보험 기준에 따른 단시간 근로자 관리 체계를 미리 점검해야 해요.",
+     "action": "2027년 시행되는 반차 의무화에 대비해 그룹사 근태 결재 시스템(시프티 등) 설정 변경 계획을 수립해 보세요.",
+     "teams": [
+      "인사기획",
+      "노무·ER",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "노동법개정",
+      "고용보험",
+      "반차의무화",
+      "연차휴가"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/2027-labor-law-amendments",
+       "title": "2027년 노동법 개정 및 주요 제도 변경 사항 8가지 2027년에는 최저임금 인상과 국민연금 보험료율 조정 외에도 고용보험 적용 기준 전환, 시간 단위 연차휴가의 법제화, 임금구분... 2026-12-01",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/2027-half-day-leave-and-time-tracking",
+       "title": "2027년 반차 의무화: 근태관리 프로그램 활용과 연차휴가 관리 기준 반차는 근로자가 연차휴가를 반일 단위로 나누어 사용할 수 있도록 사업장별로 운영해 온 제도입니다. 그러나 2027년 6월 10... 2026-11",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "고용노동부 보도자료",
+       "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20490",
+       "title": "「고용보험법 시행령」 등 고용노동부 소관 시행령안 6건 국무회의 심의·의결",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "안전정보",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGQU5OSFNlQnozOHpvdUdKZExJNzcxTUktSVFVMXFpeW11Y0dDTUJ1S1FnRWY1UGc0MEJyUW5lVFlNOWZrNVdOZW1HQXVNMFRoZUVyZkwxa3plT1kwRTUtbTlDeHZPdVlhSUNCYQ?oc=5",
+       "title": "[노무칼럼] 2027년 달라지는 노동법, 무엇이 바뀌나?",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "아주경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oay00Y1o1S3FfdnlwMndWWnVsYXhKb2tzVDZaWE1LZ3pac3p2dzFOM01GaHp6cG5SeHpsTTQtNmxkSkotOHo1M1hmNzQxd1B6TzN2TkVlaVl6Zw?oc=5",
+       "title": "2027년부터 고용보험 가입 기준 바뀐다…월 보수 80만원으로 전환",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-30",
+     "id": "20261230-00"
+    },
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "이마트",
+     "title": "이마트, 실적 개선에도 체질 개선 위한 권고사직 단행",
+     "body": "이마트가 본업 경쟁력 강화와 수익성 회복을 위해 전사적인 권고사직 면담을 진행 중입니다. 노조는 구체적인 선정 기준 공개를 요구하며 반발하고 있어 노사 갈등이 심화되는 양상입니다.",
+     "insight": "유통 대기업의 인력 감축은 이커머스 업계로의 우수 인력 유입 기회가 될 수 있으나, 동시에 업계 전반의 고용 불안정성을 시사해요.",
+     "action": "이마트 출신 MD 및 경영지원 인력의 시장 유입 여부를 모니터링하고 필요 시 핵심 인재 영입을 검토해 보세요.",
+     "teams": [
+      "채용",
+      "노무·ER"
+     ],
+     "tags": [
+      "권고사직",
+      "구조조정",
+      "유통업계",
+      "노사갈등"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "전사적 권고사직 진행 — 유통·MD·경영지원 인력 시장 유입 예상"
+     },
+     "sources": [
+      {
+       "name": "조세일보",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LYmNFd3V1RGE3M2RVZ2o1akRkWDFKajZuYWFWYkRKa1dCVWQzZHJVeENWQ3U3Y1h2V3Q2OFlaR1lXUE9ZWTk5Y285azlxb1hWMzNWRWg3VGhfSXdJbTVrR2xqaGxhbncyQzdOeHVjOFlCMDBZ?oc=5",
+       "title": "실적 개선에도 인력 줄이는 이마트…노조 \"권고사직 기준 공개하라\"",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "메트로신문",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZOXN2NXRQTXYzbVZfTG9GdF9KOUlFMmlrNTB5SlQ2Y2lNSTYyVFVJYXJUX21uVXRqMGExdXhxUENmRFlXQW5EeF9qNzRaeFdZVnhNUmM4SkJLdXVvd2hJbA?oc=5",
+       "title": "이마트 노조 “신사업 투자엔 과감, 직원 보상엔 인색”…권고사직 반발",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "시사프라임",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IdXNtNmNNM0xObVN0TWpuUXR4b1lBelVKYTZtZV9wV0xhcDNfU2hWdDdaT2xORkZhazdQdGZUVWt1anhVX0gyT09nXzFlbUF2VTYzeFRlMzEwVGZaVVZURHdZQ1FEN0x5c1ZwOEZ30gFyQVVfeXFMTVUzdTJOcER1VEVneVVOSWVkcktmTnY3d3IwMzJ6enE3V1RUbjdMRVE0dU15Yi04bkhEVTI0ZnhWbDc5YzZjQWdpdVNIc1JVNUdRVHRPOUJxcnQwa19SalBQS0EzNHFnRFJWVnlEUkFyczFn?oc=5",
+       "title": "이마트 권고사직 면담 마무리 단계…노조 “거부자 보호 활동 주력”",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "서울경제TV",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ibXZET2tEeGlDSGY0WjM4Z0oxVExCV2dObzgtMEpRd3ZEWGZNUjB2enJoNVFWdEhqWVBjMXNoWFJIQm5CZU5HaDhMVlZwVFBzWUktVmJrRkliY1YzV091WVR6NEo?oc=5",
+       "title": "유통가 감원 칼바람…호황·불황 상관없이 인력 조정 왜?",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "일요신문",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWXhLd25LeEpwUWt5OWFUcG5BREM2RzVKakhobVduSzlvNDZWVDhoSFBjYlQ3NEZyUGhVYXRZNWp4dnhPeWlsZDlOczIwNFEyVnBidDZQZUE5Vy1KTkRjSVYwMVZFZw?oc=5",
+       "title": "본업 살아났는데 권고사직이라니…이마트 체질개선에 노사 갈등",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261230-01"
+    },
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "금융권(시중은행)",
+     "title": "은행권 연말 희망퇴직 확산 및 경력직 재채용 구조 개편",
+     "body": "주요 시중은행들이 연말 희망퇴직을 실시하며 인력 효율화에 나섰습니다. 퇴직자 중 전문성을 갖춘 인력은 다시 경력직으로 재채용하는 등 고용 구조의 유연화가 가속화되고 있습니다.",
+     "insight": "금융권의 IT·디지털 인력 및 자산관리 전문가들이 시장에 나올 가능성이 높습니다. 핀테크 및 결제 솔루션 분야 인재 확보 기회입니다.",
+     "action": "은행권 출신 개발자 및 기획자 타겟팅 채용 캠페인을 검토해 보세요.",
+     "teams": [
+      "채용"
+     ],
+     "tags": [
+      "희망퇴직",
+      "은행권",
+      "인력재편",
+      "경력직재채용"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "시중은행 대규모 희망퇴직 — IT·디지털·금융 기획 인력 유입"
+     },
+     "sources": [
+      {
+       "name": "아시아투데이",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11b1ZJbWRobnVkZDdyZDBTWVZ0bW1NZEtmWTZGbVlfNTFuMTllQXc2ZDUza2p1a2xfbWotdG05SkxJR1FBY1NlcVRud3I0elZiWFQ4eHNZZmFhYUdBUmYwVFk5c1RkalUzd1RmY1J3?oc=5",
+       "title": "시중은행 줄줄이 희망퇴직…지방은행은 인력 유지 방점",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "핀포인트뉴스",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtc05IalNlXzZGLUtZWFZOamdfQ3ZHN0tPX2ZZbms4bHRVR1RxX20xa1N3bnVVMFpONW05QUdlZ2VBT1FpZW5MQnZNRUR6SEpNdDMzRGVpU3UyckpucXJTem16ZldEZDZVTzhBWTI0YmgzS0U?oc=5",
+       "title": "은행권, 연말 희망퇴직 속 '경력 퇴직자' 재채용…고용 구조 재편 가속",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261230-02"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "고용노동부",
+     "title": "정부, '청년 AI 첫 경력' 인건비 월 최대 235만 원 지원",
+     "body": "기업들이 AI 분야 경력직만 선호함에 따라 신입 채용이 위축되자, 정부가 청년 AI 인재를 채용하는 기업에 1인당 월 최대 235만 원의 인건비를 지원하는 사업을 시작합니다.",
+     "insight": "AI 기술 도입이 필수적인 커넥트웨이브 그룹사 입장에서 신입 AI 개발자 및 데이터 분석가 채용 시 비용 부담을 크게 줄일 수 있는 기회예요.",
+     "action": "2027년 상반기 AI 관련 신입 채용 계획이 있는 팀을 파악하고 정부 지원금 신청 요건을 확인해 보세요.",
+     "teams": [
+      "채용",
+      "인사기획"
+     ],
+     "tags": [
+      "AI인재",
+      "정부지원금",
+      "신입채용",
+      "인건비지원"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "고용노동부 보도자료",
+       "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20493",
+       "title": "인공지능(AI) 시대, 정부와 기업이 함께 청년 일자리 길을 열다",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "고용노동부 보도자료",
+       "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20491",
+       "title": "인공지능(AI) 전환의 시대, 청년의 인공지능(AI) 첫 경력을 함께 만들어갈 기업을 모집합니다",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "포커스타임즈",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yQzlTWkpnckxNTlZ1SVBvUkNTNzNNRUFDR0l4dDZEVk1RQ0FMVDFoal8zMTRUMWVyRHhLODkyOFZhc21xdVdSSEwxaDRIMEZQZ0E3dUFFS1Q?oc=5",
+       "title": "“경력직만 찾다 AI 인재 놓친다”…정부, 신입 채용에 월 225만 원 지원",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "동아일보",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CR1ExWVhIYVpPU3NKRTJnSFpzRUhXVWZYVWp4OTF6aDBVTExhTkdkTlVKNUtyNmF5ZlJNZzE5TDYwa1VnWGstVlJTZUtfV0t2VlVUY1dvSWRmVGpBckxFbDYzVlB2Yk1SSjFQNnhPdXJ2aW5Qc2fSAWZBVV95cUxQV3NRYWtObTdoV0trRXRpQXdrTXdYU1Bka1JfZDJwclZGS1ppMjl1OU5ZR1EzdUI2MzBpRTZQaGpDazhhenEtZDBwT0E3RDdfY1lQMjJqY2xYNWtDY1kxQ3I0alNhVkE?oc=5",
+       "title": "신입 대신 경력직 채용 늘자…정부, 청년 AI 첫 경력 인건비 지원",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "기호일보",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kRFNSd214dEwwQWMtT29qZmNmNU5LNGswdDhaRjJSSDBoM0RhZnMzaWUyeDJZUEJFYUV5WUlxRjRzaHU3aV9ONzhTU0VtRWp3NDI5cVZhc3czX3JOdEttRTZPUVlpdW92aFRmNm1xUQ?oc=5",
+       "title": "AI 신입 채용 꺼리는 기업…정부, 청년 첫 경력에 월 225만원 지원",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "대한민국 정책브리핑",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50c0s3bzViUzVKVDRTMFc5LXhfNGRkNEEyMFY0U0ZTLXdPZnUya21VNWV3U3U4YU9nZFo3MFVNeWlPdXhrSFdKN21HMUY1aUJnYWVoWnBXOUVDZEtkRnI3XzBxYjNYWUVGcmNkQQ?oc=5",
+       "title": "'청년 AI 첫 일자리' 지원…채용 기업에 1인당 월 최대 235만 원",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-30",
+     "id": "20261230-03"
+    },
+    {
+     "cat": "trend",
+     "importance": "mid",
+     "company": "금융감독원",
+     "title": "상장사 육아휴직 사용률 및 복직 후 근속률 공시 의무화",
+     "body": "내년 1월부터 상장사의 기업공시 서식이 개편되어 육아휴직 사용률 산정 기준이 통일되고, 복직 후 1년 이상 근속률도 공시해야 합니다. 임원 보수 산정 기준도 표준화됩니다.",
+     "insight": "ESG 경영 및 기업 브랜딩 관점에서 육아휴직 지표 관리가 중요해졌습니다. 단순히 휴직을 보내는 것을 넘어 복직 후 적응 지원이 핵심 지표가 될 것입니다.",
+     "action": "그룹사별 육아휴직 사용 현황과 복직 후 근속률 데이터를 점검하고, 공시 기준에 맞춘 관리 체계를 수립해 보세요.",
+     "teams": [
+      "인사기획",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "기업공시",
+      "육아휴직",
+      "ESG경영",
+      "근속률"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FUHJscnB3UnJmcHNjMjlmWHRiTUlaYnl5T2Vjd19WS2pfZGtOcjI4Wld3Z1o1YU4xVXJISnFXOEhTVzlsWVZGdUZ4WUQ4dw?oc=5",
+       "title": "상장사 육아휴직 사용률 산정 기준 통일…복직 후 근속률도 공시",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "베이비뉴스",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUNG5mWEVFNmF1bEEtVnF3MTRURWRXOWRDNUFqZlFjX3lCVXhfekw3TDVBY1dYb3drbnZYUTFqLTdfV093bF9WWDFwX0l4Y3BSMUx4eWFGRkZGemdrTGJNblBMTFIyXzc4QVZKMQ?oc=5",
+       "title": "육아휴직 사용률·유연근무 공시 기준 통일… 내년 사업보고서부터 적용",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "보험저널",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0c25PdGU1OVRJQ2JIaFNfYVh5TWlnNEp2aDNDUGxOd3JrSTMwb01lU3ZzZVhNMnlTT3N5dXhDVkdDdWM3MURldXppU0lzek9KRmJsdk5ld1FuR01weFpfX1JEcmFDckZsaFRiU0owNA?oc=5",
+       "title": "임원 보수 ‘퇴직금 제외’·육아휴직 근속비율 신설···내년 1월 기업공시 대개편",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "연합인포맥스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ya0NwQmR4cGc0UU5sczlRWFlYVjU5NWlnUmVBQjlpZUpLbE1KQVl5Tmlvd0JJOUJRcENSTVcxNDBFSXRVTkd0cEFmeWYxSmIySXJ1RnRNZERVVHh5QndsdndFZjVlTlhwdDhrOUQ4TTQ?oc=5",
+       "title": "'들쭉날쭉' 상장사 육아휴직 공시, 산출기준 통일한다",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3lZWWtIV2xTTW9kNlpIUHdsX1lUamVwakFpRV9OYlhUTGktQndxN2xEbjE3bDdJcGR1YUtWa3ZXbmw5dTM5aW1YTEljV3NDeTBKcVFnNDZPZklvbU9MVkNzU3BycUxvNkphLWZNQWFWbkcxQzZXVkw0ZUVpREZVYQ?oc=5",
+       "title": "임원 보수·성과 비교 ‘보수산정액’으로…내년부터 주총소집공고도 표준화",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261230-04"
+    },
+    {
+     "cat": "ecom",
+     "importance": "mid",
+     "company": "무신사",
+     "title": "무신사 스탠다드, 2027년 오프라인 매장 2배 확장",
+     "body": "무신사가 오프라인 PB 브랜드인 '무신사 스탠다드'의 신규 출점을 내년에 올해 대비 2배 이상 늘려 국내외 40개 매장 오픈을 목표로 하고 있습니다.",
+     "insight": "이커머스 기업의 오프라인 확장 가속화로 인해 리테일 영업 및 매장 관리 인력에 대한 대규모 채용 수요가 발생할 것으로 보입니다.",
+     "action": "경쟁사의 공격적인 인력 채용에 따른 우리 그룹(메이크샵 등) 관련 인력의 이탈 가능성을 점검해 보세요.",
+     "teams": [
+      "채용",
+      "인사기획"
+     ],
+     "tags": [
+      "무신사",
+      "오프라인확장",
+      "리테일채용",
+      "이커머스동향"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "어패럴뉴스",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42NW93Y0M4bEpIb2o5MmJkMWRlV1ltNnVIYXVaTUNfREt0WThUUU1vUi1oRHhrZkhnc3dfWEhlSUJUeTh0UlVuV3FSTS1FeDhWRjhkR0xyc3E1VmMydXA2d1pSVnpHNFVscGhoZnJRTFNMa1hUakE?oc=5",
+       "title": "무신사 스탠다드, 내년 신규 출점 2배 이상 늘린다",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "패션비즈",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yNmQzREVIbDJjVEhDdUZBQVdQcXB1clFhMmhZR1k3OVliS0hyWTVZejB6ODNJTUtsT0cxcE5WSVExSFlKcVF5aFBKTVNyV1Y2?oc=5",
+       "title": "무신사스탠다드, 2027년 출점 두 배로… 신규 40곳 국내외 확장",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "매일경제",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGdjZIR0lyTTRhSTc5RWNjdWlhQXdPbEZnbmtyQ2VFNEY1enFRTTJCaWFiemNGRFpzcG9HUHJRYU9mT2Y3ZUh0emh3NGtyVjA0WjlnU2NB?oc=5",
+       "title": "무신사, 오프라인 확장 속도…내년에 신규 출점 규모 2배로",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "전자신문",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaVB6V1oySnlCTlREZktrZmRaV1YyVTdWNWlkRzJLakpLckJ2UDRXcXdtemZ3SXlMVWZwQWwzZzRiT1JXNDdCY0FBeW5lUQ?oc=5",
+       "title": "무신사 스탠다드, 새해 출점 2배 이상 늘린다…국내외 40개 매장 오픈 목표",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261230-07"
+    },
+    {
+     "cat": "labor",
+     "importance": "mid",
+     "company": "고용노동부",
+     "title": "새해 초 50인 미만 제조업 사업장 집중 근로감독 실시",
+     "body": "고용노동부가 새해 초부터 50인 미만 소규모 제조업체를 대상으로 '6+1 핵심 위험요인'에 대한 집중 감독을 실시합니다. 안전보건 관리 체계 구축 여부가 핵심입니다.",
+     "insight": "물류 및 배송 사업(스윗트래커, 몰테일)을 운영하는 우리 그룹 특성상, 협력사나 소규모 사업장의 안전 관리 상태가 그룹 리스크로 전이되지 않도록 주의가 필요합니다.",
+     "action": "그룹 내 물류 현장 및 관련 소규모 사업장의 안전 점검 상태를 다시 한번 확인해 보세요.",
+     "teams": [
+      "노무·ER"
+     ],
+     "tags": [
+      "근로감독",
+      "산업안전",
+      "중대재해",
+      "제조업감독"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "메트로신문",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUWklwdUtaUmVZTFJSR2dKLS1kV05aR2kxUkpWbERoZXYzY0lmLXFJODFydGszUlFPaHlHSDlBZWV3cHNKc0ZFWF9INzZjcXN6ajRpbkQ5UWNpNFNmUmExTA?oc=5",
+       "title": "고용노동부, 50인 미만 제조업 집중감독",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "안전정보",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sSmZWS0VUNWU0R3VVaWVDSUh4dHExSkhsU3ZfMTkwc1A1YnFlZmVMQm9QbDkwZ2xvV21WMTE3TTlKTmd1bC04TUotdC1BSy0zTUpnV2JlUFpudHlYSmRhTXdGYXF6LXZxVldSMw?oc=5",
+       "title": "제조업 사망자 4명 중 3명 소규모 사업장… 고용부, ‘6+1 위험요인’ 집중 감독",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "매일노동뉴스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fUU5ValBDa0x1S3FQMUlvVXpuWmhjRmFKX1FJdTZZVkYzUVF0dkFkQzByeFJQR3pvMmdLNHdidjV3YWZtYzBqUURCT1E5UU01aGVrSGJsOUtVTGR5VFFiWWhSSmVydTVWRTZabnZZMHE?oc=5",
+       "title": "노동부 ‘50명 미만 제조업’ 새해 첫 집중감독",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "아웃소싱타임스",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04N2Q0emIwZUVQNTd4b29VVDE3bEU1a1NkSjdlUEhoVXhkQ3BmOTJVWDhXQ3h0eTB5em42WGxkVXhJX0FTWTA5dGxVRS1xSkR3WTVQNk82NGhEVVI5UzlKWHBaX0Q3dC1HT2FuaWwxSGdFQQ?oc=5",
+       "title": "[노동뉴스] 50인 미만 제조업 사업장 집중감독… ‘6+1 핵심 위험요인’ 중점 확인",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261230-09"
+    },
+    {
+     "cat": "labor",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "임금체불 법정형 상향 및 직장 내 괴롭힘 조사 의무 강화",
+     "body": "임금 및 퇴직금 체불 시 법정형 상한이 5년 이하 징역 또는 5천만 원 이하 벌금으로 강화되었습니다. 또한 직장 내 괴롭힘 신고 시 조사 의무 미이행에 대한 과태료 처분도 엄격해지는 추세입니다.",
+     "insight": "법적 리스크 관리가 더욱 중요해졌습니다. 특히 급여 정산 오류나 괴롭힘 신고 처리 지연이 경영진의 법적 책임으로 이어질 수 있습니다.",
+     "action": "급여 정산 자동화 프로세스를 점검하고, 직장 내 괴롭힘 대응 매뉴얼이 최신 법규를 반영하고 있는지 확인해 보세요.",
+     "teams": [
+      "노무·ER",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "임금체불",
+      "직장내괴롭힘",
+      "노무리스크",
+      "근로기준법"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/wage-severance-arrears-2026",
+       "title": "2026년 임금·퇴직금 체불 법정형 상향, 사업주가 점검할 지급기일과 정산 기준 임금·금품과 퇴직급여 체불의 법정형 상한이 3년 이하 징역 또는 3천만 원 이하 벌금에서 5년 이하 징역 또는 5천만 원 이하... 2",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "뉴스핌",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xY21fa1FGWGx4ak9jM2xGNmNYd0ZTaWpVcVNpZjRhaG0zUGs0ZmpWRHBqeTVhTEQwU3o3QTNsbFo2WFJxSU5ZeU5OemlVLTNJQ1Q4QmRNNTIyVXN1?oc=5",
+       "title": "[기고] 노동청은 왜 기업의 직장 내 괴롭힘 조사를 들여다보기 시작했나",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "뉴스N연합",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RX1A4VG9ZRHRxRW5tbGhOQ0xqUXdybGk4V1dVRE1SRExvcTI0X0dmQWJKOEFLQjdKTlhTNVp2QVVBU0M3VHhsbU5R?oc=5",
+       "title": "직장 내 괴롭힘 신고 받은 회사, 조사 안 하면 500만원 이하 과태료…순서는",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-30",
+     "id": "20261230-05"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "AI 역량에 따른 보상 차등화 및 인사체계 개편 사례",
+     "body": "핀테크 기업 '핑거'는 AI 전환에 맞춰 연차 대신 직무와 성과 중심의 인사체계를 개편했습니다. 일부 기업은 AI 도구 활용 능력이 우수한 직원에게 연간 수백만 원의 추가 보상을 제공하기도 합니다.",
+     "insight": "AI 활용 능력이 개인의 생산성을 결정하는 핵심 역량으로 부상함에 따라, 이를 보상 및 평가 체계에 어떻게 반영할지 고민이 필요한 시점입니다.",
+     "action": "전사 AI 활용 교육(HRD)과 연계하여 AI 숙련도를 평가나 보상에 반영할 수 있는 아이디어를 구상해 보세요.",
+     "teams": [
+      "조직문화·HRD",
+      "인사기획"
+     ],
+     "tags": [
+      "AI역량",
+      "인사체계개편",
+      "성과보상",
+      "디지털전환"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "파이낸셜뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13MWllOUh1dUg5bnZLdUVFbjkxTWw2Uzc2cUN4ODRScnI5TlZmbmRYdk1yTHA2TXZnVHJSdG5mS212TkZzTVdDRzJfMFF1ZVNFelNCZWp3UG0tZw?oc=5",
+       "title": "\"연차 대신 직무·성과로 보상…\" 핑거, AI 전환 맞춰 '인사체계' 개편",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWUdDc3N3dEk0bFM0cTRiS3RKTE9EdS1oc21mSGVRU0VCYnhGS1NsdGtaQnhJa0FhekhVa3R6VjBtNDV2OWhNVzh4bHRvVEhjdDUwZno4M3FtVVYxOWZTUkp5dmpvZFZrUGV5QzEyXzRJOERQTHk0bHQ3VzhSYlBQYQ?oc=5",
+       "title": "AI 잘 다루는 것도 능력…직원에 연 820만원 더 주는 회사",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261230-06"
+    },
+    {
+     "cat": "trend",
+     "importance": "low",
+     "company": "삼성전자",
+     "title": "삼성 SSAFY 누적 취업자 1만 명 돌파, 개발자 채용 시장 영향",
+     "body": "삼성청년SW아카데미(SSAFY)가 8년 만에 누적 취업자 1만 명을 기록했습니다. 수료생들은 190여 개 기업에서 채용 우대를 받으며 실무형 인재로 인정받고 있습니다.",
+     "insight": "검증된 주니어 개발자 풀로서 SSAFY 출신 인재들에 대한 채용 경쟁이 치열합니다. 우리 그룹도 이들을 유인할 수 있는 EVP(인재가치제안)가 필요합니다.",
+     "action": "SSAFY 등 외부 교육 기관과의 채용 연계 프로그램 참여 실익을 검토해 보세요.",
+     "teams": [
+      "채용",
+      "인사기획"
+     ],
+     "tags": [
+      "SSAFY",
+      "개발자채용",
+      "주니어인재",
+      "삼성전자"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5USmp0NVhFRUVEVzRSbnZiRS04RmpCY3lUZkRQYm9CYm13Y1R1WHJTYjkzOTJhQXJjeDFjWlRSYWJDT1hmd1lpVW5Bb1RWQzRjRWdlSnZuWXpMQQ?oc=5",
+       "title": "삼성 SSAFY 15기 수료…누적 취업자 1만명 돌파",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "디지털투데이",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMGV0a0JscXhQMmdxRmJKdU54RllfYzZlWHRGM2ptY0FQaWJWZ3lHVDNEM2ZKaVh4WjYyQXZmd2ZuZ1dHUmFfdVZOVVVxemJRUkstX2k3Vmg4c0E1TnkzWkc1Y3dJR29McGw0WTd6UW5xQUU?oc=5",
+       "title": "'삼성이 키운 개발자' SSAFY, 취업자 1만명 돌파...취업률 85%",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWdhV01Fb1BqZVh1OEtBLVdhUG9VTFpFdS1PQ3pFa3FyZUI5cmRhNUxmYTFMTDZrSTFmN2JTMldGTGR5RmtKUk42bUJJZkVMOTkwcEUyaFNIdkhfYzVOd1JNTlJlZ3lORTMxNDl1UmFDVEE1bGQ5ZklibjE0bnVKNkhR0gGWAUFVX3lxTE5pSmRtMFcwaWFyVnVRaFRCRmZEX01TbFZuSzMxMl9zbEdCLURKcHZmZEU2ZGk1blRIVlJIVHJESUlfczFWS1R5VHVqOHA1NEpHdUpVX2RROGdMbEkta3lXdnhkMXdIMXF2Mi1IUmI1endlWmlhZEk3TmYzRktBMnI2MzV0UklDLVpfUk5ZcDVSV1Ntd2pTQQ?oc=5",
+       "title": "삼성이 키운 SW·AI 인재, 8년간 1만명 취업… 190여개 기업서 채용 우대",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "이지경제",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2b2VERmltb0k3WEtvZE43S091SlJ4ckxMSUkyRjg0dVNwcGJOalJMSms1Qm51YTZrT2ZwNUt2cUJKenpocGstakJYMExaYzN5LTdYRF9WVG1xOFphR0tRUFV6bks3WlZIdGU5SGZR?oc=5",
+       "title": "삼성청년SW·AI아카데미, 누적 취업자 1만명 돌파",
+       "date": "2026-12-29"
+      }
+     ],
+     "date": "2026-12-29",
+     "id": "20261230-08"
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "window_days": 1,
