@@ -65,9 +65,454 @@
     ]
    }
   ],
-  "updated": "2027-01-01T11:39+09:00"
+  "updated": "2027-01-02T00:11+09:00"
  },
  "reports": [
+  {
+   "date": "2027-01-02",
+   "window_days": 1,
+   "article_count": 231,
+   "engine": "gemini-3-flash-preview",
+   "headline": "2027년 노동 정책 변화와 AI 기반 채용·업무 혁신 본격화",
+   "points": [
+    "장애인 고용부담금 인상 및 고용보험 가입 소득 기준 개편 등 주요 노무 정책 시행",
+    "NH농협은행 대규모 희망퇴직 등 금융·IT 업계 인력 유동성 증가 및 인재 유입 신호",
+    "채용 시장 내 AI 평가 도입 확산 및 기업의 AI 에이전트 활용 업무 구조 혁신 가속화"
+   ],
+   "items": [
+    {
+     "cat": "labor",
+     "importance": "high",
+     "company": "고용노동부",
+     "title": "2027년 장애인 고용부담금 및 고용보험 기준 변경",
+     "body": "2027년부터 장애인 고용부담금 산정 기준이 달라지며, 고용보험 가입 대상 소득 기준이 월 80만 원 이상으로 개편돼요. 또한 실업급여 보험료율이 2.0%로 인상되었어요.",
+     "insight": "법정 의무 고용 미달 시 부담금 증가가 예상되므로 장애인 채용 전략 재점검이 필요해요. 고용보험 기준 변경에 따른 단기 근로자 관리 비용도 검토해야 해요.",
+     "action": "2027년 장애인 고용 현황을 점검하고, 인상된 부담금 요율을 반영하여 인건비 예산을 시뮬레이션해 보세요.",
+     "teams": [
+      "인사기획",
+      "보상·복리후생",
+      "노무·ER"
+     ],
+     "tags": [
+      "장애인고용부담금",
+      "고용보험",
+      "실업급여"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "기고만장",
+       "url": "https://ggmj.kr/wecanwork/?idx=177541514&bmode=view",
+       "title": "2027년 장애인 고용부담금, 이렇게 달라집니다 --> --> --> 2027년 장애인 고용부담금, 이렇게 달라집니다 N",
+       "date": "2027-01-02"
+      },
+      {
+       "name": "센머니",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oemtTY196RHc1UVgyTGJtLXpqT3FpVkdLMEg5MW9QeUhQWEhPT3g2cWxYakRWU0xMMWRjN05qRFVnckd1c29qbXU2YnVuUGM?oc=5",
+       "title": "[기자수첩] 고용노동부 모성보호 지출 늘자…실업급여 보험료율 2.0%로 또 올렸다",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "기독일보",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IMjg4UWlIemx2anE0amVVQ0RQMUlRcmxlSVptb2FTWFJkUmdLbjJtcXdUT29SdWo2d0llUm9EOVVBeWpRVFBsUmZCYV9najZDQ3pwcTRETdIBXEFVX3lxTE8zeHhYckt4UHVoWmpTb2NnSmZUZHltMEN4X3NyOEpVYTFSMXNnNXphV0NobS1QSDNheWlvVGQ2dnRyOTZOcHZUVkNDcDVRZ2p6LUZ5Y3NHaW8wOFl4?oc=5",
+       "title": "고용보험 가입 소득 기준 개편…월 80만원 넘으면 가입",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "이즈보험",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwMk5QSXlrOTRfQU96cjRtUzdSdUloenh5NXZNOWJhOWNaMmpGR1VySVB6Q2piRDF4cmFMUFNmeHNselFnZXQteVdockhFQmo0OG0wc2l0QzVUMkNyS3VTMVpXTzhPM3cydXc?oc=5",
+       "title": "2027년 노동부 장관 신년사…청년 AI 첫 일자리 지원·5인 미만 사업장 권리 보호 추진",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-02",
+     "id": "20270102-00"
+    },
+    {
+     "cat": "market",
+     "importance": "high",
+     "company": "NH농협은행",
+     "title": "NH농협은행 희망퇴직 599명 확정, 전년 대비 35% 급증",
+     "body": "NH농협은행이 명예퇴직 조건을 확대하면서 전년보다 35.2% 증가한 599명의 퇴직을 확정했어요. 40대 이상 중장년층 인력의 시장 유입이 가속화될 전망이에요.",
+     "insight": "금융권의 대규모 감원은 IT 및 경영지원 인력의 시장 공급으로 이어질 수 있어요. 특히 디지털 전환 경험이 있는 인력을 확보할 기회예요.",
+     "action": "금융권 출신 IT/기획 인재 중 우리 그룹의 핀테크나 결제 솔루션에 적합한 인재가 있는지 모니터링해 보세요.",
+     "teams": [
+      "채용"
+     ],
+     "tags": [
+      "희망퇴직",
+      "금융권",
+      "인력유입"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "대규모 희망퇴직 실시 — 금융 IT 및 경영지원 인력 유입 예상"
+     },
+     "sources": [
+      {
+       "name": "스페셜경제",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fY2RIY2dHMFcySHdzdkpEYXFySTdzbmxDc3FvMElDbDhYeTc1TzVDRnB0LVdCYkl5M0ROS2NReEU3dGNmWlRzVXE2NnVqRF9oSkNMejg4VE5fbkUtTENUQTFVTnVpcHpUb2tzaw?oc=5",
+       "title": "NH농협은행, 명예퇴직 조건 확대에 599명 퇴직",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "헬스케어N",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVaG8tSDVSbnFlSlFmdXUyTjZSa1FKeWptWWtiLXA0TDE5UEdnVWdhMHJHUUpLb2lSQ0J5bVlqVW9uTndiODdEWC1kck5nV2dzTmozMDkxQmZzeVBlVFZ2VU96WXFqV0U3T3EtckVJVXNFRkNP?oc=5",
+       "title": "NH농협은행, 희망퇴직 599명 확정…전년比 35.2% 급증",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01",
+     "id": "20270102-01"
+    },
+    {
+     "cat": "labor",
+     "importance": "high",
+     "company": "고용노동부",
+     "title": "개정 직업안정법 시행 및 구인광고 기재 기준 강화",
+     "body": "2026년 12월부터 시행된 개정 직업안정법에 따라 구인광고 시 근로조건 기재 및 검증 의무가 강화되었어요. 허위 광고나 조건 미기재 시 모니터링 대상이 돼요.",
+     "insight": "채용 브랜딩 차원뿐만 아니라 법적 리스크 방지를 위해 공고 내 급여, 근무지, 업무 내용 등을 명확히 기재하는 프로세스가 필수적이에요.",
+     "action": "현재 게시 중인 모든 채용 공고의 근로조건 기재 사항이 개정법 기준에 부합하는지 전수 점검해 보세요.",
+     "teams": [
+      "채용",
+      "노무·ER"
+     ],
+     "tags": [
+      "직업안정법",
+      "구인광고",
+      "채용준수"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/employment-security-act-amendment-job-posting-2026",
+       "title": "2026년 직업안정법 개정, 구인광고 기재 기준과 사업장 근로조건 관리 방안 2026년 12월 10일부터 개정 「직업안정법」이 시행되었습니다. 이번 개정으로 직업정보제공사업자의 구인광고 모니터링 및 검증... 202",
+       "date": "2027-01-02"
+      },
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/weekly-hr-news-2026-december-week-2",
+       "title": "2026년 12월 2주차 HR 소식 | 근로감독·일가정 양립·채용·산업안전 시프티 주간 HR 소식 - 12월 2주차 2026년 12월 2주차에는 장시간 노동 기획감독 결과와 산업단지 중소기업의 일·생활... 2026",
+       "date": "2027-01-02"
+      }
+     ],
+     "date": "2027-01-02",
+     "id": "20270102-03"
+    },
+    {
+     "cat": "work",
+     "importance": "high",
+     "company": "LG CNS",
+     "title": "LG CNS, 신입 채용에 '생성형 AI 평가' 전면 도입",
+     "body": "LG CNS가 세 자릿수 규모의 신입 채용을 진행하며 생성형 AI를 활용한 역량 평가를 도입했어요. AI가 지원자의 답변을 분석하여 직무 적합도를 판별해요.",
+     "insight": "대기업의 AI 채용 도입은 채용의 공정성과 효율성을 동시에 잡으려는 시도예요. 우리 그룹도 대규모 채용 시 AI 도구 활용을 검토할 시점이에요.",
+     "action": "현재 채용 프로세스 중 AI 평가 도구를 도입했을 때 효율이 가장 높을 단계를 분석해 보세요.",
+     "teams": [
+      "채용",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "AI채용",
+      "생성형AI",
+      "역량평가"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "매일경제 마켓",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Zb1N2RlIzYVBaTzhUNEgwOVVzbTBzR0ZZMVkwcVJ2dlZLSnpydnJoSzNORHRpaVlXa3ZHOThsUGtfSzkwbmVYeVpaRzh0TVpGd3c?oc=5",
+       "title": "LG CNS 신입채용에 '생성형 AI 평가'…세자릿수 인재 뽑는다",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01",
+     "id": "20270102-02"
+    },
+    {
+     "cat": "work",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "AI 에이전트 도입을 통한 업무 구조 혁신 가속화",
+     "body": "금융권과 IT 기업들이 단순 반복 업무를 넘어 직접 의사결정을 돕는 'AI 에이전트'를 도입하고 있어요. SK텔레콤과 우리은행 등은 AI를 통한 사업 구조 재편을 선언했어요.",
+     "insight": "AI가 실무를 대체함에 따라 구성원의 역할이 '실행'에서 '관리 및 질문'으로 변화하고 있어요. 이에 맞는 조직 구조와 평가 지표 설정이 필요해요.",
+     "action": "HR실 내 반복적인 데이터 취합 업무에 AI 에이전트를 시범 적용할 수 있는 영역을 찾아보세요.",
+     "teams": [
+      "인사기획",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "AI에이전트",
+      "업무혁신",
+      "AX"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "한스경제",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pYTktR3hueVdWS1FZRThHb0YtNE9VZnd4UG51bTNCXzNaWDhjM2dTSFQ5aWVZWDBHODc2U3ZEa2hGUnYxemdaX0g5ektxeXJEUlJXMnNMaEVWV0tnSGtzZk1KdjhUTnF6b3Jn?oc=5",
+       "title": "AI 투자 경쟁, 몸집보다 성과…에이전트가 산업 판도 바꾼다",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "글로벌경제신문",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xRHNvSGhfM2pJb1VoU0Z4RDlRRnVudVA4LV9rSTVRQUNzN3NkOUtpTjRQZTNwWE14UnlqNnRnSEJkVWZVUmV0Ui1aeFl3LTY3R3VmbGlaTEM1RGQ3MzgzZjJaOFBXbjJzekgxUtIBcEFVX3lxTE85cUVGNVFOY2o3WkM5U3FfN2F3YnNTcUNQMWJKM2ZBbkFWYXdTZ3V3eWU4S3c2dzFtRnVFdUs2b1R6MHFHd3hiX2ptNndRQ3VJTGpXQUVXYzJ2d1BnYWk5bnpQeHN5TXIzRUNjWGhmRXo?oc=5",
+       "title": "[신년특집] \"AI가 직접 일한다” 금융권 AI 에이전트 도입 속도전…보안·신뢰 과제",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "포쓰저널",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1udnBwMzBiZlcwZk9mUlhZb0tTQzVseDdSaFo5aWVNdXBJeS1nZmVSNGNPSzRpSVo0U0RsUS1Dd1RZb2tpM3NOMkN2aUxkQ01BQmNuSVdVejdFOXpOSzRpa3lDZw?oc=5",
+       "title": "재계 신년사 관통한 AI…기업 작동 원리까지 바꾼다",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "뉴스밸류",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsdi1nUHBiNkVGZWhwa1JXUGo4dktXR01vVE5BV3hCUTA2elJSLTQ3aW03YVhLMHRKcGtUTmFmZnVJVDF0dzdkUndXUmJEUWhoWEFZc3hMRkh4akR2dDNpM09jLW1qaGIzanc?oc=5",
+       "title": "[심층분석] SK텔레콤, 2027년 AI 사업화 원년 선언…통신 AX·AI 데이터센터로 성장구조 재편",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01",
+     "id": "20270102-04"
+    },
+    {
+     "cat": "market",
+     "importance": "mid",
+     "company": "업계 전반",
+     "title": "2027년 구직자 희망 연봉 상승 및 대기업 선호 뚜렷",
+     "body": "2027년 구직자들의 평균 희망 연봉은 4,560만 원으로 조사되었으며, 수시 채용 확산에 따라 AI 툴 활용 능력을 이력서에 기재하는 경향이 늘고 있어요.",
+     "insight": "구직자들의 기대 연봉이 높아짐에 따라 커넥트웨이브만의 차별화된 EVP(인재 가치 제안)와 복지 혜택을 강조하여 우수 인재를 유인해야 해요.",
+     "action": "우리 그룹의 연봉 밴드와 시장 희망 연봉 간의 격차를 분석하고, 채용 공고에 AI 활용 역량 우대 사항을 반영해 보세요.",
+     "teams": [
+      "채용"
+     ],
+     "tags": [
+      "희망연봉",
+      "채용트렌드",
+      "EVP"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "지디넷코리아",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CanNrOTY1c0U0ZGlCOEQycklzUzZUdjlQeUxFM3A5NWVidEhQYlJySEZrQTZ2YkhzMjdjY01kNEpFS0g0WGZaLXJCLXl5bVU5elNFSEdB?oc=5",
+       "title": "새해 구직자 희망연봉 4560만원...마지노선은 4220만원",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "재경일보",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9peTAyRVk5ZVNsZXVUaUJvNThBc0N5QTRuX2xWYTVNTlVqcHZ0QVQ3TWRhaW1FYThSaUhxcFAxUTJqNTZSRVdTeGpIZw?oc=5",
+       "title": "2027년 구직자 희망연봉 4,560만원…대기업 선호",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "위런치",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKU3pyclN3TTBXeDQyaDdaclMxbkdFd21sYnVlZjUxbXR6MkgtWXowdDNYLXFudWFDTFp5NmFjVnNCMHp6SzIzN24yMDhPSVZ2UEFISThvaFMxT0pzb0hPZ2ItaFc?oc=5",
+       "title": "채용공고에 '클로드·제미나이' 늘었다…2027 구직자, AI 툴 경험을 이력서에 어떻게 쓰나",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01",
+     "id": "20270102-06"
+    },
+    {
+     "cat": "labor",
+     "importance": "mid",
+     "company": "고용노동부",
+     "title": "임금·퇴직금 체불 법정형 상향 및 지급 관리 주의",
+     "body": "임금 및 퇴직금 체불 시 법정형 상한이 5년 이하 징역 또는 5천만 원 이하 벌금으로 대폭 강화되었어요. 또한 명의 대여 사업주도 체불 책임을 피할 수 없다는 판결이 나왔어요.",
+     "insight": "퇴직금 지급 기일 준수 및 정산 기준의 정확성이 더욱 중요해졌어요. 특히 수습 해고나 계약 종료 시 금품 청산 절차를 철저히 관리해야 해요.",
+     "action": "퇴직금 및 각종 수당의 지급 프로세스를 점검하고, 지급 기일(14일 이내) 준수 여부를 상시 모니터링하세요.",
+     "teams": [
+      "보상·복리후생",
+      "노무·ER"
+     ],
+     "tags": [
+      "임금체불",
+      "퇴직금",
+      "근로기준법"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "시프티 블로그",
+       "url": "https://shiftee.io/ko/blog/article/wage-severance-arrears-2026",
+       "title": "2026년 임금·퇴직금 체불 법정형 상향, 사업주가 점검할 지급기일과 정산 기준 임금·금품과 퇴직급여 체불의 법정형 상한이 3년 이하 징역 또는 3천만 원 이하 벌금에서 5년 이하 징역 또는 5천만 원 이하... 2",
+       "date": "2027-01-02"
+      },
+      {
+       "name": "로톡",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FZEJ2bU54bXU1V2xSaWxKUlotSFlPbW5kejNlNVc1OURiUlFJTHNDbGtOTEVYd2d3TnpPZ3VuZXJzMGxYdF9vQm5kcUpjaFVwTk9DaFlVbw?oc=5",
+       "title": "명의만 빌려준 사장님, 임금체불 책임 못 피합니다",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-02",
+     "id": "20270102-05"
+    },
+    {
+     "cat": "ecom",
+     "importance": "mid",
+     "company": "네이버",
+     "title": "네이버, AI 물류 스타트업 '딜리버스' 인수",
+     "body": "네이버가 AI 기반 물류 스타트업 '딜리버스'를 인수하며 새벽배송 고도화에 나섰어요. 물류와 AI 기술의 결합을 통해 배송 효율을 극대화할 계획이에요.",
+     "insight": "동종 업계인 네이버의 물류 강화는 우리 그룹의 '몰테일', '스윗트래커' 서비스와 경쟁 관계에 있어요. 관련 분야의 핵심 인재 확보 경쟁이 치열해질 것으로 보여요.",
+     "action": "물류 AI 및 라스트마일 기술 인력의 시장 동향을 파악하고 핵심 인력 리텐션 방안을 검토해 보세요.",
+     "teams": [
+      "인사기획",
+      "채용"
+     ],
+     "tags": [
+      "네이버",
+      "물류AI",
+      "M&A"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "위런치",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYUm80Wm1ySG9Mazh5ZC1WUW9LNThqdWVYVnU4OThuMjlVX2UyZVAxRjA5ODZnWVpaWXpSQll4WlN4eVM4Ri1zT2FIUGpWejlwNUJwVmhxX2dHOUZmdHhsQWdWT24?oc=5",
+       "title": "네이버, AI 물류 스타트업 ‘딜리버스’ 인수…N배송 새벽배송 고도화",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01",
+     "id": "20270102-07"
+    },
+    {
+     "cat": "trend",
+     "importance": "mid",
+     "company": "금융감독원",
+     "title": "기업공시 개편: 임원 보수 퇴직금 제외 및 육아휴직 공시",
+     "body": "2027년 1월부터 기업공시 서식이 개편되어 임원 보수 산정 시 퇴직금이 제외되고, 육아휴직 사용률 및 복직 후 근속 비율 공시가 신설·강화돼요.",
+     "insight": "가족친화적 경영 지표가 대외적으로 투명하게 공개됨에 따라, 육아휴직 장려 및 복직 지원 프로그램이 기업 평판에 직접적인 영향을 미치게 돼요.",
+     "action": "우리 그룹사의 육아휴직 사용 현황과 복직 후 유지율 데이터를 미리 점검하고 개선책을 마련해 보세요.",
+     "teams": [
+      "인사기획",
+      "보상·복리후생"
+     ],
+     "tags": [
+      "기업공시",
+      "육아휴직",
+      "ESG"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "보험저널",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0c25PdGU1OVRJQ2JIaFNfYVh5TWlnNEp2aDNDUGxOd3JrSTMwb01lU3ZzZVhNMnlTT3N5dXhDVkdDdWM3MURldXppU0lzek9KRmJsdk5ld1FuR01weFpfX1JEcmFDckZsaFRiU0owNA?oc=5",
+       "title": "임원 보수 ‘퇴직금 제외’·육아휴직 근속비율 신설···내년 1월 기업공시 대개편",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01",
+     "id": "20270102-08"
+    },
+    {
+     "cat": "work",
+     "importance": "low",
+     "company": "앤스로픽",
+     "title": "Claude(클로드) 개인정보 유출 논란 및 보안 주의",
+     "body": "앤스로픽이 AI 대화 제목을 외부 업체에 넘긴 사실이 드러나 논란이 되고 있어요. 또한 클로드 데스크톱 앱에서 지문 수집 도구가 발견되어 업데이트가 권고되었어요.",
+     "insight": "사내에서 생성형 AI 도구를 사용할 때 민감한 인사 정보나 내부 기밀이 유출되지 않도록 보안 가이드를 지속적으로 교육해야 해요.",
+     "action": "임직원 대상 생성형 AI 사용 보안 가이드를 배포하고, 최신 버전 업데이트를 공지하세요.",
+     "teams": [
+      "인사기획",
+      "조직문화·HRD"
+     ],
+     "tags": [
+      "Claude",
+      "AI보안",
+      "개인정보"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUpCN3FkTUtJSy1MTHVKOWh5TzhteTFBVnUzNXpIS3N3djVXR1FSUHJFX08zd1RVN2dabTctdHdsMnJOREpmc3VWTDF4SXAxbXJ2dktqWV9Yb01EYnNIdkFoT0pkUmViTU1fN29ZNkVibE1jc0FHNy1PWHc3YmdQUzV6bw?oc=5",
+       "title": "앤스로픽, 2년 반 동안 AI 대화 제목 외부 업체에 넘겨…잇따르는 개인정보 논란",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "디지털포커스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tU2pfVHhmbUJNaEV4ZkxpT2JDOGZyVVdIRWlYVUVPckFHV3V2enBURzBVMG9ubFQzcGFUREJBeWhOMzRFNVpydFVELWFzb0Zhc0ZXUjQxZE5HTXVROTRCQVFDbmN1cVlkWUtEamJrRC0?oc=5",
+       "title": "클로드 데스크톱서 두 번째 기기 지문 수집 도구 발견, 업데이트 필요",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01",
+     "id": "20270102-09"
+    },
+    {
+     "cat": "labor",
+     "importance": "low",
+     "company": "고용노동부",
+     "title": "안전일터 포상금 제도 및 산재 예방 강화",
+     "body": "고용노동부가 일터의 위험 요인을 신고하면 최대 500만 원을 지급하는 '안전일터 포상금' 기준을 확정했어요. 산재 감축을 위한 국민 참여형 감시가 강화돼요.",
+     "insight": "물류 센터(몰테일 등)를 운영하는 그룹사 특성상 현장 안전 관리에 대한 구성원의 자발적 신고나 외부 감시가 늘어날 수 있어요.",
+     "action": "물류 사업장 내 안전 점검을 강화하고, 내부 신고 채널을 활성화하여 선제적으로 위험 요인을 제거하세요.",
+     "teams": [
+      "노무·ER"
+     ],
+     "tags": [
+      "산업안전",
+      "안전일터포상금",
+      "산재예방"
+     ],
+     "our_group": false,
+     "sources": [
+      {
+       "name": "의회신문",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xazh6MWZBaUJwOHBENjN3NFl1cUwwR3JZX0pod0pDRV9EZ1RlMUw2UkwxUGZ5WmF2QkRSWFNUNVZMdXN1RW9PdzlkdzFVNVBDQmVtZmlSUWFwaVNQWmR3NDBwaWhIb1lr0gFsQVVfeXFMTnZsejlTRTNESHkxODdQbjAyMGp4YTdJel9jSFR0MElZQVRuazI1cHhreGpPTmVwOFdkVEl2eGMtZ19hQXhnZng2RmxsTE9VYUNDdUdDb2Z5eDlxMmVoeVpQY3NTbWRJQkdEM3kx?oc=5",
+       "title": "고용노동부, 일터 위험 신고하면 최대 500만 원…‘안전일터 포상금’ 세부 기준 확정 수순",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "YTN",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zVV9yX3hybWZKQjByNVlfU19mNUhZNndCX2FsM3dVVzlMeVZTWkJJbjVHOXdJNkpfdk5JNVJUMS1sT1RFUFlDdUZqaEd6UzZrSlFvVHpTY3lWOWVRNUdfYkVlTTRoa2tYTG1EeTYxa0NvRnY0TWc?oc=5",
+       "title": "산재 위험 국민이 감시...신고하면 포상금",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01",
+     "id": "20270102-11"
+    },
+    {
+     "cat": "market",
+     "importance": "low",
+     "company": "블록(Block)",
+     "title": "글로벌 핀테크 '블록', 4000명 이상 감원 계획",
+     "body": "잭 도시가 이끄는 핀테크 기업 블록이 비용 절감을 위해 4,000명 이상의 인력을 감축할 계획이라고 밝혔어요. 글로벌 IT 인력의 시장 유입이 예상돼요.",
+     "insight": "글로벌 플랫폼 기업 출신의 개발 및 기획 인력을 확보할 수 있는 기회일 수 있으나, 국내 유입 가능성을 타진해 볼 필요가 있어요.",
+     "action": "해외 인재 채용 파이프라인이 있다면 해당 기업 출신 인재를 서칭 리스트에 포함해 보세요.",
+     "teams": [
+      "채용"
+     ],
+     "tags": [
+      "구조조정",
+      "핀테크",
+      "해외인재"
+     ],
+     "our_group": false,
+     "talent": {
+      "level": "high",
+      "signal": "대규모 전사 감원 — 글로벌 핀테크 역량 인력 유입 예상"
+     },
+     "sources": [
+      {
+       "name": "토큰포스트",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DQXpvd3VJTl9Jdm9aRzF3X0lsMVRFSlpfOXlzUTVUc01qSEcwcTczZjBqUmVvclB5QVczMFdmSFdsWGx5T2ctOFI0SXFCWW1E0gFWQVVfeXFMUDdNcDBHa2ZzZ0tCTzJnS0ZYMXlZaFU4ZUljWVVURnRKLU5FOVZvYlRObEN0QjA5NWdUVmd5STlvVWhnaWdFZzE3WkdQX0NHeTZoZ3RBekE?oc=5",
+       "title": "中 생성형 AI 이용자 7억명…블록 4000명 넘게 감축 계획",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01",
+     "id": "20270102-10"
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "window_days": 1,

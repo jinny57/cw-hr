@@ -1,8 +1,537 @@
 {
  "meta": {
-  "updated": "2027-01-01T11:50+09:00"
+  "updated": "2027-01-02T00:22+09:00"
  },
  "reports": [
+  {
+   "date": "2027-01-02",
+   "article_count": 122,
+   "engine": "gemini-3.8-flash",
+   "headline": "AI 공포 속 글로벌 기술 공고는 19% 증가했고 국내 SW 몸값은 일 43만 원을 돌파했어요",
+   "summary": [
+    "글로벌 테크 업계는 대규모 감원과 신입 채용 축소 속에서도 기술직 공고가 19% 증가하며 양극화가 심화되고 있어요",
+    "국내 SW 기술자 일평균 임금이 43만 5,000원에 달하고 월평균 900만 원에 육박하며 시니어 확보 비용이 커졌어요",
+    "빅테크는 사내 AI 전환과 함께 재배치·감원을 진행 중이며 FDE 및 레드팀 보안 인력 수요는 급증하고 있어요"
+   ],
+   "numbers": [
+    {
+     "value": "19%",
+     "label": "2026년 글로벌 기술기업 채용 공고 증가율",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LODRkdUFocm5EY1dDR25DNHNydDZvZVAxRFRKTkI4SDd6VlhYUlplZmFtYk9kQ2EzX1pvZmg4YzRvTUk0aV9MZVJrZ2pYamhUNVhrT0hMNFpJUkt0SWNDQVAxOGFGZ1BYY3U4cUdsbnlqM2ExNkE?oc=5",
+       "title": "AI Panic vs. Reality: Global Tech Job Openings Defy Expectations, Up More Than 19% in 2026",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "디지털투데이",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40ZmZYTnFzY0RWNllzaEFRLU9JSzkwWXJCS2I1R0xGWWplU2t2N0tzY0RjbXhnVm1rR2NFZkk4aF94NHBEYnF5bGVPNHcxb2N0b3ZxVmNnTlZhMW0yS21XeElncHNrYndFVkNKZVo4T2Jpc2s?oc=5",
+       "title": "AI가 일자리 없앤다더니…2026년 기술기업 채용 공고 19% 늘어",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "value": "435,000원",
+     "label": "국내 SW 기술자 일평균 임금",
+     "dir": "up",
+     "sources": [
+      {
+       "name": "Seoul Economic Daily",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblBwT0VFVjVCM2N5dWc1ZFNtZ0RKa21LWHk5ZHJLaWY4ZnhDdmw2bkVfWjNYclBhRWJfb2FlQUhFZ0ljUTU4TmYtOE9nQmdUNWFaSTBIcWJCY3JWVVZBZ1Nsd285TnhMdkJvcExDMVpEaGN2N2lPbFRsaVRWUnFkM2tjbUliVDVLd0VEZUEwcmEyTGkwbmlxMkI5aGk3V2ZIR0V3VnZn?oc=5",
+       "title": "Korea Software Engineers' Pay Tops 435,000 Won a Day in AI Era",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "서울경제",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZWnBYVzNkWmd3UnBvdEpCRzJsQ1c0QjRQZVItb3Z5WlhiWWxfN1NNN3FSSnRGZGwxaktOYnh5ZWJHVzNiMnVSSWRvY2JwSmQ0ZkHSAVNBVV95cUxNNmxlZlFwWkUwMXlpS2M2ckpUQk1iS0J5aEJKbUJ6LXQtYU16ejNGanhOWVYxcXNncWl1WWpDbm4xcVBGbjdwSWlBbDVfZGtCd2U1VQ?oc=5",
+       "title": "“하루 43만 5000원”…AI 시대 높아지는 SW 전문인력 몸값",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "value": "184명",
+     "label": "Broadcom 실리콘밸리 감원 규모",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "www.techtimes.co.uk",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkEwY2hKMTJMZ0pfbkE3VGNSVFFRczVuQlRoMGxzZFUyQUlZZTZVUDY0ZksyNDZYaHBZR2VZUEFFR21rbE9vaG51QjUxRTVkN3gzeWI1V1d3NTBmV1FZNk9Camh4MUZqUVhnbWI1ek9aQVRuODRRcjdaamFPUEFsRC1PbEZHZw?oc=5",
+       "title": "Tech Layoffs Hit Silicon Valley Again as Broadcom Plans 184 Job Cuts and Vanta Axes 16% of Staff",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "value": "16%",
+     "label": "Vanta 인력 감축 비율",
+     "dir": "down",
+     "sources": [
+      {
+       "name": "www.techtimes.co.uk",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkEwY2hKMTJMZ0pfbkE3VGNSVFFRczVuQlRoMGxzZFUyQUlZZTZVUDY0ZksyNDZYaHBZR2VZUEFFR21rbE9vaG51QjUxRTVkN3gzeWI1V1d3NTBmV1FZNk9Camh4MUZqUVhnbWI1ek9aQVRuODRRcjdaamFPUEFsRC1PbEZHZw?oc=5",
+       "title": "Tech Layoffs Hit Silicon Valley Again as Broadcom Plans 184 Job Cuts and Vanta Axes 16% of Staff",
+       "date": "2027-01-01"
+      }
+     ]
+    }
+   ],
+   "layoffs": [
+    {
+     "company": "Broadcom",
+     "kind": "감원",
+     "size": "184명",
+     "pct": "",
+     "note": "실리콘밸리 사업장에서 184명 규모의 인력 감축을 계획했어요",
+     "sources": [
+      {
+       "name": "www.techtimes.co.uk",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkEwY2hKMTJMZ0pfbkE3VGNSVFFRczVuQlRoMGxzZFUyQUlZZTZVUDY0ZksyNDZYaHBZR2VZUEFFR21rbE9vaG51QjUxRTVkN3gzeWI1V1d3NTBmV1FZNk9Camh4MUZqUVhnbWI1ek9aQVRuODRRcjdaamFPUEFsRC1PbEZHZw?oc=5",
+       "title": "Tech Layoffs Hit Silicon Valley Again as Broadcom Plans 184 Job Cuts and Vanta Axes 16% of Staff",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "company": "Vanta",
+     "kind": "감원",
+     "size": "",
+     "pct": "16%",
+     "note": "보안 유니콘 Vanta가 전체 직원의 16%를 감원했어요",
+     "sources": [
+      {
+       "name": "www.techtimes.co.uk",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkEwY2hKMTJMZ0pfbkE3VGNSVFFRczVuQlRoMGxzZFUyQUlZZTZVUDY0ZksyNDZYaHBZR2VZUEFFR21rbE9vaG51QjUxRTVkN3gzeWI1V1d3NTBmV1FZNk9Camh4MUZqUVhnbWI1ek9aQVRuODRRcjdaamFPUEFsRC1PbEZHZw?oc=5",
+       "title": "Tech Layoffs Hit Silicon Valley Again as Broadcom Plans 184 Job Cuts and Vanta Axes 16% of Staff",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "company": "IBM",
+     "kind": "조직개편",
+     "size": "",
+     "pct": "",
+     "note": "직원들에게 재배치하지 않으면 사직하라는 최후통첩을 전달했어요",
+     "sources": [
+      {
+       "name": "Gujarat Samachar",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlV4VEUtYjBMWU1mZG9ZM1hvek55WDlrS1ZzTWZhZlBhTkRkVWpKTUFNbS1QeDZvREVyNFJjRHFNRHBic0NnZUg0YmtPX210UGFwYUJ6ZTVFbnlHOHJ1M1VtSWRHUXl4QVQ4ZEk4cXJENExOUzJvNk1xNjFLUVdZWXdhMVR6T2V4UXl2dks2NkFxUUtlYWFnWTFqUWdqRTlLTHIzZ2dKM0gydTE3dmx5bTJ2SU4tMVdmdGhlNkdhLW92TmJEVlducTdPb1hJOVBWNzNvMW5tT0JHcWNUdkZYa3dnRE82Q0k3Y0FMWEJB?oc=5",
+       "title": "IBM Tells Employees, Including Indians, to Relocate or Resign; Microsoft Offers Paid Exit Packages",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "Free Press Journal",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclpmeG9MR2NUZVkwUXpQRW1BdXBPS0U5V1hLcmpCRnBFZXc1bU9pZmtLQXBvTXpWd2dhclpZVVYtZi1iWHNwd1VMdjRRUnpqYTJkWEF4eTZtOFhnUDNTSzVEYzR0U3E0ZVVjS0hnUXJ0b05ZVEZUb21jMWpvR2YtQ3IxTThCOXRHSTBQV0xaQ1gwRjZXbHRlWUZEQmYwby1fU3BLTkhhTXBHQl8tTXFBOVN1UzlEQ1pneEtWMHZJRWEyOE1Ob2tGcGE4aEFLT1J2UFo5VVdVMmZIUEFtOU5GQTk4RdIB6AFBVV95cUxOMVNGTU9vc2pFRk9tdzhmUXZRNmszNVVoZUtYYXZNblRzbWxtY2xwdFUtQ1hEQkNlNHFaVTFhUWh6eWhJTVp2dTgxdFRJVEFHWnNKeWlZUjA0VzNTa2x1MmR4alFZUE0yLXM2bnp1OFd5TVM5ZjZ4RUFVZy1oMmctbkZ2eS1pZ1dEMDMxRURVTTdFUWs5SEFNaDQxTnlPS0RMcWNrNlpXS2Jadkt6VVh2Y3ByRlNuSHlPSWtBVXVBeGN6R2ZnOVYxU1pJRXpYa2gyTm9KSzFrUW9wVnd3UnhfNWhoM3RqOEhY?oc=5",
+       "title": "IBM’s ‘Relocate Or Resign’ Ultimatum, Microsoft’s Voluntary Exit Comes Into Effect On Dec 31;",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "company": "Microsoft",
+     "kind": "자발적 퇴직",
+     "size": "",
+     "pct": "",
+     "note": "연말을 기점으로 유급 희망퇴직 패키지를 시행하기로 했어요",
+     "sources": [
+      {
+       "name": "Gujarat Samachar",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlV4VEUtYjBMWU1mZG9ZM1hvek55WDlrS1ZzTWZhZlBhTkRkVWpKTUFNbS1QeDZvREVyNFJjRHFNRHBic0NnZUg0YmtPX210UGFwYUJ6ZTVFbnlHOHJ1M1VtSWRHUXl4QVQ4ZEk4cXJENExOUzJvNk1xNjFLUVdZWXdhMVR6T2V4UXl2dks2NkFxUUtlYWFnWTFqUWdqRTlLTHIzZ2dKM0gydTE3dmx5bTJ2SU4tMVdmdGhlNkdhLW92TmJEVlducTdPb1hJOVBWNzNvMW5tT0JHcWNUdkZYa3dnRE82Q0k3Y0FMWEJB?oc=5",
+       "title": "IBM Tells Employees, Including Indians, to Relocate or Resign; Microsoft Offers Paid Exit Packages",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "Free Press Journal",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclpmeG9MR2NUZVkwUXpQRW1BdXBPS0U5V1hLcmpCRnBFZXc1bU9pZmtLQXBvTXpWd2dhclpZVVYtZi1iWHNwd1VMdjRRUnpqYTJkWEF4eTZtOFhnUDNTSzVEYzR0U3E0ZVVjS0hnUXJ0b05ZVEZUb21jMWpvR2YtQ3IxTThCOXRHSTBQV0xaQ1gwRjZXbHRlWUZEQmYwby1fU3BLTkhhTXBHQl8tTXFBOVN1UzlEQ1pneEtWMHZJRWEyOE1Ob2tGcGE4aEFLT1J2UFo5VVdVMmZIUEFtOU5GQTk4RdIB6AFBVV95cUxOMVNGTU9vc2pFRk9tdzhmUXZRNmszNVVoZUtYYXZNblRzbWxtY2xwdFUtQ1hEQkNlNHFaVTFhUWh6eWhJTVp2dTgxdFRJVEFHWnNKeWlZUjA0VzNTa2x1MmR4alFZUE0yLXM2bnp1OFd5TVM5ZjZ4RUFVZy1oMmctbkZ2eS1pZ1dEMDMxRURVTTdFUWs5SEFNaDQxTnlPS0RMcWNrNlpXS2Jadkt6VVh2Y3ByRlNuSHlPSWtBVXVBeGN6R2ZnOVYxU1pJRXpYa2gyTm9KSzFrUW9wVnd3UnhfNWhoM3RqOEhY?oc=5",
+       "title": "IBM’s ‘Relocate Or Resign’ Ultimatum, Microsoft’s Voluntary Exit Comes Into Effect On Dec 31;",
+       "date": "2027-01-01"
+      }
+     ]
+    }
+   ],
+   "hiring": [
+    {
+     "company": "Turing",
+     "role": "AI 레드팀 사이버보안 전문가",
+     "note": "LLM 레드팀 수요 급증으로 글로벌 AI 보안 전문가를 3개 티어로 적극 채용해요",
+     "sources": [
+      {
+       "name": "Howl.Link",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81QmxZTzlhcTM1OGJGZGRQRHQ1Yk8tTlZSVlZBcVZNYjZLVm9La3pheGVmZTFrTzFDaFRn?oc=5",
+       "title": "Turing Recruits Global AI-Savvy Cybersecurity Experts Across Three Tiers as LLM Red-Teaming Demand Surges + Video",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "company": "Nvidia",
+     "role": "최고 준법 감시 책임자(CCO)",
+     "note": "규제 및 규정 준수 강화를 위해 CCO 채용에 나섰어요",
+     "sources": [
+      {
+       "name": "Fast Company Middle East",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEhiN3otOWxkRVlEOHFEV3BXSHJ2MldGdkFrY3ZuNVZmbWg5Rld0U2Y1a2t2QWpWcVlPN0dTaF81Wjh0bjhYUDU4ckE4YWV1VldfeFRXOFYzUy1kOWMyYU43UXd6VjIybHhsNjEtUHlxeHlhalEtMkRKX1FjSmQ2RlNkc25tX3F2Y1ZWX3ZKWU1yZ3pRdk9KS0Jldndrd004MUJSWldadXpGdw?oc=5",
+       "title": "Nvidia is hiring a chief compliance officer. Is it too little, too late?",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "company": "Sphere Defense",
+     "role": "시니어 임베디드 소프트웨어 엔지니어",
+     "note": "국방 테크 분야에서 시니어 임베디드 개발자를 채용 중이에요",
+     "sources": [
+      {
+       "name": "DroneXL",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjZ5QnJzSGJUR1BsTWpvS0Z6N1VlU2hDYk9DNy1BVVZVYWxqRmxlSkV1eXdrNU50cnZDU1NNQ1MwcjVfQ3ZLWVp6dmxDYU1VcTdLaEc0R1h6LVhsSFBnbDZBbk1NNDBhb1lqcEtjWktDV3hvVmhkRWFjQlN1TjB1MUY2Z2N4RzZILXZQejAwMFQ2cC0xQVE?oc=5",
+       "title": "Sphere Defense Is Hiring a Senior Embedded Software Engineer",
+       "date": "2027-01-01"
+      }
+     ]
+    }
+   ],
+   "roles": {
+    "up": [
+     {
+      "name": "Forward Deployed Engineer (FDE)",
+      "why": "고객 현장 맞춤형 AI 구현 수요가 지속적으로 증가하고 있어요"
+     },
+     {
+      "name": "AI 레드팀 및 보안 전문가",
+      "why": "LLM 취약점 검증과 AI 보안 위협 대응 수요가 커졌어요"
+     }
+    ],
+    "down": [
+     {
+      "name": "주니어 개발자",
+      "why": "AI 도구 도입으로 주니어 채용 축소 및 임금 격차가 확대됐어요"
+     }
+    ]
+   },
+   "korea": [
+    {
+     "company": "국내 SW 엔지니어링 업계",
+     "note": "SW 기술자 하루 노임 단가가 43만 5,000원을 기록하고 월평균 900만 원에 육박했어요",
+     "sources": [
+      {
+       "name": "Seoul Economic Daily",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblBwT0VFVjVCM2N5dWc1ZFNtZ0RKa21LWHk5ZHJLaWY4ZnhDdmw2bkVfWjNYclBhRWJfb2FlQUhFZ0ljUTU4TmYtOE9nQmdUNWFaSTBIcWJCY3JWVVZBZ1Nsd285TnhMdkJvcExDMVpEaGN2N2lPbFRsaVRWUnFkM2tjbUliVDVLd0VEZUEwcmEyTGkwbmlxMkI5aGk3V2ZIR0V3VnZn?oc=5",
+       "title": "Korea Software Engineers' Pay Tops 435,000 Won a Day in AI Era",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "서울경제",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZWnBYVzNkWmd3UnBvdEpCRzJsQ1c0QjRQZVItb3Z5WlhiWWxfN1NNN3FSSnRGZGwxaktOYnh5ZWJHVzNiMnVSSWRvY2JwSmQ0ZkHSAVNBVV95cUxNNmxlZlFwWkUwMXlpS2M2ckpUQk1iS0J5aEJKbUJ6LXQtYU16ejNGanhOWVYxcXNncWl1WWpDbm4xcVBGbjdwSWlBbDVfZGtCd2U1VQ?oc=5",
+       "title": "“하루 43만 5000원”…AI 시대 높아지는 SW 전문인력 몸값",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "파이낸셜뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mX3RkRHUzblVXcDhYalVYeGR6WHMyM2N2WVpxaHRSNXFQZjZ0Wl8xWm5OY01RNWx6ak5tT0VFeGpDRk1jZVhmYVVUMGFpZmEzTXZWZnpDVkFsdw?oc=5",
+       "title": "AI가 개발자 대체한다더니…SW 기술자 월평균임금 900만원 육박",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "company": "국내 보안 업계",
+     "note": "AI 보안 시대를 맞아 2027년 1월 인재 확보전에 돌입했어요",
+     "sources": [
+      {
+       "name": "보안뉴스",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vOGJ2YjROQmRyLUNqU09FUGotTU1rX0FCUmlZdDBJWXpYYnpvRzM1aGw1V1paTm9GX3RlTEhlQmlKZnROcTRMT0tqRi1Sa0s1dE5zcVozRjVLenVmRDJlV3ZCQ1pVRWo3bWlN?oc=5",
+       "title": "AI 보안 시대 여는 2027 인재 확보전, 2027년 1월 보안업계 인재채용 정보",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "company": "국내 IT 채용 시장",
+     "note": "채용공고 내 클로드·제미나이 등 AI 툴 활용 역량 요구가 늘고 공채가 축소되고 있어요",
+     "sources": [
+      {
+       "name": "머스트 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MWmhsUFRWVW5WZzlpLTk3UnJ6QXZrR2pJZEFXOHo0ZVBkUVJmNmhXYXg5MUt0d1ZJZnd2SFRUOERLLVhkaUpKd042TDJNNENVczFnS3J3?oc=5",
+       "title": "공채의 종말과 AI의 부상… 2026년 채용 시장 결산 및 향후 전망",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "위런치",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKU3pyclN3TTBXeDQyaDdaclMxbkdFd21sYnVlZjUxbXR6MkgtWXowdDNYLXFudWFDTFp5NmFjVnNCMHp6SzIzN24yMDhPSVZ2UEFISThvaFMxT0pzb0hPZ2ItaFc?oc=5",
+       "title": "채용공고에 '클로드·제미나이' 늘었다…2027 구직자, AI 툴 경험을 이력서에 어떻게 쓰나",
+       "date": "2027-01-01"
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "t20270102-01",
+     "region": "korea",
+     "importance": "high",
+     "company": "국내 IT 업계",
+     "title": "국내 SW 기술자 일평균 임금 43만 5,000원 돌파, 월 900만 원 육박",
+     "body": "국내 소프트웨어 기술자의 하루 평균 노임 단가가 43만 5,000원을 넘어섰고 월평균 임금도 900만 원에 육박했어요. AI 도입 확산에도 불구하고 숙련된 고급 개발자에 대한 현장 수요와 몸값은 꾸준히 오르고 있어요.",
+     "insight": "시니어 엔지니어 채용 시 기존 연봉 테이블로는 경쟁이 어려울 수 있어요. 커넥트웨이브의 핵심 플랫폼(다나와/에누리) 고도화를 위해 유연한 보상 체계와 기술 중심 문화를 어필해야 해요.",
+     "tags": [
+      "국내채용",
+      "SW임금",
+      "개발자처우"
+     ],
+     "sources": [
+      {
+       "name": "Seoul Economic Daily",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblBwT0VFVjVCM2N5dWc1ZFNtZ0RKa21LWHk5ZHJLaWY4ZnhDdmw2bkVfWjNYclBhRWJfb2FlQUhFZ0ljUTU4TmYtOE9nQmdUNWFaSTBIcWJCY3JWVVZBZ1Nsd285TnhMdkJvcExDMVpEaGN2N2lPbFRsaVRWUnFkM2tjbUliVDVLd0VEZUEwcmEyTGkwbmlxMkI5aGk3V2ZIR0V3VnZn?oc=5",
+       "title": "Korea Software Engineers' Pay Tops 435,000 Won a Day in AI Era",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "서울경제",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZWnBYVzNkWmd3UnBvdEpCRzJsQ1c0QjRQZVItb3Z5WlhiWWxfN1NNN3FSSnRGZGwxaktOYnh5ZWJHVzNiMnVSSWRvY2JwSmQ0ZkHSAVNBVV95cUxNNmxlZlFwWkUwMXlpS2M2ckpUQk1iS0J5aEJKbUJ6LXQtYU16ejNGanhOWVYxcXNncWl1WWpDbm4xcVBGbjdwSWlBbDVfZGtCd2U1VQ?oc=5",
+       "title": "“하루 43만 5000원”…AI 시대 높아지는 SW 전문인력 몸값",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "파이낸셜뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mX3RkRHUzblVXcDhYalVYeGR6WHMyM2N2WVpxaHRSNXFQZjZ0Wl8xWm5OY01RNWx6ak5tT0VFeGpDRk1jZVhmYVVUMGFpZmEzTXZWZnpDVkFsdw?oc=5",
+       "title": "AI가 개발자 대체한다더니…SW 기술자 월평균임금 900만원 육박",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01"
+    },
+    {
+     "id": "t20270102-00",
+     "region": "global",
+     "importance": "high",
+     "company": "글로벌 테크 업계",
+     "title": "AI 일자리 대체 우려 속 2026년 기술기업 채용 공고 19% 급증",
+     "body": "AI가 일자리를 빼앗을 것이라는 우려와 달리 2026년 글로벌 기술기업의 채용 공고는 19% 이상 늘어났어요. 기업들이 기술 체질을 AI 중심으로 전환하면서 관련 핵심 기술 인력에 대한 소싱 경쟁은 여전히 치열하게 전개되고 있어요.",
+     "insight": "채용 시장이 얼어붙은 것이 아니라 요구 역량이 재편되는 중이에요. 다나와·메이크샵 플랫폼 개발 시 LLM과 클라우드 아키텍처를 다룰 수 있는 전문 인재 풀 확보에 속도를 내야 해요.",
+     "tags": [
+      "채용동향",
+      "테크채용",
+      "글로벌"
+     ],
+     "sources": [
+      {
+       "name": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LODRkdUFocm5EY1dDR25DNHNydDZvZVAxRFRKTkI4SDd6VlhYUlplZmFtYk9kQ2EzX1pvZmg4YzRvTUk0aV9MZVJrZ2pYamhUNVhrT0hMNFpJUkt0SWNDQVAxOGFGZ1BYY3U4cUdsbnlqM2ExNkE?oc=5",
+       "title": "AI Panic vs. Reality: Global Tech Job Openings Defy Expectations, Up More Than 19% in 2026",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "디지털투데이",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40ZmZYTnFzY0RWNllzaEFRLU9JSzkwWXJCS2I1R0xGWWplU2t2N0tzY0RjbXhnVm1rR2NFZkk4aF94NHBEYnF5bGVPNHcxb2N0b3ZxVmNnTlZhMW0yS21XeElncHNrYndFVkNKZVo4T2Jpc2s?oc=5",
+       "title": "AI가 일자리 없앤다더니…2026년 기술기업 채용 공고 19% 늘어",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01"
+    },
+    {
+     "id": "t20270102-02",
+     "region": "global",
+     "importance": "high",
+     "company": "글로벌 테크 전반",
+     "title": "AI 도구 도입에 따른 주니어 채용 위축과 진입 장벽 심화",
+     "body": "기업들이 AI 코딩 도구를 적극 도입하면서 신입 엔지니어의 필요성에 대한 합의가 약화되고 있어요. 엔트리 레벨의 임금 격차가 1년 만에 두 배 이상 벌어졌고, 신입 대신 소수의 검증된 인력을 선호하는 경향이 짙어지고 있어요.",
+     "insight": "신입 소싱 시 단순 코딩 역량보다 AI 도구를 활용해 문제를 빠르게 해결하는 실무 잠재력을 검증하고, 사내 육성 프로그램을 강화해 실무형 인재로 빠르게 전환시켜야 해요.",
+     "tags": [
+      "주니어채용",
+      "엔트리레벨",
+      "채용전략"
+     ],
+     "sources": [
+      {
+       "name": "Futurism",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdldlWE84X3EyaVNuNUM1a0huUkRJUXNrbEtGTDkxOUQ3Tmk4QldIQTl2cUZtaFR3MkNIVU9uSG52NGNaeU5rRU9yMzItc2hoaWw3S1RwbU93aHdXdkZvMXR3VUp1SG9JY3M3RDZlWk9OZjNZZm1MLXJnZVBUWjNINE51RHZYczNVUFdlaXBUbUhCdw?oc=5",
+       "title": "AI Is Specifically Hurting Job Prospects for More Junior Staff",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "Fortune",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNamo0OWcwWExCZi1wb0hTQl9zalJLbFFEc19qSm5Sc0hGYmw5cDVLZS0yaHAwaWtqckRaUlBtVFdST0ZDd1RHUHJtc0pxN2pvTVVURE1XU2Q5Nm94NW9hZnBKYVZNaENtcHVkSDZTMm5XRUxQQlBqNFAtM2ZoQmtvUUFjcE45czlzVWtnYVRTbWdMRFdfRGc?oc=5",
+       "title": "The entry-level pay gap has more than doubled in a year as employers ‘are losing consensus on what a junior is worth’",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01"
+    },
+    {
+     "id": "t20270102-06",
+     "region": "global",
+     "importance": "mid",
+     "company": "Meta, Oracle",
+     "title": "빅테크의 AI 재투자 속 기습 감원과 법적 분쟁 확산",
+     "body": "Meta와 Oracle 등 글로벌 대기업들이 AI 투자금을 확보하기 위해 연초 이른 아침 이메일로 수천 명에게 당일 퇴사를 통보하는 등 공격적인 감원을 단행했어요. 이에 반발한 퇴직 인력들이 법적 대응에 나서기도 했어요.",
+     "insight": "일방적 구조조정에 지친 빅테크 인재들의 심리적 안정감과 조직 문화를 중시하는 경향이 커졌어요. 안정성과 주도성을 보장하는 고용 브랜딩을 강화하면 이탈 인재 유치에 유리해요.",
+     "tags": [
+      "빅테크",
+      "AI감원",
+      "해외동향"
+     ],
+     "sources": [
+      {
+       "name": "Livemint",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSlNnMEFKem1pZ2hJYUk1NmJpalI1bHc5LVkxbjdKYmVzUFBKM0c5cTRfMXktdmZtdUszWjloMml4TmN4TFc0R3I0N0IzNXZJd29QTGhCSUo3bGYxRFgtdGZUZVFtY1QtcXFLbVRIcnhEZXpIWXpsRE5tRDFGdWx5ZmhCck56RktNb1E0UGJIaG5rd25jMzg1cWZvdTQ0WElDMVBNTDBMX3JjcjVrOUtuMmxNMk00WF9scnZYbzRGSXhuTi13ZzUxcnZZQjNlay16UnlPdmZ6MGluZ2Z5UDdCSWg4RndhX01wRGZReXprSUJYVFZXRFNWOEU2TVDSAYICQVVfeXFMUDJoRnQ0a1M1NEIzUnhzb0ctemVWX0lfLWpwa1dsMGgwTjVyWmtBZ2FfT3Y0dTJJcjkyRDd6RkwtVGZtekg5N2FEbjVmMWZRQ1R2OTNkeVZCRExHdWFTZWV0X3V3UFhRc1ozWDJnRW9FNVZXaTdoRGs5bkJacWJna0E3Zl9FRnpsTlA3bHNDTHlQaFJxUmVLbUVxRnIzaFJZaHNnLU1sYjlVd3RuTlY2LVJwMVRHQXcyTEJVeWg5SWQwa2FwZHFpd0pYeTJ6VXRCb2poN2xTcTIyVTNLSG9QeEZPakJ6SWplUTZKUU9SMGFrNVU0eC1Eb19ZWnpVMENtU19n?oc=5",
+       "title": "‘Today is your last working day’: Early-morning layoff emails shock thousands at Meta and Oracle during AI push",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "Courthouse News",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhY01ydlM4bjlNdXVEQmh3N2h4VkhpRE82cHdHMm9xWmFBRVNDQXhjX2NpcWE1dTNjRXQ4RU8yTkFzLTVqdDU5S1M0Q1pOOFg0cWlkOXZOSEFGeXVGNk1rcnlvZzVjSk5qa3NCaElSMUQ4aDg?oc=5",
+       "title": "No injunction over Meta AI layoffs",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "PPC Land",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRmJmbzJvdFJ4UjhUYVhzaWs4NEgzS1RfSEFodHhzc2x4RzVudDctZTFiY2ItTGpQM2pjbmotaE16VmREWGhwcDItWVU3VXVMRURNeW9fck5kVE5YMTZRaXZ1VHE1ejV3d0liTmotWGdMU2NwNVlHY0ZVbXBYRG0wRGNSQURFNjBGbHpyUmZoRERnRTlJ?oc=5",
+       "title": "25 workers say AI shaped Meta's layoffs. A judge says they haven't shown it",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "Superpower Daily",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeWlway1KZmRfVnpDbUxfMUpFNVRZYWF3S2hfcmVTb01KNV9VX3NnQ3VRbEN4eHlrN3FoSkZuQWdQQndOTzJVQXByMVZaemlETE1LTTF3eFlWRk9vVXkxSi1qTEVDQloyNjl5UWdLcDFncUlCemNIemZPTW1tQ29IU1lsN0dJOTU5Mko2VmZURUl4cUowTVJHVkFMNllESjdqbzhPcUhSVUxrOHROQVMzNE9maGw0aGc?oc=5",
+       "title": "Judge denies 25 former Meta workers reinstatement in AI layoff discrimination case",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01"
+    },
+    {
+     "id": "t20270102-08",
+     "region": "korea",
+     "importance": "mid",
+     "company": "국내 채용 시장 전반",
+     "title": "수시 채용 정착과 이력서 내 AI 협업 툴 활용 역량 검증 확대",
+     "body": "국내 채용 시장에서 정기 공채가 사실상 종말을 고하고 직무 중심 수시 채용이 대세가 되었어요. 채용 공고에 클로드나 제미나이 등 AI 도구 활용 능력을 명시하는 사례가 늘어나며 실무 생산성 평가가 핵심 기준으로 부상했어요.",
+     "insight": "커넥트웨이브 전 계열사의 채용 JD에 생성형 AI 도구 활용 역량을 명시하고, 인터뷰 과정에서 업무 효율화 실습 과제를 도입해 즉시 전력감 중심의 수시 채용을 고도화해야 해요.",
+     "tags": [
+      "국내채용",
+      "AI역량",
+      "채용프로세스"
+     ],
+     "sources": [
+      {
+       "name": "머스트 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MWmhsUFRWVW5WZzlpLTk3UnJ6QXZrR2pJZEFXOHo0ZVBkUVJmNmhXYXg5MUt0d1ZJZnd2SFRUOERLLVhkaUpKd042TDJNNENVczFnS3J3?oc=5",
+       "title": "공채의 종말과 AI의 부상… 2026년 채용 시장 결산 및 향후 전망",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "위런치",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKU3pyclN3TTBXeDQyaDdaclMxbkdFd21sYnVlZjUxbXR6MkgtWXowdDNYLXFudWFDTFp5NmFjVnNCMHp6SzIzN24yMDhPSVZ2UEFISThvaFMxT0pzb0hPZ2ItaFc?oc=5",
+       "title": "채용공고에 '클로드·제미나이' 늘었다…2027 구직자, AI 툴 경험을 이력서에 어떻게 쓰나",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01"
+    },
+    {
+     "id": "t20270102-03",
+     "region": "global",
+     "importance": "mid",
+     "company": "글로벌 소프트웨어 업계",
+     "title": "현장 밀착형 AI 구현을 주도하는 FDE 직무 수요 급증",
+     "body": "빅테크의 감원 기조 속에서도 고객사 도메인에 AI 모델을 직접 통합하고 문제를 해결하는 Forward Deployed Engineer(FDE) 직무는 2027년에도 성장세를 이어갈 것으로 전망돼요. 모델 자체보다 비즈니스 적용 능력이 중요해졌어요.",
+     "insight": "플레이오토나 몰테일 등 물류·셀러 솔루션에 AI를 접목하기 위해 고객 접점의 비즈니스 로직과 데이터 파이프라인을 두루 이해하는 FDE형 하이브리드 엔지니어 소싱을 검토해야 해요.",
+     "tags": [
+      "FDE",
+      "직무수요",
+      "AI인재"
+     ],
+     "sources": [
+      {
+       "name": "TechBullion",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGlsUzFmNVBFZWtsOXFmdjVQVGZUYzd0SUdjcmFKd3dtTW5rdnpJVWo5SFhqVnB4QXdXNW5VdS1VdmFyTGdfNXZSblh0X25wZ1pIQWZfRFBnNERWMVpHRTdUU2I0bVV2WS1MNEtqVnNuakRva3ZPeEMzaF9qY0FMb3g4bThWaEx1RWZWZHVzVUZHZVA2Q3I5ZUNMZDZMTXhrN1JfNA?oc=5",
+       "title": "Why Forward Deployed Engineer Jobs Will Still Grow in 2027 Despite AI Layoffs",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01"
+    },
+    {
+     "id": "t20270102-04",
+     "region": "global",
+     "importance": "mid",
+     "company": "Turing",
+     "title": "LLM 취약점 대응을 위한 AI 레드팀 및 보안 전문가 대거 소싱",
+     "body": "Turing은 LLM 레드팀 검증 수요가 폭증함에 따라 글로벌 AI 보안 전문가를 세 가지 티어로 나누어 대규모 채용에 나섰어요. 빅테크들의 모델 안전성 및 보안 기준 충족을 위한 실무 검증 인력 수요가 급격히 확대되고 있어요.",
+     "insight": "이커머스 가격비교 및 셀러 데이터 보안이 중요한 만큼, AI 기반 이상 거래 탐지나 취약점 검증 역량을 갖춘 보안 인력을 선제적으로 영입할 필요가 있어요.",
+     "tags": [
+      "보안채용",
+      "레드팀",
+      "AI보안"
+     ],
+     "sources": [
+      {
+       "name": "Howl.Link",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81QmxZTzlhcTM1OGJGZGRQRHQ1Yk8tTlZSVlZBcVZNYjZLVm9La3pheGVmZTFrTzFDaFRn?oc=5",
+       "title": "Turing Recruits Global AI-Savvy Cybersecurity Experts Across Three Tiers as LLM Red-Teaming Demand Surges + Video",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01"
+    },
+    {
+     "id": "t20270102-05",
+     "region": "global",
+     "importance": "mid",
+     "company": "Broadcom, Vanta",
+     "title": "실리콘밸리 감원 지속, Broadcom 184명 감축 및 Vanta 16% 축소",
+     "body": "새해 벽두에도 글로벌 기술 기업들의 구조조정이 이어지고 있어요. Broadcom은 실리콘밸리에서 184명을 감원할 계획이며, 보안 유니콘 기업 Vanta는 전 직원의 16%를 정리해고하며 비용 효율화에 착수했어요.",
+     "insight": "외국계 테크 기업 출신의 해외 유수 인재들이 구직 시장으로 유입되고 있어요. 글로벌 물류 솔루션을 고도화할 테크 인재를 발굴할 수 있는 적기예요.",
+     "tags": [
+      "감원",
+      "실리콘밸리",
+      "구조조정"
+     ],
+     "sources": [
+      {
+       "name": "www.techtimes.co.uk",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkEwY2hKMTJMZ0pfbkE3VGNSVFFRczVuQlRoMGxzZFUyQUlZZTZVUDY0ZksyNDZYaHBZR2VZUEFFR21rbE9vaG51QjUxRTVkN3gzeWI1V1d3NTBmV1FZNk9Camh4MUZqUVhnbWI1ek9aQVRuODRRcjdaamFPUEFsRC1PbEZHZw?oc=5",
+       "title": "Tech Layoffs Hit Silicon Valley Again as Broadcom Plans 184 Job Cuts and Vanta Axes 16% of Staff",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01"
+    },
+    {
+     "id": "t20270102-07",
+     "region": "global",
+     "importance": "low",
+     "company": "IBM, Microsoft",
+     "title": "IBM의 근무지 이전 강제와 MS의 유급 희망퇴직 시행",
+     "body": "IBM은 직원들에게 거주지 이전이나 사직 중 양자택일을 요구하는 강경책을 내놓았고, Microsoft는 유급 출구 패키지를 시행하며 자발적 퇴직을 유도했어요. 빅테크들이 조직 효율화를 위해 근무 형태와 인력을 재정비하고 있어요.",
+     "insight": "재택 및 원격 근무 정책 변화로 이동을 망설이는 글로벌 테크 인재들이 발생하고 있어요. 유연 근무제를 강점으로 내세워 우수 개발자를 타깃 소싱할 수 있어요.",
+     "tags": [
+      "조직개편",
+      "희망퇴직",
+      "근무방식"
+     ],
+     "sources": [
+      {
+       "name": "Gujarat Samachar",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlV4VEUtYjBMWU1mZG9ZM1hvek55WDlrS1ZzTWZhZlBhTkRkVWpKTUFNbS1QeDZvREVyNFJjRHFNRHBic0NnZUg0YmtPX210UGFwYUJ6ZTVFbnlHOHJ1M1VtSWRHUXl4QVQ4ZEk4cXJENExOUzJvNk1xNjFLUVdZWXdhMVR6T2V4UXl2dks2NkFxUUtlYWFnWTFqUWdqRTlLTHIzZ2dKM0gydTE3dmx5bTJ2SU4tMVdmdGhlNkdhLW92TmJEVlducTdPb1hJOVBWNzNvMW5tT0JHcWNUdkZYa3dnRE82Q0k3Y0FMWEJB?oc=5",
+       "title": "IBM Tells Employees, Including Indians, to Relocate or Resign; Microsoft Offers Paid Exit Packages",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "Free Press Journal",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclpmeG9MR2NUZVkwUXpQRW1BdXBPS0U5V1hLcmpCRnBFZXc1bU9pZmtLQXBvTXpWd2dhclpZVVYtZi1iWHNwd1VMdjRRUnpqYTJkWEF4eTZtOFhnUDNTSzVEYzR0U3E0ZVVjS0hnUXJ0b05ZVEZUb21jMWpvR2YtQ3IxTThCOXRHSTBQV0xaQ1gwRjZXbHRlWUZEQmYwby1fU3BLTkhhTXBHQl8tTXFBOVN1UzlEQ1pneEtWMHZJRWEyOE1Ob2tGcGE4aEFLT1J2UFo5VVdVMmZIUEFtOU5GQTk4RdIB6AFBVV95cUxOMVNGTU9vc2pFRk9tdzhmUXZRNmszNVVoZUtYYXZNblRzbWxtY2xwdFUtQ1hEQkNlNHFaVTFhUWh6eWhJTVp2dTgxdFRJVEFHWnNKeWlZUjA0VzNTa2x1MmR4alFZUE0yLXM2bnp1OFd5TVM5ZjZ4RUFVZy1oMmctbkZ2eS1pZ1dEMDMxRURVTTdFUWs5SEFNaDQxTnlPS0RMcWNrNlpXS2Jadkt6VVh2Y3ByRlNuSHlPSWtBVXVBeGN6R2ZnOVYxU1pJRXpYa2gyTm9KSzFrUW9wVnd3UnhfNWhoM3RqOEhY?oc=5",
+       "title": "IBM’s ‘Relocate Or Resign’ Ultimatum, Microsoft’s Voluntary Exit Comes Into Effect On Dec 31;",
+       "date": "2027-01-01"
+      }
+     ],
+     "date": "2027-01-01"
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "article_count": 138,
