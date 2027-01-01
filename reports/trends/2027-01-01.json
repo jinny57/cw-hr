@@ -1,0 +1,706 @@
+{
+  "date": "2027-01-01",
+  "article_count": 138,
+  "engine": "gemini-3.8-flash",
+  "headline": "AI發 글로벌 감원과 신입 축소 속 국내 개발자 임금 상승",
+  "summary": [
+    "빅테크는 대규모 감원과 이전 압박을 지속하는 반면 글로벌 테크 공고는 19% 늘었어요.",
+    "영국 대졸 일자리가 80% 가까이 급감하며 주니어 대상의 조용한 채용 동결이 심화돼요.",
+    "국내 SW기술자 일평균 임금은 43만5345원으로 4.96% 오르며 월평균 900만원에 육박해요."
+  ],
+  "numbers": [
+    {
+      "value": "2.27 lakh",
+      "label": "2026년 글로벌 테크 업계 감원 규모",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "Communications Today",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWtiMktYSkkzUmtUTW1qRVhZWHdIcUpxazhESHZDczlVYmNsakgzQzdiZDRqbEMzV3VCYkdBenIzU0VSLU9wSHZickhJYjM2NS1iTWlIQ3JXclA2YzRZVkVoWFZZRkhYcVNhbnk2VU5UeE90SVRKOFJyem9aTkhGXzIzT0lqbEZaOWlEZ2RDOGxzNEFEUHdCWGVJbU9sQXZkVk5sT1FLOHVtZGUzMkhMU1hhVQ?oc=5",
+          "title": "Tech industry sheds 2.27 lakh jobs in 2026 as Oracle, Amazon, Meta cut staff",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "value": "19%",
+      "label": "2026년 글로벌 테크 채용 공고 증가율",
+      "dir": "up",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LODRkdUFocm5EY1dDR25DNHNydDZvZVAxRFRKTkI4SDd6VlhYUlplZmFtYk9kQ2EzX1pvZmg4YzRvTUk0aV9MZVJrZ2pYamhUNVhrT0hMNFpJUkt0SWNDQVAxOGFGZ1BYY3U4cUdsbnlqM2ExNkE?oc=5",
+          "title": "AI Panic vs. Reality: Global Tech Job Openings Defy Expectations, Up More Than 19% in 2026",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40ZmZYTnFzY0RWNllzaEFRLU9JSzkwWXJCS2I1R0xGWWplU2t2N0tzY0RjbXhnVm1rR2NFZkk4aF94NHBEYnF5bGVPNHcxb2N0b3ZxVmNnTlZhMW0yS21XeElncHNrYndFVkNKZVo4T2Jpc2s?oc=5",
+          "title": "AI가 일자리 없앤다더니…2026년 기술기업 채용 공고 19% 늘어",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "value": "43만5345원",
+      "label": "2026년 국내 SW기술자 일평균 임금",
+      "dir": "up",
+      "sources": [
+        {
+          "name": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QU09nNjZydHVyeVkzSkJ0QnpMWEhkM0l3QlEwQl9lTVF4WGZub3dGSjlBYXRpaUo3cXlnTWRRcHI1MzBwRjhXcm1ZSmhTbXpBWU1BMWVjSmpXbGY3S0NHME1LN3N1cVZrUWlGU1BBVFrSAXRBVV95cUxQRllTWnpYaExHcFJHM2puVE1EaEEyNFE5TU1UNkRMSFp5dU5UUDRkSEFKaEVLcVFKelFYaHAydU1YNjl2QU5JMnZkcDIxNjlobkpOd0RLUkJhZng4ODdGUldPRlRpci1ISUxscWZZcUoweE5zag?oc=5",
+          "title": "2026년 SW 기술자 일평균 임금 43만5345원…4.96%↑",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "아이티데일리",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1MEh6dERveThyQllITEJhLTl0UWlRdFVPY1V1SzIyN0YtTnE0M3hRUkgteDN1V0FEcWhuVmJWX3lzbGtTVEg1dURjZTNEblE1S0dWLWIwZERDUVpzaHZubmtTRlY3NkVo?oc=5",
+          "title": "올해 SW기술자 일평균임금 43만5345원…전년비 4.96% 상승",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "value": "78%",
+      "label": "영국 Reed 집계 대졸자 채용공고 감소율",
+      "dir": "down",
+      "sources": [
+        {
+          "name": "remio",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjdrejYwQUxxcVBhOWVOSnBUMTM0d2FxUkJEdy00ZlNIZjNQc1padjVBTUtQT0UtZnFJcWxiZldWQWVxSndyWjZkLWZLQjR6WFlVQklvc3NyUk1CUEtCS0h4aW9reHlPc3R3MW5mUFBtQnk1ME41WGlsZU91TlVTXw?oc=5",
+          "title": "Reed 집계 대졸자 채용공고 78% 감소…AI 영향 경고",
+          "date": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "layoffs": [
+    {
+      "company": "Oracle",
+      "kind": "감원",
+      "size": "21,000명",
+      "pct": "",
+      "note": "AI 인프라 투자 비용 부담 등으로 2026년 한 해 동안 감원을 진행했어요.",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhWWRrYThfam1PMlBnckxuOE5NTUtkM05JNmkyeXhtcUxOdTRuemM4dVp1ZlNUUU1DMThhdVRHTFBOZkxxa0ZnTHdYUXhvY0dRd1lDai12UGhxOGhJVjRUQy14aEJYRkNaYWlzYlhSNE5uT0tqQWc?oc=5",
+          "title": "Oracle Cut 21,000 Jobs in 2026 as Its $90 Billion AI Buildout Burned $24.4 Billion in Cash",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "company": "IBM",
+      "kind": "조직개편",
+      "size": "",
+      "pct": "",
+      "note": "12월 31일을 기한으로 직원들에게 근무지 이전 또는 사직을 요구했어요.",
+      "sources": [
+        {
+          "name": "Gujarat Samachar",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlV4VEUtYjBMWU1mZG9ZM1hvek55WDlrS1ZzTWZhZlBhTkRkVWpKTUFNbS1QeDZvREVyNFJjRHFNRHBic0NnZUg0YmtPX210UGFwYUJ6ZTVFbnlHOHJ1M1VtSWRHUXl4QVQ4ZEk4cXJENExOUzJvNk1xNjFLUVdZWXdhMVR6T2V4UXl2dks2NkFxUUtlYWFnWTFqUWdqRTlLTHIzZ2dKM0gydTE3dmx5bTJ2SU4tMVdmdGhlNkdhLW92TmJEVlducTdPb1hJOVBWNzNvMW5tT0JHcWNUdkZYa3dnRE82Q0k3Y0FMWEJB?oc=5",
+          "title": "IBM Tells Employees, Including Indians, to Relocate or Resign; Microsoft Offers Paid Exit Packages",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPek9ITUVqU3NzcGI2TTNNSTFDcVhlZmtJV0loRmZqVXpHYktfc3ZYSDB4Q3FZTEM1VGFrXzFIYVJBZ3Q5T2FzQmc1eTFfUmRsS1lqdE52dzMzei1tS3VqY1p4ZlhOVFptZk1qQzA3S0xPdDZLenFZbWxWdkpLb0w4c3hNZGRtWVR5NWZLeV81eDVZX0d0Rm0wTWp3VFQ5OHRFc2xYWW56Qnk1TzM1ZmUzYTFRS3pIdkpZTlFlM0d3ZmlWdUlhS2wtaHhn0gHSAUFVX3lxTE9lcWFwOHlva1dvZ2tYSFNkcEhEMHBRUHl6U3E5MFFDTDhMNVdoWTh1NE9OdVJMZ2N2bzR3M28xRGMxLUpiSjY5RS12TWh1ZDk3X2piYTFMY0xhSHRDZ0ZnRE9vWEJ3R1BiY0djOURVMG1xV0tXQ3hITEtFdXdZSmtRbnpDemN5bXFxMFN1ZXJ0YXZGZWdsdkJiUFp1dm5TaElvUm1idHJOdjI2aEUycmpnemJXSHA1bm8ySTRRSDJkdFg2RFRzV01yZXJiOG14d0dIUQ?oc=5",
+          "title": "December 31 Exit Deadline: What IBM, Microsoft Employees Get As Severance",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Education Times",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ3Y3d1hXN05aUDEyR3Y1TW1qbVpwVjhDaWRreDVyZDN1ZXZlVXBkN0I5a0paTlQtY2tGTjc5SVV2azZNUHd2U1l1REZrcXNVNmZGbl9BUHlfUzMxLVNsR1RqVDJnM0JzU2NUTC0tNGFpNDR5NXh2YTB2Y2pka3F0RmE2UVlvNWRNTy1BSWdKWjB2TUtvWnhuaVRHcXV6WlhCbHQ3MjE1V2pHY3RfOWxQZkYzY01KWXdyeVhnQVluaEl5NHRTdkQtcUVkekdVdVQ0Vkh1d0w5LWtHYTlnQlR3VE5lZTQ2MUM3M1ZZYjFGU29TZXdSZmRORUZn0gH_AUFVX3lxTE50dHJNemh6VXJqaTVTMHg5ekFnM3NxVXhocTNkZmNxV01TMTlpWXFhSzFjTXJZNVVWcWhaSm9EQ082WXJMRFNaOGEzTWZwbklyc09fOTdYam5YNFVwbGJvcmREOXFxeElmbFFrRWtXamI1MmFpZVFjMUtKaklxMnFMTkVwdjhWdVo0S0NsSUhmblBTV1p6OUhHQl9SZFhFRzhTUWFyTTZIejJKQ1hLcW4yUTFyV2xNUTk1akZsVVZ0VlF1X0NjOGtFOElBb2ZYVkhpTDFaZ1c4VnNlTHptQXRocmFfVDh2Z3JCekFhTVJBTnVXTGpXQlNvUzZkeGRYMA?oc=5",
+          "title": "IBM Relocation or Exit policy and Microsoft voluntary buyouts: Why December 31, 2026, matters for employees?",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "News18",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbE5qQmx2STM1MkYzNDRKT3VDTlFmS2lsMjNKd0JvQ2l2T2JOQV9tNy1JaF9VWm5nLXl6My1XR1pTbnprMEdzNTh2U3hzbDM2cFZvTDllR0lkOHg0V0NNdUNCcEw0VW5LMnJMYXVGS3JNaFV6UUk1MnBFLTNDa0tFbFNMdFRWQklYS215aV84d2pNd2VuNWxCNWJ4M2NURkFoT2VrdXRQN2dsMGRNN2NSMXpQaWVwNDhWdloyR1hvbjhhTkhGN0HSAcYBQVVfeXFMTWxOakJsdkkzNTJGMzQ0Sk91Q05RZktpbDIzSndCb0Npdk9iTkFfbTctSWhfVVpuZy15ejMtV0daU256azBHczU4dlN4c2wzNnBWb0w5ZUdJZDh4NFdDTXVDQnBMNFVuSzJyTGF1RktyTWhVelFJNTJwRS0zQ2tLRWxTTHRUVkJJWEtteWlfOHdqTXdlbjVsQjVieDNjVEZBaE9la3V0UDdnbDBkTTdjUjF6UGllcDQ4VnZaMkdYb244YU5IRjdB?oc=5",
+          "title": "Microsoft, IBM Layoffs: What Employees Get If They Leave Or Refuse to Relocate",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "The Federal",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGxaNW9xSTk2SVpCLVdyX25sMW55NzdiVFNqMG56U2JGN3RxNElKaUkwZjg5dzVCcll0RFZJbTBmUW5Pb2ptQm5oOG1KMWhMaUZKUnJpUFJwVl9hLXUta1ZWY183V1ZSQ0diN01WQmJpanU4MUFwZjRXaVZHbno4NXpVdUo3VHFjTHdMVVMwTlBTU2dSVTJfZEpEeXJ5LXhWR3NTcnoyRFphZC1rMGc?oc=5",
+          "title": "Take the package or move out: December 31 is D-day at Microsoft and IBM",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3poWWpuTzlMVzU1b1JRdGVpSU94bGpQOWl3N0RTZ3B5QnYyQUxVdmNNN00xSDc1aGM1N0FxMFdDZVlVdnAyVExVc2g3THFlVmRTbzduS2QyNVdrQUpXSmRZSWR2SmZxT2hWNmtJdDg1VmpDRGtRYlcxcExIbWhFeExKQnR6Vi1tZjU3TVdFSnYzZWRDZHRyTUlULS1VVjBjN0RHc0xUYnlBQ2dKSlBkTDhBMXZSLTZSS1NSLXV2VzFVMVExS2xudlRBMzJwQdIB1gFBVV95cUxOcVY2Snp6VXhULTI1RXdJWmUxd3l0Mk4wNENpOFNvbm02SzFyN185aV9sVVpWaWk4WDhVb1NNTjhSZ1B3OE1IcmNSaEVJNEVJWjYwWTBHVnlxWGdUVm1MM0l5OW9LaWNlOEhzdGJJN0lUaGJrNXo1U0huby1BeTY4QUlJVEdHSFI0Y2VqVWZ2bHR5WFFpLVRETUxhTXJGdnpNbjBnaXZlcDVrblRROHJ1YkR1X2RXRGdoNEQ5RkpvbGYtOG1BRXR2VWVibGQxdEsyMThlOTNB?oc=5",
+          "title": "Relocate Or Resign, Take Buyout Or Stay: Why Dec 31 Is Big Day For Microsoft And IBM Staff",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOekxaNE90M0tWMnRPRzlqdW0wMjhjMFh4ejAyZkFJWnM3VXUwb3Y3NUdPekZGcUZkVmhSSFp0bjNIUGxyQl9CcnBsbjd2STRSckJFMlZ4aFJxUmpiMC1DWi1KNVBOWmpnR19HZUJVWmlVOEtpcmE5aG8wWkUwbW91VS1vYkFzOHZnSE01d1Y4WHlhUWJwMXFMZmozdGlyaWxSOVZ2V1BOcHFscDgzWlAzcnQ1OTZJXzkyVGx6MDgtN2cwMUVqTWJnS1ZDNTdnSy1BWHYwdlFhR0NwekppaTNhYTBJanphYWFWZjlsMkYweTd2d3hZdDlYRWZXUnlweERmX0hr0gGIAkFVX3lxTE5iUXUzd0o1S3d1cWdlVUhyRkdzZi1yZmZBRWQ0bjlDV2NzQ1A4Yzc1R0EzcW85bWdSXy1TUjdfajhwVUpkeTZGTHc5NFdiUW9QR0QwYXI2N0RBTWdFSE5fM1hQY1JBb0RMV3YxWjVhRGtwMHNKYXV3cVlRZ2QyYXczS29idDJWVjlKd05rM2lOWE9OYUxfMHR5dlVWd2dBYUtYYWVjWnB3cnZrdkw2VnBjWmczeGtDZ2lkQmRqcmVGYXhKcldQSnpKS1JpQ0tWYnhNTlRRNlRxM3RCTnhJb1FoYW5MTU5hOFRHblJWOXlvUlp2dmJYeHF0UG1FdHZSSV9ydVlYbkU1ZQ?oc=5",
+          "title": "IBM's relocate-or-resign ultimatum, Microsoft's VEO: How two employee severance packages compare amid Dec 31 deadline",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "company": "Microsoft",
+      "kind": "자발적 퇴직",
+      "size": "",
+      "pct": "",
+      "note": "12월 31일 마감으로 퇴직금과 혜택을 제공하는 유급 희망퇴직 프로그램을 운영했어요.",
+      "sources": [
+        {
+          "name": "Gujarat Samachar",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlV4VEUtYjBMWU1mZG9ZM1hvek55WDlrS1ZzTWZhZlBhTkRkVWpKTUFNbS1QeDZvREVyNFJjRHFNRHBic0NnZUg0YmtPX210UGFwYUJ6ZTVFbnlHOHJ1M1VtSWRHUXl4QVQ4ZEk4cXJENExOUzJvNk1xNjFLUVdZWXdhMVR6T2V4UXl2dks2NkFxUUtlYWFnWTFqUWdqRTlLTHIzZ2dKM0gydTE3dmx5bTJ2SU4tMVdmdGhlNkdhLW92TmJEVlducTdPb1hJOVBWNzNvMW5tT0JHcWNUdkZYa3dnRE82Q0k3Y0FMWEJB?oc=5",
+          "title": "IBM Tells Employees, Including Indians, to Relocate or Resign; Microsoft Offers Paid Exit Packages",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPek9ITUVqU3NzcGI2TTNNSTFDcVhlZmtJV0loRmZqVXpHYktfc3ZYSDB4Q3FZTEM1VGFrXzFIYVJBZ3Q5T2FzQmc1eTFfUmRsS1lqdE52dzMzei1tS3VqY1p4ZlhOVFptZk1qQzA3S0xPdDZLenFZbWxWdkpLb0w4c3hNZGRtWVR5NWZLeV81eDVZX0d0Rm0wTWp3VFQ5OHRFc2xYWW56Qnk1TzM1ZmUzYTFRS3pIdkpZTlFlM0d3ZmlWdUlhS2wtaHhn0gHSAUFVX3lxTE9lcWFwOHlva1dvZ2tYSFNkcEhEMHBRUHl6U3E5MFFDTDhMNVdoWTh1NE9OdVJMZ2N2bzR3M28xRGMxLUpiSjY5RS12TWh1ZDk3X2piYTFMY0xhSHRDZ0ZnRE9vWEJ3R1BiY0djOURVMG1xV0tXQ3hITEtFdXdZSmtRbnpDemN5bXFxMFN1ZXJ0YXZGZWdsdkJiUFp1dm5TaElvUm1idHJOdjI2aEUycmpnemJXSHA1bm8ySTRRSDJkdFg2RFRzV01yZXJiOG14d0dIUQ?oc=5",
+          "title": "December 31 Exit Deadline: What IBM, Microsoft Employees Get As Severance",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Education Times",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ3Y3d1hXN05aUDEyR3Y1TW1qbVpwVjhDaWRreDVyZDN1ZXZlVXBkN0I5a0paTlQtY2tGTjc5SVV2azZNUHd2U1l1REZrcXNVNmZGbl9BUHlfUzMxLVNsR1RqVDJnM0JzU2NUTC0tNGFpNDR5NXh2YTB2Y2pka3F0RmE2UVlvNWRNTy1BSWdKWjB2TUtvWnhuaVRHcXV6WlhCbHQ3MjE1V2pHY3RfOWxQZkYzY01KWXdyeVhnQVluaEl5NHRTdkQtcUVkekdVdVQ0Vkh1d0w5LWtHYTlnQlR3VE5lZTQ2MUM3M1ZZYjFGU29TZXdSZmRORUZn0gH_AUFVX3lxTE50dHJNemh6VXJqaTVTMHg5ekFnM3NxVXhocTNkZmNxV01TMTlpWXFhSzFjTXJZNVVWcWhaSm9EQ082WXJMRFNaOGEzTWZwbklyc09fOTdYam5YNFVwbGJvcmREOXFxeElmbFFrRWtXamI1MmFpZVFjMUtKaklxMnFMTkVwdjhWdVo0S0NsSUhmblBTV1p6OUhHQl9SZFhFRzhTUWFyTTZIejJKQ1hLcW4yUTFyV2xNUTk1akZsVVZ0VlF1X0NjOGtFOElBb2ZYVkhpTDFaZ1c4VnNlTHptQXRocmFfVDh2Z3JCekFhTVJBTnVXTGpXQlNvUzZkeGRYMA?oc=5",
+          "title": "IBM Relocation or Exit policy and Microsoft voluntary buyouts: Why December 31, 2026, matters for employees?",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "News18",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbE5qQmx2STM1MkYzNDRKT3VDTlFmS2lsMjNKd0JvQ2l2T2JOQV9tNy1JaF9VWm5nLXl6My1XR1pTbnprMEdzNTh2U3hzbDM2cFZvTDllR0lkOHg0V0NNdUNCcEw0VW5LMnJMYXVGS3JNaFV6UUk1MnBFLTNDa0tFbFNMdFRWQklYS215aV84d2pNd2VuNWxCNWJ4M2NURkFoT2VrdXRQN2dsMGRNN2NSMXpQaWVwNDhWdloyR1hvbjhhTkhGN0HSAcYBQVVfeXFMTWxOakJsdkkzNTJGMzQ0Sk91Q05RZktpbDIzSndCb0Npdk9iTkFfbTctSWhfVVpuZy15ejMtV0daU256azBHczU4dlN4c2wzNnBWb0w5ZUdJZDh4NFdDTXVDQnBMNFVuSzJyTGF1RktyTWhVelFJNTJwRS0zQ2tLRWxTTHRUVkJJWEtteWlfOHdqTXdlbjVsQjVieDNjVEZBaE9la3V0UDdnbDBkTTdjUjF6UGllcDQ4VnZaMkdYb244YU5IRjdB?oc=5",
+          "title": "Microsoft, IBM Layoffs: What Employees Get If They Leave Or Refuse to Relocate",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRkxrcDNpaG5ONEtRUXMzblR5aXBvdm8tTXFld3Nrb2dMc0JfTnR0QmQ4ajdzNkdwUktLTTByTGxzYmtPUlZCbmNDalpCRlNXaUpVTE15Zlg5MFFMV0t2eEdyQW9DenZKN0ZhNWJKNHg3ZTdLeUNwcFNNM2RzNGkwdnFOVUljUjZ5c0tWTkJoZjdQV0NMY2w1cTZHQ0huUWJVRTV5WlZ3dzdITXFtZU81bTR0aE1JRWZtRUNNT0IzQllDN1pSUE53T2NIZFpNRUEySWpaeDF2bWFpYVV2OW5sa3lQM1NSWUxKVnNsc0lRdEsyWVNG0gH6AUFVX3lxTE5XVFljR2Q0UVM3TEtVaGlRYnlPbkJ2b0hLY2NsQ25BbU5xclNtRm5lMS1NUjVxcUJtV1ZROGw5RnJVSU90VGtzVXFrVWZZMlpFdlI1YW1VanFuckxFY2JnTnBaT0M0RzJKWXgzZDg1YWZQaW1UYUJDdGZSenpUb0ZZcjZQcjRfQXdhZ3RHOG8wTENuc3dDbXNGLVlVTWZITmdSYnptY3J0VlVYdFhQenpCT21XWkh6SHBKdWNJV2dieTZhcTl6ZnBka0JZVzYtWWZSWHBxVjRuOWtESXlzX3B1eWFwWFU1dHk1RWQtODUwRW5sRDFLNDBjU3c?oc=5",
+          "title": "Leaving Microsoft today? Here’s what happens to your family’s health insurance after December 31",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "The Federal",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGxaNW9xSTk2SVpCLVdyX25sMW55NzdiVFNqMG56U2JGN3RxNElKaUkwZjg5dzVCcll0RFZJbTBmUW5Pb2ptQm5oOG1KMWhMaUZKUnJpUFJwVl9hLXUta1ZWY183V1ZSQ0diN01WQmJpanU4MUFwZjRXaVZHbno4NXpVdUo3VHFjTHdMVVMwTlBTU2dSVTJfZEpEeXJ5LXhWR3NTcnoyRFphZC1rMGc?oc=5",
+          "title": "Take the package or move out: December 31 is D-day at Microsoft and IBM",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3poWWpuTzlMVzU1b1JRdGVpSU94bGpQOWl3N0RTZ3B5QnYyQUxVdmNNN00xSDc1aGM1N0FxMFdDZVlVdnAyVExVc2g3THFlVmRTbzduS2QyNVdrQUpXSmRZSWR2SmZxT2hWNmtJdDg1VmpDRGtRYlcxcExIbWhFeExKQnR6Vi1tZjU3TVdFSnYzZWRDZHRyTUlULS1VVjBjN0RHc0xUYnlBQ2dKSlBkTDhBMXZSLTZSS1NSLXV2VzFVMVExS2xudlRBMzJwQdIB1gFBVV95cUxOcVY2Snp6VXhULTI1RXdJWmUxd3l0Mk4wNENpOFNvbm02SzFyN185aV9sVVpWaWk4WDhVb1NNTjhSZ1B3OE1IcmNSaEVJNEVJWjYwWTBHVnlxWGdUVm1MM0l5OW9LaWNlOEhzdGJJN0lUaGJrNXo1U0huby1BeTY4QUlJVEdHSFI0Y2VqVWZ2bHR5WFFpLVRETUxhTXJGdnpNbjBnaXZlcDVrblRROHJ1YkR1X2RXRGdoNEQ5RkpvbGYtOG1BRXR2VWVibGQxdEsyMThlOTNB?oc=5",
+          "title": "Relocate Or Resign, Take Buyout Or Stay: Why Dec 31 Is Big Day For Microsoft And IBM Staff",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOekxaNE90M0tWMnRPRzlqdW0wMjhjMFh4ejAyZkFJWnM3VXUwb3Y3NUdPekZGcUZkVmhSSFp0bjNIUGxyQl9CcnBsbjd2STRSckJFMlZ4aFJxUmpiMC1DWi1KNVBOWmpnR19HZUJVWmlVOEtpcmE5aG8wWkUwbW91VS1vYkFzOHZnSE01d1Y4WHlhUWJwMXFMZmozdGlyaWxSOVZ2V1BOcHFscDgzWlAzcnQ1OTZJXzkyVGx6MDgtN2cwMUVqTWJnS1ZDNTdnSy1BWHYwdlFhR0NwekppaTNhYTBJanphYWFWZjlsMkYweTd2d3hZdDlYRWZXUnlweERmX0hr0gGIAkFVX3lxTE5iUXUzd0o1S3d1cWdlVUhyRkdzZi1yZmZBRWQ0bjlDV2NzQ1A4Yzc1R0EzcW85bWdSXy1TUjdfajhwVUpkeTZGTHc5NFdiUW9QR0QwYXI2N0RBTWdFSE5fM1hQY1JBb0RMV3YxWjVhRGtwMHNKYXV3cVlRZ2QyYXczS29idDJWVjlKd05rM2lOWE9OYUxfMHR5dlVWd2dBYUtYYWVjWnB3cnZrdkw2VnBjWmczeGtDZ2lkQmRqcmVGYXhKcldQSnpKS1JpQ0tWYnhNTlRRNlRxM3RCTnhJb1FoYW5MTU5hOFRHblJWOXlvUlp2dmJYeHF0UG1FdHZSSV9ydVlYbkU1ZQ?oc=5",
+          "title": "IBM's relocate-or-resign ultimatum, Microsoft's VEO: How two employee severance packages compare amid Dec 31 deadline",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "company": "Meta",
+      "kind": "감원",
+      "size": "25명",
+      "pct": "",
+      "note": "AI 기반 평가로 해고된 장애인 직원 25명이 제기한 복직 가처분이 기각됐어요.",
+      "sources": [
+        {
+          "name": "The Taiwan Times",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONERDdk5SRzUzY1hldTgweDBPalhHSnZBUGdrZDV5aG4zR1d3VHptT2RkR3RURkRqSU45V3hpWUVnTVhJWUNzSVg4LVBhOG1JWlZXRnlwQTYtVElLS3ZEUTd5WDJTT05ydmpxUlFGYm81WW9oOXhhRlpfYmJEVVUzdmZDbVhyZnF3NHRpQW9DQmNhMHZFZE1TWTdyYVktVk5tRTB0UzE0cktvc2F5?oc=5",
+          "title": "Meta Sued for Discrimination After AI Algorithms Drive Disabled Employee Layoffs",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "www.techtimes.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUhBakZmV01kcUM3bFRiTWFvMVd0ZmUwQVZxUUZlOEpEejBrdEY0Zy11UDE5UTY4NmsyNXZDZG5obzk0Rk1MT0lJeGFwNEJuOWpLN2FhSFFLdHRnNzNyWmtuMi1hMGUyMnZNOWZCQkpkRGQwRVdxX1pUVGFmVE1UOW5BeVh5MUZHNXoxOU1hQnVyM1k?oc=5",
+          "title": "US Judge Denies 25 Meta Workers Their Jobs Back as They Claim AI Shaped the Ratings Behind the Layoffs",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTBadzdpTjNtblk5VmplQ2ZPZmE4V3RQeFdpUENuYjc1T2NmYnBlaG5JeXlKNHIwSjgzbFpFVVZEYldNbFZDeDFpY0k5YVBiUXhrWmd5bU5NemNxN3BTNmQydlhFUHBpU3E0UVN2bzhDbV82am1kUDBEXzdpV1RjM3hkVXR5anNFZWFSNFpZMHQtRzFzWUpaRDVaRl9qZWhseTZWa0EwbFBZSzg?oc=5",
+          "title": "US judge won't block Meta layoffs allegedly guided by AI tools",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "OECD AI Policy Observatory",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Lck1XUVJ0b2d4bWRLU3lmN1ItVkJWQkdHRXR0STljcElBRVRkbzhPWWNZSXl3VlJtYnlUSXBGRGJWVE5rNE5YWjNzUW9PdHVpeS1yWHJ0SQ?oc=5",
+          "title": "US Judge Denies Reinstatement for Meta Employees Alleging AI-Based Discrimination in Layoffs",
+          "date": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "hiring": [
+    {
+      "company": "Anthropic",
+      "role": "Pretraining Research",
+      "note": "사전학습 연구원 직무에 연봉 50만~85만 달러를 제시하며 핵심 인재 확보에 나섰어요.",
+      "sources": [
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8wVEhrb19xV0cwdXFacEFIWUh4SDFlUy1OWUhJOG1fZnFHaXp0Nnpnb1EzX0NweklKdVdPaDRXdzRhZw?oc=5",
+          "title": "Anthropic lists $500K–$850K annual salary for pretraining research role",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "company": "Sphere Defense",
+      "role": "Senior Embedded Software Engineer",
+      "note": "방산 기술 고도화를 위해 시니어 임베디드 소프트웨어 엔지니어를 적극 채용해요.",
+      "sources": [
+        {
+          "name": "DroneXL",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjZ5QnJzSGJUR1BsTWpvS0Z6N1VlU2hDYk9DNy1BVVZVYWxqRmxlSkV1eXdrNU50cnZDU1NNQ1MwcjVfQ3ZLWVp6dmxDYU1VcTdLaEc0R1h6LVhsSFBnbDZBbk1NNDBhb1lqcEtjWktDV3hvVmhkRWFjQlN1TjB1MUY2Z2N4RzZILXZQejAwMFQ2cC0xQVE?oc=5",
+          "title": "Sphere Defense Is Hiring a Senior Embedded Software Engineer",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "company": "원스토어",
+      "role": "AX 인재",
+      "note": "새해 부산 지역을 거점으로 AI 전환(AX)을 이끌 인재 채용을 진행해요.",
+      "sources": [
+        {
+          "name": "더게임스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oOUhUTHRhMkRadnVoT3NWdmMxTFdBZkxjQXlYTFJpWTlQaDJiTG5rNzRnRm84aDlvWmt3dEVNVXFnNzFneDBHaE5lR1NYNExPdHdTR1dyTlFxa2pnUFprNFZ5M21vSVIzczBtbQ?oc=5",
+          "title": "원스토어, 부산서 함께할 'AX 인재' 찾는다",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RTm5RRjNHNnNEZDlsSVRlWEpqbktxX09EekVxNXlHNndfNU9Md2F6eU9jcnRSNFhTM09XaVAyRE1SZWFzY1VMWnJNRHJ3TEJnZDd2R1l4THhrVkMxV05JTA?oc=5",
+          "title": "원스토어, 새해 부산서 'AX 인재' 채용 나선다",
+          "date": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "up": [
+      {
+        "name": "Pretraining Research",
+        "why": "AI 모델 고도화를 위한 초고액 연봉 제시"
+      },
+      {
+        "name": "AI 보안 전문가",
+        "why": "AI 확산에 따른 보안 취약점 대응 수요 증가"
+      },
+      {
+        "name": "AI 역량 보유 디자인",
+        "why": "채용공고 내 AI 역량 요구가 개발을 앞지름"
+      }
+    ],
+    "down": [
+      {
+        "name": "신입/주니어(대졸)",
+        "why": "AI 영향으로 영국 등 대졸 채용공고 80% 급감"
+      },
+      {
+        "name": "원격 근무 지속 희망자",
+        "why": "IBM 등 빅테크의 오피스 이전 압박 및 퇴사 요구"
+      }
+    ]
+  },
+  "korea": [
+    {
+      "company": "국내 테크 업계 전반",
+      "note": "2026년 SW기술자 일평균 임금이 43만5345원으로 전년비 4.96% 상승했어요.",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzLVdyTjJJNExTVThsNVVtNWRxanlDR0Z5UURkTE5IeUNFWjNTQTc0OXg1cmFUR3FxdWZYS2ZjcHcwS2JlVS12Q0hNSnUxUXZRdzdxMjNKbmw?oc=5",
+          "title": "Despite AI Fears, South Korean Software Engineers' Monthly Pay Nears 9 Million Won",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mX3RkRHUzblVXcDhYalVYeGR6WHMyM2N2WVpxaHRSNXFQZjZ0Wl8xWm5OY01RNWx6ak5tT0VFeGpDRk1jZVhmYVVUMGFpZmEzTXZWZnpDVkFsdw?oc=5",
+          "title": "AI가 개발자 대체한다더니…SW 기술자 월평균임금 900만원 육박",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QU09nNjZydHVyeVkzSkJ0QnpMWEhkM0l3QlEwQl9lTVF4WGZub3dGSjlBYXRpaUo3cXlnTWRRcHI1MzBwRjhXcm1ZSmhTbXpBWU1BMWVjSmpXbGY3S0NHME1LN3N1cVZrUWlGU1BBVFrSAXRBVV95cUxQRllTWnpYaExHcFJHM2puVE1EaEEyNFE5TU1UNkRMSFp5dU5UUDRkSEFKaEVLcVFKelFYaHAydU1YNjl2QU5JMnZkcDIxNjlobkpOd0RLUkJhZng4ODdGUldPRlRpci1ISUxscWZZcUoweE5zag?oc=5",
+          "title": "2026년 SW 기술자 일평균 임금 43만5345원…4.96%↑",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "아이티데일리",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1MEh6dERveThyQllITEJhLTl0UWlRdFVPY1V1SzIyN0YtTnE0M3hRUkgteDN1V0FEcWhuVmJWX3lzbGtTVEg1dURjZTNEblE1S0dWLWIwZERDUVpzaHZubmtTRlY3NkVo?oc=5",
+          "title": "올해 SW기술자 일평균임금 43만5345원…전년비 4.96% 상승",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "company": "원스토어",
+      "note": "부산 지역 밀착 행보와 함께 AX(AI 전환) 인재 채용에 나섰어요.",
+      "sources": [
+        {
+          "name": "더게임스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oOUhUTHRhMkRadnVoT3NWdmMxTFdBZkxjQXlYTFJpWTlQaDJiTG5rNzRnRm84aDlvWmt3dEVNVXFnNzFneDBHaE5lR1NYNExPdHdTR1dyTlFxa2pnUFprNFZ5M21vSVIzczBtbQ?oc=5",
+          "title": "원스토어, 부산서 함께할 'AX 인재' 찾는다",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RTm5RRjNHNnNEZDlsSVRlWEpqbktxX09EekVxNXlHNndfNU9Md2F6eU9jcnRSNFhTM09XaVAyRE1SZWFzY1VMWnJNRHJ3TEJnZDd2R1l4THhrVkMxV05JTA?oc=5",
+          "title": "원스토어, 새해 부산서 'AX 인재' 채용 나선다",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "company": "국내 채용 시장 전반",
+      "note": "AI 역량을 요구하는 공고 비중에서 디자인 직무가 개발 직무를 넘어섰어요.",
+      "sources": [
+        {
+          "name": "플래텀(Platum)",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QY1I2S2Uxb04zMGVVS0hLZ1RkX2sxdGgwTjVobmZjU2t5VlBrSE5TeWFxalJWak9XaUtTTVVldS1GWFFUanhoWQ?oc=5",
+          "title": "AI 역량 찾는 채용공고, 디자인 직무가 개발 직무 앞질렀다",
+          "date": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "t20270101-01",
+      "region": "global",
+      "importance": "high",
+      "company": "IBM / Microsoft",
+      "title": "연말 기한으로 강제 이전 및 희망퇴직 단행",
+      "body": "IBM은 직원들에게 근무지 이전 또는 퇴사를 강제하는 정책을 시행했고, Microsoft는 12월 31일까지 위로금과 건강보험 혜택을 포함한 유급 자발적 희망퇴직 패키지를 제공해 인력 감축을 마무리했어요.",
+      "insight": "글로벌 테크 기업들의 원격근무 축소와 인력 효율화 과정에서 이탈하는 인재를 커넥트웨이브의 유연 근무나 안정적인 근무 환경 조건을 앞세워 유치할 수 있어요.",
+      "tags": [
+        "IBM",
+        "Microsoft",
+        "희망퇴직",
+        "RTO"
+      ],
+      "sources": [
+        {
+          "name": "Gujarat Samachar",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlV4VEUtYjBMWU1mZG9ZM1hvek55WDlrS1ZzTWZhZlBhTkRkVWpKTUFNbS1QeDZvREVyNFJjRHFNRHBic0NnZUg0YmtPX210UGFwYUJ6ZTVFbnlHOHJ1M1VtSWRHUXl4QVQ4ZEk4cXJENExOUzJvNk1xNjFLUVdZWXdhMVR6T2V4UXl2dks2NkFxUUtlYWFnWTFqUWdqRTlLTHIzZ2dKM0gydTE3dmx5bTJ2SU4tMVdmdGhlNkdhLW92TmJEVlducTdPb1hJOVBWNzNvMW5tT0JHcWNUdkZYa3dnRE82Q0k3Y0FMWEJB?oc=5",
+          "title": "IBM Tells Employees, Including Indians, to Relocate or Resign; Microsoft Offers Paid Exit Packages",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPek9ITUVqU3NzcGI2TTNNSTFDcVhlZmtJV0loRmZqVXpHYktfc3ZYSDB4Q3FZTEM1VGFrXzFIYVJBZ3Q5T2FzQmc1eTFfUmRsS1lqdE52dzMzei1tS3VqY1p4ZlhOVFptZk1qQzA3S0xPdDZLenFZbWxWdkpLb0w4c3hNZGRtWVR5NWZLeV81eDVZX0d0Rm0wTWp3VFQ5OHRFc2xYWW56Qnk1TzM1ZmUzYTFRS3pIdkpZTlFlM0d3ZmlWdUlhS2wtaHhn0gHSAUFVX3lxTE9lcWFwOHlva1dvZ2tYSFNkcEhEMHBRUHl6U3E5MFFDTDhMNVdoWTh1NE9OdVJMZ2N2bzR3M28xRGMxLUpiSjY5RS12TWh1ZDk3X2piYTFMY0xhSHRDZ0ZnRE9vWEJ3R1BiY0djOURVMG1xV0tXQ3hITEtFdXdZSmtRbnpDemN5bXFxMFN1ZXJ0YXZGZWdsdkJiUFp1dm5TaElvUm1idHJOdjI2aEUycmpnemJXSHA1bm8ySTRRSDJkdFg2RFRzV01yZXJiOG14d0dIUQ?oc=5",
+          "title": "December 31 Exit Deadline: What IBM, Microsoft Employees Get As Severance",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Education Times",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ3Y3d1hXN05aUDEyR3Y1TW1qbVpwVjhDaWRreDVyZDN1ZXZlVXBkN0I5a0paTlQtY2tGTjc5SVV2azZNUHd2U1l1REZrcXNVNmZGbl9BUHlfUzMxLVNsR1RqVDJnM0JzU2NUTC0tNGFpNDR5NXh2YTB2Y2pka3F0RmE2UVlvNWRNTy1BSWdKWjB2TUtvWnhuaVRHcXV6WlhCbHQ3MjE1V2pHY3RfOWxQZkYzY01KWXdyeVhnQVluaEl5NHRTdkQtcUVkekdVdVQ0Vkh1d0w5LWtHYTlnQlR3VE5lZTQ2MUM3M1ZZYjFGU29TZXdSZmRORUZn0gH_AUFVX3lxTE50dHJNemh6VXJqaTVTMHg5ekFnM3NxVXhocTNkZmNxV01TMTlpWXFhSzFjTXJZNVVWcWhaSm9EQ082WXJMRFNaOGEzTWZwbklyc09fOTdYam5YNFVwbGJvcmREOXFxeElmbFFrRWtXamI1MmFpZVFjMUtKaklxMnFMTkVwdjhWdVo0S0NsSUhmblBTV1p6OUhHQl9SZFhFRzhTUWFyTTZIejJKQ1hLcW4yUTFyV2xNUTk1akZsVVZ0VlF1X0NjOGtFOElBb2ZYVkhpTDFaZ1c4VnNlTHptQXRocmFfVDh2Z3JCekFhTVJBTnVXTGpXQlNvUzZkeGRYMA?oc=5",
+          "title": "IBM Relocation or Exit policy and Microsoft voluntary buyouts: Why December 31, 2026, matters for employees?",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "News18",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbE5qQmx2STM1MkYzNDRKT3VDTlFmS2lsMjNKd0JvQ2l2T2JOQV9tNy1JaF9VWm5nLXl6My1XR1pTbnprMEdzNTh2U3hzbDM2cFZvTDllR0lkOHg0V0NNdUNCcEw0VW5LMnJMYXVGS3JNaFV6UUk1MnBFLTNDa0tFbFNMdFRWQklYS215aV84d2pNd2VuNWxCNWJ4M2NURkFoT2VrdXRQN2dsMGRNN2NSMXpQaWVwNDhWdloyR1hvbjhhTkhGN0HSAcYBQVVfeXFMTWxOakJsdkkzNTJGMzQ0Sk91Q05RZktpbDIzSndCb0Npdk9iTkFfbTctSWhfVVpuZy15ejMtV0daU256azBHczU4dlN4c2wzNnBWb0w5ZUdJZDh4NFdDTXVDQnBMNFVuSzJyTGF1RktyTWhVelFJNTJwRS0zQ2tLRWxTTHRUVkJJWEtteWlfOHdqTXdlbjVsQjVieDNjVEZBaE9la3V0UDdnbDBkTTdjUjF6UGllcDQ4VnZaMkdYb244YU5IRjdB?oc=5",
+          "title": "Microsoft, IBM Layoffs: What Employees Get If They Leave Or Refuse to Relocate",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRkxrcDNpaG5ONEtRUXMzblR5aXBvdm8tTXFld3Nrb2dMc0JfTnR0QmQ4ajdzNkdwUktLTTByTGxzYmtPUlZCbmNDalpCRlNXaUpVTE15Zlg5MFFMV0t2eEdyQW9DenZKN0ZhNWJKNHg3ZTdLeUNwcFNNM2RzNGkwdnFOVUljUjZ5c0tWTkJoZjdQV0NMY2w1cTZHQ0huUWJVRTV5WlZ3dzdITXFtZU81bTR0aE1JRWZtRUNNT0IzQllDN1pSUE53T2NIZFpNRUEySWpaeDF2bWFpYVV2OW5sa3lQM1NSWUxKVnNsc0lRdEsyWVNG0gH6AUFVX3lxTE5XVFljR2Q0UVM3TEtVaGlRYnlPbkJ2b0hLY2NsQ25BbU5xclNtRm5lMS1NUjVxcUJtV1ZROGw5RnJVSU90VGtzVXFrVWZZMlpFdlI1YW1VanFuckxFY2JnTnBaT0M0RzJKWXgzZDg1YWZQaW1UYUJDdGZSenpUb0ZZcjZQcjRfQXdhZ3RHOG8wTENuc3dDbXNGLVlVTWZITmdSYnptY3J0VlVYdFhQenpCT21XWkh6SHBKdWNJV2dieTZhcTl6ZnBka0JZVzYtWWZSWHBxVjRuOWtESXlzX3B1eWFwWFU1dHk1RWQtODUwRW5sRDFLNDBjU3c?oc=5",
+          "title": "Leaving Microsoft today? Here’s what happens to your family’s health insurance after December 31",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "The Federal",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGxaNW9xSTk2SVpCLVdyX25sMW55NzdiVFNqMG56U2JGN3RxNElKaUkwZjg5dzVCcll0RFZJbTBmUW5Pb2ptQm5oOG1KMWhMaUZKUnJpUFJwVl9hLXUta1ZWY183V1ZSQ0diN01WQmJpanU4MUFwZjRXaVZHbno4NXpVdUo3VHFjTHdMVVMwTlBTU2dSVTJfZEpEeXJ5LXhWR3NTcnoyRFphZC1rMGc?oc=5",
+          "title": "Take the package or move out: December 31 is D-day at Microsoft and IBM",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3poWWpuTzlMVzU1b1JRdGVpSU94bGpQOWl3N0RTZ3B5QnYyQUxVdmNNN00xSDc1aGM1N0FxMFdDZVlVdnAyVExVc2g3THFlVmRTbzduS2QyNVdrQUpXSmRZSWR2SmZxT2hWNmtJdDg1VmpDRGtRYlcxcExIbWhFeExKQnR6Vi1tZjU3TVdFSnYzZWRDZHRyTUlULS1VVjBjN0RHc0xUYnlBQ2dKSlBkTDhBMXZSLTZSS1NSLXV2VzFVMVExS2xudlRBMzJwQdIB1gFBVV95cUxOcVY2Snp6VXhULTI1RXdJWmUxd3l0Mk4wNENpOFNvbm02SzFyN185aV9sVVpWaWk4WDhVb1NNTjhSZ1B3OE1IcmNSaEVJNEVJWjYwWTBHVnlxWGdUVm1MM0l5OW9LaWNlOEhzdGJJN0lUaGJrNXo1U0huby1BeTY4QUlJVEdHSFI0Y2VqVWZ2bHR5WFFpLVRETUxhTXJGdnpNbjBnaXZlcDVrblRROHJ1YkR1X2RXRGdoNEQ5RkpvbGYtOG1BRXR2VWVibGQxdEsyMThlOTNB?oc=5",
+          "title": "Relocate Or Resign, Take Buyout Or Stay: Why Dec 31 Is Big Day For Microsoft And IBM Staff",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOekxaNE90M0tWMnRPRzlqdW0wMjhjMFh4ejAyZkFJWnM3VXUwb3Y3NUdPekZGcUZkVmhSSFp0bjNIUGxyQl9CcnBsbjd2STRSckJFMlZ4aFJxUmpiMC1DWi1KNVBOWmpnR19HZUJVWmlVOEtpcmE5aG8wWkUwbW91VS1vYkFzOHZnSE01d1Y4WHlhUWJwMXFMZmozdGlyaWxSOVZ2V1BOcHFscDgzWlAzcnQ1OTZJXzkyVGx6MDgtN2cwMUVqTWJnS1ZDNTdnSy1BWHYwdlFhR0NwekppaTNhYTBJanphYWFWZjlsMkYweTd2d3hZdDlYRWZXUnlweERmX0hr0gGIAkFVX3lxTE5iUXUzd0o1S3d1cWdlVUhyRkdzZi1yZmZBRWQ0bjlDV2NzQ1A4Yzc1R0EzcW85bWdSXy1TUjdfajhwVUpkeTZGTHc5NFdiUW9QR0QwYXI2N0RBTWdFSE5fM1hQY1JBb0RMV3YxWjVhRGtwMHNKYXV3cVlRZ2QyYXczS29idDJWVjlKd05rM2lOWE9OYUxfMHR5dlVWd2dBYUtYYWVjWnB3cnZrdkw2VnBjWmczeGtDZ2lkQmRqcmVGYXhKcldQSnpKS1JpQ0tWYnhNTlRRNlRxM3RCTnhJb1FoYW5MTU5hOFRHblJWOXlvUlp2dmJYeHF0UG1FdHZSSV9ydVlYbkU1ZQ?oc=5",
+          "title": "IBM's relocate-or-resign ultimatum, Microsoft's VEO: How two employee severance packages compare amid Dec 31 deadline",
+          "date": "2026-12-31"
+        }
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "t20270101-00",
+      "region": "global",
+      "importance": "high",
+      "company": "글로벌 테크 업계",
+      "title": "2026년 테크 채용 공고 19% 증가와 22.7만 명 감원의 공존",
+      "body": "AI 투자 붐 속에서 오라클, 아마존, 메타 등이 인력을 대규모로 줄여 2026년 22.7만 명(2.27 lakh) 이상이 일자리를 잃었으나, 전체 글로벌 테크 채용 공고는 전년 대비 19% 이상 늘어나는 양극화가 나타났어요.",
+      "insight": "빅테크 대규모 감원으로 글로벌 경력 풀이 늘어났어요. 이커머스 코어 시스템 혁신을 위해 해외파 및 빅테크 출신 시니어 엔지니어를 적극 소싱할 타이밍이에요.",
+      "tags": [
+        "글로벌채용",
+        "테크감원",
+        "인력재편"
+      ],
+      "sources": [
+        {
+          "name": "Latin Times",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzg3LVRGc0NzcHV1V2gxZlNtbHNXakViaF9YcjJONFhhN3Y0NWxWN1RTOVNSRjRIR3JEaHFQZXRVc0VxSlNrNlhJbUx6M25QeE5GajhuanNzOWljTURIdGNsUWhRcG1ERDZ3Z29VMExXVEExazBNemY3VURpcUpZb05vXzFiRV8zVnA0?oc=5",
+          "title": "AI Spending Soared in 2026, but Tech Layoffs Climbed Anyway. Now the Fight Has Reached Court",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LODRkdUFocm5EY1dDR25DNHNydDZvZVAxRFRKTkI4SDd6VlhYUlplZmFtYk9kQ2EzX1pvZmg4YzRvTUk0aV9MZVJrZ2pYamhUNVhrT0hMNFpJUkt0SWNDQVAxOGFGZ1BYY3U4cUdsbnlqM2ExNkE?oc=5",
+          "title": "AI Panic vs. Reality: Global Tech Job Openings Defy Expectations, Up More Than 19% in 2026",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Communications Today",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWtiMktYSkkzUmtUTW1qRVhZWHdIcUpxazhESHZDczlVYmNsakgzQzdiZDRqbEMzV3VCYkdBenIzU0VSLU9wSHZickhJYjM2NS1iTWlIQ3JXclA2YzRZVkVoWFZZRkhYcVNhbnk2VU5UeE90SVRKOFJyem9aTkhGXzIzT0lqbEZaOWlEZ2RDOGxzNEFEUHdCWGVJbU9sQXZkVk5sT1FLOHVtZGUzMkhMU1hhVQ?oc=5",
+          "title": "Tech industry sheds 2.27 lakh jobs in 2026 as Oracle, Amazon, Meta cut staff",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40ZmZYTnFzY0RWNllzaEFRLU9JSzkwWXJCS2I1R0xGWWplU2t2N0tzY0RjbXhnVm1rR2NFZkk4aF94NHBEYnF5bGVPNHcxb2N0b3ZxVmNnTlZhMW0yS21XeElncHNrYndFVkNKZVo4T2Jpc2s?oc=5",
+          "title": "AI가 일자리 없앤다더니…2026년 기술기업 채용 공고 19% 늘어",
+          "date": "2027-01-01"
+        }
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "t20270101-03",
+      "region": "korea",
+      "importance": "high",
+      "company": "국내 테크 업계 전반",
+      "title": "국내 SW기술자 일평균 임금 43만5345원… 4.96% 상승",
+      "body": "AI 대체 우려에도 불구하고 2026년 국내 SW 기술자 일평균 임금은 43만5,345원으로 전년 대비 4.96% 올랐으며, 월평균 환산액은 900만 원에 육박했어요.",
+      "insight": "국내 개발자 시장의 처우 기대치가 여전히 높아요. 기본급 인상 경쟁보다는 성과 연동 보상과 이커머스 도메인 내 기술 주도권 등 비금전적 가치를 결합한 처우 패키지 설계가 필요해요.",
+      "tags": [
+        "SW임금",
+        "처우경쟁",
+        "개발자채용"
+      ],
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzLVdyTjJJNExTVThsNVVtNWRxanlDR0Z5UURkTE5IeUNFWjNTQTc0OXg1cmFUR3FxdWZYS2ZjcHcwS2JlVS12Q0hNSnUxUXZRdzdxMjNKbmw?oc=5",
+          "title": "Despite AI Fears, South Korean Software Engineers' Monthly Pay Nears 9 Million Won",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mX3RkRHUzblVXcDhYalVYeGR6WHMyM2N2WVpxaHRSNXFQZjZ0Wl8xWm5OY01RNWx6ak5tT0VFeGpDRk1jZVhmYVVUMGFpZmEzTXZWZnpDVkFsdw?oc=5",
+          "title": "AI가 개발자 대체한다더니…SW 기술자 월평균임금 900만원 육박",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QU09nNjZydHVyeVkzSkJ0QnpMWEhkM0l3QlEwQl9lTVF4WGZub3dGSjlBYXRpaUo3cXlnTWRRcHI1MzBwRjhXcm1ZSmhTbXpBWU1BMWVjSmpXbGY3S0NHME1LN3N1cVZrUWlGU1BBVFrSAXRBVV95cUxQRllTWnpYaExHcFJHM2puVE1EaEEyNFE5TU1UNkRMSFp5dU5UUDRkSEFKaEVLcVFKelFYaHAydU1YNjl2QU5JMnZkcDIxNjlobkpOd0RLUkJhZng4ODdGUldPRlRpci1ISUxscWZZcUoweE5zag?oc=5",
+          "title": "2026년 SW 기술자 일평균 임금 43만5345원…4.96%↑",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "아이티데일리",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1MEh6dERveThyQllITEJhLTl0UWlRdFVPY1V1SzIyN0YtTnE0M3hRUkgteDN1V0FEcWhuVmJWX3lzbGtTVEg1dURjZTNEblE1S0dWLWIwZERDUVpzaHZubmtTRlY3NkVo?oc=5",
+          "title": "올해 SW기술자 일평균임금 43만5345원…전년비 4.96% 상승",
+          "date": "2026-12-31"
+        }
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "t20270101-02",
+      "region": "global",
+      "importance": "high",
+      "company": "Oracle",
+      "title": "오라클, AI 투자 비용 압박으로 2026년 2.1만 명 감원",
+      "body": "오라클은 900억 달러 규모의 AI 인프라 구축으로 현금 소진이 커지자 2026년 한 해 동안 총 21,000개의 일자리를 감축했어요. 대규모 설비투자가 인력 감축으로 이어지는 빅테크의 재정 압박 흐름을 보여줘요.",
+      "insight": "글로벌 클라우드/인프라 전문 인력이 시장에 다수 풀리고 있어요. 다나와·에누리 및 셀러 솔루션 대규모 트래픽을 다룰 인프라/DBA 아키텍트 확보 기회예요.",
+      "tags": [
+        "Oracle",
+        "감원",
+        "인프라"
+      ],
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhWWRrYThfam1PMlBnckxuOE5NTUtkM05JNmkyeXhtcUxOdTRuemM4dVp1ZlNUUU1DMThhdVRHTFBOZkxxa0ZnTHdYUXhvY0dRd1lDai12UGhxOGhJVjRUQy14aEJYRkNaYWlzYlhSNE5uT0tqQWc?oc=5",
+          "title": "Oracle Cut 21,000 Jobs in 2026 as Its $90 Billion AI Buildout Burned $24.4 Billion in Cash",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Calcalist Tech",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvbkIyNkJ5ME5qZ1U1aHhXVlFOYnRFNG5uWkMxRmRzaTRiRGk0Wnh1bHUtY2JobkJmTW8xUjl6NlVOaVlVc0syeHpoNXNidVR5SVFzQmJWQ3pqblE1SkFkcS1PdGZEaG8?oc=5",
+          "title": "The year Oracle went all in on AI brought thousands of job cuts and mounting financial pressure",
+          "date": "2026-12-31"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "t20270101-05",
+      "region": "global",
+      "importance": "mid",
+      "company": "Meta",
+      "title": "AI 기반 해고 평가 알고리즘을 둘러싼 법적 공방",
+      "body": "메타에서 AI 평가 지표에 따라 해고된 장애인 직원 25명이 제기한 복직 가처분 소송을 미국 법원이 기각했어요. AI를 활용한 성과 평가와 인력 선별의 공정성 논란이 공식화되고 있어요.",
+      "insight": "채용 및 평가 시스템에 AI 도구를 도입할 때 법적 리스크와 편향성 문제가 커질 수 있어요. 내부 채용 스크리닝 시 공정성과 평가 기준의 투명성을 사전에 정립해야 해요.",
+      "tags": [
+        "Meta",
+        "AI해고",
+        "채용평가"
+      ],
+      "sources": [
+        {
+          "name": "The Taiwan Times",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONERDdk5SRzUzY1hldTgweDBPalhHSnZBUGdrZDV5aG4zR1d3VHptT2RkR3RURkRqSU45V3hpWUVnTVhJWUNzSVg4LVBhOG1JWlZXRnlwQTYtVElLS3ZEUTd5WDJTT05ydmpxUlFGYm81WW9oOXhhRlpfYmJEVVUzdmZDbVhyZnF3NHRpQW9DQmNhMHZFZE1TWTdyYVktVk5tRTB0UzE0cktvc2F5?oc=5",
+          "title": "Meta Sued for Discrimination After AI Algorithms Drive Disabled Employee Layoffs",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "www.techtimes.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUhBakZmV01kcUM3bFRiTWFvMVd0ZmUwQVZxUUZlOEpEejBrdEY0Zy11UDE5UTY4NmsyNXZDZG5obzk0Rk1MT0lJeGFwNEJuOWpLN2FhSFFLdHRnNzNyWmtuMi1hMGUyMnZNOWZCQkpkRGQwRVdxX1pUVGFmVE1UOW5BeVh5MUZHNXoxOU1hQnVyM1k?oc=5",
+          "title": "US Judge Denies 25 Meta Workers Their Jobs Back as They Claim AI Shaped the Ratings Behind the Layoffs",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTBadzdpTjNtblk5VmplQ2ZPZmE4V3RQeFdpUENuYjc1T2NmYnBlaG5JeXlKNHIwSjgzbFpFVVZEYldNbFZDeDFpY0k5YVBiUXhrWmd5bU5NemNxN3BTNmQydlhFUHBpU3E0UVN2bzhDbV82am1kUDBEXzdpV1RjM3hkVXR5anNFZWFSNFpZMHQtRzFzWUpaRDVaRl9qZWhseTZWa0EwbFBZSzg?oc=5",
+          "title": "US judge won't block Meta layoffs allegedly guided by AI tools",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "OECD AI Policy Observatory",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Lck1XUVJ0b2d4bWRLU3lmN1ItVkJWQkdHRXR0STljcElBRVRkbzhPWWNZSXl3VlJtYnlUSXBGRGJWVE5rNE5YWjNzUW9PdHVpeS1yWHJ0SQ?oc=5",
+          "title": "US Judge Denies Reinstatement for Meta Employees Alleging AI-Based Discrimination in Layoffs",
+          "date": "2026-12-31"
+        }
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "t20270101-06",
+      "region": "global",
+      "importance": "mid",
+      "company": "글로벌 채용 시장",
+      "title": "AI가 부른 조용한 신입 채용 동결과 대졸 공고 급감",
+      "body": "영국 대졸 채용 공고가 약 78~80% 급감하는 등 글로벌 전반에서 대규모 정리해고 대신 주니어/신입 포지션을 열지 않는 '조용한 채용 동결(Silent Hiring Freeze)'이 진행되고 있어요.",
+      "insight": "주니어 시장의 구직난을 활용해 잠재력 높은 신입 인재를 인턴십/SSAFY 등을 통해 조기에 비교적 유리한 조건으로 확보하고 자체 육성하는 전략이 유효해요.",
+      "tags": [
+        "신입채용",
+        "채용동결",
+        "주니어"
+      ],
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43bkpTa2JRNEkzSmE0SDBZdmlBU3hjZjdDNHRiazZyeXhoVUl1RENXYWJTaTgxQjExZkNLZnZQZHIzV3d5M3FneWRiMjVxRjhJTTlEeVdBOHphX2s?oc=5",
+          "title": "Molly Graham: AI's Real Job Impact Is a Silent Hiring Freeze, Not Layoffs",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnUzamtTbFpyTE9Ob1VIbDJad3A5TmI4UmQ5Ym9WZlQxZnB4dHNSSk9XTDBKRV9vSC1TdV9SLVZmOHRfSThQS25VZ18yY3M2WFE2NW01SlFRNTE2a09tQ3R6VVVRNnc3RWEwUWlaUUJ2VWVqYU1zVXlOQnJJQVlGRXN3d05LNXY2Z3Vv?oc=5",
+          "title": "AI Is Crushing the UK Job Market as Graduate Opportunities Plunge Nearly 80%, Recruiter Warns",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "remio",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjdrejYwQUxxcVBhOWVOSnBUMTM0d2FxUkJEdy00ZlNIZjNQc1padjVBTUtQT0UtZnFJcWxiZldWQWVxSndyWjZkLWZLQjR6WFlVQklvc3NyUk1CUEtCS0h4aW9reHlPc3R3MW5mUFBtQnk1ME41WGlsZU91TlVTXw?oc=5",
+          "title": "Reed 집계 대졸자 채용공고 78% 감소…AI 영향 경고",
+          "date": "2026-12-31"
+        }
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "t20270101-04",
+      "region": "global",
+      "importance": "mid",
+      "company": "Anthropic",
+      "title": "앤트로픽, 사전학습 연구원에 최대 85만 달러 연봉 제시",
+      "body": "AI 스타트업 Anthropic이 사전학습(Pretraining) 리서치 직무에 연봉 50만~85만 달러(한화 약 7억~12억 원)의 파격적 조건을 걸고 채용 공고를 냈어요. 최고급 AI 연구 인력 확보전이 치열해요.",
+      "insight": "선행 AI 연구원 몸값은 빅테크 경쟁 영역이므로, 당사는 모델 직접 연구보다는 오픈소스 AI를 서비스에 접목할 'Forward Deployed/응용 엔지니어' 포지셔닝에 집중해야 해요.",
+      "tags": [
+        "Anthropic",
+        "초고액연봉",
+        "AI연구원"
+      ],
+      "sources": [
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8wVEhrb19xV0cwdXFacEFIWUh4SDFlUy1OWUhJOG1fZnFHaXp0Nnpnb1EzX0NweklKdVdPaDRXdzRhZw?oc=5",
+          "title": "Anthropic lists $500K–$850K annual salary for pretraining research role",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN3VLVW0xTGlGRktyUm9kQUxnSWpKY0tQVzk4bGI0V3FZWnBQakpQN1ZIZzRnUjJjYXFNQWM1ZFhUd1pyaFJDaldzMERmTklOVmlicGxZdmlNSjd4dWRIai1EbkpKRjdvdG9fcXhXeUViTnI4U0FCTlJnUG9DU0V0Uw?oc=5",
+          "title": "What Is Hard About Being a Forward Deployed Engineer",
+          "date": "2026-12-31"
+        }
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "t20270101-07",
+      "region": "korea",
+      "importance": "mid",
+      "company": "원스토어",
+      "title": "원스토어, 부산 거점 AX 인재 채용 진행",
+      "body": "앱마켓 원스토어가 새해 부산 지역을 중심으로 비즈니스 확장을 도모하며 플랫폼의 AI 전환(AX)을 이끌 인재 채용에 착수했어요.",
+      "insight": "플랫폼 기업들이 거점 다변화와 함께 실질적인 AI 전환(AX) 인력을 찾고 있어요. 플레이오토·메이크샵 등 셀러 툴에 AI를 적용할 기획/개발 인재 타깃팅을 강화해야 해요.",
+      "tags": [
+        "원스토어",
+        "AX",
+        "플랫폼인재"
+      ],
+      "sources": [
+        {
+          "name": "더게임스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oOUhUTHRhMkRadnVoT3NWdmMxTFdBZkxjQXlYTFJpWTlQaDJiTG5rNzRnRm84aDlvWmt3dEVNVXFnNzFneDBHaE5lR1NYNExPdHdTR1dyTlFxa2pnUFprNFZ5M21vSVIzczBtbQ?oc=5",
+          "title": "원스토어, 부산서 함께할 'AX 인재' 찾는다",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RTm5RRjNHNnNEZDlsSVRlWEpqbktxX09EekVxNXlHNndfNU9Md2F6eU9jcnRSNFhTM09XaVAyRE1SZWFzY1VMWnJNRHJ3TEJnZDd2R1l4THhrVkMxV05JTA?oc=5",
+          "title": "원스토어, 새해 부산서 'AX 인재' 채용 나선다",
+          "date": "2026-12-31"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "t20270101-08",
+      "region": "korea",
+      "importance": "low",
+      "company": "국내 채용 시장 전반",
+      "title": "디자인 직무에서 AI 역량 요구가 개발을 추월",
+      "body": "국내 채용공고 분석 결과, 생성형 AI 등 AI 활용 역량을 필수로 요구하는 공고 비중에서 디자인 직무가 개발 직무를 앞지른 것으로 나타났어요.",
+      "insight": "이커머스 상세페이지 및 UI/UX 효율화가 핵심인 당사 특성상, 프로덕트 디자이너 채용 시 생성형 AI 툴 활용 능력을 우대 조건으로 적극 반영할 필요가 있어요.",
+      "tags": [
+        "AI역량",
+        "디자이너",
+        "JD개편"
+      ],
+      "sources": [
+        {
+          "name": "플래텀(Platum)",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QY1I2S2Uxb04zMGVVS0hLZ1RkX2sxdGgwTjVobmZjU2t5VlBrSE5TeWFxalJWak9XaUtTTVVldS1GWFFUanhoWQ?oc=5",
+          "title": "AI 역량 찾는 채용공고, 디자인 직무가 개발 직무 앞질렀다",
+          "date": "2026-12-31"
+        }
+      ],
+      "date": "2026-12-31"
+    }
+  ]
+}
